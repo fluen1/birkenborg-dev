@@ -120,3 +120,18 @@ test('portræt vises, når philip.jpg findes', async ({ page }) => {
   const dims = await page.locator('.portrait img').evaluate(e => [e.getAttribute('width'), e.getAttribute('height')]);
   expect(dims).toEqual(['480', '480']);
 });
+
+test('svartid, leveringstid og nye fagområder', async ({ page }) => {
+  await page.goto('/kontakt/');
+  await expect(page.locator('form')).toContainText('Du får svar inden for 1 hverdag.');
+  const opts = await page.locator('#f-o option').allTextContents();
+  expect(opts).toEqual(expect.arrayContaining(['Selskabsret', 'Andet formueretligt']));
+  for (const url of ['/juridisk-raadgivning/', '/ai-raadgivning/']) {
+    await page.goto(url);
+    const txt = await page.locator('main').innerText();
+    expect((txt.match(/Leveringstid aftales, når opgaven bekræftes\./g) ?? []).length, url).toBe(1);
+  }
+  await page.goto('/juridisk-raadgivning/');
+  await expect(page.locator('main')).toContainText('Selskabsret og andre formueretlige opgaver løses på tilbud');
+  expect((await page.locator('body').innerText()).toLowerCase()).not.toContain('inkasso');
+});

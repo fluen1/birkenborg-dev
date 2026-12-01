@@ -67,14 +67,14 @@ const CTA = '/kontakt/?omraade=ai';
 
   <section class="sec alt" id="pakke" aria-labelledby="h-pk">
     <div class="wrap">
-      <div class="sh"><h2 id="h-pk">Fast pris, kendt omfang.</h2><p>Skal en løsning bygges i stedet, får I et fast tilbud efter afklaringen.</p></div>
+      <div class="sh"><h2 id="h-pk">Pris og omfang.</h2><p>Skal en løsning bygges i stedet, får I et fast tilbud efter afklaringen.</p></div>
       <Packages only="ai" />
     </div>
   </section>
 
   <section class="sec" aria-labelledby="h-faq">
     <div class="wrap">
-      <div class="sh"><h2 id="h-faq">Ofte stillede spørgsmål.</h2></div>
+      <div class="sh"><h2 id="h-faq">Spørgsmål om AI-rådgivning.</h2></div>
       <div class="faq">
         {faq.map(f => <details><summary>{f.q}</summary><div>{f.a}</div></details>)}
       </div>
@@ -85,5 +85,5 @@ const CTA = '/kontakt/?omraade=ai';
     <div class="wrap"><NotAdvokat id="ikke-advokat" /></div>
   </section>
 
-  <ContactBand title="Beskriv din opgave." text="Beskriv opgaven kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." href={CTA} />
+  <ContactBand title="Skal jeres AI-brug have regler?" text="Beskriv opgaven kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." href={CTA} />
 </Base>

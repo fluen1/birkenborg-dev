@@ -15,7 +15,7 @@ const ai = PACKAGES.filter(p => p.k === 'ai');
     <div class="tabpan" role="tabpanel" id="pan-jura" aria-labelledby="tab-jura">
       <div class="tp-copy">
         <h3>Risikovurdering af en aftale, med rettelser du kan bruge</h3>
-        <p>Du sender aftalen. Jeg læser den og afleverer et ark, der peger på de klausuler, der kan koste dig, og skriver forslag til rettelser.</p>
+        <p>Du sender aftalen. Jeg læser den og afleverer et ark, der peger på de klausuler, der kan koste dig, og skriver forslag til rettelser. Selskabsret og andre formueretlige opgaver løses på tilbud.</p>
         <ul class="tp-pk">
           {jura.map(p => <li><a href={`/kontakt/?pakke=${p.slug}`}><span>{p.n}</span><b>{p.p} kr.</b></a></li>)}
         </ul>
@@ -50,6 +50,6 @@ const ai = PACKAGES.filter(p => p.k === 'ai');
         </ol>
       </figure>
     </div>
-    <p class="price-note">Kun for virksomheder · Der lægges ikke moms oven i</p>
+    <p class="price-note">Kun for virksomheder · Der lægges ikke moms oven i · Leveringstid aftales, når opgaven bekræftes.</p>
   </div>
 </section>

@@ -18,7 +18,7 @@ export const FILM: Record<string, FilmItem> = {
   },
   chat: {
     id: 'chat', kind: 'video', v: '/media/chat.webm', poster: '/media/chat.jpg',
-    url: 'birkenborg.dev/chat', tag: 'Chat · på dette site', title: 'Spørg AI om fagarkivet',
+    url: 'birkenborg.dev/chat', tag: 'Chat · på dette site', title: 'Chatten i fagarkivet',
     text: 'En AI, der kender skrifterne, citerer kilder og ikke giver juridisk rådgivning.',
     bullets: ['Svar med henvisning til skrifter', 'Giver ikke individuel juridisk rådgivning', 'AI-svar, ikke gennemgået af Philip'],
     link: ['Prøv chatten →', '/chat/'],

@@ -216,7 +216,7 @@
 
   /* ---------- kontaktformular → lead-endpoint ---------- */
   const contexts = {
-    jura: ['Juridisk rådgivning', 'Kontrakter, ansættelse, GDPR/compliance og AI-aftaler. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.'],
+    jura: ['Juridisk rådgivning', 'Kontrakter og formueret, selskabsret, ansættelse, GDPR/compliance og AI-aftaler. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.'],
     ai: ['AI-rådgivning', 'AI-regler for medarbejdere eller en løsning, der skal bygges. Prisindikation får du i svaret.']
   };
   $$('form[data-lead]').forEach(f => {
