@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 // Releasegate for Living Counsel runde 2: ingen vandret overflow, CTA'er på én linje,
 // ingen engelske labels, ingen abstrakte motiver, mærkning og forbehold intakte, reduced-motion virker.
-const PAGES = ['/', '/raadgivning/', '/juridisk-raadgivning/', '/ai-raadgivning/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/projekter/atlas/', '/projekter/kernebyg/', '/projekter/chainhub/', '/projekter/document-package/', '/skrifter/', '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', '/om/', '/kontakt/', '/chat/', '/hq/'];
+const PAGES = ['/', '/raadgivning/', '/juridisk-raadgivning/', '/ai-raadgivning/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/projekter/atlas/', '/projekter/kernebyg/', '/projekter/chainhub/', '/projekter/document-package/', '/skrifter/', '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', '/om/', '/kontakt/', '/chat/', '/hq/', '/ai-tjek/', '/forretningsbetingelser/', '/privatlivspolitik/'];
 const ENGLISH = /\b(Shipped|Alpha|Internal|Document package|issues|agents)\b/;
 
 for (const width of [390, 1280]) {

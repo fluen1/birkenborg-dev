@@ -1,0 +1,88 @@
+---
+import Base from '../layouts/Base.astro';
+import MetaTags from '../components/MetaTags.astro';
+
+const PAGE_URL = 'https://birkenborg.dev/forretningsbetingelser/';
+const PAGE_TITLE = 'Forretningsbetingelser · birkenborg.dev';
+const PAGE_DESC = 'Forretningsbetingelser for Birkenborg Rådgivning: omfang, priser, betaling, ansvar, fortrolighed og brug af AI-værktøjer. Kun for virksomheder.';
+---
+<Base title={PAGE_TITLE}>
+  <Fragment slot="head">
+    <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={PAGE_URL} type="website" />
+  </Fragment>
+  <div class="simple legal-page">
+    <div class="container">
+      <header class="head">
+        <p class="eyebrow">Vilkår</p>
+        <h1>Forretningsbetingelser for Birkenborg Rådgivning</h1>
+        <p class="meta">Version 1.0 · 2. december 2026</p>
+      </header>
+      <div class="body">
+        <h2 id="pkt-1"><span class="pn">1.</span> Hvem og hvad</h2>
+        <p class="cl" id="pkt-1-1"><span class="pn">1.1</span>Birkenborg Rådgivning drives af CopenAI v/Philip Birkenborg Andersen, CVR 42767107, Lyngby Hovedgade 84D, st. tv, 2800 Kongens Lyngby, philip@birkenborg.dev, tlf. 60 48 15 79 («jeg»). «Du» er den virksomhed, der køber rådgivningen.</p>
+        <p class="cl" id="pkt-1-2"><span class="pn">1.2</span>Betingelserne gælder for juridisk rådgivning og AI-rådgivning, herunder pakkerne Kontrakt-tjek, Ansættelsespakke og AI-regler for medarbejdere, og for andre opgaver, vi aftaler. Står der noget andet i vores konkrete aftale (fx i en mail), går aftalen forud. Dine egne indkøbsbetingelser gælder ikke, medmindre vi har aftalt det skriftligt.</p>
+        <p class="cl" id="pkt-1-3"><span class="pn">1.3</span>Rådgivningen drives som bibeskæftigelse.</p>
+        <h2 id="pkt-2"><span class="pn">2.</span> Kun for virksomheder</h2>
+        <p class="cl" id="pkt-2-1"><span class="pn">2.1</span>Jeg rådgiver kun virksomheder og andre erhvervsdrivende. Jeg indgår ikke aftaler med forbrugere.</p>
+        <p class="cl" id="pkt-2-2"><span class="pn">2.2</span>Når du bestiller, bekræfter du, at du handler som led i din virksomhed og ikke som privatperson. Ejer du en enkeltmandsvirksomhed, må rådgivningen kun angå virksomheden, ikke private forhold som arv, bolig eller privatøkonomi.</p>
+        <p class="cl" id="pkt-2-3"><span class="pn">2.3</span>Viser det sig, at du handler som forbruger, kan jeg afvise eller stoppe opgaven.</p>
+        <h2 id="pkt-3"><span class="pn">3.</span> Jeg er jurist, ikke advokat</h2>
+        <p class="cl" id="pkt-3-1"><span class="pn">3.1</span>Jeg er cand.merc.jur. og ikke advokat. Det betyder:</p>
+        <ul class="cl-list">
+          <li>Der er intet tavshedsprivilegium. Jeg har ikke vidnefritagelse efter retsplejelovens § 170, og en domstol eller myndighed kan kræve oplysninger om vores kommunikation udleveret.</li>
+          <li>Du kan ikke klage over mig til Advokatnævnet, og de advokatetiske regler gælder ikke.</li>
+          <li>Jeg fører ikke retssager for dig.</li>
+        </ul>
+        <p class="cl" id="pkt-3-2"><span class="pn">3.2</span>Jeg henviser dig til en advokat, når sagen er eller kan blive en retssag, voldgiftssag eller straffesag, når du har brug for den fortrolighed, kun en advokat kan give (fx ved en myndighedsundersøgelse), eller når opgaven ligger uden for mine fagområder.</p>
+        <h2 id="pkt-4"><span class="pn">4.</span> Gratis afklaring</h2>
+        <p class="cl" id="pkt-4-1"><span class="pn">4.1</span>Den gratis afklaring på 20 minutter bruges til at forstå opgaven og aftale omfang, pris og leveringstid.</p>
+        <p class="cl" id="pkt-4-2"><span class="pn">4.2</span>Afklaringen er ikke rådgivning. Den skaber ikke et klientforhold, og jeg har intet ansvar for det, der bliver sagt. Træf ikke beslutninger på grundlag af den.</p>
+        <p class="cl" id="pkt-4-3"><span class="pn">4.3</span>Del kun de oplysninger, der er nødvendige for afklaringen, og ingen følsomme personoplysninger.</p>
+        <h2 id="pkt-5"><span class="pn">5.</span> Aftale og omfang</h2>
+        <p class="cl" id="pkt-5-1"><span class="pn">5.1</span>Aftalen er indgået, når vi skriftligt har bekræftet opgave, omfang, pris og leveringstid. Mail er nok.</p>
+        <p class="cl" id="pkt-5-2"><span class="pn">5.2</span>Rådgivningen bygger på de oplysninger og dokumenter, du giver mig, og på dansk ret og EU-ret, som de gælder på leveringsdagen. Jeg rådgiver ikke om udenlandsk ret, skat eller regnskab, medmindre vi har aftalt det.</p>
+        <p class="cl" id="pkt-5-3"><span class="pn">5.3</span>Arbejde uden for det aftalte omfang er et tillæg. Jeg udfører det kun, når vi skriftligt har aftalt omfang og pris.</p>
+        <p class="cl" id="pkt-5-4"><span class="pn">5.4</span>Du skal give mig rigtige og fuldstændige oplysninger i tide. Mangler der oplysninger, rykkes leveringstiden tilsvarende.</p>
+        <h2 id="pkt-6"><span class="pn">6.</span> Priser og betaling</h2>
+        <p class="cl" id="pkt-6-1"><span class="pn">6.1</span>Pakkerne har faste priser, som står på birkenborg.dev på bestillingstidspunktet. Der lægges ikke moms oven i (CopenAI er ikke momsregistreret).</p>
+        <p class="cl" id="pkt-6-2"><span class="pn">6.2</span>Du får en faktura, når opgaven er aftalt. Betalingsfristen er 8 dage. Jeg går i gang, når betalingen er modtaget, og leveringstiden regnes fra den dag. Tillæg faktureres ved levering med 8 dages betalingsfrist.</p>
+        <p class="cl" id="pkt-6-3"><span class="pn">6.3</span>Betaler du for sent, skal du betale renter, rykkergebyr og kompensationsbeløb efter renteloven.</p>
+        <h2 id="pkt-7"><span class="pn">7.</span> Levering og brug af AI-værktøjer</h2>
+        <p class="cl" id="pkt-7-1"><span class="pn">7.1</span>Leverancen sendes skriftligt, normalt som dokument på mail, inden for den aftalte leveringstid.</p>
+        <p class="cl" id="pkt-7-2"><span class="pn">7.2</span>Jeg kan bruge AI-værktøjer som hjælpemiddel, fx til udkast, sprog og søgning. Den juridiske vurdering i en betalt leverance foretager jeg altid selv, og jeg gennemgår alt, før det sendes.</p>
+        <p class="cl" id="pkt-7-3"><span class="pn">7.3</span>Personoplysninger og fortrolige oplysninger fra dig lægges kun ind i et AI-værktøj, hvis værktøjet bruges på erhvervsvilkår. Det betyder, at leverandøren ikke træner på dataene, at der er en databehandleraftale, og at data behandles i EU/EØS eller med passende garantier efter databeskyttelsesforordningens kapitel V (fx EU-Kommissionens standardkontraktbestemmelser). Bruges et AI-værktøj uden sådanne vilkår, anonymiserer jeg materialet først, så det hverken indeholder navne, personoplysninger eller forretningshemmeligheder.</p>
+        <p class="cl" id="pkt-7-4"><span class="pn">7.4</span>AI-rådgivning er råd om regler, processer og risici ved brug af AI. Jeg står ikke inde for, hvordan andres AI-værktøjer virker, eller for resultatet af din brug af dem. Du står selv for at indføre og håndhæve reglerne i din virksomhed.</p>
+        <h2 id="pkt-8"><span class="pn">8.</span> Fortrolighed og interessekonflikter</h2>
+        <p class="cl" id="pkt-8-1"><span class="pn">8.1</span>Jeg holder dine oplysninger fortrolige og bruger dem kun til opgaven. Pligten gælder også efter aftalens ophør. Den gælder ikke oplysninger, der er offentligt kendte, og den viger for en pligt til at udlevere oplysninger efter lov eller afgørelse fra en domstol eller myndighed (se pkt. 3.1).</p>
+        <p class="cl" id="pkt-8-2"><span class="pn">8.2</span>Før jeg påtager mig en opgave, tjekker jeg for interessekonflikter, fx om jeg rådgiver eller har rådgivet en modpart i samme sag, eller om opgaven ikke kan forenes med mine øvrige forpligtelser. Opstår en konflikt undervejs, siger jeg det og kan stoppe opgaven (se pkt. 12.3).</p>
+        <p class="cl" id="pkt-8-3"><span class="pn">8.3</span>Jeg kan afvise en opgave uden at give en begrundelse.</p>
+        <h2 id="pkt-9"><span class="pn">9.</span> Personoplysninger</h2>
+        <p class="cl" id="pkt-9-1"><span class="pn">9.1</span>CopenAI er dataansvarlig for kontakt- og sagsoplysninger. Læs mere i <a href="/privatlivspolitik/">privatlivspolitikken</a> på birkenborg.dev.</p>
+        <p class="cl" id="pkt-9-2"><span class="pn">9.2</span>Send kun de personoplysninger, opgaven kræver. Skal jeg behandle personoplysninger på dine vegne ud over selve rådgivningen, indgår vi en databehandleraftale først.</p>
+        <h2 id="pkt-10"><span class="pn">10.</span> Rettigheder til leverancen</h2>
+        <p class="cl" id="pkt-10-1"><span class="pn">10.1</span>Når du har betalt, får du en tidsubegrænset, ikke-eksklusiv ret til at bruge og tilpasse leverancen i din egen virksomhed.</p>
+        <p class="cl" id="pkt-10-2"><span class="pn">10.2</span>Du må ikke sælge, udgive eller dele leverancen med andre som skabelon eller produkt.</p>
+        <p class="cl" id="pkt-10-3"><span class="pn">10.3</span>Ophavsret, skabeloner, metoder og know-how forbliver mine. Jeg kan genbruge generelle formuleringer og erfaringer, men aldrig dine fortrolige oplysninger.</p>
+        <h2 id="pkt-11"><span class="pn">11.</span> Ansvar og reklamation</h2>
+        <p class="cl" id="pkt-11-1"><span class="pn">11.1</span>Jeg er ansvarlig efter dansk rets almindelige regler med de begrænsninger, der står i dette punkt.</p>
+        <p class="cl" id="pkt-11-2"><span class="pn">11.2</span>Mit samlede ansvar for en opgave er begrænset til det honorar, du har betalt for opgaven, dog højst 25.000 kr.</p>
+        <p class="cl" id="pkt-11-3"><span class="pn">11.3</span>Jeg er ikke ansvarlig for indirekte tab, herunder driftstab, avancetab, tab af data, tab af goodwill og krav fra tredjemand.</p>
+        <p class="cl" id="pkt-11-4"><span class="pn">11.4</span>Jeg er ikke ansvarlig for fejl, der skyldes forkerte eller mangelfulde oplysninger fra dig, for lovændringer eller ny praksis efter levering, eller for brug af leverancen til andet end det aftalte formål.</p>
+        <p class="cl" id="pkt-11-5"><span class="pn">11.5</span>Begrænsningerne i pkt. 11.2-11.4 gælder ikke ved forsæt eller grov uagtsomhed.</p>
+        <p class="cl" id="pkt-11-6"><span class="pn">11.6</span>Mener du, at leverancen har fejl, skal du skrive til mig uden ugrundet ophold, efter at du har opdaget eller burde have opdaget fejlen. Jeg retter fejlen uden beregning. Krav skal gøres gældende skriftligt senest 12 måneder efter levering. Ellers bortfalder de.</p>
+        <h2 id="pkt-12"><span class="pn">12.</span> Afbestilling og ophør</h2>
+        <p class="cl" id="pkt-12-1"><span class="pn">12.1</span>Du kan afbestille gratis, indtil jeg er gået i gang. Et betalt beløb bliver betalt tilbage.</p>
+        <p class="cl" id="pkt-12-2"><span class="pn">12.2</span>Afbestiller du, efter at jeg er gået i gang, betaler du 50 % af prisen og får det, der er udarbejdet. Efter levering betaler du den fulde pris.</p>
+        <p class="cl" id="pkt-12-3"><span class="pn">12.3</span>Jeg kan stoppe opgaven, hvis du ikke betaler, ikke medvirker eller giver mig urigtige oplysninger. Så gælder pkt. 12.2. Stopper jeg på grund af en interessekonflikt eller af andre grunde, der ikke skyldes dig, får du hele det betalte beløb tilbage.</p>
+        <h2 id="pkt-13"><span class="pn">13.</span> Force majeure</h2>
+        <p class="cl" id="pkt-13-1"><span class="pn">13.1</span>Jeg er ikke ansvarlig for forsinkelse eller manglende levering, der skyldes forhold uden for min kontrol, som jeg ikke burde have forudset, fx alvorlig sygdom, nedbrud hos leverandører, strejke, krig, naturkatastrofer eller myndighedspåbud.</p>
+        <p class="cl" id="pkt-13-2"><span class="pn">13.2</span>Varer forholdet mere end 30 dage, kan vi hver især opsige aftalen. Du får betalt beløb tilbage for arbejde, der ikke er udført.</p>
+        <h2 id="pkt-14"><span class="pn">14.</span> Lovvalg og tvister</h2>
+        <p class="cl" id="pkt-14-1"><span class="pn">14.1</span>Aftalen følger dansk ret, bortset fra reglerne om lovvalg.</p>
+        <p class="cl" id="pkt-14-2"><span class="pn">14.2</span>Vi forsøger først at løse en uenighed ved at tale sammen. Lykkes det ikke, afgøres tvisten ved Retten i Lyngby som første instans.</p>
+        <h2 id="pkt-15"><span class="pn">15.</span> Ændringer</h2>
+        <p class="cl" id="pkt-15-1"><span class="pn">15.1</span>Jeg kan ændre betingelserne. En ny version gælder kun for aftaler, der indgås, efter at den er offentliggjort på birkenborg.dev.</p>
+      </div>
+    </div>
+  </div>
+</Base>

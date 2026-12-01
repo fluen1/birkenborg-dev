@@ -1,0 +1,173 @@
+---
+import Base from '../layouts/Base.astro';
+import MetaTags from '../components/MetaTags.astro';
+
+const PAGE_URL = 'https://birkenborg.dev/privatlivspolitik/';
+const PAGE_TITLE = 'Privatlivspolitik · birkenborg.dev';
+const PAGE_DESC = 'Sådan behandler Birkenborg Rådgivning personoplysninger på birkenborg.dev: henvendelser, AI-tjek, chat, statistik, hosting og rådgivningssager.';
+
+// Behandlinger: formål, retsgrundlag, kategorier, modtagere, tredjelande og opbevaring for hver.
+const behandlinger = [
+  {
+    id: 'henvendelser',
+    titel: 'Kontaktformular og e-mail',
+    rows: [
+      ['Formål', 'At besvare din henvendelse og forberede en eventuel aftale.'],
+      ['Retsgrundlag', 'Art. 6(1)(b) (skridt forud for en aftale) og art. 6(1)(f) (min legitime interesse i at besvare henvendelser). Der indhentes intet samtykke.'],
+      ['Kategorier', 'Navn, virksomhed, e-mailadresse, valgt område og pakke samt den tekst, du selv skriver. Send ikke helbredsoplysninger, CPR-numre, straffedomme, oplysninger om fagforeningsforhold eller fortrolige dokumenter.'],
+      ['Modtagere', 'Formularen sender til min server hos Cloudflare, og henvendelsen behandles af min AI-assistent HQ, som er sat op til mine egne konti. Mail til philip@birkenborg.dev videresendes via Cloudflare til min mailkonto hos Microsoft. Alle er databehandlere og bruges kun til at behandle henvendelsen.'],
+      ['Tredjelande', 'Cloudflare og Microsoft kan behandle oplysninger i USA. Overførslen sker på grundlag af EU-US Data Privacy Framework og, hvor det er relevant, EU-Kommissionens standardkontraktbestemmelser (SCC).'],
+      ['Opbevaring', 'Henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt. Fører de til en aftale, gælder afsnittet om rådgivningssager.'],
+    ],
+  },
+  {
+    id: 'ai-tjek',
+    titel: 'Gratis AI-tjek',
+    rows: [
+      ['Formål', 'At give dig resultatet af tjekket og, hvis du beder om det, sende det på mail og besvare din henvendelse.'],
+      ['Retsgrundlag', 'Selve tjekket kører i din browser, og dine svar forlader den ikke. Trykker du på «Send», er grundlaget art. 6(1)(b) og 6(1)(f). Opfølgning på mail, ud over at sende resultatet, kræver dit samtykke efter art. 6(1)(a), som du kan trække tilbage når som helst.'],
+      ['Kategorier', 'Navn, virksomhed, e-mailadresse, dine svar og det beregnede niveau, kun hvis du selv sender dem.'],
+      ['Modtagere', 'Samme som for kontaktformularen: min server hos Cloudflare, min assistent HQ og min mailkonto. Intet tilgår tredjemand.'],
+      ['Tredjelande', 'Som for kontaktformularen: Data Privacy Framework og SCC.'],
+      ['Opbevaring', 'Som for henvendelser: senest 12 måneder efter sidste kontakt, hvis det ikke fører til en aftale. Sender du ikke, gemmes intet.'],
+    ],
+  },
+  {
+    id: 'undersoegelse',
+    titel: 'Spørgeundersøgelsen om jura og AI',
+    rows: [
+      ['Formål', 'At lave samlet statistik over, hvordan danske virksomheder bruger jura og AI, og, hvis du beder om det, at sende resultaterne.'],
+      ['Retsgrundlag', 'Svarene er anonyme. En e-mailadresse behandles kun efter dit samtykke, art. 6(1)(a), som du kan trække tilbage når som helst.'],
+      ['Kategorier', 'Dine svar på de 8 spørgsmål og eventuelt din e-mailadresse. Der sættes ingen cookies.'],
+      ['Modtagere og tredjelande', 'Som for kontaktformularen: min server hos Cloudflare og min assistent HQ, med Data Privacy Framework og SCC som overførselsgrundlag.'],
+      ['Opbevaring', 'E-mailadressen bruges kun til at sende resultaterne og relevant opfølgning og slettes senest 12 måneder efter sidste kontakt eller straks, hvis du trækker samtykket tilbage.'],
+    ],
+  },
+  {
+    id: 'chat',
+    titel: 'Chatten «Spørg AI om fagarkivet»',
+    rows: [
+      ['Formål', 'At lade dig stille spørgsmål til de skrifter, der ligger på sitet, og at beskytte chatten mod misbrug og overforbrug.'],
+      ['Retsgrundlag', 'Art. 6(1)(f): min legitime interesse i at drive en chat, der er sikker og ikke kan overbelastes.'],
+      ['Kategorier', 'De spørgsmål, du skriver, og din IP-adresse. IP-adressen omregnes straks til en envejs-kode (hash med hemmeligt salt), og kun koden bruges til at tælle antal forespørgsler. Skriv ikke personoplysninger i chatten.'],
+      ['Modtagere', 'Din samtale gemmes ikke hos mig. For at svare sendes dine spørgsmål til Anthropic (AI-modellen) gennem min server hos Cloudflare. Begge er databehandlere.'],
+      ['Tredjelande', 'Anthropic og Cloudflare kan behandle oplysninger i USA, på grundlag af EU-US Data Privacy Framework og SCC.'],
+      ['Opbevaring', 'Tællerne for den enkelte IP-kode slettes efter 1 time, det samlede dagstal efter højst 2 døgn. Samtalens indhold gemmes ikke af sitet.'],
+    ],
+  },
+  {
+    id: 'statistik',
+    titel: 'Statistik og cookies',
+    rows: [
+      ['Formål', 'At se anonyme besøgstal og hvilke sider, der bruges, så sitet kan forbedres.'],
+      ['Retsgrundlag', 'Dit samtykke, art. 6(1)(a) og cookiebekendtgørelsen. Uden dit ja indlæses Google Analytics ikke, og der sættes ingen statistik-cookies.'],
+      ['Kategorier', 'Besøgsdata som sidevisninger, enhed og browser, omtrentlig placering og en cookie-identifikator (Googles cookies «_ga» og «_ga_…»). Afsluttes AI-tjekket, sendes kun resultatets niveau som en hændelse, og sendes en kontaktformular, sendes en hændelse om det samt den kilde, du kom fra. Ingen navne eller mailadresser.'],
+      ['Modtagere', 'Google Ireland Limited og Google LLC (Google Analytics 4) som databehandler.'],
+      ['Tredjelande', 'Google kan behandle oplysninger i USA, på grundlag af EU-US Data Privacy Framework og SCC.'],
+      ['Opbevaring', 'Dit valg gemmes i din browser (nøglen «bd-consent»), indtil du selv sletter det. Du kan ændre valget når som helst under «Statistik-indstillinger» nederst på siden. Cookies kan du altid slette i din browser.'],
+    ],
+  },
+  {
+    id: 'hosting',
+    titel: 'Hosting, sikkerhed og tekniske logs',
+    rows: [
+      ['Formål', 'At levere sitet, holde det sikkert og finde fejl.'],
+      ['Retsgrundlag', 'Art. 6(1)(f): min legitime interesse i et sikkert og velfungerende site.'],
+      ['Kategorier', 'Teknisk trafikdata som IP-adresse, tidspunkt, anmodet side og browseroplysninger. Skrifttyper ligger på sitet selv, så din browser henter ikke fonte fra tredjepart.'],
+      ['Modtagere', 'Cloudflare, Inc. driver hosting, DNS, serverfunktioner og logs for sitet som databehandler.'],
+      ['Tredjelande', 'Cloudflare kan behandle oplysninger i USA, på grundlag af EU-US Data Privacy Framework og SCC.'],
+      ['Opbevaring', 'Tekniske logs opbevares hos Cloudflare i den periode, Cloudflare selv fastsætter for logs, og bruges kun til drift og fejlsøgning.'],
+    ],
+  },
+];
+---
+<Base title={PAGE_TITLE}>
+  <Fragment slot="head">
+    <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={PAGE_URL} type="website" />
+  </Fragment>
+  <div class="simple legal-page">
+    <div class="container">
+      <header class="head">
+        <p class="eyebrow">Vilkår</p>
+        <h1>Privatlivspolitik for birkenborg.dev</h1>
+        <p class="meta">Version 1.0 · 2. december 2026</p>
+      </header>
+      <div class="body">
+        <h2 id="ansvarlig"><span class="pn">1.</span> Hvem er ansvarlig</h2>
+        <p>
+          Dataansvarlig er CopenAI v/Philip Birkenborg Andersen, CVR 42767107, Lyngby Hovedgade 84D,
+          st. tv, 2800 Kongens Lyngby, <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a>.
+          Politikken gælder for birkenborg.dev og for Birkenborg Rådgivning. Min AI-organisation HQ har sin
+          egen politik på <a href="/hq/privatliv/">/hq/privatliv/</a>, og den gælder kun HQ.
+        </p>
+        <p>
+          Rådgivningen er kun for virksomheder. Politikken er skrevet til de personer, der handler for en
+          virksomhed: dig, dine kolleger og andre kontaktpersoner.
+        </p>
+
+        <h2 id="behandlinger"><span class="pn">2.</span> Hvad sitet gør med dine oplysninger</h2>
+        <p>
+          Sitet har seks behandlinger. Du er ikke forpligtet til at give nogen af oplysningerne, men uden
+          dem kan jeg ikke besvare en henvendelse. Der træffes ingen automatiske afgørelser om dig.
+        </p>
+        <ul class="tocl">
+          {behandlinger.map((b, i) => <li><a href={`#${b.id}`}>{`2.${i + 1} ${b.titel}`}</a></li>)}
+        </ul>
+
+        {behandlinger.map((b, i) => (
+          <section aria-labelledby={`${b.id}-h`}>
+            <h3 id={`${b.id}-h`}><span id={b.id}></span>{`2.${i + 1} ${b.titel}`}</h3>
+            <dl class="pl">
+              {b.rows.map(([k, v]) => (<div><dt>{k}</dt><dd>{v}</dd></div>))}
+            </dl>
+          </section>
+        ))}
+
+        <h2 id="sager"><span class="pn">3.</span> Rådgivningssager</h2>
+        <p>
+          Når du bliver kunde, behandler jeg de oplysninger, du giver mig til opgaven, fx kontrakter,
+          navne og kontaktoplysninger på medarbejdere og modparter. Grundlaget er art. 6(1)(b) (aftalen
+          med dig), art. 6(1)(c) (fx bogføringsloven) og art. 6(1)(f) (min legitime interesse i at kunne
+          dokumentere og forsvare mit arbejde). Send kun de personoplysninger, opgaven kræver. Skal jeg
+          behandle personoplysninger på dine vegne ud over selve rådgivningen, indgår vi en
+          databehandleraftale først.
+        </p>
+        <p>
+          AI-værktøjer bruges kun, som det står i <a href="/forretningsbetingelser/#pkt-7-3">forretningsbetingelsernes
+          pkt. 7.3</a>: personoplysninger og fortrolige oplysninger lægges kun ind i et værktøj, der bruges på
+          erhvervsvilkår (leverandøren træner ikke på dataene, der er en databehandleraftale, og data behandles
+          i EU/EØS eller med passende garantier efter kapitel V, fx SCC). Bruges værktøjet uden sådanne vilkår,
+          anonymiserer jeg materialet først. Den juridiske vurdering foretager jeg altid selv.
+        </p>
+        <p>
+          Regnskabsmateriale som fakturaer opbevares efter bogføringsloven. Øvrigt sagsmateriale opbevares kun
+          så længe, det er nødvendigt for opgaven og for at kunne imødegå krav, og slettes derefter.
+          Fortroligheden er beskrevet i <a href="/forretningsbetingelser/#pkt-8">pkt. 8</a>. Husk, at jeg ikke
+          er advokat og ikke har tavshedsprivilegium (<a href="/forretningsbetingelser/#pkt-3">pkt. 3</a>).
+        </p>
+
+        <h2 id="rettigheder"><span class="pn">4.</span> Dine rettigheder</h2>
+        <p>
+          Du har ret til indsigt, rettelse, sletning, begrænsning og dataportabilitet, og du kan gøre
+          indsigelse mod behandling, der bygger på min legitime interesse. Har du givet samtykke, kan du
+          trække det tilbage når som helst, uden at det påvirker behandlingen før tilbagetrækningen. Skriv til
+          <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a>, så svarer jeg senest inden for
+          en måned.
+        </p>
+
+        <h2 id="klage"><span class="pn">5.</span> Klage</h2>
+        <p>
+          Du kan klage til Datatilsynet, Carl Jacobsens Vej 35, 2500 Valby,
+          <a href="mailto:dt@datatilsynet.dk">dt@datatilsynet.dk</a>,
+          <a href="https://www.datatilsynet.dk" rel="noopener">datatilsynet.dk</a>. Skriv gerne til mig først,
+          så prøver jeg at løse det.
+        </p>
+
+        <h2 id="aendringer"><span class="pn">6.</span> Ændringer</h2>
+        <p>
+          Jeg opdaterer politikken, når sitet ændrer sig. Versionen og datoen står øverst på siden.
+        </p>
+      </div>
+    </div>
+  </div>
+</Base>

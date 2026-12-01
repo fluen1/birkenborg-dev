@@ -559,3 +559,26 @@ footer .wrap{gap:clamp(20px,3vw,32px)}
 .skel .blk,.src-card{border-style:solid;border-color:var(--line)}
 .svartid{font:600 14px var(--f-sans);color:var(--ink2);margin-top:-4px}
 .tilbud{margin-top:12px;font:500 15px var(--f-sans);color:var(--ink2);max-width:70ch}
+
+/* Juridiske sider: nummererede punkter med hængende nummer */
+.legal-page .body{font-size:1.02rem}
+.legal-page .body h2{display:flex;gap:.55em;align-items:baseline;scroll-margin-top:90px;padding-top:.3em;border-top:1px solid var(--line);margin-top:1.9em}
+.legal-page .body h2:first-child{border-top:0;margin-top:0}
+.legal-page .pn{font:500 .8em var(--f-mono);color:var(--mute);flex:none}
+.legal-page .cl{position:relative;padding-left:3.1em;margin:0 0 .85em}
+.legal-page .cl .pn{position:absolute;left:0;top:.28em;font-size:.82rem}
+.legal-page .cl-list{margin:-.2em 0 1em 3.1em;padding-left:1.1em}
+.legal-page .cl-list li{margin-bottom:.4em}
+.legal-page .body h3{font:600 1.05rem/1.3 var(--f-sans);margin:1.4em 0 .4em;color:var(--ink)}
+.legal-page .body ul:not(.cl-list){margin:0 0 1em;padding-left:1.3em}
+@media(max-width:560px){.legal-page .cl{padding-left:2.6em}.legal-page .cl-list{margin-left:2.6em}}
+.legal-page .tocl{list-style:none;padding:0;margin:0 0 1.2em;display:grid;gap:.25em}
+.legal-page .tocl a{text-decoration-color:var(--mark)}
+.legal-page .body h3{scroll-margin-top:90px}
+.legal-page .pl{margin:0 0 1.4em;border:1px solid var(--line);border-radius:12px;background:var(--sheet);overflow:hidden}
+.legal-page .pl>div{display:grid;grid-template-columns:9.5em 1fr;gap:6px 18px;padding:12px 16px;border-top:1px solid var(--line)}
+.legal-page .pl>div:first-child{border-top:0}
+.legal-page .pl dt{font:600 12.5px var(--f-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--mute);padding-top:.25em}
+.legal-page .pl dd{margin:0;font-size:.98rem;line-height:1.55}
+@media(max-width:560px){.legal-page .pl>div{grid-template-columns:1fr}}
+.legal-page .head{margin-bottom:1.4em}.legal-page .tocl{padding-left:0}
