@@ -1,6 +1,7 @@
 ---
 import '../styles/lc.css';
 import '../styles/lc-extra.css';
+import '../styles/lc-r2.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
@@ -34,7 +35,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).toString();
     <main id="main"><slot /></main>
     {!noheader && <Footer />}
     <div class="consent" role="dialog" aria-label="Samtykke til statistik" hidden>
-      <p>Jeg bruger Google Analytics til anonym besøgsstatistik, men kun hvis du siger ja. Uden dit ja sættes der ingen statistik-cookies. <a href="/hq/privatliv/">Privatliv</a></p>
+      <p>Jeg bruger Google Analytics til anonym besøgsstatistik, men kun hvis du siger ja. Uden dit ja sættes der ingen statistik-cookies. <a href="/privatlivspolitik/">Privatliv</a></p>
       <div>
         <button class="btn mk" type="button" data-consent="yes">Ja, tillad statistik</button>
         <button class="btn ghost" type="button" data-consent="no">Nej tak</button>

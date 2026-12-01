@@ -1,28 +1,31 @@
 ---
 // Pakker og priser (KRAV.md). Priser er endelige: der lægges ikke moms oven i.
+// Kort i fuld bredde: kundeproblem, omfang, leverance, pris, CTA med pakken forvalgt (?pakke=).
+import { PACKAGES } from '../lib/packages';
 interface Props { only?: 'jura' | 'ai' | 'all'; free?: boolean }
 const { only = 'all', free = true } = Astro.props;
-const all = [
-  { k: 'jura', n: 'Kontrakt-tjek', p: '2.495', t: 'En afgrænset standardaftale: risikovurdering og rettelsesforslag.' },
-  { k: 'jura', n: 'Ansættelsespakke', p: '3.995', t: 'En tilpasset ansættelseskontrakt og gennemgang af de centrale vilkår.' },
-  { k: 'ai', n: 'AI-regler for medarbejdere', p: '6.495', t: 'AI-politik, retningslinjer for data og 1 times undervisning. Praktisk risikoreduktion, ikke «lovpligtig dokumentation».' },
-];
-const items = all.filter(a => only === 'all' || a.k === only);
+const items = PACKAGES.filter(a => only === 'all' || a.k === only);
 ---
-<div class="pk">
+<div class="pk2">
   {items.map(a => (
-    <article>
-      <h4>{a.n}</h4>
-      <span class="pr">{a.p} kr.<small>kun for virksomheder</small></span>
-      <p>{a.t}</p>
+    <article class="pkg" id={`pakke-${a.slug}`}>
+      <header>
+        <h3>{a.n}</h3>
+        <p class="pr"><b>{a.p}</b> kr.</p>
+      </header>
+      <dl>
+        <div><dt>Kundens problem</dt><dd>{a.problem}</dd></div>
+        <div><dt>Omfang</dt><dd>{a.omfang}</dd></div>
+        <div><dt>Du får</dt><dd>{a.leverance}</dd></div>
+      </dl>
+      <footer>
+        <a class="btn" href={`/kontakt/?pakke=${a.slug}`}>Beskriv din opgave</a>
+        {a.note && <p class="note">{a.note}</p>}
+      </footer>
     </article>
   ))}
-  {free && (
-    <article class="free">
-      <h4>Gratis afklaring, 20 minutter</h4>
-      <span class="pr">0 kr.<small>kun for virksomheder</small></span>
-      <p>Afklarer opgave, pris og leveringstid. Det er ikke juridisk rådgivning.</p>
-    </article>
-  )}
 </div>
-<p class="price-note">Priserne gælder kun for virksomheder. Der lægges ikke moms oven i (CopenAI er ikke momsregistreret).</p>
+{free && (
+  <p class="afklaring"><b>Ikke sikker på, hvad du har brug for?</b> Tag en gratis afklaring på 20 minutter. Den afklarer opgave, pris og leveringstid og er ikke juridisk rådgivning. <a class="u-link" href="/kontakt/?pakke=afklaring">Book afklaringen</a></p>
+)}
+<p class="price-note">Kun for virksomheder · Der lægges ikke moms oven i · Leveringstid aftales, når opgaven bekræftes. <a href="/forretningsbetingelser/">Forretningsbetingelser</a></p>

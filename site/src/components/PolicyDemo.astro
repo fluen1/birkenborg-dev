@@ -1,0 +1,41 @@
+---
+// Uddrag af en AI-politik. Hvert punkt folder sig ud til konkrete medarbejderinstrukser.
+// Punktlisten står stille til venstre, instruksen folder sig ud til højre (fast højde, ingen layout-skift).
+// Uden JS og med reduced-motion står alle instrukser synlige.
+const points = [
+  { n: 1, h: 'Personoplysninger i AI-værktøjer', rule: 'Der må ikke indtastes personoplysninger i AI-værktøjer, medmindre værktøjet er godkendt af virksomheden.', todo: ['Skriv ikke kunders navne, e-mailadresser eller CPR-numre i et AI-værktøj.', 'Skriv «kunden» eller «medarbejderen» i stedet for et navn.', 'Er du i tvivl, så spørg den ansvarlige, før du sender noget af sted.'] },
+  { n: 2, h: 'Fortrolige oplysninger', rule: 'Forretningshemmeligheder, tilbud og kontrakter behandles som fortrolige og deles kun med godkendte værktøjer.', todo: ['Upload ikke kontrakter eller prislister i værktøjer, der ikke er på listen.', 'Brug den godkendte konto, ikke din private.', 'Gem aldrig fortrolige tekster i en delt samtale.'] },
+  { n: 3, h: 'Kontrol af output', rule: 'Medarbejderen er ansvarlig for det, der bruges. AI-output kontrolleres, før det sendes, eller der træffes beslutninger på det.', todo: ['Læs svaret igennem og tjek tal, navne og henvisninger mod kilden.', 'Send aldrig AI-tekst til en kunde uden at have læst den.', 'Skriv i dokumentet, hvis AI har hjulpet med udkastet.'] },
+  { n: 4, h: 'Godkendte værktøjer', rule: 'Kun værktøjer på virksomhedens liste må bruges til arbejde.', todo: ['Tjek listen, før du prøver et nyt værktøj.', 'Foreslå nye værktøjer til den ansvarlige i stedet for at tilmelde dig selv.', 'Brug ikke gratis versioner til arbejdsopgaver.'] },
+];
+---
+<section class="sec policy" id="politik" aria-labelledby="h-politik" data-policy>
+  <div class="wrap">
+    <div class="sh">
+      <h2 id="h-politik">Fra politik til medarbejderinstruks.</h2>
+      <p>En AI-politik hjælper kun, hvis medarbejderen kan se, hvad den betyder på en almindelig tirsdag. Sådan folder jeg hvert punkt ud.</p>
+    </div>
+    <p class="ex1"><b>Eksempel</b> · Fiktiv Virksomhed ApS, uddrag af AI-politik</p>
+    <div class="pol-grid">
+      <ol class="pol-list">
+        {points.map((p, i) => (
+          <li>
+            <button type="button" class="pol-sum" aria-pressed={i === 0 ? 'true' : 'false'} aria-controls={`pol-${p.n}`} data-p={p.n}>
+              <i>§ {p.n}</i><span><b>{p.h}</b><em>{p.rule}</em></span>
+            </button>
+          </li>
+        ))}
+      </ol>
+      <div class="pol-panes">
+        {points.map((p, i) => (
+          <section class={`pol-pane${i === 0 ? ' on' : ''}`} id={`pol-${p.n}`} data-p={p.n} aria-label={`Instruks til § ${p.n}`}>
+            <p class="lbl2">Det betyder for dig · § {p.n}</p>
+            <h3>{p.h}</h3>
+            <ul>{p.todo.map(t => <li>{t}</li>)}</ul>
+          </section>
+        ))}
+      </div>
+    </div>
+    <p class="note">Opdigtet til illustration. Den rigtige politik tilpasses jeres værktøjer, data og arbejdsgange.</p>
+  </div>
+</section>

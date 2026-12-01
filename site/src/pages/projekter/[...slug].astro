@@ -3,10 +3,9 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import StructuredData from '../../components/StructuredData.astro';
-import Motif from '../../components/Motif.astro';
-import Gallery from '../../components/Gallery.astro';
+import FilmHero from '../../components/FilmHero.astro';
+import HqArchitecture from '../../components/HqArchitecture.astro';
 import ContactBand from '../../components/ContactBand.astro';
-import { FILM } from '../../lib/film';
 
 export async function getStaticPaths() {
   const all = await getCollection('projekter');
@@ -20,10 +19,9 @@ const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/projekter/${slug}/`;
 const PAGE_TITLE = `${project.data.title} · birkenborg.dev`;
 const PAGE_DESC = project.data.summary;
-const statusText: Record<string, string> = { shipped: 'Bygget', alpha: 'Alpha', internal: 'Intern', archived: 'Arkiveret' };
-const films: Record<string, string[]> = { retsklar: ['helbred', 'forside'] };
-const filmItems = (films[slug] ?? []).map(k => FILM[k]);
-const motif = slug === 'hq' ? 'hq' : slug === 'retsklar' ? 'projekter' : 'hub';
+// Statusteksten kommer kun fra pill_label (ingen dublet); status styrer prikkens farve.
+const hasFilm = slug === 'retsklar';
+const isHq = slug === 'hq';
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -41,29 +39,28 @@ const motif = slug === 'hq' ? 'hq' : slug === 'retsklar' ? 'projekter' : 'hub';
     />
   </Fragment>
 
-  <section class="phero" aria-labelledby="h1">
+  <section class={`phero case ${hasFilm || isHq ? '' : 'solo'}`} aria-labelledby="h1">
     <div class="wrap">
       <div>
         <p class="crumb"><a href="/projekter/">Projekter</a> / {project.data.title}</p>
         <h1 id="h1">{project.data.title}</h1>
         <p class="lede">{project.data.summary}</p>
-        <dl class="facts" style="margin-top:22px">
-          <div><dt>Status</dt><dd><span class="st">{statusText[project.data.status]} · {project.data.pill_label}</span></dd></div>
+        <dl class="facts">
+          <div><dt>Status</dt><dd><span class="st" data-s={project.data.status}>{project.data.pill_label}</span></dd></div>
           {project.data.external_url && <div><dt>Adresse</dt><dd><a href={project.data.external_url} rel="noopener">{project.data.external_url.replace('https://', '')}</a></dd></div>}
           <div><dt>Ejer</dt><dd>Philip Birkenborg</dd></div>
         </dl>
       </div>
-      <Motif kind={motif} label={`Skitse til projektet ${project.data.title}`} />
+      {hasFilm && <FilmHero src="/media/retsklar-helbredstjek.webm" poster="/media/retsklar-helbredstjek.jpg" url="retsklar.dk/helbredstjek" label="Skærmoptagelse af helbredstjekket på retsklar.dk" caption="Rigtig optagelse af de første trin. Intet er indsendt." />}
+      {isHq && <HqArchitecture />}
     </div>
   </section>
 
-  {filmItems.length > 0 && <Gallery id="film" items={filmItems} heading="Optagelse af produktet." intro="Rigtige optagelser. Kun det valgte klip spiller." />}
-
-  <section class="sec">
+  <section class="sec casebody">
     <div class="wrap">
       <div class="case-body"><Content /></div>
     </div>
   </section>
 
-  <ContactBand title="Tal med mig om en lignende løsning." text="Fortæl, hvad din virksomhed har brug for. Jeg svarer med, hvad jeg har forstået, og hvad næste skridt er." cta="Tal med mig om en lignende løsning" href="/kontakt/?omraade=ai&emne=Lignende+l%C3%B8sning" />
+  <ContactBand title="Tal med mig om en lignende løsning." text="Fortæl, hvad din virksomhed har brug for. Jeg svarer med, hvad jeg har forstået, og hvad næste skridt er." cta="Beskriv din opgave" href="/kontakt/?omraade=ai&emne=Lignende+l%C3%B8sning" />
 </Base>

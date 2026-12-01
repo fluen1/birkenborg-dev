@@ -6,7 +6,7 @@ const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/hq/`;
 const PAGE_TITLE = 'HQ · birkenborg.dev';
 const PAGE_DESC =
-  'HQ er Philip Birkenborgs private AI-assistent. Den arbejder kun på ejerens egne konti og bliver ikke tilbudt til andre.';
+  'HQ er en ejerstyret, autonom AI-organisation, som Philip Birkenborg har bygget til eget brug. Den arbejder kun på ejerens egne konti og bliver ikke tilbudt til andre.';
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -15,11 +15,13 @@ const PAGE_DESC =
   <div class="simple">
     <div class="container">
       <header class="head">
+        <p class="crumbline"><a href="/projekter/">Projekter</a> / <a href="/projekter/hq/">HQ</a> / Om HQ</p>
+        <p class="eyebrow">HQ · ejerstyret</p>
         <h1>HQ</h1>
       </header>
       <div class="body">
         <p>
-          HQ (vist som «HQ2» ved login hos Google) er min private AI-assistent. Den kører på min egen
+          HQ (vist som «HQ2» ved login hos Google) er en ejerstyret, autonom AI-organisation, som jeg har bygget og styrer. Den kører på min egen
           computer og arbejder kun på mine egne konti: den læser og skriver mail, holder kalenderen,
           arbejder i mine dokumenter, følger trafikken på mine websites i Search Console og Analytics
           og laver søgeordsanalyse i Google Ads' søgeordsplanlægger til mine egne indholdssites.
@@ -35,7 +37,7 @@ const PAGE_DESC =
 
         <h2 lang="en">In English</h2>
         <p lang="en">
-          HQ (shown as “HQ2” on Google’s consent screen) is Philip Birkenborg’s private AI assistant.
+          HQ (shown as “HQ2” on Google’s consent screen) is an owner-controlled, autonomous AI organisation built by Philip Birkenborg.
           It runs on his own computer and works only on his own accounts: email, calendar, documents,
           website traffic in Search Console and Analytics, and keyword research in the Google Ads
           Keyword Planner for his own content websites. It is not offered to anyone else.

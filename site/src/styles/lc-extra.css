@@ -46,27 +46,6 @@
 .phero.sage{background:radial-gradient(800px 380px at 8% -20%,rgb(49 89 76/.16),transparent 62%),var(--salvie)}
 .phero .cta{margin-top:24px}
 @media(min-width:960px){.phero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px}.phero h1{font-size:clamp(2.9rem,4.5vw,4.4rem)}}
-.motif{width:100%;max-width:520px;justify-self:center;aspect-ratio:4/3;border-radius:14px;background:var(--ink);color:var(--on-dark);position:relative;overflow:hidden;box-shadow:0 1px 0 rgb(255 255 255/.06) inset,0 30px 60px -28px rgb(20 38 34/.65),0 8px 18px -8px rgb(20 38 34/.4)}
-.motif svg{position:absolute;inset:0;width:100%;height:100%}
-.motif .l{stroke:var(--dline);stroke-width:2;fill:none;stroke-linecap:round}
-.motif .m{fill:var(--mark)}
-.motif .mk{fill:var(--mark);opacity:0;transform-box:fill-box;transform-origin:0 50%;animation:mkin .8s var(--spring) forwards;animation-delay:var(--d,0s)}
-.motif .sh1{fill:var(--sheet)}
-.motif .tx{font:500 11px var(--f-mono);fill:var(--on-dark-mute)}
-.motif .tx2{font:500 12px var(--f-mono);fill:var(--ink)}
-.motif .tx3{font:500 11px var(--f-mono);fill:var(--on-dark)}
-.motif .dr{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.4s ease-out forwards;animation-delay:var(--d,0s)}
-.motif .pp{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .6s var(--spring) forwards;animation-delay:var(--d,0s)}
-.motif .fl{animation:flt 6s ease-in-out infinite;animation-delay:var(--d,0s)}
-.motif .cap2{position:absolute;left:14px;bottom:10px;font:500 11.5px var(--f-mono);color:var(--on-dark-mute);z-index:2}
-@keyframes mkin{from{opacity:0;transform:scaleX(.05)}to{opacity:1;transform:none}}
-@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-.rm .motif .mk,.rm .motif .pp{animation:none;opacity:1}
-.rm .motif .dr{animation:none;stroke-dashoffset:0}
-.rm .motif .fl{animation:none}
-@media(prefers-reduced-motion:reduce){.motif .mk,.motif .pp{animation:none;opacity:1}.motif .dr{animation:none;stroke-dashoffset:0}.motif .fl{animation:none}}
-html:not(.js) .motif .mk,html:not(.js) .motif .pp{animation:none;opacity:1}
-html:not(.js) .motif .dr{animation:none;stroke-dashoffset:0}
 
 /* ---------- kort, lister, faq ---------- */
 .cards{display:grid;gap:14px}

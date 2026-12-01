@@ -1,0 +1,33 @@
+---
+// Teaser for fagarkivet: et rigtigt uddrag af den fremhævede artikel og de nyeste skrifter.
+import { AI_LABEL, dkDateYear, postUrl, TOPICS, topicOf } from '../lib/posts';
+interface Props { posts: any[]; count: number }
+const { posts, count } = Astro.props;
+const feat = posts[0];
+const clean = (s: string) => s.replace(/<!--[\s\S]*?-->/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*_`>]/g, '').replace(/\s+/g, ' ').trim();
+const paras = (feat.body ?? '').split(/\n\s*\n/).map((p: string) => p.trim()).filter((p: string) => p && !p.startsWith('#') && !p.startsWith('<!--') && !p.startsWith('---') && !p.startsWith('|') && !p.startsWith('-') && clean(p).length > 80);
+let excerpt = clean(paras[0] ?? feat.data.excerpt ?? '');
+if (excerpt.length > 300) { const cut = excerpt.lastIndexOf(' ', 290); excerpt = excerpt.slice(0, cut > 150 ? cut : 290).replace(/[,;:.\s]+$/, '') + ' …'; }
+const topic = TOPICS.find(t => t.key === topicOf(feat))?.label;
+const next = posts.slice(1, 5);
+---
+<section class="sec alt" id="skrifter" aria-labelledby="skrifter-h">
+  <div class="wrap">
+    <div class="sh"><h2 id="skrifter-h">Fagarkivet.</h2><p>{count} skrifter om jura og AI i virksomheder. Det, HQ har skrevet, er mærket, så du altid kan se, hvem der står bag.</p></div>
+    <div class="arkteaser">
+      <a class="ark-feat" href={postUrl(feat)}>
+        <span class="when"><time datetime={feat.data.publish_at.toISOString().slice(0, 10)}>{dkDateYear(feat.data.publish_at)}</time><span class="tp">{topic}</span></span>
+        <h3>{feat.data.title}</h3>
+        <p class="exc">{excerpt}</p>
+        {feat.data.ai_written && <span class="ai">{AI_LABEL}</span>}
+        <span class="go">Læs artiklen →</span>
+      </a>
+      <ul class="alist ark-next">
+        {next.map(p => (
+          <li><a href={postUrl(p)}><span class="when"><time datetime={p.data.publish_at.toISOString().slice(0, 10)}>{dkDateYear(p.data.publish_at)}</time></span><span class="what"><h4>{p.data.title}</h4>{p.data.ai_written && <span class="ai">{AI_LABEL}</span>}</span></a></li>
+        ))}
+      </ul>
+    </div>
+    <p class="cta"><a class="btn ghost" href="/skrifter/">Se alle skrifter</a></p>
+  </div>
+</section>

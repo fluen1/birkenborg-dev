@@ -1,24 +1,20 @@
 ---
 title: "ChainHub"
 status: alpha
-pill_label: "Alpha · Q4 2026"
-summary: "Multi-agent SaaS bygget til juridiske teams i regulerede sektorer. Jeg lærer undervejs præcist hvor grænserne for autonomi går — og hvor mennesker skal blive ind."
+pill_label: "Tidlig version · Q4 2026"
+summary: "Flere AI-agenter i samarbejde til juridiske teams i regulerede sektorer. Jeg undersøger, hvor grænserne for autonomi går, og hvor mennesker skal blive ved."
 featured: true
 order: 10
 ---
 
-# ChainHub
-
-ChainHub er i alpha. Her er status og det, jeg har lært indtil videre.
-
 ## Status
 
-- Multi-agent kerne implementeret
-- Authentication + workspace-model bygget
-- Første pilot-kunder identificeret
+- Kernen med flere samarbejdende agenter er bygget.
+- Login og arbejdsrum er bygget.
+- Første pilotkunder er identificeret.
 
-## Hvad jeg lærer undervejs
+## Det jeg har lært
 
-- Multi-agent ≠ flere bedre svar. Orkestrering er kernen.
-- Eval-data fra rigtige sager slår syntetiske test-cases hver gang.
-- Brugerne vil have *forudsigelighed* mere end *kraft*.
+- Flere agenter giver ikke bedre svar af sig selv. Orkestreringen er kernen.
+- Evalueringsdata fra rigtige sager slår syntetiske testcases hver gang.
+- Brugerne vil have forudsigelighed mere end kraft.

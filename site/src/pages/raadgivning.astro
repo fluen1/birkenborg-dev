@@ -1,8 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
-import Motif from '../components/Motif.astro';
-import Packages from '../components/Packages.astro';
+import HubTabs from '../components/HubTabs.astro';
+import NotAdvokat from '../components/NotAdvokat.astro';
 import ContactBand from '../components/ContactBand.astro';
 
 const PAGE_TITLE = 'Rådgivning: jura og AI · birkenborg.dev';
@@ -13,60 +13,29 @@ const PAGE_DESC = 'Birkenborg Rådgivning: juridisk rådgivning og AI-rådgivnin
     <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url="https://birkenborg.dev/raadgivning/" type="website" />
   </Fragment>
 
-  <section class="phero" aria-labelledby="h1">
+  <section class="phero compact" aria-labelledby="h1">
     <div class="wrap">
       <div>
         <p class="crumb">Rådgivning</p>
         <h1 id="h1">Jura og AI, <em>ét sted.</em></h1>
-        <p class="lede">Birkenborg Rådgivning hjælper virksomheder med aftaler, ansættelse, GDPR og AI. Fordi jeg også bygger løsningerne, stopper rådgivningen ikke ved anbefalingen.</p>
+        <p class="lede">Birkenborg Rådgivning hjælper virksomheder med aftaler og formueret, selskabsret, ansættelse, GDPR og AI. Fordi jeg også bygger løsningerne, stopper rådgivningen ikke ved anbefalingen.</p>
         <div class="cta"><a class="btn" href="/kontakt/">Beskriv din opgave</a></div>
-        <p class="aud" style="margin-top:18px"><b>Kun for virksomheder</b> · der lægges ikke moms oven i</p>
       </div>
-      <Motif kind="hub" label="To spor, jura og AI, der hver løber fra problem til leverance" />
+      <aside class="herofacts" aria-label="Kort om rådgivningen">
+        <ul>
+          <li><b>Faste priser</b><span>Ingen timepris og intet abonnement.</span></li>
+          <li><b>Kun for virksomheder</b><span>Der lægges ikke moms oven i.</span></li>
+          <li><b>Jurist og bygger</b><span>Rådgivningen kan fortsætte som en løsning, der kører.</span></li>
+        </ul>
+      </aside>
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="h-spor">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">To spor</span><h2 id="h-spor">Vælg det, der ligner din opgave.</h2></div>
-      <div class="yd">
-        <div class="col">
-          <h3>Juridisk rådgivning</h3>
-          <p class="lead">Kontrakter, ansættelse, GDPR/compliance og AI-aftaler.</p>
-          <Packages only="jura" free={false} />
-          <p class="note"><a class="u-link" href="/juridisk-raadgivning/">Se ydelsen</a></p>
-        </div>
-        <div class="col">
-          <h3>AI-rådgivning</h3>
-          <p class="lead">AI-regler for medarbejdere, og løsninger bygget, hvis de skal køre bagefter.</p>
-          <Packages only="ai" />
-          <p class="note"><a class="u-link" href="/ai-raadgivning/">Se ydelsen</a></p>
-        </div>
-      </div>
-    </div>
+  <HubTabs />
+
+  <section class="sec short" aria-label="Ikke advokat">
+    <div class="wrap"><NotAdvokat variant="line" /></div>
   </section>
 
-  <section class="sec alt" aria-labelledby="h-cases">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Cases</span><h2 id="h-cases">Bevis frem for påstand.</h2><p>Det, jeg anbefaler, har jeg selv bygget og kan vise.</p></div>
-      <div class="cards c2">
-        <a class="card" href="/projekter/retsklar/"><span class="tagx">Retsklar · bygget</span><h3>Juridisk helbredstjek til SMV'er</h3><p>Fra 25 spørgsmål til en rapport med lovhenvisninger og handlingsplan.</p><span class="go">Se casen →</span></a>
-        <a class="card" href="/projekter/hq/"><span class="tagx">HQ · bygget · privat</span><h3>Autonom AI-organisation</h3><p>Agenter, der skriver og kontrollerer kilder. Kvalitetssikringen er synlig.</p><span class="go">Se casen →</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="h-met">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Metode</span><h2 id="h-met">Sådan foregår et forløb.</h2></div>
-      <ol class="met">
-        <li><h3>Afklaring</h3><p>En gratis samtale på 20 minutter om opgaven. Ikke juridisk rådgivning. I får skriftligt, hvad jeg har forstået.</p></li>
-        <li><h3>Leverance</h3><p>Jeg gennemgår aftaler, data og arbejdsgange og leverer konkrete rettelser og prioritering.</p></li>
-        <li><h3>Implementering</h3><p>Skal løsningen også bygges, gør jeg det selv inden for de juridiske rammer.</p></li>
-      </ol>
-      <p class="note" style="margin-top:14px">Rådgivningen drives som bibeskæftigelse. Jeg er jurist, ikke advokat: <a class="u-link" href="/juridisk-raadgivning/#ikke-advokat">se hvad det betyder</a>.</p>
-    </div>
-  </section>
-
-  <ContactBand />
+  <ContactBand title="Ikke sikker på, hvor din opgave hører til?" />
 </Base>

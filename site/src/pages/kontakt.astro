@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
 import LeadForm from '../components/LeadForm.astro';
+import Portrait from '../components/Portrait.astro';
+import NotAdvokat from '../components/NotAdvokat.astro';
 
 const PAGE_TITLE = 'Kontakt · birkenborg.dev';
 const PAGE_DESC = 'Beskriv din opgave til Birkenborg Rådgivning. Du får svar med, hvad jeg har forstået, og hvad næste skridt er. Kun for virksomheder.';
@@ -11,29 +13,35 @@ const PAGE_DESC = 'Beskriv din opgave til Birkenborg Rådgivning. Du får svar m
     <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url="https://birkenborg.dev/kontakt/" type="website" />
   </Fragment>
 
-  <section class="sec dark" style="padding-top:clamp(30px,5vw,60px)" aria-labelledby="h1">
+  <section class="sec dark kontakt-sec" aria-labelledby="h1">
     <div class="wrap">
-      <div class="kontakt">
-        <div class="intro">
-          <p class="eyebrow" style="margin-bottom:14px">Kontakt</p>
-          <h1 id="h1" style="font:420 clamp(2.4rem,8vw,4.4rem)/1 var(--f-serif);letter-spacing:-.025em;max-width:12ch">Beskriv din opgave.</h1>
-          <p>Vælg område, og skriv kort, hvad det drejer sig om. Rådgivningen er kun for virksomheder.</p>
-          <div class="areapick" role="group" aria-label="Vælg område" style="margin-top:22px">
+      <div class="kontakt kontakt-page">
+        <div class="k-top">
+          <p class="eyebrow">Kontakt</p>
+          <h1 id="h1">Beskriv din opgave.</h1>
+          <p class="k-lede">Vælg område, og skriv kort, hvad det drejer sig om. Rådgivningen er kun for virksomheder.</p>
+          <div class="areapick" role="group" aria-label="Vælg område">
             <button type="button" data-k="jura" aria-pressed="true">Juridisk<small>kontrakter, ansættelse, GDPR</small></button>
             <button type="button" data-k="ai" aria-pressed="false">AI<small>regler og løsninger</small></button>
           </div>
-          <div class="ctx"><h3>Juridisk rådgivning</h3><p>Kontrakter, ansættelse, GDPR/compliance og AI-aftaler. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.</p></div>
-          <h2 style="font:500 1.3rem/1.2 var(--f-serif);margin:30px 0 12px">Næste skridt</h2>
-          <ol class="next">
-            <li><span><b>Du sender henvendelsen</b>Kort og uden følsomme oplysninger.</span></li>
-            <li><span><b>Jeg svarer med, hvad jeg har forstået</b>Og en prisindikation ud fra pakkerne.</span></li>
-            <li><span><b>Gratis afklaring på 20 minutter</b>Opgave, pris og leveringstid. Ikke juridisk rådgivning.</span></li>
-          </ol>
-          <p class="direct"><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><a href="tel:+4560481579">60 48 15 79</a></p>
-          <p class="note" style="margin-top:6px">Birkenborg Rådgivning drives af CopenAI v/Philip Birkenborg Andersen, CVR 42767107.</p>
+          <div class="ctx"><h3>Juridisk rådgivning</h3><p>Kontrakter og formueret, selskabsret, ansættelse, GDPR/compliance og AI-aftaler. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.</p></div>
         </div>
         <LeadForm />
+        <div class="k-bottom">
+          <h2>Næste skridt</h2>
+          <ol class="next">
+            <li><span><b>Du sender henvendelsen</b>Kort og uden følsomme oplysninger.</span></li>
+            <li><span><b>Du får svar inden for 1 hverdag</b>Med, hvad jeg har forstået, og en prisindikation ud fra pakkerne.</span></li>
+            <li><span><b>Gratis afklaring på 20 minutter</b>Opgave, pris og leveringstid. Ikke juridisk rådgivning.</span></li>
+          </ol>
+          <div class="k-who">
+            <Portrait size="sm" />
+            <p class="direct"><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><a href="tel:+4560481579">60 48 15 79</a></p>
+          </div>
+          <p class="note">Birkenborg Rådgivning drives af CopenAI v/Philip Birkenborg Andersen, CVR 42767107.</p>
+        </div>
       </div>
+      <div class="k-notadv"><NotAdvokat id="ikke-advokat" /></div>
     </div>
   </section>
 </Base>

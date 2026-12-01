@@ -1,26 +1,46 @@
 ---
 // Kontaktformular med GDPR art. 13-oplysning. Intet samtykkefelt (art. 6(1)(b) og (f)).
-// Sender til bot-workerens /internal/lead (som før); område lægges i beskedteksten.
+// Sender til bot-workerens /internal/lead; område og pakke lægges i beskedteksten. ?pakke=<slug> forvælger område og pakke.
+import { PACKAGES } from '../lib/packages';
 ---
 <form class="form" data-lead novalidate>
-  <p class="aud"><b>Kun for virksomheder</b> · der lægges ikke moms oven i</p>
-  <div class="fld"><label for="f-n">Navn</label><input id="f-n" name="name" required autocomplete="name" /></div>
-  <div class="fld"><label for="f-v">Virksomhed</label><input id="f-v" name="company" required autocomplete="organization" /></div>
-  <div class="fld"><label for="f-e">E-mail</label><input id="f-e" name="email" type="email" required autocomplete="email" aria-describedby="f-e-h" /><span class="art13" id="f-e-h">Bruges kun til at svare på din henvendelse.</span></div>
-  <div class="fld"><label for="f-o">Område</label>
-    <select id="f-o" name="omraade">
-      <option data-k="jura">Kontrakter</option>
-      <option data-k="jura">Ansættelse</option>
-      <option data-k="jura">GDPR / compliance</option>
-      <option data-k="jura">AI-aftaler</option>
-      <option data-k="ai">AI-regler for medarbejdere</option>
-      <option data-k="ai">AI-løsning (bygges)</option>
-    </select>
+  <p class="aud"><b>Kun for virksomheder</b> · Der lægges ikke moms oven i</p>
+  <div class="frow">
+    <div class="fld"><label for="f-n">Navn</label><input id="f-n" name="name" required autocomplete="name" /></div>
+    <div class="fld"><label for="f-v">Virksomhed</label><input id="f-v" name="company" required autocomplete="organization" /></div>
   </div>
-  <div class="fld"><label for="f-m">Hvad drejer opgaven sig om?</label><textarea id="f-m" name="message" required aria-describedby="f-m-h"></textarea><span class="art13" id="f-m-h">Beskriv opgaven generelt.</span></div>
+  <div class="fld"><label for="f-e">E-mail</label><input id="f-e" name="email" type="email" required autocomplete="email" aria-describedby="f-e-h" /><span class="art13" id="f-e-h">Bruges kun til at svare på din henvendelse.</span></div>
+  <div class="frow">
+    <div class="fld"><label for="f-o">Område</label>
+      <select id="f-o" name="omraade">
+        <option data-k="jura">Kontrakter</option>
+        <option data-k="jura">Selskabsret</option>
+        <option data-k="jura">Ansættelse</option>
+        <option data-k="jura">GDPR / compliance</option>
+        <option data-k="jura">AI-aftaler</option>
+        <option data-k="jura">Andet formueretligt</option>
+        <option data-k="ai">AI-regler for medarbejdere</option>
+        <option data-k="ai">AI-løsning (bygges)</option>
+      </select>
+    </div>
+    <div class="fld"><label for="f-p">Pakke (valgfri)</label>
+      <select id="f-p" name="pakke">
+        <option value="" data-k="all">Ingen bestemt pakke</option>
+        {PACKAGES.map(p => <option value={p.slug} data-k={p.k} data-area={p.area}>{p.n}</option>)}
+        <option value="afklaring" data-k="all">Gratis afklaring, 20 minutter</option>
+      </select>
+    </div>
+  </div>
+  <div class="fld"><label for="f-m">Hvad drejer opgaven sig om?</label><textarea id="f-m" name="message" required aria-describedby="f-m-h"></textarea><span class="art13" id="f-m-h">Beskriv opgaven generelt. Send ikke helbredsoplysninger, CPR-numre, straffedomme, oplysninger om fagforeningsforhold eller fortrolige dokumenter.</span></div>
   <div class="fld hp" aria-hidden="true"><label for="f-w">Lad feltet være tomt</label><input id="f-w" name="website" tabindex="-1" autocomplete="off" /></div>
-  <div class="warn"><span><b>Send ikke følsomme oplysninger.</b> Ingen helbredsoplysninger, CPR-numre, straffedomme eller oplysninger om fagforeningsforhold, og ingen fortrolige dokumenter i første henvendelse.</span></div>
-  <div class="art13box" id="kontakt-art"><b>Oplysning efter GDPR art. 13.</b> Ansvarlig: CopenAI v/Philip Birkenborg Andersen, CVR 42767107, Lyngby Hovedgade 84D, st. tv, 2800 Kongens Lyngby, <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a>. Formål: at besvare din henvendelse og forberede en eventuel aftale. Grundlag: art. 6(1)(b) (skridt forud for en aftale) og 6(1)(f) (min legitime interesse i at besvare henvendelser). Der indhentes intet samtykke. Modtagere: udelukkende de leverandører, der driver sitet, mailen og min assistent HQ (som databehandlere), og kun for at behandle henvendelsen. Opbevaring: henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt; aftaler opbevares efter bogføringsloven. Du har ret til indsigt, rettelse, sletning, begrænsning og indsigelse og kan klage til Datatilsynet (datatilsynet.dk).</div>
+  <div class="art13box" id="kontakt-art">
+    <p><b>Sådan bruges dine oplysninger.</b> Ansvarlig er CopenAI v/Philip Birkenborg Andersen. Oplysningerne bruges kun til at besvare din henvendelse og forberede en eventuel aftale, på grundlag af art. 6(1)(b) og (f). Der indhentes intet samtykke. Se <a href="/privatlivspolitik/">privatlivspolitikken</a> og <a href="/forretningsbetingelser/">forretningsbetingelserne</a>. Henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt.</p>
+    <details>
+      <summary>Den fulde oplysning efter GDPR art. 13</summary>
+      <p>Ansvarlig: CopenAI v/Philip Birkenborg Andersen, CVR 42767107, Lyngby Hovedgade 84D, st. tv, 2800 Kongens Lyngby, <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a>. Formål: at besvare din henvendelse og forberede en eventuel aftale. Grundlag: art. 6(1)(b) (skridt forud for en aftale) og 6(1)(f) (min legitime interesse i at besvare henvendelser). Modtagere: udelukkende de leverandører, der driver sitet, mailen og min assistent HQ (som databehandlere), og kun for at behandle henvendelsen. Opbevaring: henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt; aftaler opbevares efter bogføringsloven. Du har ret til indsigt, rettelse, sletning, begrænsning og indsigelse og kan klage til Datatilsynet (datatilsynet.dk).</p>
+    </details>
+  </div>
   <button class="btn" type="submit">Send din henvendelse</button>
+  <p class="svartid">Du får svar inden for 1 hverdag.</p>
   <p class="status" role="status" aria-live="polite"></p>
 </form>

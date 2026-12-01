@@ -4,7 +4,7 @@ test('forsiden har hero, sagsmappe og kvalitetssikring', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('h1')).toContainText('Jeg rådgiver om jura');
   await expect(page.locator('figure.dossier')).toBeVisible();
-  await expect(page.locator('#test')).toBeAttached();
+  await expect(page.locator('body')).not.toContainText('Sådan tester jeg');
 });
 
 test('forsiden viser ikke HQ-PR-feed eller arbejdsgiver', async ({ page }) => {
@@ -34,13 +34,14 @@ test('Philips egen artikel har ingen AI-mærkning', async ({ page }) => {
 
 test('emnefilter på /skrifter filtrerer listen', async ({ page }) => {
   await page.goto('/skrifter/');
-  const items = page.locator('[data-archive] li[data-topic]');
+  const items = page.locator('[data-arc] li[data-topic]');
   const total = await items.count();
+  const before = await page.locator('[data-arc] li[data-topic]:not([hidden])').count();
   expect(total).toBeGreaterThan(0);
   await page.locator('.chip2[data-topic]:not([data-topic=""])').first().click();
-  const visible = await page.locator('[data-archive] li[data-topic]:not([hidden])').count();
+  const visible = await page.locator('[data-arc] li[data-topic]:not([hidden])').count();
   expect(visible).toBeGreaterThan(0);
-  expect(visible).toBeLessThan(total);
+  expect(visible).toBeLessThan(Math.max(before, total));
 });
 
 test('gamle URL\'er sender videre', async ({ page }) => {
@@ -55,7 +56,7 @@ test('footer har udbyder og CVR', async ({ page }) => {
 });
 
 test('alle sider returnerer 200', async ({ page }) => {
-  for (const url of ['/', '/skrifter/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/om/', '/chat/', '/kontakt/', '/raadgivning/', '/ai-raadgivning/', '/juridisk-raadgivning/', '/hq/', '/hq/privatliv/']) {
+  for (const url of ['/', '/skrifter/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/om/', '/chat/', '/kontakt/', '/raadgivning/', '/ai-raadgivning/', '/juridisk-raadgivning/', '/hq/', '/hq/privatliv/', '/ai-tjek/', '/forretningsbetingelser/', '/privatlivspolitik/']) {
     const resp = await page.goto(url);
     expect(resp?.status(), url).toBe(200);
   }
