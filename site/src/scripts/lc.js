@@ -176,19 +176,21 @@
     if (location.hash === '#ai') pick(tabs[1]);
   });
 
-  /* ---------- AI-politik: punkterne folder sig ud ---------- */
+  /* ---------- AI-politik: punkterne folder sig ud til instrukser ---------- */
   $$('[data-policy]').forEach(p => {
-    const pts = $$('.pol-pt', p);
-    const set = (pt, open) => { pt.classList.toggle('open', open); $('.pol-sum', pt).setAttribute('aria-expanded', open); };
-    pts.forEach(pt => $('.pol-sum', pt).addEventListener('click', () => { run++; set(pt, !pt.classList.contains('open')); }));
+    const btns = $$('.pol-sum', p), panes = $$('.pol-pane', p);
     let run = 0, started = false;
-    if (rm) { pts.forEach(pt => set(pt, true)); return; }
-    pts.forEach(pt => set(pt, false));
+    const set = n => {
+      btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.p === String(n)));
+      panes.forEach(x => x.classList.toggle('on', x.dataset.p === String(n)));
+    };
+    btns.forEach(b => b.addEventListener('click', () => { run++; set(b.dataset.p); }));
+    if (rm) return;
     onView(p, async v => {
       if (!v || started) return; started = true;
       const id = ++run;
-      for (const pt of pts) { if (id !== run) return; set(pt, true); await wait(1100); }
-    }, { threshold: .35 });
+      for (const b of btns) { if (id !== run) return; set(b.dataset.p); await wait(2600); }
+    }, { threshold: .4 });
   });
 
   /* ---------- samtykke til analytics (GA4 først efter accept) ---------- */
@@ -222,14 +224,14 @@
     const ctx = $('.ctx');
     const sel = $('select[name=omraade]', f);
     const pk = $('select[name=pakke]', f);
-    function pickArea(k, keepPkg) {
+    function pickArea(k, pre) {
       const apply = () => {
         picks.forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
         if (ctx) { $('h3', ctx).textContent = contexts[k][0]; $('p', ctx).textContent = contexts[k][1]; }
         $$('option', sel).forEach(o => { o.hidden = o.dataset.k !== k; o.disabled = o.dataset.k !== k; });
         const first = $$('option', sel).find(o => !o.disabled); if (first) sel.value = first.value;
         $$('option', pk).forEach(o => { const ok = o.dataset.k === 'all' || o.dataset.k === k; o.hidden = !ok; o.disabled = !ok; });
-        if (!keepPkg) pk.value = '';
+        if (pre) { if (pre.area) sel.value = pre.area; pk.value = pre.pkg; } else pk.value = '';
       };
       vt(apply);
     }
@@ -242,8 +244,8 @@
     const pkg = q.get('pakke');
     const pkgOpt = pkg && $$('option', pk).find(o => o.value === pkg);
     const k0 = pkgOpt && pkgOpt.dataset.k !== 'all' ? pkgOpt.dataset.k : (q.get('omraade') === 'ai' ? 'ai' : 'jura');
-    pickArea(k0);
-    if (pkgOpt) { pk.value = pkgOpt.value; if (pkgOpt.dataset.area) sel.value = pkgOpt.dataset.area; }
+    const pre = pkgOpt ? { pkg: pkgOpt.value, area: pkgOpt.dataset.area } : null;
+    pickArea(k0, pre);
     const subj = q.get('emne'), ref = q.get('artikel');
     const ta = $('textarea', f);
     if (ta && (subj || ref) && !ta.value) ta.value = (subj ? 'Emne: ' + subj.slice(0, 120) + '\n' : '') + (ref ? 'Artikel: ' + ref.slice(0, 200) + '\n' : '') + '\n';
@@ -260,7 +262,7 @@
         const r = await fetch('https://bot.birkenborg.dev/internal/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
         if (!r.ok) throw new Error(r.status);
         if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_niche: 'smv', lead_source: body.utm_source || 'direct' });
-        st.textContent = 'Tak. Jeg vender tilbage med, hvad jeg har forstået, og hvad næste skridt er.'; st.className = 'status fok'; f.reset(); pickArea(k0);
+        st.textContent = 'Tak. Jeg vender tilbage med, hvad jeg har forstået, og hvad næste skridt er.'; st.className = 'status fok'; f.reset(); pickArea(k0, pre);
       } catch (_) {
         st.textContent = 'Noget gik galt. Skriv direkte til philip@birkenborg.dev.'; st.className = 'status ferr'; btn.disabled = false;
       }

@@ -93,8 +93,8 @@ test('reduced-motion: annoteringer og AI-politik står fuldt synlige', async ({ 
   const size = await page.locator('.cl-row mark').first().evaluate(e => getComputedStyle(e).backgroundSize);
   expect(size).toMatch(/100%/);
   await page.goto('/ai-raadgivning/');
-  await expect(page.locator('.pol-pt').first().locator('.pol-body > div')).toBeVisible();
-  const clip = await page.locator('.pol-pt').nth(3).locator('.pol-body > div').evaluate(e => getComputedStyle(e).clipPath);
+  await expect(page.locator('.pol-pane').first()).toBeVisible();
+  const clip = await page.locator('.pol-pane').nth(3).evaluate(e => getComputedStyle(e).clipPath);
   expect(clip).toBe('none');
   await ctx.close();
 });

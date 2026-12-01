@@ -236,30 +236,27 @@ mark.mk-a{background-image:linear-gradient(var(--tint),var(--tint));background-s
 }
 
 /* ---------- ai: politik der folder sig ud ---------- */
-.pol-doc{max-width:900px}
-.pol-doc ol{list-style:none;padding:0;display:grid;gap:var(--gap)}
-.pol-pt{background:var(--sheet);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh-1);overflow:hidden;transition:border-color .2s}
-.pol-pt.open{border-color:var(--spruce)}
-.pol-sum{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:start;padding:clamp(14px,2vw,20px);cursor:pointer;min-height:56px}
-.pol-sum:hover{background:rgb(49 89 76/.05)}
-.pol-sum:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+.pol-grid{display:grid;gap:var(--gap)}
+@media(min-width:900px){.pol-grid{grid-template-columns:1.1fr .9fr;gap:clamp(24px,3vw,44px);align-items:start}.pol-panes{position:sticky;top:92px}}
+.pol-list{list-style:none;padding:0;display:grid;gap:10px}
+.pol-sum{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;padding:clamp(14px,2vw,20px);cursor:pointer;min-height:56px;background:var(--sheet);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh-1);transition:border-color .2s,box-shadow .3s,background .2s}
+.pol-sum:hover{border-color:var(--spruce);box-shadow:var(--sh-2)}
+.pol-sum:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.pol-sum[aria-pressed=true]{border-color:var(--spruce);background:#fff;box-shadow:inset 3px 0 0 var(--spruce),var(--sh-2)}
 .pol-sum i{font:500 12.5px/1 var(--f-mono);font-style:normal;background:var(--ink);color:#fff;border-radius:4px;padding:5px 7px;margin-top:3px}
 .pol-sum span{display:grid;gap:3px}
 .pol-sum b{font:500 1.2rem/1.2 var(--f-serif)}
-.pol-sum em{font-style:normal;color:var(--mute);font-size:15px;max-width:62ch}
-.pol-sum s{width:20px;height:20px;position:relative;margin-top:4px;text-decoration:none}
-.pol-sum s::before,.pol-sum s::after{content:"";position:absolute;inset:9px 2px auto;height:2px;background:var(--ink);border-radius:1px;transition:transform .4s var(--spring)}
-.pol-sum s::after{transform:rotate(90deg)}
-.pol-pt.open .pol-sum s::after,html:not(.js) .pol-sum s::after{transform:rotate(0)}
-.pol-body{padding:0 clamp(14px,2vw,20px) clamp(14px,2vw,20px) calc(clamp(14px,2vw,20px) + 52px)}
-.pol-body>div{border-left:3px solid var(--spruce);padding-left:14px;display:grid;gap:6px}
-.lbl2{font:700 11.5px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--spruce)}
-.pol-body ul{padding-left:1.1em;display:grid;gap:6px;color:var(--ink2)}
-@media(max-width:620px){.pol-body{padding-left:clamp(14px,2vw,20px)}}
-/* pladsen er altid reserveret (ingen layout-skift); udfoldningen er klip og toning */
-html.js .pol-pt .pol-body>div{clip-path:inset(0 0 100% 0);opacity:0;transition:clip-path .5s var(--spring),opacity .35s}
-html.js .pol-pt.open .pol-body>div{clip-path:inset(0);opacity:1}
-html.rm .pol-pt .pol-body>div{transition:none}
+.pol-sum em{font-style:normal;color:var(--mute);font-size:15px;max-width:60ch}
+.pol-panes{display:grid}
+.pol-pane{grid-area:1/1;background:var(--ink);color:var(--on-dark);border-radius:12px;padding:clamp(18px,2.4vw,28px);display:grid;gap:10px;align-content:start;box-shadow:var(--sh-2)}
+.pol-pane h3{font:480 1.5rem/1.15 var(--f-serif)}
+.pol-pane ul{padding-left:1.1em;display:grid;gap:10px;color:var(--on-dark)}
+.pol-pane li::marker{color:var(--mark)}
+.lbl2{font:700 11.5px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--on-dark-mute)}
+html.js .pol-pane{visibility:hidden;opacity:0;clip-path:inset(0 0 100% 0)}
+html.js .pol-pane.on{visibility:visible;opacity:1;clip-path:inset(0);transition:clip-path .55s var(--spring),opacity .3s}
+html:not(.js) .pol-pane,html.rm .pol-pane{grid-area:auto;visibility:visible!important;opacity:1!important;clip-path:none!important;transition:none!important;margin-bottom:10px}
+html:not(.js) .pol-panes,html.rm .pol-panes{position:static}
 
 /* ---------- rådgivning: faner ---------- */
 .tabbar{display:inline-flex;gap:4px;padding:4px;background:var(--salvie);border-radius:999px;margin-bottom:var(--head);max-width:100%}
@@ -548,6 +545,14 @@ footer .wrap{gap:clamp(20px,3vw,32px)}
 @media(prefers-reduced-motion:reduce){
   html.js .cl-row mark{animation:none!important;background-size:100% .92em!important}
   html.js .cl-row .why .ref{animation:none!important;opacity:1!important}
-  html.js .pol-pt .pol-body>div{clip-path:none!important;opacity:1!important;transition:none!important}
+  html.js .pol-pane{visibility:visible!important;opacity:1!important;clip-path:none!important;transition:none!important;grid-area:auto;margin-bottom:10px}
 }
 @media print{.readbar,.consent{display:none}}
+
+/* ---------- finjustering efter første gennemsyn ---------- */
+.herofacts li{display:grid;gap:2px;padding:12px 0}
+.herofacts li>a{display:grid;gap:2px;padding:0;text-decoration:none}
+.herofacts li>*{padding:0}
+.alist .ai,.arc .ai,.ark-feat .ai{font:400 13px/1.4 var(--f-sans)}
+.alist .what h4{font:420 1.12rem/1.25 var(--f-serif)}
+.phero .aud,.hero .aud{margin-top:16px}
