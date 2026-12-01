@@ -13,10 +13,10 @@ const behandlinger = [
     titel: 'Kontaktformular og e-mail',
     rows: [
       ['Formål', 'At besvare din henvendelse og forberede en eventuel aftale.'],
-      ['Retsgrundlag', 'Art. 6(1)(b) (skridt forud for en aftale) og art. 6(1)(f) (min legitime interesse i at besvare henvendelser). Der indhentes intet samtykke.'],
+      ['Retsgrundlag', 'Art. 6(1)(f): Jeg har en legitim interesse i at besvare henvendelser fra virksomheder og forberede en aftale med den virksomhed, du repræsenterer. Er du selv aftalepart, fx som enkeltmandsvirksomhed, er grundlaget også art. 6(1)(b). Der indhentes intet samtykke.'],
       ['Kategorier', 'Navn, virksomhed, e-mailadresse, valgt område og pakke samt den tekst, du selv skriver. Send ikke helbredsoplysninger, CPR-numre, straffedomme, oplysninger om fagforeningsforhold eller fortrolige dokumenter.'],
-      ['Modtagere', 'Formularen sender til min server hos Cloudflare, og henvendelsen behandles af min AI-assistent HQ, som er sat op til mine egne konti. Mail til philip@birkenborg.dev videresendes via Cloudflare til min mailkonto hos Microsoft. Alle er databehandlere og bruges kun til at behandle henvendelsen.'],
-      ['Tredjelande', 'Cloudflare og Microsoft kan behandle oplysninger i USA. Overførslen sker på grundlag af EU-US Data Privacy Framework og, hvor det er relevant, EU-Kommissionens standardkontraktbestemmelser (SCC).'],
+      ['Modtagere', 'Formularen sender til min server hos Cloudflare, og henvendelsen behandles af min AI-organisation HQ, som kører på mine egne konti. HQ bruger sprogmodeller fra Anthropic og via OpenRouter til at læse og forberede svar. Mail til philip@birkenborg.dev videresendes via Cloudflare til min mailkonto hos Microsoft. Alle er databehandlere og bruges kun til at behandle henvendelsen.'],
+      ['Tredjelande', 'Cloudflare, Microsoft, Anthropic og OpenRouter kan behandle oplysninger i USA. Overførslen sker på grundlag af EU-US Data Privacy Framework og, hvor det er relevant, EU-Kommissionens standardkontraktbestemmelser (SCC).'],
       ['Opbevaring', 'Henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt. Fører de til en aftale, gælder afsnittet om rådgivningssager.'],
     ],
   },
@@ -25,9 +25,9 @@ const behandlinger = [
     titel: 'Gratis AI-tjek',
     rows: [
       ['Formål', 'At give dig resultatet af tjekket og, hvis du beder om det, sende det på mail og besvare din henvendelse.'],
-      ['Retsgrundlag', 'Selve tjekket kører i din browser, og dine svar forlader den ikke. Trykker du på «Send», er grundlaget art. 6(1)(b) og 6(1)(f). Opfølgning på mail, ud over at sende resultatet, kræver dit samtykke efter art. 6(1)(a), som du kan trække tilbage når som helst.'],
+      ['Retsgrundlag', 'Selve tjekket kører i din browser, og dine svar forlader den ikke. Trykker du på «Send», er grundlaget art. 6(1)(f), fordi jeg har en legitim interesse i at sende dig resultatet og besvare din henvendelse. Opfølgning på mail, ud over at sende resultatet, kræver dit samtykke efter art. 6(1)(a), som du kan trække tilbage når som helst.'],
       ['Kategorier', 'Navn, virksomhed, e-mailadresse, dine svar og det beregnede niveau, kun hvis du selv sender dem.'],
-      ['Modtagere', 'Samme som for kontaktformularen: min server hos Cloudflare, min assistent HQ og min mailkonto. Intet tilgår tredjemand.'],
+      ['Modtagere', 'Samme som for kontaktformularen: min server hos Cloudflare, min AI-organisation HQ med dens sprogmodeller (Anthropic og OpenRouter) og min mailkonto. Oplysningerne gives ikke videre til andre.'],
       ['Tredjelande', 'Som for kontaktformularen: Data Privacy Framework og SCC.'],
       ['Opbevaring', 'Som for henvendelser: senest 12 måneder efter sidste kontakt, hvis det ikke fører til en aftale. Sender du ikke, gemmes intet.'],
     ],
@@ -39,7 +39,7 @@ const behandlinger = [
       ['Formål', 'At lave samlet statistik over, hvordan danske virksomheder bruger jura og AI, og, hvis du beder om det, at sende resultaterne.'],
       ['Retsgrundlag', 'Svarene er anonyme. En e-mailadresse behandles kun efter dit samtykke, art. 6(1)(a), som du kan trække tilbage når som helst.'],
       ['Kategorier', 'Dine svar på de 8 spørgsmål og eventuelt din e-mailadresse. Der sættes ingen cookies.'],
-      ['Modtagere og tredjelande', 'Som for kontaktformularen: min server hos Cloudflare og min assistent HQ, med Data Privacy Framework og SCC som overførselsgrundlag.'],
+      ['Modtagere og tredjelande', 'Som for kontaktformularen: min server hos Cloudflare og min AI-organisation HQ med dens sprogmodeller (Anthropic og OpenRouter), med Data Privacy Framework og SCC som overførselsgrundlag.'],
       ['Opbevaring', 'E-mailadressen bruges kun til at sende resultaterne og relevant opfølgning og slettes senest 12 måneder efter sidste kontakt eller straks, hvis du trækker samtykket tilbage.'],
     ],
   },
@@ -76,7 +76,7 @@ const behandlinger = [
       ['Kategorier', 'Teknisk trafikdata som IP-adresse, tidspunkt, anmodet side og browseroplysninger. Skrifttyper ligger på sitet selv, så din browser henter ikke fonte fra tredjepart.'],
       ['Modtagere', 'Cloudflare, Inc. driver hosting, DNS, serverfunktioner og logs for sitet som databehandler.'],
       ['Tredjelande', 'Cloudflare kan behandle oplysninger i USA, på grundlag af EU-US Data Privacy Framework og SCC.'],
-      ['Opbevaring', 'Tekniske logs opbevares hos Cloudflare i den periode, Cloudflare selv fastsætter for logs, og bruges kun til drift og fejlsøgning.'],
+      ['Opbevaring', 'Jeg gemmer ikke selv adgangslogs. Cloudflare behandler trafikdata kortvarigt for at levere og beskytte sitet. Logs fra serverfunktionerne slettes automatisk efter højst 7 dage. De bruges kun til drift og fejlsøgning.'],
     ],
   },
 ];
@@ -126,9 +126,9 @@ const behandlinger = [
         <h2 id="sager"><span class="pn">3.</span> Rådgivningssager</h2>
         <p>
           Når du bliver kunde, behandler jeg de oplysninger, du giver mig til opgaven, fx kontrakter,
-          navne og kontaktoplysninger på medarbejdere og modparter. Grundlaget er art. 6(1)(b) (aftalen
-          med dig), art. 6(1)(c) (fx bogføringsloven) og art. 6(1)(f) (min legitime interesse i at kunne
-          dokumentere og forsvare mit arbejde). Send kun de personoplysninger, opgaven kræver. Skal jeg
+          navne og kontaktoplysninger på medarbejdere og modparter. Grundlaget er art. 6(1)(f): min legitime
+          interesse i at udføre aftalen med din virksomhed og kunne dokumentere og forsvare mit arbejde. Dertil
+          kommer art. 6(1)(c), fx bogføringsloven, og art. 6(1)(b), hvis du selv er aftalepart. Send kun de personoplysninger, opgaven kræver. Skal jeg
           behandle personoplysninger på dine vegne ud over selve rådgivningen, indgår vi en
           databehandleraftale først.
         </p>
@@ -142,8 +142,9 @@ const behandlinger = [
         <p>
           Regnskabsmateriale som fakturaer opbevares efter bogføringsloven. Øvrigt sagsmateriale opbevares kun
           så længe, det er nødvendigt for opgaven og for at kunne imødegå krav, og slettes derefter.
-          Fortroligheden er beskrevet i <a href="/forretningsbetingelser/#pkt-8">pkt. 8</a>. Husk, at jeg ikke
-          er advokat og ikke har tavshedsprivilegium (<a href="/forretningsbetingelser/#pkt-3">pkt. 3</a>).
+          Fortroligheden er beskrevet i <a href="/forretningsbetingelser/#pkt-8">forretningsbetingelsernes pkt. 8</a>.
+          Husk, at jeg ikke er advokat og ikke har tavshedsprivilegium
+          (<a href="/forretningsbetingelser/#pkt-3">forretningsbetingelsernes pkt. 3</a>).
         </p>
 
         <h2 id="rettigheder"><span class="pn">4.</span> Dine rettigheder</h2>
