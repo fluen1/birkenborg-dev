@@ -2,6 +2,7 @@
 title: "Omstødelse i konkurs: den betaling du troede var din"
 slug: omstoedelse-i-konkurs-den-betaling-du-troede-var-din
 publish_at: 2026-08-05T09:03:02+02:00
+ai_written: true
 status: published
 tags: ["insolvens", "omstødelse", "konkurs", "kreditrisiko", "konkursret"]
 excerpt: "Omstødelsesreglerne lader kurator kræve betalinger og sikkerheder tilbage. Forstå logikken, tidsvinduerne og hvordan du beskytter dig som kreditor."

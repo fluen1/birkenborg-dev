@@ -1,85 +1,40 @@
 ---
 import Base from '../layouts/Base.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import LeadForm from '../components/LeadForm.astro';
 import MetaTags from '../components/MetaTags.astro';
+import Motif from '../components/Motif.astro';
+import QA from '../components/QA.astro';
+import Packages from '../components/Packages.astro';
+import NotAdvokat from '../components/NotAdvokat.astro';
+import ContactBand from '../components/ContactBand.astro';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/ai-raadgivning/`;
-const PAGE_TITLE = 'AI-konsulent, AI-rådgivning og implementering · birkenborg.dev';
-const PAGE_DESC =
-  'AI-konsulent og AI-rådgivning til virksomheder: rådgivning og implementering af AI-løsninger i én profil — tre faste pakker med faste priser.';
+const PAGE_TITLE = 'AI-rådgivning og AI-regler for medarbejdere · birkenborg.dev';
+const PAGE_DESC = 'AI-rådgivning til virksomheder: AI-regler for medarbejdere til fast pris, og løsninger bygget, hvis de skal køre bagefter. Kun for virksomheder.';
 
-const pakker = [
-  {
-    navn: 'AI-kontrakt-tjek',
-    pris: '7.500 kr.',
-    hvad: 'Jeres AI- eller SaaS-leverandøraftale og leverandørens AI-/databehandlingsvilkår gennemgået: ansvar, data, IP og exit.',
-    faar: 'Rød/gul/grøn-rapport med konkrete rettelser — klar til forhandlingen.',
-    tid: 'Levering: 5 hverdage.',
-  },
-  {
-    navn: 'AI+jura sundhedstjek',
-    pris: '12.500 kr.',
-    hvad: 'Jeres AI-brug holdt op mod GDPR, AI Act og jeres kontraktgrundlag.',
-    faar: 'Prioriteret handlingsliste: hvad der haster, hvad der kan vente, hvad der er fint.',
-    tid: 'Levering: 2 uger.',
-  },
-  {
-    navn: 'Automatiserings-audit',
-    pris: '20.000 kr.',
-    hvad: '2-3 gentagne arbejdsgange kortlagt med automatiseringsforslag og juridisk risikovurdering.',
-    faar: 'Beslutningsklar rapport: hvad der kan automatiseres, hvad det kræver, og hvor jura sætter grænser.',
-    tid: 'Levering: 3 uger.',
-  },
+const faq = [
+  { q: 'Hvad koster AI-rådgivning?', a: 'Pakken AI-regler for medarbejdere koster 6.495 kr. Prisen gælder kun for virksomheder, og der lægges ikke moms oven i (CopenAI er ikke momsregistreret). En løsning, der skal bygges, får et fast tilbud efter den gratis afklaring.' },
+  { q: 'Hvad får vi i pakken AI-regler for medarbejdere?', a: 'En AI-politik tilpasset jeres virksomhed, retningslinjer for, hvilke data medarbejderne må bruge i AI-værktøjer, og 1 times undervisning af medarbejderne.' },
+  { q: 'Er pakken lovpligtig dokumentation?', a: 'Nej. AI-forordningens art. 4 om AI-kompetence er blødgjort ved forordning (EU) 2026/1744. Pakken sælges på praktisk risikoreduktion: at medarbejderne ved, hvad de må og ikke må, og at jeres data ikke havner de forkerte steder.' },
+  { q: 'Kan du både rådgive og bygge løsningen?', a: 'Ja. Jeg kortlægger arbejdsgangen, vurderer jura og data og bygger selv agenten eller automationen bagefter. Eksemplerne er Retsklar og HQ.' },
+  { q: 'Hvordan kommer vi i gang?', a: 'Skriv kort, hvad I bruger AI til i dag, eller hvad I vil have automatiseret. Så tager vi en gratis afklaring på 20 minutter. Den er ikke juridisk rådgivning.' },
 ];
-
-const trin = [
-  {
-    navn: 'Afklaring',
-    tekst: 'En kort samtale om jeres AI-brug, jeres systemer og hvad der skal besluttes. I får skriftligt med, hvad jeg har forstået, og hvad næste skridt er.',
-  },
-  {
-    navn: 'Leverance',
-    tekst: 'Jeg gennemgår aftaler, data og arbejdsgange og leverer den rapport, pakken indeholder — med konkrete rettelser og prioritering.',
-  },
-  {
-    navn: 'Implementering',
-    tekst: 'Skal løsningen også bygges, gør jeg det selv: agenter, automationer og opsætning, der fjerner det gentagne arbejde inden for de juridiske rammer.',
-  },
-];
-
 const strukturdata = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'AI-rådgivning og implementering',
-  serviceType: 'AI-konsulent, AI-rådgivning, digitalisering og implementering af AI-løsninger',
+  name: 'AI-rådgivning',
+  serviceType: 'AI-rådgivning og implementering af AI-løsninger til virksomheder',
   url: PAGE_URL,
   provider: { '@type': 'Person', name: 'Philip Birkenborg', url: `${SITE_URL}/` },
   areaServed: 'DK',
-  offers: pakker.map((p) => ({
-    '@type': 'Offer',
-    name: p.navn,
-    price: p.pris.replace(/[^0-9]/g, ''),
-    priceCurrency: 'DKK',
-    url: PAGE_URL,
-  })),
+  offers: [{ '@type': 'Offer', name: 'AI-regler for medarbejdere', price: '6495', priceCurrency: 'DKK', url: PAGE_URL }],
 };
-
-const faq = [
-  { q: 'Hvad koster AI-rådgivning?', a: 'De tre pakker har fast pris: AI-kontrakt-tjek 7.500 kr., AI+jura sundhedstjek 12.500 kr. og automatiserings-audit 20.000 kr. — alle ekskl. moms. Løbende sparring koster 1.800 kr./t.' },
-  { q: 'Hvad laver en AI-konsulent?', a: 'En AI-konsulent hjælper med at vælge, indføre og drive AI: hvilke arbejdsgange der er værd at automatisere, hvilke krav jura og data stiller, og hvordan løsningen bygges og holdes i drift.' },
-  { q: 'Kan I både rådgive og bygge løsningen?', a: 'Ja. Rådgivning og implementering er i én profil — jeg kortlægger arbejdsgangen, vurderer jura og data og bygger selv agenten eller automationen bagefter.' },
-  { q: 'Hvilke virksomheder rådgiver I?', a: 'Ejerledede SMV’er og vækstvirksomheder, der vil i gang med AI uden at tabe jura og data på gulvet.' },
-  { q: 'Hvordan kommer vi i gang?', a: 'Skriv kort, hvad I bruger AI til i dag, eller hvad I gerne vil have automatiseret. Så tager vi en kort afklaringssamtale og finder ud af, om en af pakkerne passer.' },
-];
-
 const faqStruktur = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 };
+const CTA = '/kontakt/?omraade=ai';
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -87,147 +42,68 @@ const faqStruktur = {
     <script type="application/ld+json" set:html={JSON.stringify(strukturdata)} />
     <script type="application/ld+json" set:html={JSON.stringify(faqStruktur)} />
   </Fragment>
-  <Header />
-  <main class="page">
-    <div class="container">
-      <header class="page-head">
-        <p class="meta">AI-rådgivning</p>
-        <h1>AI-rådgivning, der også bliver bygget</h1>
-        <p class="lead">
-          Jeg rådgiver om AI med juraen inde i billedet — og bygger selv de løsninger,
-          der fjerner det gentagne arbejde. Tre faste pakker, faste priser. Rådgivning
-          og implementering i én profil.
-        </p>
-      </header>
 
-      <section class="pakker" aria-label="Pakker med fast pris">
-        {pakker.map((p) => (
-          <article>
-            <h2>{p.navn}</h2>
-            <p class="pris">{p.pris}</p>
-            <p>{p.hvad}</p>
-            <p><strong>I får:</strong> {p.faar}</p>
-            <p class="detalje">{p.tid}</p>
-          </article>
-        ))}
-      </section>
-
-      <p class="moms">
-        Alle priser er ekskl. moms. Rådgivningen er rettet mod virksomheder.
-      </p>
-
-      <p class="adhoc">
-        Andet på hjerte? Ad-hoc sparring til <strong>1.800 kr./t</strong> — AI-projekter,
-        leverandørvalg eller det juridiske.
-      </p>
-
-      <section class="trin" aria-label="Sådan foregår et forløb">
-        <h2>Sådan foregår et forløb</h2>
-        <div class="trin-grid">
-          {trin.map((t) => (
-            <article>
-              <h3>{t.navn}</h3>
-              <p>{t.tekst}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <p class="kryds">
-        Området hører sammen med <a href="/juridisk-raadgivning/">juridisk rådgivning til virksomheder</a>,
-        og den samlede oversigt over pakkerne står på <a href="/arbejd-sammen/">Arbejd sammen</a>.
-      </p>
-
-      <section class="ai-konsulent" aria-label="AI-konsulent">
-        <h2>AI-konsulent — hvad det dækker</h2>
-        <p>
-          En AI-konsulent hjælper med at vælge, indføre og drive AI i en virksomhed. Her er
-          rådgivning og byggeri ikke delt mellem to leverandører: jeg kortlægger arbejdsgangen,
-          vurderer jura og data — og bygger selv den agent eller automation, der skal køre bagefter.
-        </p>
-        <p>
-          I praksis betyder det tre ting: en beslutning om, hvad der er værd at automatisere,
-          et kontrakt- og datagrundlag der holder, og en løsning der bliver ved med at virke,
-          når den første begejstring har lagt sig.
-        </p>
-        <p>
-          Skal I bruge en AI-konsulent på et afgrænset forløb, er de faste pakker ovenfor den
-          nemmeste start. Skal der løbende sparring til, kører det som ad-hoc timer.
-        </p>
-        <p class="kryds">
-          Læs med videre: <a href="/skrifter/ai-agenter-paa-juridisk-arbejde-hvad-der-faktisk-sker-i/">AI-agenter på juridisk arbejde</a>
-          og <a href="/skrifter/medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det/">medarbejdere, der bruger AI-værktøjer</a>.
-        </p>
-      </section>
-
-      <section class="ai-raadgivning" aria-label="AI rådgivning til virksomheder">
-        <h2>AI rådgivning til virksomheder — hvad I får ud af det</h2>
-        <p>
-          AI rådgivning skal ende et sted, hvor beslutningen kan træffes. Derfor begynder et forløb
-          med at kortlægge arbejdsgangen og slutter med en løsning, der kan køre: hvad der skal
-          automatiseres, hvilke data der må bruges, og hvad kontrakterne tillader.
-        </p>
-        <p>
-          Jeg rådgiver virksomheder om valg af værktøj, om AI i den daglige drift og om den jura, der
-          følger med — GDPR, AI Act og leverandørvilkår. Skal der bygges, bygger jeg.
-        </p>
-      </section>
-
-      <section class="faq" aria-label="Ofte stillede spørgsmål">
-        <h2>Ofte stillede spørgsmål om AI-rådgivning</h2>
-        {faq.map((f) => (
-          <article>
-            <h3>{f.q}</h3>
-            <p>{f.a}</p>
-          </article>
-        ))}
-      </section>
-
-      <section class="contact">
-        <h2>Skriv om jeres AI-projekt</h2>
-        <p>
-          Fortæl kort, hvad I bruger AI til i dag, eller hvad I gerne vil have automatiseret.
-          Jeg vender tilbage inden for 24 timer på hverdage. Ingen sælger-flow.
-        </p>
-        <LeadForm niche="smv" ctaLabel="Send forespørgsel" />
-      </section>
+  <section class="phero dark" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <p class="crumb"><a href="/raadgivning/">Rådgivning</a> / AI</p>
+        <h1 id="h1">AI i virksomheden, <em>med styr på reglerne.</em></h1>
+        <p class="lede">Jeg hjælper virksomheder med at bruge AI uden at tabe jura og data på gulvet, og bygger løsningen, hvis den skal køre bagefter.</p>
+        <div class="cta"><a class="btn mk" href={CTA}>Få en vurdering af din opgave</a><a class="lnk" href="#pakke" style="color:var(--on-dark)">Se pakken →</a></div>
+        <p class="aud" style="margin-top:18px;color:var(--on-dark)"><b>Kun for virksomheder</b> · der lægges ikke moms oven i</p>
+      </div>
+      <Motif kind="ai" label="Skitse af kilde, verifikation og resultat samt et dokument med AI-regler" />
     </div>
-  </main>
-  <Footer />
-</Base>
+  </section>
 
-<style>
-  .page { padding: 64px 0 96px; }
-  .page-head { max-width: 720px; margin: 0 auto 48px; }
-  .meta { font-size: 12px; letter-spacing: .15em; text-transform: uppercase; color: var(--gray-700); margin: 0 0 16px; }
-  .page-head h1 { font-family: var(--font-display); font-size: clamp(36px, 5vw, 56px); font-weight: 350; letter-spacing: -.02em; margin: 0 0 16px; }
-  .lead { font-size: 18px; line-height: 1.5; color: var(--gray-700); }
-  .pakker { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0 24px; }
-  .pakker article { padding: 24px; border: 1px solid var(--gray-200); border-radius: var(--r-md); display: flex; flex-direction: column; gap: 10px; }
-  .pakker h2 { font-size: 18px; margin: 0; }
-  .pakker p { margin: 0; color: var(--gray-700); font-size: 15px; line-height: 1.5; }
-  .pakker .pris { font-family: var(--font-display); font-size: 26px; color: var(--ink); }
-  .pakker .detalje { font-size: 13px; }
-  .adhoc { max-width: 720px; margin: 0 0 24px; color: var(--gray-700); font-size: 15px; }
-  .moms { max-width: 720px; margin: 0 0 12px; color: var(--gray-700); font-size: 13px; }
-  .trin { margin: 48px 0 24px; }
-  .trin h2 { font-size: 24px; margin: 0 0 16px; }
-  .trin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
-  .trin-grid article { padding: 20px; border: 1px solid var(--gray-100); border-radius: var(--r-md); background: var(--cream-warm); }
-  .trin-grid h3 { font-size: 15px; margin: 0 0 8px; }
-  .trin-grid p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--gray-700); }
-  .kryds { max-width: 720px; margin: 0 0 24px; font-size: 15px; color: var(--gray-700); }
-  .contact { margin-top: 48px; max-width: 720px; }
-  .ai-konsulent { max-width: 720px; margin: 48px 0 0; }
-  .ai-konsulent h2 { font-size: 24px; margin: 0 0 16px; }
-  .ai-konsulent p { margin: 0 0 16px; color: var(--gray-700); font-size: 15px; line-height: 1.6; }
-  .ai-raadgivning { max-width: 720px; margin: 48px 0 0; }
-  .ai-raadgivning h2 { font-size: 24px; margin: 0 0 16px; }
-  .ai-raadgivning p { margin: 0 0 16px; color: var(--gray-700); font-size: 15px; line-height: 1.6; }
-  .faq { max-width: 720px; margin: 48px 0 0; }
-  .faq h2 { font-size: 24px; margin: 0 0 16px; }
-  .faq article { padding: 16px 0; border-top: 1px solid var(--gray-200); }
-  .faq h3 { font-size: 16px; margin: 0 0 6px; }
-  .faq p { margin: 0; color: var(--gray-700); font-size: 15px; line-height: 1.6; }
-  .contact h2 { font-size: 24px; margin: 0 0 16px; }
-</style>
+  <section class="sec" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Problemet</span><h2 id="h-problem">Medarbejderne bruger allerede AI.</h2><p>Spørgsmålet er, om det sker med jeres data, uden regler og uden at nogen har taget stilling til, hvad der må gå ind i værktøjerne. Det er en risiko, ikke et forbud.</p></div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="pakke" aria-labelledby="h-pk">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Pakke og pris</span><h2 id="h-pk">AI-regler for medarbejdere.</h2><p>Fast pris, kendt omfang. AI-politik, retningslinjer for data og 1 times undervisning.</p></div>
+      <div style="max-width:720px"><Packages only="ai" /></div>
+    </div>
+  </section>
+
+  <QA />
+
+  <section class="sec" aria-labelledby="h-forloeb">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Forløb</span><h2 id="h-forloeb">Fra afklaring til drift.</h2></div>
+      <ol class="met">
+        <li><h3>Gratis afklaring</h3><p>20 minutter om jeres AI-brug og hvad der skal besluttes. Ikke juridisk rådgivning. I får skriftligt, hvad jeg har forstået.</p></li>
+        <li><h3>Leverance</h3><p>AI-politikken, retningslinjerne for data og undervisningen, tilpasset jeres virksomhed.</p></li>
+        <li><h3>Implementering</h3><p>Skal en løsning også bygges, får I et fast tilbud efter afklaringen. Jeg bygger selv inden for de juridiske rammer.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec alt" aria-labelledby="h-case">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Cases</span><h2 id="h-case">Bygget, ikke bare rådgivet.</h2></div>
+      <div class="cards c2">
+        <a class="card" href="/projekter/retsklar/"><span class="tagx">Retsklar · bygget</span><h3>Juridisk helbredstjek til SMV'er</h3><p>25 spørgsmål, fem områder og en rapport med lovhenvisninger.</p><span class="go">Se casen →</span></a>
+        <a class="card" href="/projekter/hq/"><span class="tagx">HQ · bygget · privat</span><h3>Min autonome AI-organisation</h3><p>Agenter med synlig kvalitetssikring. Ikke et produkt.</p><span class="go">Se casen →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Spørgsmål</span><h2 id="h-faq">Ofte stillede spørgsmål.</h2></div>
+      <div class="faq">
+        {faq.map(f => <details><summary>{f.q}</summary><div>{f.a}</div></details>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" aria-label="Ikke advokat">
+    <div class="wrap"><NotAdvokat id="ikke-advokat" /></div>
+  </section>
+
+  <ContactBand title="Få en vurdering af din opgave." text="Beskriv opgaven kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." cta="Få en vurdering af din opgave" href={CTA} />
+</Base>

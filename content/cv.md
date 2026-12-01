@@ -7,12 +7,12 @@ location: "København"
 
 experience:
   - role: "Legal Counsel"
-    company: "Tandlægen.dk"
+    company: "Dansk virksomhed"
     period: "Juni 2024 — nu"
     location: "København"
     current: true
     bullets:
-      - "Stort set alt juridisk arbejde i en dansk sundheds-virksomhed: selskabsret, kontrakter, sundhedsregulering, M&A, GDPR."
+      - "Stort set alt juridisk arbejde i en dansk virksomhed: selskabsret, kontrakter, regulering, M&A, GDPR."
       - "Strategisk rådgivning til ledelsen."
       - "Bygger AI-systemer der overtager dele af det juridiske arbejde i drift."
 

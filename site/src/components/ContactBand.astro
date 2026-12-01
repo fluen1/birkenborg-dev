@@ -1,0 +1,13 @@
+---
+interface Props { title?: string; text?: string; cta?: string; href?: string }
+const { title = 'Beskriv din opgave.', text = 'Skriv kort, hvad opgaven drejer sig om. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.', cta = 'Beskriv din opgave', href = '/kontakt/' } = Astro.props;
+---
+<section class="sec" aria-label="Kontakt">
+  <div class="wrap">
+    <div class="band">
+      <h2>{title}</h2>
+      <p>{text}</p>
+      <div class="cta"><a class="btn" href={href}>{cta}</a></div>
+    </div>
+  </div>
+</section>

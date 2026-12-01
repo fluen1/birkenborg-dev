@@ -9,7 +9,7 @@ order: 10
 
 # ChainHub
 
-[Mere indhold når alpha shipper. Lige nu er dette en placeholder med teaser.]
+ChainHub er i alpha. Her er status og det, jeg har lært indtil videre.
 
 ## Status
 

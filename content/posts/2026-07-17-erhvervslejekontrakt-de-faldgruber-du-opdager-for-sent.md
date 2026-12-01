@@ -2,6 +2,7 @@
 title: "Erhvervslejekontrakt: de faldgruber du opdager for sent"
 slug: erhvervslejekontrakt-de-faldgruber-du-opdager-for-sent
 publish_at: 2026-07-17T09:03:04+02:00
+ai_written: true
 status: published
 tags: ["lejeret", "erhvervslejeret", "erhvervslejekontrakt", "vedligeholdelse"]
 excerpt: "Erhvervslejeloven er fravigelig — og det er dit problem. De faldgruber lejere opdager for sent, fra reguleringsklausuler til istandsættelseskrav ved fraflytning."

@@ -2,6 +2,7 @@
 title: "Beslutningsoplæg til bestyrelsen: det dokument der afgør om du bliver hørt"
 slug: beslutningsoplaeg-til-bestyrelsen-det-dokument-der-afgoer-om
 publish_at: 2026-07-31T09:02:24+02:00
+ai_written: true
 status: published
 tags: ["bestyrelse-ledelse", "beslutningsoplæg", "corporate governance", "in-house jura"]
 excerpt: "Et beslutningsoplæg bestyrelsen faktisk læser kræver indstilling først, gradueret risiko og protokolklart sprog — ikke juridisk analyse forklædt som rådgivning."

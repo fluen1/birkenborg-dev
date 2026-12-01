@@ -2,6 +2,7 @@
 title: "AI kontraktgennemgang: hvad det faktisk kan — og hvor du stadig hænger på den selv"
 slug: ai-kontraktgennemgang-hvad-det-faktisk-kan-og-hvor-du-stadig
 publish_at: 2026-09-04T09:02:17+02:00
+ai_written: true
 status: published
 tags: ["ai-maskinrum", "kontrakter", "legal ops", "in-house juridisk"]
 excerpt: "AI-kontraktgennemgang sparer dig for mekanisk læsearbejde, men ændrer ikke hvem der bærer ansvaret. Praktisk guide fra en in-house-jurist der bruger det dagligt."

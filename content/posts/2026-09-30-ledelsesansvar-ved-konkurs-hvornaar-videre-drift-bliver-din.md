@@ -2,6 +2,7 @@
 title: "Ledelsesansvar ved konkurs: Hvornår videre drift bliver din personlige risiko"
 slug: ledelsesansvar-ved-konkurs-hvornaar-videre-drift-bliver-din
 publish_at: 2026-09-30T09:02:28+02:00
+ai_written: true
 status: published
 tags: ["insolvens", "ledelsesansvar", "konkurs", "bestyrelsesansvar", "håbløshedstidspunktet"]
 excerpt: "Håbløshedstidspunktet afgør, hvornår fortsat drift bliver personligt ansvar for ledelsen. Forstå hvornår grænsen er overskredet, og hvad du konkret gør for at beskytte dig."

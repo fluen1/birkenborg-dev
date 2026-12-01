@@ -2,6 +2,7 @@
 title: "Kundeklausuler og konkurrenceklausuler: hvad der skal til for at de holder — og hvad de koster dig"
 slug: kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for
 publish_at: 2026-07-13T09:03:10+02:00
+ai_written: true
 status: published
 tags: ["ansaettelsesret", "kundeklausul", "konkurrenceklausul", "ansættelsesklausuler", "videnvirksomhed"]
 excerpt: "Kunde- og konkurrenceklausuler i videnvirksomheder: gyldighedskrav, kompensationsomkostninger og de konkrete beslutninger HR skal tage — før medarbejderen siger op."

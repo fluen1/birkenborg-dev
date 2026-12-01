@@ -2,6 +2,7 @@
 title: "Prisalgoritmer og konkurrenceret: hvornår dynamisk prissætning bliver et kartelproblem"
 slug: prisalgoritmer-og-konkurrenceret-hvornar-dynamisk-priss-tnin
 publish_at: 2026-07-08T09:02:20+02:00
+ai_written: true
 status: published
 tags: ["konkurrenceret", "prisalgoritmer", "dynamisk prissætning", "e-commerce", "kartelret"]
 excerpt: "Prisalgoritmer kan skabe kartelagtig adfærd uden nogen aftale. Her er de konkurrenceretlige faldgruber ved dynamisk prissætning — og hvad du skal have styr på."

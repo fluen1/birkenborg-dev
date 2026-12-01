@@ -39,10 +39,10 @@ describe('buildSystemPrompt', () => {
     expect(prompt.match(/^---$/gm)?.length).toBe(1);
   });
 
-  it('indeholder grænser-instruks (jura, Tandlægen.dk)', () => {
+  it('indeholder grænser-instruks (jura, arbejdsgiver)', () => {
     const prompt = buildSystemPrompt([]);
     expect(prompt).toContain('ALDRIG juridisk rådgivning');
-    expect(prompt).toContain('Tandlægen.dk');
+    expect(prompt).toContain('Arbejdsgiveren nævnes aldrig');
   });
 
   it('indeholder citation-format-instruks', () => {

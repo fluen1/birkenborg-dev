@@ -2,6 +2,7 @@
 title: "Ledelsesrettens grænser: Hvor meget kan du ændre uden at det bliver en opsigelse?"
 slug: ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at
 publish_at: 2026-10-16T09:01:23+02:00
+ai_written: true
 status: published
 tags: ["ansaettelsesret", "ledelsesret", "væsentlige vilkårsændringer", "varsling", "arbejdsgiverrettigheder"]
 excerpt: "Ledelsesretten giver dig som leder bred adgang til at ændre opgaver, sted og vilkår — men overskrider du væsentlighedsgrænsen, har du juridisk set opsagt medarbejderen."

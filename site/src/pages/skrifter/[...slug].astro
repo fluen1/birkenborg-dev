@@ -1,12 +1,10 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import Header from '../../components/Header.astro';
-import Footer from '../../components/Footer.astro';
-import Marginalia from '../../components/Marginalia.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import StructuredData from '../../components/StructuredData.astro';
-import { formatDate } from '../../lib/format-date';
+import PostRow from '../../components/PostRow.astro';
+import { AI_BOX, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear } from '../../lib/posts';
 import seoOverridesJson from '../../data/seo-overrides.json';
 import seoOverridesExtra from '../../data/seo-overrides-2026-10-26.json';
 import seoOverrides20261102 from '../../data/seo-overrides-2026-11-02.json';
@@ -27,12 +25,14 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 
-// Redaktionelle SERP-overrides: én fil styrer title/meta pr. skrift.
 const contentSlug = post.id.replace(/\.md$/, '');
-const urlSlug = post.data.slug ?? contentSlug;
+const urlSlug = postSlug(post);
 const seoOverride = seoOverrides[urlSlug] ?? seoOverrides[contentSlug];
+const ai = post.data.ai_written;
+const topicKey = topicOf(post);
+const topic = TOPICS.find(t => t.key === topicKey)!;
 
 const plainBody = (post.body ?? '')
   .split('\n')
@@ -46,37 +46,29 @@ const snippetCut = plainBody.lastIndexOf(' ', 157) > 100 ? plainBody.lastIndexOf
 const snippet = plainBody.length > 160 ? `${plainBody.slice(0, snippetCut).trim()}…` : plainBody;
 const metaDescription = seoOverride?.description ?? post.data.excerpt ?? (plainBody.length >= 70 ? snippet : post.data.title);
 const pageTitle = `${seoOverride?.title ?? post.data.title} · birkenborg.dev`;
-const rawBody = post.body ?? '';
-const wordCount = rawBody.replace(/[*#`>\[\]_]/g, '').trim().split(/\s+/).filter(Boolean).length;
+const wordCount = (post.body ?? '').replace(/[*#`>\[\]_]/g, '').trim().split(/\s+/).filter(Boolean).length;
+const readMin = Math.max(1, Math.round(wordCount / 200));
+const toc = headings.filter(h => h.depth === 2);
+const url = `https://birkenborg.dev${postUrl(post)}`;
 
-// Relaterede skrifter via tag-overlap
 const allPosts = await getCollection('posts', ({ data }) => data.status === 'published' && !data.privacy_flag);
-const currentSlug = post.id.replace(/\.md$/, '');
 const currentTags = post.data.tags ?? [];
-
-type RelatedPost = { slug: string; title: string; publishAt: Date; score: number };
-const related: RelatedPost[] = allPosts
-  .filter(p => p.id.replace(/\.md$/, '') !== currentSlug)
-  .map(p => {
-    const otherTags = p.data.tags ?? [];
-    const overlap = currentTags.filter(t => otherTags.includes(t)).length;
-    return {
-      slug: p.data.slug ?? p.id.replace(/\.md$/, ''),
-      title: p.data.title,
-      publishAt: p.data.publish_at,
-      score: overlap,
-    };
-  })
+const related = allPosts
+  .filter(p => p.id !== post.id)
+  .map(p => ({ p, score: currentTags.filter(t => (p.data.tags ?? []).includes(t)).length + (topicOf(p) === topicKey ? 1 : 0) }))
   .filter(r => r.score > 0)
-  .sort((a, b) => b.score - a.score || +b.publishAt - +a.publishAt)
-  .slice(0, 3);
+  .sort((a, b) => b.score - a.score || +b.p.data.publish_at - +a.p.data.publish_at)
+  .slice(0, 3)
+  .map(r => r.p);
+const topicName = topic.label.toLowerCase();
+const ctaHref = `/kontakt/?omraade=${topicKey === 'ai' ? 'ai' : 'jura'}&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
 ---
 <Base title={pageTitle}>
   <Fragment slot="head">
     <MetaTags
       title={pageTitle}
       description={metaDescription}
-      url={`https://birkenborg.dev/skrifter/${post.data.slug ?? post.id.replace(/\.md$/, '')}/`}
+      url={url}
       type="article"
       publishedTime={post.data.publish_at.toISOString()}
       imageUrl={post.data.image_url ?? 'https://birkenborg.dev/og/default.png'}
@@ -87,22 +79,18 @@ const related: RelatedPost[] = allPosts
         headline: post.data.title,
         datePublished: post.data.publish_at.toISOString(),
         dateModified: post.data.publish_at.toISOString(),
-        author: {
-          '@type': 'Person',
-          name: 'Philip Birkenborg',
-          url: 'https://birkenborg.dev/',
-        },
-        publisher: {
-          '@type': 'Person',
-          name: 'Philip Birkenborg',
-        },
+        author: ai
+          ? { '@type': 'Organization', name: 'HQ (AI-system hos Birkenborg Rådgivning)' }
+          : { '@type': 'Person', name: 'Philip Birkenborg', url: 'https://birkenborg.dev/' },
+        publisher: { '@type': 'Person', name: 'Philip Birkenborg' },
         description: metaDescription,
-        url: `https://birkenborg.dev/skrifter/${post.data.slug ?? post.id.replace(/\.md$/, '')}/`,
+        url,
         image: post.data.image_url ?? 'https://birkenborg.dev/og/default.png',
-        keywords: (post.data.tags ?? []).join(', '),
+        keywords: currentTags.join(', '),
         wordCount,
         inLanguage: 'da-DK',
         articleSection: 'Skrifter',
+        ...(ai ? { disambiguatingDescription: AI_LABEL } : {}),
       }}
     />
     <StructuredData
@@ -111,259 +99,59 @@ const related: RelatedPost[] = allPosts
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Forside', item: 'https://birkenborg.dev/' },
           { '@type': 'ListItem', position: 2, name: 'Skrifter', item: 'https://birkenborg.dev/skrifter/' },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: post.data.title,
-            item: `https://birkenborg.dev/skrifter/${post.data.slug ?? post.id.replace(/\.md$/, '')}/`,
-          },
+          { '@type': 'ListItem', position: 3, name: post.data.title, item: url },
         ],
       }}
     />
   </Fragment>
-  <Header />
-  <main class="post-page">
-    <div class="reading-progress" aria-hidden="true"></div>
-    <div class="post-layout container">
-      <article class="post-content">
-        <header class="post-head">
-          <p class="meta">{formatDate(post.data.publish_at)}</p>
-          <h1 transition:name={`skrift-${currentSlug}`}>{post.data.title}</h1>
-          {post.data.excerpt && <p class="excerpt">{post.data.excerpt}</p>}
-          {post.data.image_url && (
-            <img class="post-hero-image"
-              src={post.data.image_url}
-              alt={`Illustration: ${post.data.title}`}
-              loading="eager"
-              width="720"
-              height="378" />
-          )}
-        </header>
-        <div class="post-body">
-          <Content />
-        </div>
-        {post.data.linkedin_url && (
-          <footer class="post-foot">
-            <a href={post.data.linkedin_url} target="_blank" rel="noopener">Læs også på LinkedIn →</a>
-          </footer>
-        )}
-        {related.length > 0 && (
-          <aside class="related">
-            <h2>Relaterede skrifter</h2>
-            <ul>
-              {related.map(r => (
-                <li>
-                  <a href={`/skrifter/${r.slug}/`}>
-                    {r.title}
-                  </a>
-                </li>
-              ))}
-            </ul>
+
+  <div class="readbar" aria-hidden="true"><div class="wrap"><span>{post.data.title}</span><div class="trk"><i></i></div></div></div>
+
+  <header class="a-head">
+    <div class="wrap">
+      {ai && <p class="noticeline" role="note"><b>AI</b><span>{AI_LABEL}</span></p>}
+      <p class="eyebrow" style="margin-bottom:12px"><a href="/skrifter/" style="text-underline-offset:3px">Skrifter</a> / {topic.label}</p>
+      <h1>{post.data.title}</h1>
+      {post.data.excerpt && <p class="ingress">{post.data.excerpt}</p>}
+      <p class="meta">
+        <span><b>Udgivet</b> {dkDateYear(post.data.publish_at)}</span>
+        <span><b>Forfatter</b> {ai ? 'HQ (AI)' : 'Philip Birkenborg'}</span>
+        <span><b>Læsetid</b> ca. {readMin} min.</span>
+      </p>
+    </div>
+  </header>
+
+  <section class="sec" style="padding-top:20px">
+    <div class="wrap a-grid">
+      {toc.length > 1 ? (
+        <nav class="toc" aria-label="Indhold"><h2>I artiklen</h2>{toc.map(h => <a href={`#${h.slug}`}>{h.text}</a>)}</nav>
+      ) : <div class="toc"></div>}
+      <article>
+        <div class="prose"><Content /></div>
+
+        {ai && (
+          <aside class="rbox" aria-labelledby="rb-h">
+            <h3 id="rb-h">Om denne artikel</h3>
+            <p>{AI_BOX}</p>
+            <p><a class="u-link" href="/juridisk-raadgivning/">Læs om Philips rådgivning</a></p>
+            <small>{AI_LABEL}.</small>
           </aside>
         )}
-        <aside class="ask-cta" data-reveal>
-          <a href={`/chat/?about=${currentSlug}`}>
-            Spørg Philip-bot om <em>dette skrift</em> →
-          </a>
-          <p class="raadgivning-links">
-            Har du brug for hjælp i din virksomhed?
-            <a href="/juridisk-raadgivning/">Juridisk rådgivning</a> ·
-            <a href="/ai-raadgivning/">AI-rådgivning og implementering</a>
-          </p>
+
+        <aside class="end-cta" aria-label="Næste skridt">
+          <h2>Få hjælp til en konkret sag om {topicName}</h2>
+          <p>Artiklen er generel og er ikke juridisk rådgivning. Hører din opgave til her, så beskriv den kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.</p>
+          <p><a class="btn" href={ctaHref}>Få hjælp til en konkret sag om {topicName}</a></p>
+          <p class="note"><a href={`/chat/?about=${contentSlug}`}>Spørg Philip-bot om dette skrift</a>{post.data.linkedin_url && <span> · <a href={post.data.linkedin_url} rel="noopener">Læs også på LinkedIn</a></span>}</p>
         </aside>
+
+        {related.length > 0 && (
+          <aside class="rel">
+            <h2>Relaterede skrifter</h2>
+            <ul class="alist">{related.map(r => <li><PostRow post={r} /></li>)}</ul>
+          </aside>
+        )}
       </article>
-      <aside class="post-margin">
-        <Marginalia notes={post.data.marginalia ?? []} />
-      </aside>
     </div>
-  </main>
-  <Footer />
+  </section>
 </Base>
-
-<style>
-  .post-page { padding: 64px 0 96px; }
-
-  .post-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 200px;
-    gap: 48px;
-    align-items: start;
-  }
-
-  .post-content { min-width: 0; }
-
-  .post-margin {
-    position: sticky;
-    top: 96px;
-    padding-top: 0;
-  }
-
-  .post-head { max-width: 720px; margin: 0 auto 48px; }
-  .meta {
-    font-size: 12px; letter-spacing: .15em; text-transform: uppercase;
-    color: var(--gray-700); margin: 0 0 16px;
-  }
-  .post-head h1 {
-    font-family: var(--font-display);
-    font-size: clamp(36px, 5vw, 56px);
-    font-weight: 350;
-    line-height: 1.1;
-    letter-spacing: -.02em;
-    margin: 0 0 20px;
-    font-variation-settings: 'opsz' 144;
-  }
-  .post-hero-image {
-    max-width: 720px;
-    width: 100%;
-    height: auto;
-    border-radius: var(--r-md);
-    margin: 24px auto 48px;
-    display: block;
-  }
-  .excerpt {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-size: 19px; line-height: 1.55;
-    color: var(--gray-700);
-    margin: 0;
-  }
-  .post-body {
-    max-width: 720px; margin: 0 auto;
-    font-family: var(--font-serif);
-    font-size: 18px; line-height: 1.7;
-  }
-  .post-body :global(h2) {
-    font-family: var(--font-display);
-    font-size: 28px; font-weight: 400;
-    margin: 48px 0 16px;
-    font-variation-settings: 'opsz' 144;
-  }
-  .post-body :global(p) { margin: 0 0 24px; }
-  .post-body :global(a) { color: var(--clay-deep); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  .post-body :global(ul), .post-body :global(ol) { margin: 0 0 24px; padding-left: 1.4em; }
-  .post-body :global(li) { margin-bottom: 8px; }
-  .post-body :global(code) {
-    font-family: 'Geist Mono', ui-monospace, monospace;
-    font-size: .92em;
-    background: var(--gray-100);
-    padding: 1px 6px; border-radius: 4px;
-  }
-  .post-foot {
-    max-width: 720px; margin: 64px auto 0;
-    padding-top: 24px; border-top: 1px solid var(--gray-100);
-    font-size: 14px;
-  }
-  .post-foot a { color: var(--clay-deep); }
-
-  .related {
-    max-width: 720px;
-    margin: 64px auto 0;
-    padding-top: 32px;
-    border-top: 1px solid var(--gray-100);
-  }
-  .related h2 {
-    font-family: var(--font-display);
-    font-size: 14px;
-    font-weight: 400;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--gray-700);
-    margin: 0 0 16px;
-  }
-  .related ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-  }
-  .related li {
-    margin-bottom: 10px;
-    font-size: 16px;
-  }
-  .related a {
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-    transition: border-color 0.2s;
-  }
-  .related a:hover {
-    border-bottom-color: var(--clay-xdeep);
-  }
-
-  .ask-cta {
-    max-width: 720px;
-    margin: 48px auto 0;
-    padding-top: 24px;
-    border-top: 1px solid var(--gray-100);
-  }
-  .ask-cta a {
-    font-family: var(--font-serif);
-    font-size: 16px;
-    color: var(--gray-700);
-    transition: color 0.15s;
-  }
-  .ask-cta a em {
-    color: var(--clay-deep);
-    font-style: italic;
-    text-decoration: underline;
-    text-decoration-color: transparent;
-    text-underline-offset: 3px;
-    text-decoration-thickness: 1px;
-    transition: text-decoration-color 250ms cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .ask-cta a:hover { color: var(--ink); }
-  .ask-cta a:hover em { text-decoration-color: var(--clay-deep); }
-  .raadgivning-links {
-    margin: 14px 0 0;
-    font-family: var(--font-serif);
-    font-size: 15px;
-    line-height: 1.6;
-    color: var(--gray-700);
-  }
-  .raadgivning-links a { color: var(--clay-deep); }
-
-  @media (max-width: 900px) {
-    .post-layout { grid-template-columns: 1fr; gap: 16px; }
-    .post-margin { position: static; padding-top: 24px; }
-  }
-
-  .reading-progress {
-    position: fixed;
-    top: 57px;
-    left: 0;
-    height: 1px;
-    background: var(--clay);
-    width: 0%;
-    z-index: 40;
-    opacity: 0;
-    transition: opacity 300ms ease;
-  }
-  .reading-progress.visible { opacity: 1; }
-
-  @media (prefers-reduced-motion: reduce) { .reading-progress { display: none; } }
-</style>
-
-<script>
-  const bar = document.querySelector('.reading-progress') as HTMLElement;
-  if (bar) {
-    const article = document.querySelector('.post-body') as HTMLElement;
-    if (article) {
-      const update = () => {
-        const rect = article.getBoundingClientRect();
-        const total = article.scrollHeight;
-        const scrolled = Math.max(0, -rect.top);
-        const pct = Math.min(100, (scrolled / (total - window.innerHeight)) * 100);
-        bar.style.width = `${pct}%`;
-        bar.classList.toggle('visible', scrolled > 100);
-      };
-      window.addEventListener('scroll', update, { passive: true });
-      update();
-    }
-  }
-
-  const margin = document.querySelector('.post-margin') as HTMLElement;
-  if (margin && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    window.addEventListener('scroll', () => {
-      margin.style.transform = `translateY(${window.scrollY * -0.015}px)`;
-    }, { passive: true });
-  }
-</script>

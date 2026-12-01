@@ -1,7 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Header from '../../components/Header.astro';
-import Footer from '../../components/Footer.astro';
 import MetaTags from '../../components/MetaTags.astro';
 
 const SITE_URL = 'https://birkenborg.dev';
@@ -14,8 +12,7 @@ const PAGE_DESC =
   <Fragment slot="head">
     <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={PAGE_URL} type="website" />
   </Fragment>
-  <Header />
-  <main class="page">
+  <div class="simple">
     <div class="container">
       <header class="head">
         <h1>HQ</h1>
@@ -47,14 +44,6 @@ const PAGE_DESC =
         <p>Kontakt: <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a></p>
       </div>
     </div>
-  </main>
-  <Footer />
+  </div>
 </Base>
 
-<style>
-  .page { padding: 64px 0 96px; }
-  .head, .body { max-width: 720px; margin: 0 auto; }
-  .head { margin-bottom: 32px; }
-  .body p { margin: 0 0 1.1em; }
-  .body h2 { margin: 2em 0 0.6em; }
-</style>

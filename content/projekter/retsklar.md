@@ -1,31 +1,33 @@
 ---
 title: "retsklar.dk"
 status: shipped
-pill_label: "Shipped · 2025"
-summary: "AI-drevet compliance-tjek for danske SMV'er. 25 spørgsmål, fem juridiske områder, scorecard og handlingsplan."
-featured: false
-order: 20
+pill_label: "Bygget · 2025"
+summary: "Selvbetjent juridisk helbredstjek for danske SMV'er. 25 spørgsmål, fem juridiske områder, rapport med lovhenvisninger og handlingsplan."
+featured: true
+order: 1
 external_url: "https://retsklar.dk"
 ---
 
-# retsklar.dk
+## Problem
 
-[Case-side: hvad det er, hvorfor jeg byggede det, hvad jeg lærte. Kort version
-her — mere udfoldet i implementation.]
+Små og mellemstore virksomheder ved sjældent, hvor de juridiske huller er. En gennemgang hos en rådgiver er dyr, og den kommer typisk først, når noget er gået galt. GDPR-oplysninger, ansættelsesbeviser og leverandøraftaler bliver derfor liggende.
 
-## Hvad
+## Løsning
 
-En selvbetjeningsplatform hvor små og mellemstore danske virksomheder kan få et
-hurtigt overblik over deres compliance-status på tværs af GDPR, ansættelsesret,
-selskabsforhold, kontrakter og bogføring.
+Retsklar er et selvbetjent helbredstjek. Virksomheden besvarer 25 spørgsmål fordelt på fem områder: GDPR og databeskyttelse, ansættelsesret, selskabsforhold, kontrakter og bogføring. Svarene vurderes juridisk, og systemet bygger en rapport med status pr. område, identificerede forhold med lovhenvisning (paragraf og lovnavn) og en prioriteret handlingsplan.
 
-## Hvorfor
+## Verificeret effekt
 
-Compliance-rådgivning er typisk dyr og rådgiver-drevet. Mange små virksomheder
-kender ikke deres egne huller.
+Retsklar er bygget og kører på retsklar.dk. Der er endnu ikke målt effekt hos rigtige kunder, og jeg kalder det derfor ikke «i drift for brugere». Det, der er verificeret, er selve flowet: optagelsen viser det rigtige site, og eksempelrapporten på sitet bygger på eksempeldata, ikke en rigtig kunde.
 
-## Hvad jeg lærte
+## Begrænsninger
 
-- Jura kan godt formidles som UX.
-- AI-genererede rapporter skal kunne forklare *hvorfor* — ellers stoler folk ikke på dem.
-- Pris-arkitektur driver brug mere end teknik.
+- Rapporten er vejledende og er ikke en individuel juridisk vurdering.
+- Tjekket afgør ikke, om en konkret aftale er gyldig. Det peger på, hvor man bør kigge nærmere.
+- Rapporter genereret af AI kan indeholde fejl. Derfor står lovhenvisningen altid ved siden af fundet.
+
+## Det jeg lærte
+
+- Jura kan godt formidles som brugeroplevelse, hvis spørgsmålene er korte og konkrete.
+- AI-genererede rapporter skal kunne forklare hvorfor. Ellers stoler folk ikke på dem.
+- Prisarkitekturen driver brug mere end teknikken.

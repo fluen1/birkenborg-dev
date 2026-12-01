@@ -2,6 +2,7 @@
 title: "Vildledning efter markedsføringsloven — og hvorfor AI-genereret marketingtekst skruer risikoen op"
 slug: vildledning-efter-markedsfoeringsloven-og-hvorfor-ai
 publish_at: 2026-08-28T09:01:34+02:00
+ai_written: true
 status: published
 tags: ["compliance-risiko", "markedsføringsloven", "vildledning", "sammenlignende reklame", "ai i markedsføring"]
 excerpt: "AI-genererede marketingtekster skalerer ikke bare produktionen — de skalerer også risikoen for vildledning. Her er hvad markedsføringsloven kræver, og hvad ledelsen skal beslutte."

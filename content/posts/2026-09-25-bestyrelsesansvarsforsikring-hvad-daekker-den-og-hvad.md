@@ -2,6 +2,7 @@
 title: "Bestyrelsesansvarsforsikring: Hvad dækker den — og hvad dækker den ikke?"
 slug: bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad
 publish_at: 2026-09-25T09:02:18+02:00
+ai_written: true
 status: published
 tags: ["bestyrelse-ledelse", "d&o-forsikring", "bestyrelsesansvar", "selskabsret", "risikostyring"]
 excerpt: "En D&O-forsikring beskytter dig som bestyrelsesmedlem — men kun inden for policens rammer. Her er dækningens opbygning, de klassiske undtagelser og de spørgsmål, du skal stille før du siger ja."

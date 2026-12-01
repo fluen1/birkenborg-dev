@@ -2,6 +2,7 @@
 title: "Er en hensigtserklæring bindende? Hvad du faktisk forpligter dig til i en LOI"
 slug: er-en-hensigtserklaering-bindende-hvad-du-faktisk-forpligter
 publish_at: 2026-09-11T09:31:35+02:00
+ai_written: true
 status: published
 tags: ["ma-transaktioner", "hensigtserklæring", "letter of intent", "eksklusivitet", "kontraktret"]
 excerpt: "En hensigtserklæring binder delvist — og det er netop det \"delvist\" der gør den farlig. Her er hvad der faktisk forpligter dig i en LOI, og hvad eksklusiviteten koster."

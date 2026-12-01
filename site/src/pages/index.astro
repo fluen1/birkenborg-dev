@@ -1,262 +1,125 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import HeroSkrift from '../components/HeroSkrift.astro';
-import OmMig from '../components/OmMig.astro';
-import Marginalia from '../components/Marginalia.astro';
-import ActivityFeed from '../components/ActivityFeed.astro';
-import WritingItem from '../components/WritingItem.astro';
-import ChatCta from '../components/ChatCta.astro';
-import StructuredData from '../components/StructuredData.astro';
 import MetaTags from '../components/MetaTags.astro';
+import StructuredData from '../components/StructuredData.astro';
+import Dossier from '../components/Dossier.astro';
+import Scene from '../components/Scene.astro';
+import Gallery from '../components/Gallery.astro';
+import QA from '../components/QA.astro';
+import ArkivTopics from '../components/ArkivTopics.astro';
+import Packages from '../components/Packages.astro';
+import LeadForm from '../components/LeadForm.astro';
+import { FILM } from '../lib/film';
+import NotAdvokat from '../components/NotAdvokat.astro';
 
-const allPosts = await getCollection('posts', ({ data }) => data.status === 'published' && !data.privacy_flag);
-const sortedPosts = allPosts.sort((a, b) => +b.data.publish_at - +a.data.publish_at);
-const heroPost = sortedPosts[0];
-const restPosts = sortedPosts.slice(1, 5);
-
-const heroSlug = heroPost?.data.slug ?? heroPost?.id.replace(/\.md$/, '') ?? '';
-const heroMarginalia = heroPost?.data.marginalia ?? [];
-
-const allProjects = await getCollection('projekter', ({ data }) => data.status !== 'archived');
-const sortedProjects = allProjects.sort((a, b) => a.data.order - b.data.order).slice(0, 3);
+const posts = (await getCollection('posts', ({ data }) => data.status === 'published' && !data.privacy_flag))
+  .sort((a, b) => +b.data.publish_at - +a.data.publish_at);
 
 const SITE_URL = 'https://birkenborg.dev';
-const PAGE_TITLE = 'Philip Birkenborg — birkenborg.dev';
-const PAGE_DESC = 'Cand.merc.jur. der bygger AI-agenter til jurist-arbejde. Skrifter om hvad der virker, og præcist hvor det fejler.';
+const PAGE_TITLE = 'Philip Birkenborg · Jeg rådgiver om jura. Jeg bygger med AI.';
+const PAGE_DESC = 'Juridisk rådgivning til virksomheder og AI-systemer, der omsætter komplekse problemer til praktiske løsninger.';
+
+const film = [FILM.helbred, FILM.forside, FILM.hq];
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
-    <MetaTags
-      title={PAGE_TITLE}
-      description={PAGE_DESC}
-      url={`${SITE_URL}/`}
-      type="website"
-    />
+    <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={`${SITE_URL}/`} type="website" />
     <StructuredData
       type="Person"
       data={{
         name: 'Philip Birkenborg',
         url: `${SITE_URL}/`,
-        jobTitle: 'Legal Counsel & AI Engineer',
-        description: 'Cand.merc.jur. der bygger AI-agenter til jurist-arbejde.',
-        worksFor: { '@type': 'Organization', name: 'Tandlægen.dk' },
-        knowsAbout: [
-          'Selskabsret',
-          'M&A og virksomhedsoverdragelser',
-          'Konkurrenceret',
-          'Kontraktret',
-          'Ansættelsesret',
-          'Moms og afgifter',
-          'Erhvervslejeret',
-          'Bestyrelsesarbejde og ledelsesansvar',
-          'Insolvensret',
-          'AI og legal tech',
-        ],
-        sameAs: [
-          'https://www.linkedin.com/in/philip-birkenborg-509794172/',
-          'https://github.com/fluen1',
-        ],
+        jobTitle: 'Legal Counsel',
+        description: 'Cand.merc.jur., der rådgiver om jura og bygger AI-systemer til juridisk arbejde.',
+        knowsAbout: ['Kontraktret', 'Ansættelsesret', 'GDPR og compliance', 'AI-aftaler', 'AI og legal tech'],
+        sameAs: ['https://www.linkedin.com/in/philip-birkenborg-509794172/', 'https://github.com/fluen1'],
       }}
     />
   </Fragment>
 
-  <Header />
-  <main>
-    <div class="container hero-row">
-      {heroPost && (
-        <>
-          <div class="hero-main">
-            <HeroSkrift
-              slug={heroSlug}
-              title={heroPost.data.title}
-              publish_at={heroPost.data.publish_at}
-              excerpt={heroPost.data.excerpt}
-            />
-            <OmMig />
-          </div>
-          <div class="hero-margin">
-            <Marginalia notes={heroMarginalia} />
-          </div>
-        </>
-      )}
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="copy">
+        <p class="who">CAND.MERC.JUR. · LEGAL COUNSEL · AI-ENTUSIAST</p>
+        <h1 id="h1">Jeg rådgiver om jura. <em>Jeg bygger med AI.</em></h1>
+        <p class="lede">Juridisk rådgivning til virksomheder og AI-systemer, der omsætter komplekse problemer til praktiske løsninger.</p>
+        <p class="truth">Jeg deler, hvad der virker, og præcist hvor det fejler. <a href="#test">Se hvordan jeg tester.</a></p>
+        <div class="cta">
+          <a class="btn" href="/kontakt/">Beskriv din opgave</a>
+          <a class="lnk" href="#film">Se hvad jeg bygger →</a>
+        </div>
+        <ul class="ydelser">
+          <li><a href="/juridisk-raadgivning/"><strong>Juridisk rådgivning</strong><span>Kontrakter, ansættelse, GDPR/compliance og AI-aftaler.</span><i aria-hidden="true">→</i></a></li>
+          <li><a href="/ai-raadgivning/"><strong>AI-rådgivning</strong><span>Faste pakker. Også bygget, hvis løsningen skal køre bagefter.</span><i aria-hidden="true">→</i></a></li>
+        </ul>
+        <p class="aud"><b>Kun for virksomheder</b> · der lægges ikke moms oven i</p>
+      </div>
+      <Dossier />
     </div>
+  </section>
 
-    <section class="container raadgivning">
-      <div class="section-head" data-reveal>
-        <h2>Rådgivning</h2>
+  <section class="sec" id="raadgivning" aria-labelledby="h-raad">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Rådgivning</span><h2 id="h-raad">Jura og AI, ét sted.</h2><p>Fordi jeg både er jurist og bygger løsningerne selv, stopper rådgivningen ikke ved anbefalingen.</p></div>
+      <div class="yd">
+        <div class="col">
+          <h3>Juridisk rådgivning</h3>
+          <p class="lead">Til virksomheder uden egen juridisk afdeling. Faste pakker, uden binding.</p>
+          <ul class="areas">
+            <li><b>Kontrakter</b><span>Udarbejdet eller gennemgået, med blik for ansvar, data og exit.</span></li>
+            <li><b>Ansættelse</b><span>Arbejdsgiverens side: vilkår, ændringer og fratrædelser.</span></li>
+            <li><b>GDPR / compliance</b><span>Privatlivspolitik, databehandleraftaler og compliance-programmer.</span></li>
+            <li><b>AI-aftaler</b><span>Leverandørvilkår, AI-brug i virksomheden og ansvar.</span></li>
+          </ul>
+          <div style="margin-top:18px"><Packages only="jura" free={false} /></div>
+          <p class="note"><a href="/juridisk-raadgivning/">Se ydelsen</a></p>
+        </div>
+        <div class="col">
+          <h3>AI-rådgivning</h3>
+          <p class="lead">Rådgivning med juraen inde i billedet, og bygning af løsningen, hvis den skal køre bagefter.</p>
+          <Packages only="ai" />
+          <p class="note"><a href="/ai-raadgivning/">Se pakken</a></p>
+        </div>
       </div>
-      <div class="raadgivning-grid">
-        <a class="raadgivning-card" href="/juridisk-raadgivning/" data-reveal>
-          <div class="tag">Jura</div>
-          <h3>Juridisk rådgivning til virksomheder</h3>
-          <p>Kontrakter, selskabsret, compliance og ledelsesansvar — rådgivning fra en cand.merc.(jur.) og Legal Counsel.</p>
-          <span class="more">Se området →</span>
-        </a>
-        <a class="raadgivning-card" href="/ai-raadgivning/" data-reveal>
-          <div class="tag">AI</div>
-          <h3>AI-rådgivning og implementering</h3>
-          <p>Tre faste pakker: AI-kontrakt-tjek, AI+jura sundhedstjek og automatiserings-audit — rådgivning og eksekvering i én profil.</p>
-          <span class="more">Se området →</span>
-        </a>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="container">
-      <ActivityFeed projectCount={sortedProjects.length} />
-    </section>
+  <Scene />
+  <Gallery id="film" items={film} heading="Retsklar og HQ." intro="Det, jeg bygger, kan du se. Retsklar er offentlig. HQ er privat. Alle projekter ligger under <a href='/projekter/' style='color:var(--mark)'>/projekter</a>." />
+  <QA />
+  <ArkivTopics posts={posts} />
 
-    <section class="writings container">
-      <div class="section-head" data-reveal>
-        <h2>Skrifter</h2>
-        <a class="more" href="/skrifter/">Alle skrifter →</a>
+  <section class="sec" id="om" aria-labelledby="h-om">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Om og metode</span><h2 id="h-om">Jurist først. Bygger bagefter.</h2></div>
+      <div class="om">
+        <dl class="fakta">
+          <div><dt>Uddannelse</dt><dd>Cand.merc.jur., Aarhus BSS.</dd></div>
+          <div><dt>Erfaring</dt><dd>Legal Counsel i en dansk virksomhed. Tidligere bank, myndighed og compliance. <a href="/om/#erfaring">Se erfaring</a></dd></div>
+          <div><dt>Ved siden af</dt><dd>Bygger AI-systemer til juridisk arbejde: Retsklar og HQ.</dd></div>
+        </dl>
+        <ol class="met" aria-label="Sådan foregår et forløb">
+          <li><h3>Afklaring</h3><p>En kort samtale om jeres opgave og hvad der skal besluttes. I får skriftligt, hvad jeg har forstået.</p></li>
+          <li><h3>Leverance</h3><p>Jeg gennemgår aftaler, data og arbejdsgange og leverer rapporten med konkrete rettelser og prioritering.</p></li>
+          <li><h3>Implementering</h3><p>Skal løsningen også bygges, gør jeg det selv inden for de juridiske rammer.</p></li>
+        </ol>
       </div>
-      <div class="writings-list">
-        {restPosts.map((p, i) => (
-          <div data-reveal data-reveal-delay={String(Math.min(i, 3))}>
-            <WritingItem
-              href={`/skrifter/${p.data.slug ?? p.id.replace(/\.md$/, '')}/`}
-              title={p.data.title}
-              date={p.data.publish_at}
-              body={p.body ?? ''}
-            />
-          </div>
-        ))}
-      </div>
-      <ChatCta />
-    </section>
+    </div>
+  </section>
 
-    <section class="projekter container">
-      <div class="section-head minor" data-reveal>
-        <h3>Andre ting jeg bygger</h3>
-        <a class="more" href="/projekter/">Alle projekter →</a>
+  <section class="sec dark" id="kontakt" aria-labelledby="kontakt-h">
+    <div class="wrap">
+      <div class="kontakt">
+        <div class="intro">
+          <span class="eyebrow">Kontakt</span>
+          <h2 id="kontakt-h">Beskriv din opgave.</h2>
+          <p>Skriv kort, hvad opgaven drejer sig om. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.</p>
+          <p class="direct"><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><a href="tel:+4560481579">60 48 15 79</a></p>
+          <div style="margin-top:26px;color:var(--ink)"><NotAdvokat id="ikke-advokat" /></div>
+        </div>
+        <LeadForm />
       </div>
-      <div class="pill-grid">
-        {sortedProjects.map((p, i) => (
-          <a class="pill" href={`/projekter/${p.id.replace(/\.md$/, '')}/`} data-reveal data-reveal-delay={String(Math.min(i, 3))}>
-            <div class="nm">{p.data.title}</div>
-            <div class="desc">{p.data.summary}</div>
-          </a>
-        ))}
-      </div>
-      <p class="projekt-note" data-reveal>
-        Jeg har også samlet et <a
-          href="https://birkenborg.gumroad.com/l/wuashc?utm_source=birkenborg.dev&amp;utm_medium=site&amp;utm_campaign=promptbibliotek"
-          target="_blank"
-          rel="noopener">dansk promptbibliotek</a
-        >: 56 færdige prompts og en kort guide til almindelige arbejdsopgaver, skrevet på dansk. 99 kr.
-      </p>
-    </section>
-  </main>
-  <Footer />
+    </div>
+  </section>
 </Base>
-
-<style>
-  .hero-row {
-    display: grid;
-    grid-template-columns: 1fr 200px;
-    gap: 32px;
-    margin-top: 16px;
-  }
-  .hero-main { min-width: 0; }
-  .hero-margin { padding-top: 80px; }
-
-  .writings { padding: 56px 0 32px; }
-  .section-head {
-    display: flex; align-items: end; justify-content: space-between;
-    margin-bottom: 28px;
-    padding-bottom: 14px;
-    border-bottom: none;
-    background-image: linear-gradient(90deg, var(--clay), transparent);
-    background-size: 0% 1px;
-    background-repeat: no-repeat;
-    background-position: bottom;
-  }
-  .section-head.revealed {
-    background-size: 100% 1px;
-    transition: opacity 600ms cubic-bezier(0.16, 1, 0.3, 1),
-                transform 600ms cubic-bezier(0.16, 1, 0.3, 1),
-                background-size 600ms cubic-bezier(0.16, 1, 0.3, 1) 200ms;
-  }
-  .section-head h2 {
-    font-family: var(--font-display);
-    font-weight: 400;
-    font-size: 32px;
-    margin: 0;
-    letter-spacing: -.015em;
-    font-variation-settings: 'opsz' 72;
-  }
-  .section-head.minor h3 {
-    font-size: 14px; font-weight: 600; margin: 0;
-    text-transform: uppercase; letter-spacing: 0.1em;
-    color: var(--gray-700);
-  }
-  .more {
-    font-size: 13px; color: var(--gray-700);
-  }
-  .more:hover { color: var(--ink); }
-
-  .raadgivning { padding: 48px 0 8px; }
-  .raadgivning-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .raadgivning-card {
-    display: block;
-    background: var(--cream-warm);
-    border: 1px solid var(--gray-100);
-    padding: 22px 24px;
-    border-radius: var(--r-md);
-    transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
-                transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
-                box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .raadgivning-card:hover {
-    border-color: var(--clay);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-hov);
-  }
-  .raadgivning-card .tag {
-    font-size: 10px; letter-spacing: .14em; text-transform: uppercase;
-    color: var(--clay-xdeep); font-weight: 600; margin-bottom: 10px;
-  }
-  .raadgivning-card h3 { font-family: var(--font-display); font-size: 22px; font-weight: 400; margin: 0 0 8px; }
-  .raadgivning-card p { margin: 0 0 12px; font-size: 14px; line-height: 1.5; color: var(--gray-700); }
-
-  .projekter { padding: 24px 0 80px; }
-  .pill-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 12px;
-  }
-  .pill {
-    background: var(--cream-warm);
-    border: 1px solid var(--gray-100);
-    padding: 14px 18px;
-    border-radius: var(--r-md);
-    transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
-                transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
-                box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .pill:hover {
-    border-color: var(--clay);
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-hov);
-  }
-  .pill .nm { font-weight: 500; color: var(--ink); margin-bottom: 4px; }
-  .pill .desc { font-size: 13px; color: var(--gray-700); }
-  .projekt-note {
-    margin: 16px 0 0;
-    font-size: 13px;
-    line-height: 1.6;
-    color: var(--gray-700);
-  }
-  .projekt-note a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-  .projekt-note a:hover { color: var(--clay); }
-
-  @media (max-width: 900px) {
-    .hero-row { grid-template-columns: 1fr; gap: 8px; }
-    .hero-margin { padding-top: 0; }
-    .pill-grid { grid-template-columns: 1fr; }
-    .raadgivning-grid { grid-template-columns: 1fr; }
-  }
-</style>

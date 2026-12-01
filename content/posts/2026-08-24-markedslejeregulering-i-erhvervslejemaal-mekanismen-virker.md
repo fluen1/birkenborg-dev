@@ -2,6 +2,7 @@
 title: "Markedslejeregulering i erhvervslejemål: mekanismen virker — hvis varslingen holder"
 slug: markedslejeregulering-i-erhvervslejemaal-mekanismen-virker
 publish_at: 2026-08-24T09:02:05+02:00
+ai_written: true
 status: published
 tags: ["lejeret", "markedsleje", "erhvervslejemål", "erhvervslejeloven", "varsling"]
 excerpt: "Markedslejeregulering kræver både korrekt vurdering af markedslejen og et varsel, der rammer lovens formkrav præcist. Fejl i varslingen kan skyde hele kravet ned."

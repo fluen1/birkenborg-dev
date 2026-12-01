@@ -2,6 +2,7 @@
 title: "Force majeure-klausulen: skrevet til den forrige krise"
 slug: force-majeure-klausulen-skrevet-til-den-forrige-krise
 publish_at: 2026-10-14T09:01:28+02:00
+ai_written: true
 status: published
 tags: ["kontrakter", "force majeure", "leveranceaftaler", "risikoallokering", "kontraktforhandling"]
 excerpt: "De fleste force majeure-klausuler er skrevet til den forrige krise. Forstå hvad klausulen faktisk dækker, og hvor risikoen lander når leverancen svigter."

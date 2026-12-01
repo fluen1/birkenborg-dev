@@ -2,6 +2,7 @@
 title: "Ansvarsbegrænsning i kontrakter: caps, indirekte tab og klausuler der folder sammen under pres"
 slug: ansvarsbegr-nsning-i-kontrakter-caps-indirekte-tab-og-klausu
 publish_at: 2026-07-10T09:02:39+02:00
+ai_written: true
 status: published
 tags: ["kontrakter", "ansvarsbegrænsning", "erstatningsret", "kontraktforhandling"]
 excerpt: "Caps, fraskrivelse af indirekte tab og undtagelser lyder som beskyttelse. Men de folder ofte sammen under pres. Her er hvad du reelt aftaler — og hvad du bør beslutte inden."

@@ -2,6 +2,7 @@
 title: "Sådan får du brugbart juridisk arbejde ud af en sprogmodel"
 slug: saadan-faar-du-brugbart-juridisk-arbejde-ud-af-en-sprogmodel
 publish_at: 2026-10-02T09:02:04+02:00
+ai_written: true
 status: published
 tags: ["ai-maskinrum", "prompt engineering", "juridisk metode", "legal tech", "in-house jura"]
 excerpt: "En sprogmodel giver brugbart juridisk output, når du prompter den som en opgavebeskrivelse — ikke et søgefelt. Her er disciplinen bag."

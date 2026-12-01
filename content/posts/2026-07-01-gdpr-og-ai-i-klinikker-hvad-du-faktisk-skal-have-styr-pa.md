@@ -2,6 +2,7 @@
 title: "GDPR og AI i klinikker: hvad du faktisk skal have styr på"
 slug: gdpr-og-ai-i-klinikker-hvad-du-faktisk-skal-have-styr-pa
 publish_at: 2026-07-01T09:01:32+02:00
+ai_written: true
 status: published
 tags: ["gdpr", "ai i sundhed", "klinikker", "persondata", "sundhedsdata"]
 excerpt: "Sundhedsdata og AI i klinikker kræver mere end god vilje. Her er de konkrete GDPR-krav du skal have styr på — uden panik, men uden genveje."
@@ -9,7 +10,7 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-Du driver en klinik — fysioterapi, tandlæge, psykolog, kiropraktik, hvad som helst — og du overvejer at bruge AI til noget med dine patientdata. Måske en agent der sorterer henvendelser, et værktøj der hjælper med journalnotater, eller noget der analyserer behandlingsforløb på tværs af patienter.
+Du driver en klinik — fysioterapi, tandpleje, psykolog, kiropraktik, hvad som helst — og du overvejer at bruge AI til noget med dine patientdata. Måske en agent der sorterer henvendelser, et værktøj der hjælper med journalnotater, eller noget der analyserer behandlingsforløb på tværs af patienter.
 
 Og så tænker du: må jeg overhovedet det?
 
@@ -19,7 +20,7 @@ Lad os tage det i de bidder der faktisk betyder noget.
 
 ## Sundhedsdata er ikke bare persondata
 
-Det første du skal forstå er at persondataforordningen opererer med en særlig kategori af data der er ekstra beskyttet. Sundhedsoplysninger hører til den kategori. Det gælder journaler, diagnoser, behandlingsplaner, medicinlister — men også ting du måske ikke umiddelbart tænker over. En bookinghistorik hos en psykolog er en sundhedsoplysning, fordi den afslører at personen modtager psykologbehandling. En tandlæges røntgenbillede ligeså.
+Det første du skal forstå er at persondataforordningen opererer med en særlig kategori af data der er ekstra beskyttet. Sundhedsoplysninger hører til den kategori. Det gælder journaler, diagnoser, behandlingsplaner, medicinlister — men også ting du måske ikke umiddelbart tænker over. En bookinghistorik hos en psykolog er en sundhedsoplysning, fordi den afslører at personen modtager psykologbehandling. En behandlers røntgenbillede ligeså.
 
 Hovedreglen for den slags følsomme data er et forbud mod behandling. Så finder man undtagelserne. Og undtagelserne findes — ellers kunne ingen klinik føre journal — men de er snævrere end for almindelige personoplysninger. Du kan typisk behandle sundhedsdata når det er nødvendigt for at yde sundhedsbehandling, eller når patienten har givet udtrykkeligt samtykke. Der er andre grunde der kan gælde, men de to er dem du oftest støder på i en klinik.
 

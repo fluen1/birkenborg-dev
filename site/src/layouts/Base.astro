@@ -1,12 +1,15 @@
 ---
-import '../styles/base.css';
-import { ClientRouter } from 'astro:transitions';
+import '../styles/lc.css';
+import '../styles/lc-extra.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
 
 interface Props {
   title: string;
+  noheader?: boolean;
 }
 
-const { title } = Astro.props;
+const { title, noheader = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 ---
 <!doctype html>
@@ -14,30 +17,29 @@ const canonical = new URL(Astro.url.pathname, Astro.site).toString();
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F6F4ED" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title="birkenborg.dev: Skrifter" href="/rss.xml" />
+    <link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />
     <title>{title}</title>
-    <!-- Google tag (GA4) — measurement ID is public site configuration. -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ED5CV08513"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-ED5CV08513');
-    </script>
-    <script is:inline>
-      (function() {
-        var t = localStorage.getItem('theme');
-        if (t === 'dark' || t === 'light') {
-          document.documentElement.setAttribute('data-theme', t);
-        }
-      })();
-    </script>
-    <ClientRouter />
+    <script is:inline>document.documentElement.classList.add('js')</script>
     <slot name="head" />
   </head>
   <body>
-    <slot />
-    <script src="../scripts/reveal.ts"></script>
+    <a class="skip" href="#main">Spring til indhold</a>
+    <div class="prog" aria-hidden="true"></div>
+    {!noheader && <Header />}
+    <main id="main"><slot /></main>
+    {!noheader && <Footer />}
+    <div class="consent" role="dialog" aria-label="Samtykke til statistik" hidden>
+      <p>Jeg bruger Google Analytics til anonym besøgsstatistik, men kun hvis du siger ja. Uden dit ja sættes der ingen statistik-cookies. <a href="/hq/privatliv/">Privatliv</a></p>
+      <div>
+        <button class="btn mk" type="button" data-consent="yes">Ja, tillad statistik</button>
+        <button class="btn ghost" type="button" data-consent="no">Nej tak</button>
+      </div>
+    </div>
+    <script>import '../scripts/lc.js';</script>
   </body>
 </html>

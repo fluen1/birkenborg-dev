@@ -2,6 +2,7 @@
 title: "Informationsudveksling mellem konkurrenter: brancheforeningsmødet som risikozone"
 slug: informationsudveksling-mellem-konkurrenter
 publish_at: 2026-08-14T09:02:23+02:00
+ai_written: true
 status: published
 tags: ["konkurrenceret", "informationsudveksling", "brancheforeninger", "karteller", "compliance"]
 excerpt: "Brancheforeningsmøder samler konkurrenter i ét rum — og det skaber konkurrenceretlige risici, de fleste undervurderer. Her er grænsen mellem lovlig vidensdeling og ulovlig koordinering."

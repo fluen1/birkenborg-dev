@@ -2,6 +2,7 @@
 title: "Earn-out aftaler: Hvorfor de ender i konflikt — og hvordan du undgår det"
 slug: earn-out-aftaler-hvorfor-de-ender-i-konflikt-og-hvordan-du
 publish_at: 2026-08-12T09:02:22+02:00
+ai_written: true
 status: published
 tags: ["ma-transaktioner", "earn-out", "virksomhedsoverdragelse", "købesumsregulering", "kontraktforhandling"]
 excerpt: "Earn-out aftaler udskyder prisforhandlingen — og ofte konflikten. Her er de tre typiske fejl og de konkrete greb der får mekanismen til at virke."

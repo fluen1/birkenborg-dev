@@ -2,6 +2,7 @@
 title: "Medarbejdere bruger AI-værktøjer — din politik afgør om det bliver en risiko eller en fordel"
 slug: medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det
 publish_at: 2026-09-18T09:01:55+02:00
+ai_written: true
 status: published
 tags: ["ansaettelsesret", "ai-politik", "ledelsesret", "fortrolighed", "ophavsret"]
 excerpt: "Dine medarbejdere bruger allerede AI. En klar politik baseret på ledelsesretten slår totalforbud — den beskytter fortrolighed, håndterer ophavsret og giver dig overblik."

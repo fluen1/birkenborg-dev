@@ -1,117 +1,45 @@
 ---
-import fs from 'node:fs/promises';
-import path from 'node:path';
-import matter from 'gray-matter';
-
 const year = new Date().getFullYear();
-
-let nowSnippet = '';
-let nowUpdated = '';
-try {
-  const nowPath = path.resolve('../content/now.md');
-  const raw = await fs.readFile(nowPath, 'utf-8');
-  const { data, content } = matter(raw);
-  const trimmed = content.trim();
-  nowSnippet = trimmed.length > 120 ? trimmed.slice(0, 120) + '…' : trimmed;
-  if (data.updated) {
-    const d = new Date(data.updated);
-    const months = ['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec'];
-    nowUpdated = `${d.getDate()}. ${months[d.getMonth()]}`;
-  }
-} catch {
-  // now.md missing or unreadable — skip snippet
-}
 ---
-<footer class="site-footer" data-reveal>
-  <div class="container">
-    <div class="signature">
-      Philip Birkenborg<br />
-      <em>Cand.merc.jur.</em>
-      {nowSnippet && (
-        <div class="now-snippet">
-          <span class="now-label">Lige nu</span>
-          <p>{nowSnippet}</p>
-          <a class="now-link" href="/now/">Mere →</a>
-          {nowUpdated && <span class="now-updated">Opdateret {nowUpdated}</span>}
-        </div>
-      )}
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Udbyder</h4>
+        <p class="legal">
+          Philip Birkenborg Andersen, cand.merc.jur.<br />
+          Birkenborg Rådgivning drives af CopenAI v/Philip Birkenborg Andersen<br />
+          CVR: 42767107<br />
+          Lyngby Hovedgade 84D, st. tv, 2800 Kongens Lyngby<br />
+          E-mail: <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><br />
+          Telefon: <a href="tel:+4560481579">60 48 15 79</a>
+        </p>
+      </div>
+      <div>
+        <h4>Sider</h4>
+        <p class="legal">
+          <a href="/raadgivning/">Rådgivning</a><br />
+          <a href="/projekter/">Projekter</a><br />
+          <a href="/skrifter/">Skrifter</a><br />
+          <a href="/om/">Om</a><br />
+          <a href="/chat/">Chat med skrifterne</a><br />
+          <a href="/kontakt/">Kontakt</a>
+        </p>
+      </div>
+      <div>
+        <h4>Vilkår</h4>
+        <p class="legal">
+          <a href="/hq/privatliv/">Privatlivspolitik</a><br />
+          <a href="/juridisk-raadgivning/#ikke-advokat">Ikke advokat: hvad betyder det?</a><br />
+          <button class="lnkbtn" type="button" data-consent-open>Statistik-indstillinger</button><br />
+          <a href="/rss.xml">RSS</a> · <a href="https://linkedin.com/in/philip-birkenborg-509794172/" rel="noopener">LinkedIn</a><br />
+          Rådgivningen drives som bibeskæftigelse.
+        </p>
+      </div>
     </div>
-    <div>
-      <h2>Sider</h2>
-      <ul>
-        <li><a href="/skrifter/">Skrifter</a></li>
-        <li><a href="/projekter/">Projekter</a></li>
-        <li><a href="/now/">Now</a></li>
-        <li><a href="/cv/">CV</a></li>
-        <li><a href="/chat/">Chat</a></li>
-        <li><a href="/kontakt/">Kontakt</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Andre steder</h2>
-      <ul>
-        <li><a href="https://linkedin.com/in/philip-birkenborg-509794172/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://retsklar.dk" target="_blank" rel="noopener">retsklar.dk</a></li>
-        <li><a href="mailto:birkenborg.p@hotmail.com">E-mail</a></li>
-      </ul>
-    </div>
-    <div class="colophon">
-      <span>© {year} · Bygget med Astro, hostet på Cloudflare</span>
-      <span>København</span>
-    </div>
+    <p class="legal">© {year} CopenAI (CVR 42767107) · Kun for virksomheder. CopenAI er ikke momsregistreret, så der lægges ikke moms oven i priserne.</p>
   </div>
 </footer>
-
-<style>
-  .site-footer {
-    margin-top: 64px;
-    border-top: 1px solid var(--gray-100);
-    background: var(--cream-warm);
-    padding: 28px 0 22px;
-  }
-  .site-footer .container {
-    display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 24px;
-  }
-  .signature {
-    font-family: var(--font-display);
-    font-size: 20px;
-    font-weight: 400;
-    line-height: 1.25;
-    font-variation-settings: 'opsz' 144;
-  }
-  .signature em { color: var(--clay-xdeep); font-style: italic; }
-  h2 {
-    font-size: 10px; letter-spacing: .14em; text-transform: uppercase;
-    color: var(--gray-700); margin: 0 0 10px; font-weight: 600;
-  }
-  ul { list-style: none; padding: 0; margin: 0; }
-  li { margin-bottom: 5px; font-size: 13px; }
-  li a:hover { color: var(--clay-deep); }
-  .colophon {
-    grid-column: 1/-1;
-    margin-top: 22px; padding-top: 14px;
-    border-top: 1px solid var(--gray-100);
-    display: flex; justify-content: space-between;
-    font-size: 11px; color: var(--gray-400);
-  }
-  .now-snippet {
-    margin-top: 16px; padding-top: 12px;
-    border-top: 1px solid var(--gray-100);
-  }
-  .now-label {
-    font-size: 9px; text-transform: uppercase;
-    letter-spacing: 0.12em; color: var(--clay-xdeep);
-    font-weight: 600; display: block; margin-bottom: 6px;
-  }
-  .now-snippet p {
-    font-size: 13px; color: var(--gray-700);
-    line-height: 1.5; margin: 0 0 6px;
-    font-family: var(--font-serif);
-  }
-  .now-link { font-size: 12px; color: var(--clay-deep); }
-  .now-updated { font-size: 10px; color: var(--gray-400); margin-left: 12px; }
-  @media (max-width: 720px) {
-    .site-footer .container { grid-template-columns: 1fr; gap: 24px; }
-    .colophon { flex-direction: column; gap: 6px; }
-  }
+<style is:global>
+  .lnkbtn{background:none;border:0;padding:0;color:var(--on-dark);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;min-height:32px}
 </style>

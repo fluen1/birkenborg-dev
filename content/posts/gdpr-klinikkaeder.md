@@ -39,7 +39,7 @@ Samtykke er synligt, dokumenterbart og føles proaktivt. Det er også det forker
 
 Problemet er ikke, at samtykke er ugyldigt — det kan godt være gyldigt. Problemet er, at en behandling baseret på samtykke kræver, at patienten kan tilbagekalde det til enhver tid, uden at det får konsekvenser for vedkommendes behandling. Prøv at opretholde det krav i praksis, når en patients journaldata er spredt over tre systemer og fem år.
 
-I sundhedssektoren er den saglige hjemmel næsten altid sundhedslovgivningen, databeskyttelseslovens § 7 stk. 4 eller en kombination — ikke samtykke. Patienten behøver ikke samtykke til, at en tandlæge journalfører en undersøgelse. Det sker med hjemmel i loven.
+I sundhedssektoren er den saglige hjemmel næsten altid sundhedslovgivningen, databeskyttelseslovens § 7 stk. 4 eller en kombination — ikke samtykke. Patienten behøver ikke samtykke til, at en behandler journalfører en undersøgelse. Det sker med hjemmel i loven.
 
 Samtykke er det rigtige grundlag i meget specifikke situationer: frivillig brug af data til formål, patienten ikke forventer, og som ikke er nødvendige for behandlingen. Markedsføring er det klassiske eksempel. Behandlingsdokumentation er det klassiske modeksempel.
 

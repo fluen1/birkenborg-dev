@@ -10,6 +10,8 @@ const posts = defineCollection({
     status: z.enum(['draft', 'scheduled', 'published', 'aborted']).default('draft'),
     tags: z.array(z.string()).default([]),
     privacy_flag: z.boolean().default(false),
+    // true på artikler, HQ har skrevet. Styrer AI-mærkning og rådgivningsboks (aldrig reviewedBy).
+    ai_written: z.boolean().default(false),
     linkedin_url: z.string().nullable().default(null),
     image_url: z.string().url().optional(),
     excerpt: z.string().optional(),

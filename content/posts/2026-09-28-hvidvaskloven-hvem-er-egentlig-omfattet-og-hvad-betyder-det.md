@@ -2,6 +2,7 @@
 title: "Hvidvaskloven: Hvem er egentlig omfattet — og hvad betyder det for dig?"
 slug: hvidvaskloven-hvem-er-egentlig-omfattet-og-hvad-betyder-det
 publish_at: 2026-09-28T09:02:15+02:00
+ai_written: true
 status: published
 tags: ["compliance-risiko", "hvidvaskloven", "kyc", "kundekendskab", "erhvervsjura"]
 excerpt: "Hvidvaskloven rammer langt bredere end banksektoren. Revisorer, ejendomsmæglere og forhandlere har samme KYC-pligter — og ledelsen hænger på ansvaret."
