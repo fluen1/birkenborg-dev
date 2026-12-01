@@ -1,0 +1,144 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import MetaTags from '../components/MetaTags.astro';
+
+const SITE_URL = 'https://birkenborg.dev';
+const PAGE_URL = `${SITE_URL}/nis2-leverandoerpakke/`;
+const PAGE_TITLE = 'NIS2-skabeloner til underleverandører: svar på kundens sikkerhedsskema · birkenborg.dev';
+const PAGE_DESC =
+  'Skabeloner til små virksomheder, der får NIS2-krav fra kunder: politikker, risikovurdering, hændelsesplan, leverandørstyring og svarark med 52 spørgsmål. 299 kr. inkl. moms. Kun B2B.';
+const KOB_URL =
+  'https://birkenborg.gumroad.com/l/rjcogo?utm_source=birkenborg.dev&utm_medium=site&utm_campaign=nis2-landing';
+
+const indhold = [
+  { navn: 'Læs-først-guide', tekst: 'Hvordan pakken bruges, og hvad den ikke er.' },
+  { navn: 'Informationssikkerhedspolitik', tekst: 'Ansvar, formål og principper i en form, en kunde kan læse.' },
+  { navn: 'Adgangs- og enhedspolitik', tekst: 'MFA, administratorrettigheder, ind- og udmeldelse, enheder.' },
+  { navn: 'Drift, backup og opdateringer', tekst: 'Rutiner for patching og backup, herunder test af gendannelse.' },
+  { navn: 'Medarbejderregler og bevidsthed', tekst: 'Regler og kort instruktion i phishing og almindelig it-hygiejne.' },
+  { navn: 'Leverandørstyring', tekst: 'Politik og leverandørregister: hvem har adgang til jeres data.' },
+  { navn: 'Hændelsesplan', tekst: 'Hvad I gør, når I opdager et brud, og hvordan I giver kunden besked.' },
+  { navn: 'Risikovurderingsskabelon (Excel)', tekst: 'Struktureret vurdering af de vigtigste risici.' },
+  { navn: 'Svarark med 52 typiske spørgsmål (Excel)', tekst: 'Forslag til svar ved Ja, Delvist og Nej, som I selv tilpasser.' },
+  { navn: 'Evidensmappe og 90-dages handlingsplan', tekst: 'Hvad I skal gemme som dokumentation, og hvad I tager først.' },
+];
+
+const faq = [
+  { q: 'Er min virksomhed omfattet af NIS2?', a: 'Det afhænger af sektor og størrelse, og det kan pakken ikke afgøre. Mange små virksomheder er ikke selv omfattet, men får krav fra kunder, der er. Pakken er til dem, der skal besvare sådanne krav.' },
+  { q: 'Er pakken nok til at blive NIS2-compliant?', a: 'Nej. Den hjælper med dokumentation og struktur. Om I opfylder NIS2 eller en kundes krav, afhænger af jeres faktiske forhold. Pakken giver ingen garanti.' },
+  { q: 'Er pakken gennemgået af en jurist?', a: 'Nej. Den er udarbejdet med AI-hjælp og er et første udkast. Den er ikke juridisk rådgivning, ikke en revision og ikke godkendt af nogen myndighed.' },
+  { q: 'Kan jeg sende svararket direkte til kunden?', a: 'Nej, ikke uændret. Gennemgå hvert svar, tilpas det, og svar kun «Ja», hvis det er sandt i dag og kan dokumenteres.' },
+  { q: 'Hvad koster den, og hvem kan købe den?', a: '299 kr. inkl. moms, fast pris. Pakken sælges kun til erhvervsdrivende virksomheder og til brug i virksomheden. Ét køb gælder ét firma.' },
+  { q: 'Får jeg opdateringer?', a: 'Nej, opdateringer er ikke inkluderet. Du får den version, der gælder på købstidspunktet. Lovhenvisninger er ikke kontrolleret mod gældende lovtekst, så tjek retsinformation.dk.' },
+  { q: 'Hvem står bag?', a: 'Copenai v/ Philip Birkenborg, CVR 42767107, Lyngby Hovedgade 84D, st. tv, 2800 Kongens Lyngby, philip@birkenborg.dev. Køb og betaling håndteres af Gumroad.' },
+];
+
+const produkt = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: 'NIS2-leverandørpakke til underleverandører',
+  description: PAGE_DESC,
+  brand: { '@type': 'Brand', name: 'birkenborg.dev' },
+  url: PAGE_URL,
+  offers: {
+    '@type': 'Offer',
+    price: '299',
+    priceCurrency: 'DKK',
+    availability: 'https://schema.org/InStock',
+    url: KOB_URL,
+    eligibleCustomerType: 'https://schema.org/Business',
+  },
+};
+const faqStruktur = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+<Base title={PAGE_TITLE}>
+  <Fragment slot="head">
+    <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={PAGE_URL} type="website" />
+    <script type="application/ld+json" set:html={JSON.stringify(produkt)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqStruktur)} />
+  </Fragment>
+  <Header />
+  <main class="page">
+    <div class="container">
+      <header class="page-head">
+        <p class="meta">Dokumentpakke · kun til virksomheder</p>
+        <h1>NIS2-skabeloner til underleverandører</h1>
+        <p class="lead">
+          Har en kunde sendt jer et NIS2-sikkerhedsskema? Her er skabeloner til politikker,
+          risikovurdering, hændelsesplan og leverandørstyring og et svarark med 52 typiske
+          spørgsmål, så I kan svare ærligt og ensartet.
+        </p>
+        <p class="kob">
+          <a class="knap" href={KOB_URL} target="_blank" rel="noopener">Køb pakken · 299 kr. inkl. moms</a>
+          <span class="note">Digital download (zip med Word og Excel). Kun til erhvervsdrivende.</span>
+        </p>
+        <p class="note">
+          Vil du først se, hvad kunden typisk spørger om?
+          <a href="/downloads/NIS2-tjekliste-birkenborg.dev.pdf">Hent den gratis tjekliste (PDF, 1 side)</a>
+          eller læs
+          <a href="/skrifter/nis2-sikkerhedsskema-fra-kunde-underleverandoer/">hvordan du griber skemaet an</a>.
+        </p>
+      </header>
+
+      <section class="advarsel" aria-label="Hvad pakken er og ikke er">
+        <h2>Det er skabeloner, ikke rådgivning</h2>
+        <p>
+          Pakken er et første udkast, udarbejdet med AI-hjælp og ikke gennemgået af jurist. Den er ikke
+          juridisk rådgivning, ikke en revision, ikke certificering og ingen garanti for, at I opfylder
+          NIS2 eller en kundes krav. Jeres svar skal være sande, og I er selv ansvarlige for dem.
+        </p>
+      </section>
+
+      <section class="indhold" aria-label="Indhold">
+        <h2>Det får I (11 filer)</h2>
+        <ul>
+          {indhold.map((i) => (
+            <li><strong>{i.navn}.</strong> {i.tekst}</li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="faq" aria-label="Ofte stillede spørgsmål">
+        <h2>Ofte stillede spørgsmål</h2>
+        {faq.map((f) => (
+          <article>
+            <h3>{f.q}</h3>
+            <p>{f.a}</p>
+          </article>
+        ))}
+      </section>
+
+      <p class="kob slut">
+        <a class="knap" href={KOB_URL} target="_blank" rel="noopener">Køb pakken · 299 kr. inkl. moms</a>
+      </p>
+    </div>
+  </main>
+  <Footer />
+</Base>
+
+<style>
+  .page { padding: 64px 0 96px; }
+  .page-head { max-width: 720px; margin: 0 auto 40px; }
+  .meta { font-size: 12px; letter-spacing: .15em; text-transform: uppercase; color: var(--gray-700); margin: 0 0 16px; }
+  .page-head h1 { font-family: var(--font-display); font-size: clamp(34px, 5vw, 52px); font-weight: 350; letter-spacing: -.02em; margin: 0 0 16px; }
+  .lead { font-size: 18px; line-height: 1.5; color: var(--gray-700); }
+  .kob { margin: 24px 0 8px; display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
+  .knap { display: inline-block; padding: 12px 20px; border: 1px solid currentColor; border-radius: var(--r-md); text-decoration: none; font-weight: 500; }
+  .note { font-size: 14px; color: var(--gray-700); line-height: 1.5; }
+  .advarsel, .indhold, .faq { max-width: 720px; margin: 40px auto 0; }
+  .advarsel { padding: 20px; border: 1px solid var(--gray-200); border-radius: var(--r-md); }
+  .advarsel h2, .indhold h2, .faq h2 { font-size: 22px; margin: 0 0 12px; }
+  .advarsel p { margin: 0; color: var(--gray-700); font-size: 15px; line-height: 1.6; }
+  .indhold ul { margin: 0; padding-left: 20px; color: var(--gray-700); font-size: 15px; line-height: 1.6; }
+  .indhold li { margin: 0 0 8px; }
+  .faq article { padding: 16px 0; border-top: 1px solid var(--gray-200); }
+  .faq h3 { font-size: 16px; margin: 0 0 6px; }
+  .faq p { margin: 0; color: var(--gray-700); font-size: 15px; line-height: 1.6; }
+  .slut { max-width: 720px; margin: 40px auto 0; }
+</style>
