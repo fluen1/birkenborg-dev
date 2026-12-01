@@ -2,6 +2,7 @@
 title: "Kan AI indgå aftaler? Fuldmagtslæren har aldrig været mere relevant"
 slug: kan-ai-indgaa-aftaler-fuldmagtslaeren-har-aldrig-vaeret-mere
 publish_at: 2026-08-17T09:01:31+02:00
+ai_written: true
 status: published
 tags: ["kontrakter", "ai-agenter", "aftaleret", "fuldmagt", "automatisering"]
 excerpt: "En AI-agent kan ikke selv blive bundet af en aftale — men din virksomhed kan. Fuldmagtslæren afgør, hvornår en maskines handlinger forpligter dig over for tredjemand."

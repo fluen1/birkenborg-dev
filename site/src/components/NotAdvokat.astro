@@ -1,0 +1,21 @@
+---
+// «Ikke advokat»-boks (KRAV.md). Ingen tekst om forsikring.
+interface Props { id?: string }
+const { id = 'ikke-advokat' } = Astro.props;
+---
+<aside class="notadv" id={id} aria-labelledby={`${id}-h`}>
+  <h3 id={`${id}-h`}><mark>Ikke advokat</mark>: hvad betyder det?</h3>
+  <p>Jeg er jurist (cand.merc.jur.), ikke advokat. Det har konsekvenser, som du skal kende, før du vælger mig:</p>
+  <ul>
+    <li><span><b>Afgrænset ansvar.</b> Ansvaret er afgrænset i forretningsbetingelserne, som du får, før vi aftaler noget.</span></li>
+    <li><span><b>Intet tavshedsprivilegium.</b> Der er ingen vidnefritagelse som for advokater (retsplejeloven § 170). Fortrolighed aftales i forretningsbetingelserne.</span></li>
+    <li><span><b>Intet Advokatnævn.</b> Der er ingen klageadgang til Advokatnævnet. Uenighed løses efter forretningsbetingelserne.</span></li>
+  </ul>
+  <h4>Hvornår henviser jeg til en advokat</h4>
+  <ul>
+    <li class="pl"><span>Sagen skal for domstole eller voldgift, eller der er en retssag på vej.</span></li>
+    <li class="pl"><span>Fortrolighed over for modparter eller myndigheder er afgørende, fx interne undersøgelser.</span></li>
+    <li class="pl"><span>Der er risiko for straf eller sanktioner, eller sagen kræver en advokat.</span></li>
+  </ul>
+  <p class="note">Jeg siger det med det samme, hvis din sag hører til dér. Kun for virksomheder.</p>
+</aside>

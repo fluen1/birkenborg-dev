@@ -1,0 +1,73 @@
+    <figure class="dossier" id="dossier" data-tab="SAG 01 · retsklar.dk" data-mode="flow" aria-label="Én sag, trin for trin, med skift til rigtig optagelse">
+      <p class="ex"><b>EKSEMPELDATA</b> Fiktiv Virksomhed ApS (eksempel)</p>
+      <div class="modes" role="group" aria-label="Vis forløb eller rigtig optagelse">
+        <button type="button" data-mode="flow" aria-pressed="true">Forløb</button>
+        <button type="button" data-mode="video" aria-pressed="false">Rigtig optagelse</button>
+      </div>
+      <div class="flow">
+        <ol class="rail"><svg aria-hidden="true" focusable="false"><line class="t" x1="12.5%" x2="87.5%" y1="2" y2="2"/><line class="f" pathLength="1" x1="12.5%" x2="87.5%" y1="2" y2="2"/></svg><li><button type="button" data-go="0"><span class="n">1</span><span class="l">Spørgsmål</span></button></li><li><button type="button" data-go="1"><span class="n">2</span><span class="l">Juridisk vurdering</span></button></li><li><button type="button" data-go="2"><span class="n">3</span><span class="l">Rapporten bygges</span></button></li><li><button type="button" data-go="3"><span class="n">4</span><span class="l">Leverance</span></button></li></ol>
+        <div class="sheet">
+        <div class="pane" data-p="0">
+          <h3>Virksomheden besvarer 25 spørgsmål</h3>
+          <div class="count"><b aria-hidden="true"></b><span>/ 25 spørgsmål</span></div>
+          <div class="bar25" aria-hidden="true"><i></i></div>
+          <ul class="stat">
+            <li class="it" style="--i:0">GDPR &amp; databeskyttelse<span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg></span></li>
+            <li class="it" style="--i:1">Ansættelsesret<span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg></span></li>
+            <li class="it" style="--i:2">Selskabsforhold<span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg></span></li>
+            <li class="it" style="--i:3">Kontrakter &amp; aftaler<span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg></span></li>
+            <li class="it" style="--i:4">Bogføring &amp; regnskab<span class="tick"><svg viewBox="0 0 12 12"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg></span></li>
+          </ul>
+          <p class="cap">Trin 1: fem områder. Opgørelse af spørgsmål fra retsklar.dk/helbredstjek.</p>
+        </div>
+        <div class="pane" data-p="1">
+          <h3>Svarene vurderes juridisk</h3>
+          <ul class="stat">
+            <li class="it" style="--i:0">GDPR &amp; databeskyttelse<span class="chip k stamp" style="--i:0">Kritisk</span></li>
+            <li class="it" style="--i:1">Ansættelsesret<span class="chip m stamp" style="--i:1">Mangler</span></li>
+            <li class="it" style="--i:2">Selskabsforhold<span class="chip o stamp" style="--i:2">I orden</span></li>
+            <li class="it" style="--i:3">Kontrakter &amp; aftaler<span class="chip m stamp" style="--i:3">Mangler</span></li>
+            <li class="it" style="--i:4">Bogføring &amp; regnskab<span class="chip o stamp" style="--i:4">I orden</span></li>
+          </ul>
+          <p class="cap">Trin 2: status fra eksempelrapporten. Vejledende, ikke en juridisk afgørelse.</p>
+        </div>
+        <div class="pane" data-p="2">
+          <h3>Systemet bygger rapporten</h3>
+          <div class="skel">
+            <div class="blk it" style="--i:0"><b>Status for hvert område</b><div class="ln"></div><div class="ln"></div></div>
+            <div class="blk it" style="--i:1"><b>Identificerede issues</b><div class="issue" style="padding:4px 0;border:0">Privatlivspolitik er ikke opdateret <span class="ref" style="--i:1">GDPR Art. 13</span></div></div>
+            <div class="blk it" style="--i:2"><b>Prioriteret handlingsplan</b><div class="ln"></div><div class="ln"></div></div>
+            <div class="blk it" style="--i:3"><b>Lovhenvisninger (paragraf + lovnavn)</b><div class="ln"></div></div>
+          </div>
+          <p class="cap">Trin 3: fund, lovhenvisninger og handlingsplan samles.</p>
+        </div>
+        <div class="pane" data-p="3">
+          <div class="rep-h"><strong>Fiktiv Virksomhed ApS (eksempel)</strong><span>Eksempelrapport</span></div>
+          <div class="chips">
+            <span class="chip k it" style="--i:0">GDPR · Kritisk</span>
+            <span class="chip m it" style="--i:0">Ansættelse · Mangler</span>
+            <span class="chip m it" style="--i:0">Kontrakter · Mangler</span>
+            <span class="chip o it" style="--i:0">Selskab · I orden</span>
+            <span class="chip o it" style="--i:0">Bogføring · I orden</span>
+          </div>
+          <p class="lbl">Identificerede issues</p>
+          <div>
+            <div class="issue it" style="--i:1">Privatlivspolitik er ikke opdateret. <span class="ref" style="--i:1">GDPR Art. 13</span></div>
+            <div class="issue it" style="--i:2">Ansættelseskontrakter mangler oplysninger. <span class="ref" style="--i:2">ansættelsesbevisloven §3</span></div>
+          </div>
+          <p class="lbl">Prioriterede handlinger</p>
+          <div class="act it" style="--i:4"><b>1</b><span>Opdatér privatlivspolitik (GDPR Art. 13)</span></div>
+          <div class="act it" style="--i:5"><b>2</b><span>Indhent databehandleraftaler</span></div>
+          <p class="src">Uddrag af eksempelrapporten på <a href="https://retsklar.dk">retsklar.dk</a>. Eksempeldata, ikke en rigtig kunde.</p>
+        </div>
+        </div>
+      </div>
+      <div class="cine">
+        <div class="screen"><div class="vid"><video muted playsinline loop preload="none" poster="/media/retsklar-helbredstjek.jpg" width="960" height="600" data-src="/media/retsklar-helbredstjek.webm" aria-label="Skærmoptagelse af retsklar.dk/helbredstjek"></video><span class="tc"><span class="dot"></span>retsklar.dk/helbredstjek</span><button class="pp" type="button" aria-label="Afspil optagelsen">Afspil</button></div></div>
+        <figcaption>Rigtig skærmoptagelse af retsklar.dk/helbredstjek: virksomhedsoplysninger, trin 1 af 5. Der er ikke udfyldt formularer.</figcaption>
+      </div>
+      <div class="dctl">
+        <small>Sagen: Retsklar, et juridisk helbredstjek for danske SMV'er. Mit eget produkt.</small>
+        <button class="replay" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4h4" stroke-linecap="round" stroke-linejoin="round"/></svg>Afspil igen</button>
+      </div>
+    </figure>

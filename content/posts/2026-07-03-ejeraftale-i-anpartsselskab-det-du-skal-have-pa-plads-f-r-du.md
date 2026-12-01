@@ -2,6 +2,7 @@
 title: "Ejeraftale i anpartsselskab: det du skal have på plads før du skriver under"
 slug: ejeraftale-i-anpartsselskab-det-du-skal-have-pa-plads-f-r-du
 publish_at: 2026-07-03T09:02:16+02:00
+ai_written: true
 status: published
 tags: ["selskabsret", "ejeraftale", "anpartsselskab", "exit-mekanismer", "ejerskifte"]
 excerpt: "En ejeraftale i et ApS regulerer det vedtægterne ikke kan: deadlock, exit, good/bad leaver og værdiansættelse. Her er hvad du skal have med — og hvad ejere typisk glemmer."

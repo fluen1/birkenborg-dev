@@ -2,6 +2,7 @@
 title: "Hvad koster en AI-agent? En ærlig prisguide for små virksomheder"
 slug: hvad-koster-en-ai-agent-en-rlig-prisguide-for-sma-virksomhed
 publish_at: 2026-06-29T09:02:12+02:00
+ai_written: true
 status: published
 tags: ["ai-agent", "prissætning", "open-source", "smv", "selvhosting"]
 excerpt: "En AI-agent koster fra ører per interaktion til sekscifrede udviklingsbudgetter. Forskellen afhænger af om du vælger API eller selvhosting — og af om du bygger til den rigtige opgave."

@@ -2,6 +2,7 @@
 title: "Direktionsinstruks: Kravet ingen taler om, og beskyttelsen alle har brug for"
 slug: direktionsinstruks-kravet-ingen-taler-om-og-beskyttelsen
 publish_at: 2026-09-07T09:01:26+02:00
+ai_written: true
 status: published
 tags: ["selskabsret", "direktionsinstruks", "ledelsesansvar", "bestyrelsesarbejde", "corporate governance"]
 excerpt: "En direktionsinstruks er lovpligtig — men de fleste beskytter ingen. Få styr på hvad instruksen skal indeholde, og skriv den så den faktisk bruges."

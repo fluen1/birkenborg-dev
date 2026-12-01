@@ -2,6 +2,7 @@
 title: "Rekonstruktion eller konkurs — hvornår valget reelt træffes, og hvad det koster dig"
 slug: rekonstruktion-eller-konkurs-hvornaar-valget-reelt-traeffes
 publish_at: 2026-08-31T09:02:13+02:00
+ai_written: true
 status: published
 tags: ["insolvens", "rekonstruktion", "konkurs", "virksomheder i krise", "ledelsesansvar"]
 excerpt: "Rekonstruktion eller konkurs er sjældent et frit valg. Artiklen gennemgår hvad der afgør, hvilken vej din virksomhed bør gå — og hvornår beslutningen reelt træffes."

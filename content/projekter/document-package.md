@@ -9,7 +9,7 @@ order: 30
 
 # Document package
 
-[Internt værktøj. Beskrivelse kommer senere.]
+Internt værktøj, ikke et produkt. Her er pipeline-overblikket.
 
 ## Pipeline-overblik
 

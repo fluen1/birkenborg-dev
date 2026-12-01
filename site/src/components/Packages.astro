@@ -1,0 +1,28 @@
+---
+// Pakker og priser (KRAV.md). Priser er endelige: der lægges ikke moms oven i.
+interface Props { only?: 'jura' | 'ai' | 'all'; free?: boolean }
+const { only = 'all', free = true } = Astro.props;
+const all = [
+  { k: 'jura', n: 'Kontrakt-tjek', p: '2.495', t: 'En afgrænset standardaftale: risikovurdering og rettelsesforslag.' },
+  { k: 'jura', n: 'Ansættelsespakke', p: '3.995', t: 'En tilpasset ansættelseskontrakt og gennemgang af de centrale vilkår.' },
+  { k: 'ai', n: 'AI-regler for medarbejdere', p: '6.495', t: 'AI-politik, retningslinjer for data og 1 times undervisning. Praktisk risikoreduktion, ikke «lovpligtig dokumentation».' },
+];
+const items = all.filter(a => only === 'all' || a.k === only);
+---
+<div class="pk">
+  {items.map(a => (
+    <article>
+      <h4>{a.n}</h4>
+      <span class="pr">{a.p} kr.<small>kun for virksomheder</small></span>
+      <p>{a.t}</p>
+    </article>
+  ))}
+  {free && (
+    <article class="free">
+      <h4>Gratis afklaring, 20 minutter</h4>
+      <span class="pr">0 kr.<small>kun for virksomheder</small></span>
+      <p>Afklarer opgave, pris og leveringstid. Det er ikke juridisk rådgivning.</p>
+    </article>
+  )}
+</div>
+<p class="price-note">Priserne gælder kun for virksomheder. Der lægges ikke moms oven i (CopenAI er ikke momsregistreret).</p>

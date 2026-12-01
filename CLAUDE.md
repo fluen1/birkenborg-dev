@@ -22,7 +22,8 @@ LLM-kald må IKKE bruges til:
 **Praktisk:** Hvis du tilføjer et nyt LLM-kald, dokumentér i koden hvilken af de fire kategorier ovenfor det falder i. Hvis ingen passer, brug kode i stedet.
 
 ## Privacy
-Følg `feedback_privacy_tandlaegen` i auto-memory: Tandlægen.dk må nævnes som arbejdsgiver, aldrig tal/modparter/sager. Posts med #tandlægen-tag i frontmatter skal manuelt review'es før publish.
+Arbejdsgiveren nævnes ALDRIG ved navn eller som «min arbejdsgiver» (sider, content, strukturerede data, meta, OG, chat-persona). Neutral linje: «Rådgivningen drives som bibeskæftigelse.» Titel: højst «Legal Counsel i en dansk virksomhed». Se KRAV.md i `hq2-prod/workspace/design/birkenborg-dev-living-counsel/`.
+Artikler skrevet af HQ har `ai_written: true` i frontmatter; komponentlogikken viser «Skrevet med AI (HQ), ikke gennemgået af Philip» og rådgivningsboksen. `reviewedBy` sættes aldrig.
 
 ## Content tone
 Følg `feedback_content_tone` — bygger-fortælleren, skæv inden for normen, ingen consultant-fraser. De 8 kalibrerede toner er dokumenteret i auto-memory.

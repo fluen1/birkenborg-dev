@@ -2,6 +2,7 @@
 title: "Bestyrelsesansvar når AI leverer beslutningsgrundlaget"
 slug: bestyrelsesansvar-naar-ai-leverer-beslutningsgrundlaget
 publish_at: 2026-08-26T09:01:36+02:00
+ai_written: true
 status: published
 tags: ["bestyrelse-ledelse", "bestyrelsesansvar", "ai i beslutningsprocesser", "selskabsledelse", "business judgment"]
 excerpt: "AI ændrer ikke hvem der bærer ansvaret — men det ændrer hvad der kræves for at løfte det. Forsvarlig beslutningsproces når modellen sidder i kæden."

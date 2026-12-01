@@ -1,7 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
 import MetaTags from '../components/MetaTags.astro';
 
 const SITE_URL = 'https://birkenborg.dev';
@@ -19,8 +17,7 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
       type="website"
     />
   </Fragment>
-  <Header />
-  <main class="chat-main">
+  <div class="chat-main">
     <div class="container">
       <header class="chat-head">
         <div class="chat-status">
@@ -38,7 +35,7 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
         <div class="empty-hint" data-empty>
           Skriv et spørgsmål nedenfor for at starte. Eksempler:
           <ul>
-            <li>"Hvad mener du om GDPR i tandklinikker?"</li>
+            <li>"Hvad skal en lille virksomhed have styr på i GDPR?"</li>
             <li>"Hvorfor dokumenterer jurister anderledes end udviklere?"</li>
             <li>"Hvilke agents bruger du dagligt?"</li>
           </ul>
@@ -61,8 +58,7 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
 
       <p class="status-line" data-status></p>
     </div>
-  </main>
-  <Footer />
+  </div>
 </Base>
 
 <script>

@@ -2,6 +2,7 @@
 title: "Afståelsesret i erhvervslejemål: dit lejemåls skjulte aktiv"
 slug: afstaaelsesret-i-erhvervslejemaal-dit-lejemaals-skjulte
 publish_at: 2026-09-23T09:02:59+02:00
+ai_written: true
 status: published
 tags: ["lejeret", "erhvervslejemål", "afståelsesret", "virksomhedsoverdragelse", "kontraktforhandling"]
 excerpt: "Afståelsesretten afgør, om dit erhvervslejemål kan sælges med virksomheden — eller om beliggenheden dør med kontrakten. Sådan forhandler du den ind fra start."
@@ -25,7 +26,7 @@ Det er derfor, afståelsesretten skal forhandles ved kontraktens indgåelse. Ikk
 
 Erhvervslejeloven indeholder en bestemmelse om afståelsesret, men den er ikke en automatisk ret for alle lejere. Hovedreglen er, at en lejer af et erhvervslejemål til samme type virksomhed har en vis beskyttelse, men det afhænger af, hvad kontrakten siger, og om der er aftalt fravigelser.
 
-Det vigtige at forstå: erhvervslejeloven er i vid udstrækning deklaratorisk på dette punkt. Parterne kan aftale sig ud af — eller ind i — afståelsesretten. Kontrakten trumfer. Og de fleste standardkontrakter fra udlejers side begrænser retten så meget, at den i praksis er tandløs, medmindre du aktivt har forhandlet noget bedre.
+Det vigtige at forstå: erhvervslejeloven er i vid udstrækning deklaratorisk på dette punkt. Parterne kan aftale sig ud af — eller ind i — afståelsesretten. Kontrakten trumfer. Og de fleste standardkontrakter fra udlejers side begrænser retten så meget, at den i praksis er uden reel kraft, medmindre du aktivt har forhandlet noget bedre.
 
 Udlejer kan typisk modsætte sig en afståelse, hvis den nye lejer ikke er "fornuftig" set fra udlejers perspektiv — altså ikke kan dokumentere tilstrækkelig økonomi eller driver en væsentligt anden type virksomhed. Det er en rimelig begrænsning. Problemet opstår, når kontrakten giver udlejer en bredere vetoret, eller når afståelsesretten slet ikke er nævnt.
 

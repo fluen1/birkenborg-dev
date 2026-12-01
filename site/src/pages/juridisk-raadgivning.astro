@@ -1,91 +1,49 @@
 ---
 import Base from '../layouts/Base.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import LeadForm from '../components/LeadForm.astro';
 import MetaTags from '../components/MetaTags.astro';
+import Motif from '../components/Motif.astro';
+import Scene from '../components/Scene.astro';
+import Packages from '../components/Packages.astro';
+import NotAdvokat from '../components/NotAdvokat.astro';
+import ContactBand from '../components/ContactBand.astro';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/juridisk-raadgivning/`;
 const PAGE_TITLE = 'Juridisk rådgivning til virksomheder · birkenborg.dev';
-const PAGE_DESC =
-  'Juridisk rådgivning til virksomheder: kontrakter, selskabsret, M&A, ansættelsesret, erhvervslejeret og ledelsesansvar — ad-hoc sparring til 1.800 kr./t.';
+const PAGE_DESC = 'Juridisk rådgivning til virksomheder: kontrakter, ansættelse, GDPR/compliance og AI-aftaler. Faste pakker fra 2.495 kr., kun for virksomheder.';
 
 const omraader = [
-  {
-    navn: 'Kontraktret',
-    tekst: 'Kommercielle kontrakter, leverandøraftaler og samarbejdsaftaler — udarbejdet eller gennemgået, med blik for ansvar, data og exit.',
-  },
-  {
-    navn: 'Selskabsret',
-    tekst: 'Selskabsdokumenter, kapitalforhold, vedtægter og aftaler mellem ejerne.',
-  },
-  {
-    navn: 'M&A og virksomhedsoverdragelser',
-    tekst: 'Dokumentation og gennemgang ved køb og salg af virksomhed.',
-  },
-  {
-    navn: 'Ansættelsesret',
-    tekst: 'Ansættelsesaftaler, fratrædelsesforløb og personalejuridiske spørgsmål.',
-  },
-  {
-    navn: 'Erhvervslejeret',
-    tekst: 'Lejekontrakter, vilkår og uenigheder om erhvervslejemål.',
-  },
-  {
-    navn: 'Bestyrelsesarbejde og ledelsesansvar',
-    tekst: 'Ledelsesansvar, forretningsgang og beslutningsgrundlag i bestyrelsen.',
-  },
-  {
-    navn: 'Konkurrenceret',
-    tekst: 'Konkurrencebegrænsende aftaler, markedsadfærd og samhandel mellem virksomheder.',
-  },
-  {
-    navn: 'Moms og afgifter',
-    tekst: 'Moms- og afgiftsmæssige spørgsmål i den løbende drift.',
-  },
-  {
-    navn: 'Insolvensret',
-    tekst: 'Rekonstruktion, betalingsstandsning og krav i insolvens.',
-  },
-  {
-    navn: 'AI og legal tech',
-    tekst: 'Juraen omkring AI og legal tech: GDPR, AI Act, leverandørvilkår og ansvar, når værktøjerne træffer beslutninger. Jeg rådgiver både om indkøb og drift af legal tech og om de kontrakter, der følger med.',
-  },
+  { id: 'kontrakter', navn: 'Kontrakter', tekst: 'Kommercielle kontrakter, leverandøraftaler og samarbejdsaftaler, udarbejdet eller gennemgået med blik for ansvar, data og exit.' },
+  { id: 'ansaettelse', navn: 'Ansættelse', tekst: 'Arbejdsgiverens side: ansættelsesaftaler, ændringer af vilkår og fratrædelsesforløb.' },
+  { id: 'gdpr-compliance', navn: 'GDPR / compliance', tekst: 'Privatlivspolitik, databehandleraftaler og compliance-programmer, så det på papiret også sker i praksis.' },
+  { id: 'ai-aftaler', navn: 'AI-aftaler', tekst: 'Leverandørvilkår, AI-brug i virksomheden og ansvar, når værktøjerne leverer beslutningsgrundlaget.' },
 ];
-
+const faq = [
+  { q: 'Hvad koster juridisk rådgivning?', a: 'Rådgivningen sælges i faste pakker: Kontrakt-tjek 2.495 kr. og Ansættelsespakke 3.995 kr. Priserne gælder kun for virksomheder, og der lægges ikke moms oven i (CopenAI er ikke momsregistreret). Den gratis afklaring på 20 minutter afklarer opgave, pris og leveringstid.' },
+  { q: 'Er afklaringen juridisk rådgivning?', a: 'Nej. Afklaringen er en kort samtale, der afklarer, hvad opgaven er, hvad den koster, og hvor lang tid den tager.' },
+  { q: 'Kan jeg få hjælp til en enkelt kontrakt?', a: 'Ja. Kontrakt-tjekket er netop til en afgrænset standardaftale, fx en leverandøraftale.' },
+  { q: 'Hvem rådgiver du?', a: 'Virksomheder, typisk uden egen juridisk afdeling. Rådgivningen er ikke til privatpersoner.' },
+  { q: 'Er du advokat?', a: 'Nej. Jeg er jurist (cand.merc.jur.). Boksen længere nede forklarer, hvad det betyder, og hvornår jeg henviser til en advokat.' },
+];
 const strukturdata = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Juridisk rådgivning til virksomheder',
-  serviceType: 'Juridisk rådgivning til virksomheder, herunder AI og legal tech',
+  serviceType: 'Juridisk rådgivning til virksomheder',
   url: PAGE_URL,
   provider: { '@type': 'Person', name: 'Philip Birkenborg', url: `${SITE_URL}/` },
   areaServed: 'DK',
   offers: [
-    {
-      '@type': 'Offer',
-      name: 'Ad-hoc juridisk sparring',
-      price: '1800',
-      priceCurrency: 'DKK',
-      url: PAGE_URL,
-    },
+    { '@type': 'Offer', name: 'Kontrakt-tjek', price: '2495', priceCurrency: 'DKK', url: PAGE_URL },
+    { '@type': 'Offer', name: 'Ansættelsespakke', price: '3995', priceCurrency: 'DKK', url: PAGE_URL },
   ],
 };
-
-const faq = [
-  { q: 'Hvad koster juridisk rådgivning?', a: 'Ad-hoc juridisk sparring koster 1.800 kr./t ekskl. moms. Der er ingen binding — du betaler kun for den tid, der bliver brugt.' },
-  { q: 'Kan jeg få hjælp til en enkelt kontrakt?', a: 'Ja. Mange forløb er én leverandøraftale, en ansættelsesaftale eller et afgrænset spørgsmål om selskabsforhold.' },
-  { q: 'Hvilke virksomheder rådgiver I?', a: 'Ejerledede SMV’er og vækstvirksomheder uden egen juridisk afdeling, hvor beslutningerne bliver truffet tæt på driften.' },
-  { q: 'Rådgiver I også om AI og legal tech?', a: 'Ja — GDPR, AI Act, leverandørvilkår og ansvar, når værktøjerne træffer beslutninger. Jeg rådgiver om indkøb og drift og bygger selv løsningerne.' },
-  { q: 'Hvor hurtigt får jeg svar?', a: 'Inden for 24 timer på hverdage. Skriv kort, hvad sagen drejer sig om, så vender jeg tilbage med næste skridt.' },
-];
-
 const faqStruktur = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 };
+const CTA = '/kontakt/?omraade=jura';
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -93,109 +51,80 @@ const faqStruktur = {
     <script type="application/ld+json" set:html={JSON.stringify(strukturdata)} />
     <script type="application/ld+json" set:html={JSON.stringify(faqStruktur)} />
   </Fragment>
-  <Header />
-  <main class="page">
-    <div class="container">
-      <header class="page-head">
-        <p class="meta">Juridisk rådgivning</p>
-        <h1>Juridisk rådgivning til virksomheder</h1>
-        <p class="lead">
-          Jeg er cand.merc.(jur.) og Legal Counsel. Jeg rådgiver virksomheder om
-          kontrakter, selskabsforhold og den jura, der sidder tæt på driften — og jeg
-          bygger selv de løsninger, der fjerner det gentagne arbejde.
-        </p>
-      </header>
 
-      <section class="omraader" aria-label="Rådgivningsområder">
-        {omraader.map((o) => (
-          <article>
-            <h2>{o.navn}</h2>
-            <p>{o.tekst}</p>
-          </article>
-        ))}
-      </section>
-
-      <p class="kryds">
-        <strong>Læs med videre:</strong>
-        <a href="/skrifter/informationsudveksling-mellem-konkurrenter/">informationsudveksling mellem konkurrenter</a>,
-        <a href="/skrifter/direktionsinstruks-kravet-ingen-taler-om-og-beskyttelsen/">direktionsinstruks</a>,
-        <a href="/skrifter/erhvervslejekontrakt-de-faldgruber-du-opdager-for-sent/">erhvervslejekontraktens faldgruber</a> og
-        <a href="/skrifter/bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad/">bestyrelsesansvarsforsikring</a>.
-      </p>
-
-      <p class="pris">
-        Ad-hoc sparring: <strong>1.800 kr./t</strong> — kontrakter, selskabsret, compliance
-        eller det tekniske. Alle priser er ekskl. moms.
-      </p>
-
-      <p class="kryds">
-        Skal AI og jura ses under ét, er der tre faste pakker på
-        <a href="/ai-raadgivning/">AI-rådgivning og implementering</a> — den samlede
-        oversigt står på <a href="/arbejd-sammen/">Arbejd sammen</a>.
-      </p>
-
-      <section class="raadgivning" aria-label="Sådan foregår juridisk rådgivning">
-        <h2>Juridisk rådgivning til virksomheder — sådan foregår det</h2>
-        <p>
-          Juridisk rådgivning i en virksomhed handler sjældent om én stor sag. Den handler om de
-          aftaler, der bliver indgået, og de beslutninger der bliver truffet — og om at få svar, mens
-          spørgsmålet stadig er lille. Jeg går ind som juridisk rådgiver på det område, I har brug
-          for, i den tid I har brug for.
-        </p>
-        <p>
-          Det foregår som ad-hoc sparring: du skriver, hvad sagen drejer sig om, og jeg vender tilbage
-          med en vurdering, et udkast eller en gennemgang — uden et længere forløb og uden binding.
-        </p>
-        <p>
-          Fordi jeg både er jurist og bygger løsningerne selv, stopper rådgivningen ikke ved
-          anbefalingen. Juridisk rådgivning, der ender i et dokument ingen kan bruge i praksis, er
-          spildt arbejde.
-        </p>
-      </section>
-
-      <section class="faq" aria-label="Ofte stillede spørgsmål">
-        <h2>Ofte stillede spørgsmål om juridisk rådgivning</h2>
-        {faq.map((f) => (
-          <article>
-            <h3>{f.q}</h3>
-            <p>{f.a}</p>
-          </article>
-        ))}
-      </section>
-
-      <section class="contact">
-        <h2>Tag en kort samtale</h2>
-        <p>
-          Skriv hvilket område eller hvilket problem det handler om. Jeg vender tilbage
-          inden for 24 timer på hverdage. Ingen sælger-flow.
-        </p>
-        <LeadForm niche="smv" ctaLabel="Send forespørgsel" />
-      </section>
+  <section class="phero" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <p class="crumb"><a href="/raadgivning/">Rådgivning</a> / Jura</p>
+        <h1 id="h1">Aftalen, <em>læst som den skal.</em></h1>
+        <p class="lede">Juridisk rådgivning til virksomheder uden egen juridisk afdeling: kontrakter, ansættelse, GDPR/compliance og AI-aftaler. Faste priser, uden binding.</p>
+        <div class="cta"><a class="btn" href={CTA}>Få en vurdering af din opgave</a><a class="lnk" href="#pakker">Se pakker og priser →</a></div>
+        <p class="aud" style="margin-top:18px"><b>Kun for virksomheder</b> · der lægges ikke moms oven i</p>
+      </div>
+      <Motif kind="klausul" label="Skitse af en aftale, hvor paragraffer markeres med gul markør" />
     </div>
-  </main>
-  <Footer />
-</Base>
+  </section>
 
-<style>
-  .page { padding: 64px 0 96px; }
-  .page-head { max-width: 720px; margin: 0 auto 48px; }
-  .meta { font-size: 12px; letter-spacing: .15em; text-transform: uppercase; color: var(--gray-700); margin: 0 0 16px; }
-  .page-head h1 { font-family: var(--font-display); font-size: clamp(36px, 5vw, 56px); font-weight: 350; letter-spacing: -.02em; margin: 0 0 16px; }
-  .lead { font-size: 18px; line-height: 1.5; color: var(--gray-700); }
-  .omraader { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin: 48px 0 24px; }
-  .omraader article { padding: 20px; border: 1px solid var(--gray-200); border-radius: var(--r-md); }
-  .omraader h2 { font-size: 16px; margin: 0 0 8px; }
-  .omraader p { margin: 0; color: var(--gray-700); font-size: 14px; line-height: 1.5; }
-  .pris { max-width: 720px; margin: 0 0 24px; color: var(--gray-700); font-size: 15px; }
-  .kryds { max-width: 720px; margin: 0 0 24px; font-size: 15px; color: var(--gray-700); }
-  .raadgivning { max-width: 720px; margin: 48px 0 0; }
-  .raadgivning h2 { font-size: 24px; margin: 0 0 16px; }
-  .raadgivning p { margin: 0 0 16px; color: var(--gray-700); font-size: 15px; line-height: 1.6; }
-  .faq { max-width: 720px; margin: 48px 0 0; }
-  .faq h2 { font-size: 24px; margin: 0 0 16px; }
-  .faq article { padding: 16px 0; border-top: 1px solid var(--gray-200); }
-  .faq h3 { font-size: 16px; margin: 0 0 6px; }
-  .faq p { margin: 0; color: var(--gray-700); font-size: 15px; line-height: 1.6; }
-  .contact { margin-top: 48px; max-width: 720px; }
-  .contact h2 { font-size: 24px; margin: 0 0 16px; }
-</style>
+  <section class="sec" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Problemet</span><h2 id="h-problem">En aftale, der ser fin ud, til den ikke gør.</h2><p>De fleste virksomheder underskriver leverandørvilkår, ansættelseskontrakter og databehandleraftaler uden at have læst det, der afgør ansvaret, når noget går galt. Jeg læser det for dig og siger, hvad der bør rettes.</p></div>
+    </div>
+  </section>
+
+  <Scene />
+
+  <section class="sec" id="omraader" aria-labelledby="h-omr">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Fagområder</span><h2 id="h-omr">Fire områder.</h2></div>
+      <div class="cards c2">
+        {omraader.map(o => (
+          <article class="card" id={o.id}>
+            <h3>{o.navn}</h3>
+            <p>{o.tekst}</p>
+            <a class="go" href={`/skrifter/?emne=${o.id === 'gdpr-compliance' ? 'gdpr' : o.id === 'ai-aftaler' ? 'ai' : o.id}`}>Læs skrifter om emnet →</a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" id="pakker" aria-labelledby="h-pk">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Pakker og priser</span><h2 id="h-pk">Fast pris, kendt omfang.</h2><p>Ingen timepris og intet abonnement.</p></div>
+      <div style="max-width:720px"><Packages only="jura" /></div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-forloeb">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Forløb</span><h2 id="h-forloeb">Sådan foregår det.</h2></div>
+      <ol class="met">
+        <li><h3>Gratis afklaring</h3><p>En samtale på 20 minutter om opgaven, prisen og leveringstiden. Ikke juridisk rådgivning.</p></li>
+        <li><h3>Leverance</h3><p>Jeg gennemgår dokumentet og leverer risikovurdering og rettelsesforslag, eller udkastet til den nye aftale.</p></li>
+        <li><h3>Afrunding</h3><p>I får mulighed for opfølgende spørgsmål til leverancen, så den kan bruges i praksis.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec alt" aria-labelledby="h-case">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Case</span><h2 id="h-case">Jura, bygget som produkt.</h2></div>
+      <a class="card" href="/projekter/retsklar/" style="max-width:640px"><span class="tagx">Retsklar · bygget</span><h3>Et juridisk helbredstjek til SMV'er</h3><p>Jeg har selv bygget Retsklar. Det viser, hvordan jeg tænker jura som noget, man kan bruge.</p><span class="go">Se casen →</span></a>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="sh"><span class="eyebrow">Spørgsmål</span><h2 id="h-faq">Ofte stillede spørgsmål.</h2></div>
+      <div class="faq">
+        {faq.map(f => <details><summary>{f.q}</summary><div>{f.a}</div></details>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec alt" aria-label="Ikke advokat">
+    <div class="wrap"><NotAdvokat /></div>
+  </section>
+
+  <ContactBand title="Få en vurdering af din opgave." text="Beskriv opgaven kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." cta="Få en vurdering af din opgave" href={CTA} />
+</Base>

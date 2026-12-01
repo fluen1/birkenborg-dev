@@ -2,6 +2,7 @@
 title: "Konkurrenceret compliance-program: Sådan bygger du et der faktisk virker"
 slug: konkurrenceret-compliance-program-saadan-bygger-du-et-der
 publish_at: 2026-10-12T09:01:31+02:00
+ai_written: true
 status: published
 tags: ["konkurrenceret", "compliance", "in-house jura", "markedsdominans", "virksomhedsledelse"]
 excerpt: "Et konkurrenceretligt compliance-program, der samler støv i en delt mappe, er et alibi — ikke beskyttelse. Her er hvad der faktisk virker, set fra in-house-stolen."

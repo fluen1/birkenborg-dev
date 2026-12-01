@@ -2,6 +2,7 @@
 title: "Eksklusivaftale med leverandør — hvornår er den lovlig, og hvornår bliver den et problem?"
 slug: eksklusivaftale-med-leverandoer-hvornaar-er-den-lovlig-og
 publish_at: 2026-09-14T09:01:47+02:00
+ai_written: true
 status: published
 tags: ["konkurrenceret", "eksklusivaftale", "leverandøraftale", "vertikale aftaler", "indkøb"]
 excerpt: "Eksklusivaftaler med leverandører er ofte lovlige og kommercielt fornuftige — men varighed, markedsandel og opsigelsesvilkår afgør, hvornår de krydser grænsen til konkurrenceretligt problem."

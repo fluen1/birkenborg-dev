@@ -2,6 +2,7 @@
 title: "Holdingselskab: Hvornår giver strukturen mening — og hvornår er det bare ekstra bogføring?"
 slug: holdingselskab-hvornaar-giver-strukturen-mening-og-hvornaar
 publish_at: 2026-10-05T09:02:17+02:00
+ai_written: true
 status: published
 tags: ["selskabsret", "holdingselskab", "omstrukturering", "ejerleder", "skatteoptimering"]
 excerpt: "Et holdingselskab kan beskytte din formue og give skattemæssig fleksibilitet — men for mange ejerledere er det bare ekstra administration. Her er en ærlig gennemgang af, hvornår strukturen reelt giver mening."

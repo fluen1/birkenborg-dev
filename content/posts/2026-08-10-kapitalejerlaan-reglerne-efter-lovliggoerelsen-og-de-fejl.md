@@ -2,6 +2,7 @@
 title: "Kapitalejerlån: Reglerne efter lovliggørelsen — og de fejl der stadig koster"
 slug: kapitalejerlaan-reglerne-efter-lovliggoerelsen-og-de-fejl
 publish_at: 2026-08-10T09:01:59+02:00
+ai_written: true
 status: published
 tags: ["selskabsret", "kapitalejerlån", "aktionærlån", "ejerledelse", "selskabsskat"]
 excerpt: "Kapitalejerlån er lovliggjort — men kun inden for en snæver korridor. Her er betingelserne, de skatteretlige konsekvenser og de fejl, der stadig koster ejerledere dyrt."

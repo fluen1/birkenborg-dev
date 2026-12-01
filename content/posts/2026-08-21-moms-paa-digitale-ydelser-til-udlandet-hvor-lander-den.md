@@ -2,6 +2,7 @@
 title: "Moms på digitale ydelser til udlandet — hvor lander den egentlig?"
 slug: moms-paa-digitale-ydelser-til-udlandet-hvor-lander-den
 publish_at: 2026-08-21T09:02:07+02:00
+ai_written: true
 status: published
 tags: ["moms-afgifter", "digitale ydelser", "oss-ordningen", "saas", "leveringssted"]
 excerpt: "Sælger du SaaS eller digitale ydelser til udlandet? Leveringsstedsreglerne afgør, hvor momsen lander — og OSS kan spare dig for momsregistrering i hvert EU-land."

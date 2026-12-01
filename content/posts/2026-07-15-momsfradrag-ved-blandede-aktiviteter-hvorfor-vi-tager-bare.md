@@ -2,6 +2,7 @@
 title: "Momsfradrag ved blandede aktiviteter: hvorfor \"vi tager bare det hele\" er en dyr strategi"
 slug: momsfradrag-ved-blandede-aktiviteter-hvorfor-vi-tager-bare
 publish_at: 2026-07-15T09:03:01+02:00
+ai_written: true
 status: published
 tags: ["moms-afgifter", "momsfradrag", "delvis fradragsret", "blandede aktiviteter"]
 excerpt: "Delvis momsfradragsret ved blandede aktiviteter kræver direkte henføring, korrekt omsætningsbrøk og løbende opfølgning. Ellers betaler du for meget — eller skylder mere end du tror."

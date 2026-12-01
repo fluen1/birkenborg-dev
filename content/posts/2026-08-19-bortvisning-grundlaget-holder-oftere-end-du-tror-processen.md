@@ -2,6 +2,7 @@
 title: "Bortvisning: Grundlaget holder oftere end du tror — processen gør det ikke"
 slug: bortvisning-grundlaget-holder-oftere-end-du-tror-processen
 publish_at: 2026-08-19T09:02:09+02:00
+ai_written: true
 status: published
 tags: ["ansaettelsesret", "bortvisning", "misligholdelse", "hr-proces", "arbejdsgiverrisiko"]
 excerpt: "Grundlaget for bortvisning holder oftere end arbejdsgivere tror. Det er reaktionstid, dokumentation og proces der afgør, om sagen vinder eller taber."

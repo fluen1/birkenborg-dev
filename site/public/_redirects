@@ -4,5 +4,12 @@
 /skrifter/seed-a620cfc2   /skrifter/uddannelse-til-at-bruge-vaerktoejer/                     301
 /skrifter/seed-d2e9c417   /skrifter/ingen-ved-hvad-en-ai-agent-koster/                       301
 
-# /smv/ omdøbt til /arbejd-sammen/ (2026-06-24) — konverteringsside i nav
-/smv/   /arbejd-sammen/   301
+# Living Counsel (2026-12-01): sider samlet. Direkte til slutdestination, ingen kæder.
+/arbejd-sammen   /raadgivning/    301
+/arbejd-sammen/  /raadgivning/    301
+/smv             /raadgivning/    301
+/smv/            /raadgivning/    301
+/cv              /om/#erfaring    301
+/cv/             /om/#erfaring    301
+/now             /om/#lige-nu     301
+/now/            /om/#lige-nu     301

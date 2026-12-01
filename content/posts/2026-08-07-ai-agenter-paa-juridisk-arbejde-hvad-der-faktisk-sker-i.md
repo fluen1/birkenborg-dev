@@ -2,6 +2,7 @@
 title: "AI-agenter på juridisk arbejde: hvad der faktisk sker i produktion"
 slug: ai-agenter-paa-juridisk-arbejde-hvad-der-faktisk-sker-i
 publish_at: 2026-08-07T09:02:06+02:00
+ai_written: true
 status: published
 tags: ["ai-maskinrum", "ai-agenter", "kontraktgennemgang", "legal tech", "in-house jura"]
 excerpt: "Hvad sker der egentlig når man sætter AI-agenter i produktion på juridiske opgaver? En in-house jurists erfaringer med kontraktgennemgang, hallucinationer og vedligeholdelse."

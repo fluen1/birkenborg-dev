@@ -2,6 +2,7 @@
 title: "W&I-forsikring i virksomhedshandler: hvad den dækker, hvad den ikke dækker, og hvornår den er pengene værd"
 slug: w-i-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad
 publish_at: 2026-10-09T09:02:12+02:00
+ai_written: true
 status: published
 tags: ["ma-transaktioner", "w&i-forsikring", "garantier", "virksomhedsoverdragelse", "due diligence"]
 excerpt: "W&I-forsikring flytter garantirisiko fra sælger til forsikringsselskab i virksomhedshandler. Men den dækker ikke alt — og den er ikke altid pengene værd."

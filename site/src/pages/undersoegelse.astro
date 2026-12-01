@@ -45,12 +45,12 @@ const questions: Q[] = [
   ]},
 ];
 ---
-<Base title={PAGE_TITLE}>
+<Base title={PAGE_TITLE} noheader>
   <Fragment slot="head">
     <meta name="robots" content="noindex, nofollow" />
     <meta name="description" content="8 spørgsmål om hvordan danske SMV'er bruger jura og AI. Anonymt, ca. 3 minutter, ingen cookies." />
   </Fragment>
-  <main class="survey">
+  <div class="survey">
     <div class="container">
       <p class="ident">Philip Birkenborg Andersen · cand.merc.(jur.)</p>
       <h1>Hvordan bruger danske SMV'er jura og AI i 2026?</h1>
@@ -98,7 +98,7 @@ const questions: Q[] = [
         <p>Din besvarelse er modtaget. Har du bedt om resultaterne, hører du fra mig, når undersøgelsen er gjort op.</p>
       </div>
     </div>
-  </main>
+  </div>
 </Base>
 
 <script>

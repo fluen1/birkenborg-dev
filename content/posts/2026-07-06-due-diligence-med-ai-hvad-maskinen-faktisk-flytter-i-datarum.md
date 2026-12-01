@@ -2,6 +2,7 @@
 title: "Due diligence med AI: hvad maskinen faktisk flytter i datarummet"
 slug: due-diligence-med-ai-hvad-maskinen-faktisk-flytter-i-datarum
 publish_at: 2026-07-06T09:02:21+02:00
+ai_written: true
 status: published
 tags: ["ma-transaktioner", "due diligence", "ai-værktøjer", "kontraktanalyse", "virksomhedsoverdragelse"]
 excerpt: "AI kan scanne et datarum på timer i stedet for dage. Men den forstår ikke kontekst, og ansvaret for fejl lander hos dig. Sådan bruger du den rigtigt i en transaktion."

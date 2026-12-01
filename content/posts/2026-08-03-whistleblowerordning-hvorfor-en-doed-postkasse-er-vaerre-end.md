@@ -2,6 +2,7 @@
 title: "Whistleblowerordning: hvorfor en død postkasse er værre end ingen ordning"
 slug: whistleblowerordning-hvorfor-en-doed-postkasse-er-vaerre-end
 publish_at: 2026-08-03T09:01:57+02:00
+ai_written: true
 status: published
 tags: ["compliance-risiko", "whistleblowerordning", "intern kontrol", "ansættelsesret"]
 excerpt: "En whistleblowerordning der ikke bruges, er ikke et tegn på fravær af problemer — den er selv problemet. Sådan får du ordningen til at fungere i praksis."

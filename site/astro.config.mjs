@@ -7,6 +7,12 @@ export default defineConfig({
   site: 'https://birkenborg.dev',
   trailingSlash: 'always',
   build: { format: 'directory' },
+  redirects: {
+    '/arbejd-sammen': '/raadgivning/',
+    '/smv': '/raadgivning/',
+    '/cv': '/om/#erfaring',
+    '/now': '/om/#lige-nu',
+  },
   integrations: [sitemap({ filter: (page) => !page.includes('/undersoegelse') })],
   markdown: {
     remarkPlugins: [remarkStripLinkedin],

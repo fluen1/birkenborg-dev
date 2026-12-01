@@ -1,0 +1,13 @@
+---
+import { AI_LABEL, dkDate, postUrl, TOPICS, topicOf } from '../lib/posts';
+interface Props { post: any; showTopic?: boolean }
+const { post, showTopic = false } = Astro.props;
+const d: Date = post.data.publish_at;
+const topic = TOPICS.find(t => t.key === topicOf(post))?.label;
+---
+<a href={postUrl(post)}>
+  <time datetime={d.toISOString().slice(0, 10)}>{dkDate(d)}</time>
+  <h4>{post.data.title}</h4>
+  {post.data.ai_written && <span class="ai"><span class="aipill">{AI_LABEL}</span></span>}
+  {showTopic && <span class="tp">{topic}</span>}
+</a>

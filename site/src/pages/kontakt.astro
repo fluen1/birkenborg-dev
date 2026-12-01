@@ -1,99 +1,39 @@
 ---
 import Base from '../layouts/Base.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import LeadForm from '../components/LeadForm.astro';
 import MetaTags from '../components/MetaTags.astro';
+import LeadForm from '../components/LeadForm.astro';
 
-const SITE_URL = 'https://birkenborg.dev';
-const PAGE_URL = `${SITE_URL}/kontakt/`;
 const PAGE_TITLE = 'Kontakt · birkenborg.dev';
-const PAGE_DESC =
-  'Skriv til Philip Birkenborg om juridisk rådgivning og AI. Se de tre faste pakker og timeprisen — svar inden for 24 timer på hverdage.';
+const PAGE_DESC = 'Beskriv din opgave til Birkenborg Rådgivning. Du får svar med, hvad jeg har forstået, og hvad næste skridt er. Kun for virksomheder.';
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
-    <MetaTags
-      title={PAGE_TITLE}
-      description={PAGE_DESC}
-      url={PAGE_URL}
-      type="website"
-    />
+    <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url="https://birkenborg.dev/kontakt/" type="website" />
   </Fragment>
-  <Header />
-  <main class="page">
-    <div class="container">
-      <header class="head">
-        <h1>Kontakt</h1>
-      </header>
-      <div class="body">
-        <p>
-          Skriv til <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a>, eller brug
-          formularen nedenfor. Jeg vender tilbage inden for 24 timer på hverdage — ingen sælger-flow.
-        </p>
 
-        <h2>De tre pakker</h2>
-        <p>
-          Jeg arbejder med jura og anvendt AI i faste pakker —
-          <a href="/arbejd-sammen/">se indhold, levering og det hele på /arbejd-sammen/</a>:
-        </p>
-        <ul class="pakker">
-          <li>
-            <strong>AI-kontrakt-tjek</strong> — 7.500 kr. Jeres AI- eller SaaS-leverandøraftale og
-            leverandørens AI- og databehandlingsvilkår gennemgået: ansvar, data, IP og exit.
-          </li>
-          <li>
-            <strong>AI+jura sundhedstjek</strong> — 12.500 kr. Jeres AI-brug holdt op mod GDPR,
-            AI Act og jeres kontraktgrundlag.
-          </li>
-          <li>
-            <strong>Automatiserings-audit</strong> — 20.000 kr. 2-3 gentagne arbejdsgange kortlagt
-            med automatiseringsforslag og juridisk risikovurdering.
-          </li>
-        </ul>
-        <p class="detalje">
-          Alle priser er ekskl. moms, og rådgivningen er rettet mod virksomheder. Har du noget andet
-          på hjerte, er ad-hoc sparring <strong>1.800 kr./t</strong> — kontrakter, selskabsret,
-          compliance eller det tekniske.
-        </p>
-
-        <h2>Tag en kort samtale</h2>
-        <p>
-          Skriv hvilken pakke (eller hvilket problem) det handler om, så vender jeg tilbage inden
-          for 24 timer på hverdage.
-        </p>
-        <LeadForm niche="smv" />
-
-        <p>
-          Du kan også finde mig på
-          <a href="https://linkedin.com/in/philip-birkenborg-509794172/" target="_blank" rel="noopener">LinkedIn</a>.
-        </p>
+  <section class="sec dark" style="padding-top:clamp(30px,5vw,60px)" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="kontakt">
+        <div class="intro">
+          <p class="eyebrow" style="margin-bottom:14px">Kontakt</p>
+          <h1 id="h1" style="font:420 clamp(2.4rem,8vw,4.4rem)/1 var(--f-serif);letter-spacing:-.025em;max-width:12ch">Beskriv din opgave.</h1>
+          <p>Vælg område, og skriv kort, hvad det drejer sig om. Rådgivningen er kun for virksomheder.</p>
+          <div class="areapick" role="group" aria-label="Vælg område" style="margin-top:22px">
+            <button type="button" data-k="jura" aria-pressed="true">Juridisk<small>kontrakter, ansættelse, GDPR</small></button>
+            <button type="button" data-k="ai" aria-pressed="false">AI<small>regler og løsninger</small></button>
+          </div>
+          <div class="ctx"><h3>Juridisk rådgivning</h3><p>Kontrakter, ansættelse, GDPR/compliance og AI-aftaler. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.</p></div>
+          <h2 style="font:500 1.3rem/1.2 var(--f-serif);margin:30px 0 12px">Næste skridt</h2>
+          <ol class="next">
+            <li><span><b>Du sender henvendelsen</b>Kort og uden følsomme oplysninger.</span></li>
+            <li><span><b>Jeg svarer med, hvad jeg har forstået</b>Og en prisindikation ud fra pakkerne.</span></li>
+            <li><span><b>Gratis afklaring på 20 minutter</b>Opgave, pris og leveringstid. Ikke juridisk rådgivning.</span></li>
+          </ol>
+          <p class="direct"><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><a href="tel:+4560481579">60 48 15 79</a></p>
+          <p class="note" style="margin-top:6px">Birkenborg Rådgivning drives af CopenAI v/Philip Birkenborg Andersen, CVR 42767107.</p>
+        </div>
+        <LeadForm />
       </div>
     </div>
-  </main>
-  <Footer />
+  </section>
 </Base>
-
-<style>
-  .page { padding: 64px 0 96px; }
-  .head { max-width: 720px; margin: 0 auto 32px; }
-  h1 {
-    font-family: var(--font-display);
-    font-size: clamp(48px, 6vw, 72px);
-    font-weight: 350;
-    letter-spacing: -.02em;
-    margin: 0;
-    font-variation-settings: 'opsz' 144;
-  }
-  .body {
-    max-width: 720px; margin: 0 auto;
-    font-family: var(--font-serif);
-    font-size: 19px; line-height: 1.65;
-  }
-  .body p { margin: 0 0 20px; }
-  .body h2 { font-size: 24px; font-weight: 500; margin: 40px 0 12px; }
-  .body ul.pakker { margin: 0 0 20px; padding-left: 22px; }
-  .body ul.pakker li { margin: 0 0 12px; }
-  .body .detalje { font-size: 15px; color: var(--gray-700); }
-  .body a { color: var(--clay-deep); text-decoration: underline; text-underline-offset: 3px; }
-</style>
