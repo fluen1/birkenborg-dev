@@ -67,7 +67,7 @@
       s.src = vid.dataset.src; s.type = 'video/webm';
       vid.appendChild(s); vid.dataset.ready = '1'; vid.load();
     }
-    function setPP() { if (pp) { pp.textContent = vid.paused ? 'Afspil' : 'Pause'; pp.setAttribute('aria-label', vid.paused ? 'Afspil optagelsen' : 'Sæt optagelsen på pause'); } }
+    function setPP() { if (pp) { pp.classList.toggle('on', !vid.paused); pp.textContent = vid.paused ? 'Afspil' : 'Pause'; pp.setAttribute('aria-label', vid.paused ? 'Afspil optagelsen' : 'Sæt optagelsen på pause'); } }
     function setMode(m) {
       const apply = () => {
         d.dataset.mode = m;
@@ -100,7 +100,7 @@
     const btns = $$('.picker button', g), caps = $$('.fcap', g);
     const tcl = $('.tc-l', g), tcr = $('.tc-r', g), pp = $('.pp', g);
     let cur = btns[0], inView = false, ready = false;
-    function setPP() { pp.textContent = vid.paused ? 'Afspil' : 'Pause'; pp.setAttribute('aria-label', vid.paused ? 'Afspil optagelsen' : 'Sæt optagelsen på pause'); }
+    function setPP() { pp.classList.toggle('on', !vid.paused); pp.textContent = vid.paused ? 'Afspil' : 'Pause'; pp.setAttribute('aria-label', vid.paused ? 'Afspil optagelsen' : 'Sæt optagelsen på pause'); }
     function load(b) {
       if (b.dataset.kind === 'text') { vwrap.hidden = true; txt.hidden = false; txt.querySelector('b').textContent = b.dataset.big; txt.querySelector('span').textContent = b.dataset.note; vid.pause(); return; }
       txt.hidden = true; vwrap.hidden = false;
@@ -144,7 +144,7 @@
   $$('[data-film]').forEach(fm => {
     const v = $('video', fm), pp = $('.pp', fm);
     let ready = false;
-    const setPP = () => { pp.textContent = v.paused ? 'Afspil' : 'Pause'; pp.setAttribute('aria-label', v.paused ? 'Afspil optagelsen' : 'Sæt optagelsen på pause'); };
+    const setPP = () => { pp.classList.toggle('on', !v.paused); pp.textContent = v.paused ? 'Afspil' : 'Pause'; pp.setAttribute('aria-label', v.paused ? 'Afspil optagelsen' : 'Sæt optagelsen på pause'); };
     const ensure = () => { if (ready) return; ready = true; const s = document.createElement('source'); s.src = v.dataset.src; s.type = 'video/webm'; v.appendChild(s); v.load(); };
     pp.addEventListener('click', () => { ensure(); v.paused ? playSafe(v) : v.pause(); });
     v.addEventListener('play', setPP); v.addEventListener('pause', setPP);
