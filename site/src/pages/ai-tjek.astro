@@ -1,0 +1,249 @@
+---
+import Base from '../layouts/Base.astro';
+import MetaTags from '../components/MetaTags.astro';
+
+const PAGE_URL = 'https://birkenborg.dev/ai-tjek/';
+const PAGE_TITLE = 'AI-tjek: Hvor står jeres virksomhed? · birkenborg.dev';
+const PAGE_DESC = 'Gratis AI-tjek på 3 minutter for danske virksomheder: 12 korte spørgsmål, resultat med det samme, ingen mail-mur. Vejledende tjek, ikke juridisk rådgivning.';
+---
+<Base title={PAGE_TITLE}>
+  <Fragment slot="head">
+    <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={PAGE_URL} type="website" />
+  </Fragment>
+
+  <section class="sec tjek" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="tjek-card" data-tjek>
+        <noscript><p class="tjek-ns">AI-tjekket kræver JavaScript. Skriv til <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a>, hvis du hellere vil tage det på mail.</p></noscript>
+
+        <div class="tjek-step" data-view="intro">
+          <p class="eyebrow">Gratis · 3 minutter</p>
+          <h1 id="h1">AI-tjek: hvor står jeres virksomhed?</h1>
+          <p class="tjek-lede">Svar på 12 korte spørgsmål om, hvordan I bruger ChatGPT, Copilot og lignende. Du får resultatet med det samme på skærmen, uden at skulle oplyse en mail.</p>
+          <ul class="tjek-facts">
+            <li>Dine svar gemmes ikke, medmindre du selv vælger at sende dem.</li>
+            <li>Regelbaseret tjek: ingen AI vurderer dine svar.</li>
+            <li>Kun for virksomheder.</li>
+          </ul>
+          <button class="btn mk" type="button" data-start>Start tjekket</button>
+          <p class="tjek-disc">Vejledende tjek, ikke juridisk rådgivning.</p>
+        </div>
+
+        <div class="tjek-step" data-view="q" hidden>
+          <div class="tjek-top">
+            <button class="tjek-back" type="button" data-back aria-label="Tilbage til forrige spørgsmål">← Tilbage</button>
+            <p class="tjek-count" data-count aria-live="polite"></p>
+          </div>
+          <div class="tjek-bar" role="progressbar" aria-label="Fremdrift" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-bar></i></div>
+          <h2 class="tjek-q" data-q tabindex="-1"></h2>
+          <div class="tjek-opts" data-opts role="group"></div>
+        </div>
+
+        <div class="tjek-step" data-view="result" hidden>
+          <p class="eyebrow">Dit resultat</p>
+          <div class="tjek-level" data-level>
+            <span class="tjek-dot" aria-hidden="true"></span>
+            <div><h2 data-level-word tabindex="-1"></h2><p data-level-line></p></div>
+          </div>
+          <h3 class="tjek-h3">De største risici lige nu</h3>
+          <ol class="tjek-risks" data-risks></ol>
+
+          <div class="tjek-reco">
+            <h3>Et roligt næste skridt</h3>
+            <p>Begynd med den gratis afklaring på 20 minutter: vi kigger på jeres situation og aftaler, hvad der giver mening. Ønsker I faste regler på plads, er pakken <b>AI-regler for medarbejdere</b> (6.495 kr.) en samlet løsning: en AI-politik tilpasset jer, retningslinjer for data og en times undervisning af medarbejderne.</p>
+            <p class="tjek-price">Kun for virksomheder · Der lægges ikke moms oven i (CopenAI er ikke momsregistreret).</p>
+            <div class="tjek-cta">
+              <a class="btn mk" href="/kontakt/?omraade=ai&amp;emne=Gratis%20afkl%C3%A6ring%20efter%20AI-tjek">Book gratis afklaring</a>
+              <a class="btn ghost" href="/ai-raadgivning/#pakke">Se pakken</a>
+            </div>
+          </div>
+
+          <details class="tjek-send" data-send-box>
+            <summary>Send mig resultatet og et forslag til næste skridt</summary>
+            <form data-send novalidate>
+              <div class="fld"><label for="t-n">Navn</label><input id="t-n" name="name" required autocomplete="name" /></div>
+              <div class="fld"><label for="t-v">Virksomhed</label><input id="t-v" name="company" required autocomplete="organization" /></div>
+              <div class="fld"><label for="t-e">E-mail</label><input id="t-e" name="email" type="email" required autocomplete="email" /></div>
+              <div class="fld hp" aria-hidden="true"><label for="t-w">Lad feltet være tomt</label><input id="t-w" name="website" tabindex="-1" autocomplete="off" /></div>
+              <label class="tjek-check"><input type="checkbox" name="consent" value="ja" /><span>Ja tak, jeg vil gerne kontaktes på mail med et forslag til næste skridt og opfølgning. Du kan til enhver tid sige fra.</span></label>
+              <p class="art13">Uden flueben sender jeg dig kun resultatet.</p>
+              <div class="art13box"><b>Kort om dine oplysninger.</b> Ansvarlig: CopenAI v/Philip Birkenborg Andersen, CVR 42767107. Formål: at sende dig resultatet og besvare din henvendelse. Grundlag: art. 6(1)(b) og 6(1)(f), og for opfølgning på mail dit samtykke (art. 6(1)(a)), som du kan trække tilbage. Dine svar og kontaktoplysninger sendes kun, når du trykker på knappen. Se <a href="/hq/privatliv/">privatlivspolitikken</a> for opbevaring, dine rettigheder og klageret til Datatilsynet.</div>
+              <button class="btn" type="submit">Send</button>
+              <p class="status" role="status" aria-live="polite"></p>
+            </form>
+          </details>
+
+          <p class="tjek-disc"><b>Vejledende tjek, ikke juridisk rådgivning.</b> Resultatet bygger alene på dine svar og er ingen vurdering af jeres konkrete forhold.</p>
+          <button class="tjek-back" type="button" data-restart>Tag tjekket igen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import { questions, visibleQuestions, evaluate, levelText, toLeadMessage, type Answers } from '../lib/ai-tjek';
+
+  const root = document.querySelector<HTMLElement>('[data-tjek]');
+  if (root) {
+    const $ = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
+    const views = Array.from(root.querySelectorAll<HTMLElement>('[data-view]'));
+    const show = (name: string, focusSel?: string) => {
+      views.forEach((v) => { v.hidden = v.dataset.view !== name; });
+      if (focusSel) root.querySelector<HTMLElement>(focusSel)?.focus({ preventScroll: false });
+    };
+    let answers: Answers = {};
+    let idx = 0;
+    let lastResult = evaluate({});
+
+    function renderQ() {
+      const vis = visibleQuestions(answers);
+      const q = vis[idx];
+      $('[data-q]').textContent = q.text;
+      $('[data-count]').textContent = `Spørgsmål ${idx + 1} af ${vis.length}`;
+      const pct = Math.round((idx / vis.length) * 100);
+      $('[data-bar]').style.width = pct + '%';
+      $('[role=progressbar]').setAttribute('aria-valuenow', String(pct));
+      const opts = $('[data-opts]');
+      opts.textContent = '';
+      opts.setAttribute('aria-label', q.text);
+      q.options.forEach((o) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = o.label;
+        b.setAttribute('aria-pressed', String(answers[q.id] === o.id));
+        b.addEventListener('click', () => {
+          answers[q.id] = o.id;
+          const next = visibleQuestions(answers);
+          // Drop svar til spørgsmål, der ikke længere stilles.
+          Object.keys(answers).forEach((k) => { if (!next.some((n) => n.id === k)) delete answers[k]; });
+          if (idx + 1 >= next.length) finish(); else { idx++; renderQ(); $('[data-q]').focus(); }
+        });
+        opts.appendChild(b);
+      });
+    }
+
+    function finish() {
+      const r = lastResult = evaluate(answers);
+      const t = levelText[r.level];
+      const lvl = $('[data-level]');
+      lvl.dataset.level = r.level;
+      $('[data-level-word]').textContent = t.word + ' niveau';
+      $('[data-level-line]').textContent = t.line;
+      const ol = $('[data-risks]');
+      ol.textContent = '';
+      if (r.topRisks.length === 0) {
+        const li = document.createElement('li');
+        li.innerHTML = '<b></b><p></p>';
+        li.querySelector('b')!.textContent = 'Ingen tydelige risici i dine svar';
+        li.querySelector('p')!.textContent = 'Hold jeres politik og instruktion ved lige, og gennemgå dem et par gange om året, når nye værktøjer kommer til.';
+        ol.appendChild(li);
+      }
+      r.topRisks.forEach((k) => {
+        const li = document.createElement('li');
+        const h = document.createElement('b'); h.textContent = k.title;
+        const why = document.createElement('p'); why.textContent = k.why;
+        const st = document.createElement('p'); st.className = 'tjek-step-next';
+        const sb = document.createElement('strong'); sb.textContent = 'Næste skridt: ';
+        st.append(sb, k.step);
+        li.append(h, why, st);
+        ol.appendChild(li);
+      });
+      show('result', '[data-level-word]');
+      // Kun niveau sendes til statistik, og kun hvis der er givet samtykke (gtag findes først da).
+      const g = (window as any).gtag;
+      if (typeof g === 'function') g('event', 'ai_tjek_completed', { level: r.level });
+    }
+
+    $('[data-start]').addEventListener('click', () => { idx = 0; answers = {}; show('q'); renderQ(); $('[data-q]').focus(); });
+    $('[data-back]').addEventListener('click', () => {
+      if (idx > 0) { idx--; renderQ(); } else show('intro');
+    });
+    $('[data-restart]').addEventListener('click', () => { answers = {}; idx = 0; show('intro'); window.scrollTo({ top: 0 }); });
+
+    const form = $<HTMLFormElement>('form[data-send]');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const st = form.querySelector<HTMLElement>('.status')!;
+      const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+      if (!form.reportValidity()) return;
+      const d = Object.fromEntries(new FormData(form).entries()) as Record<string, string>;
+      if (d.website) return; // honeypot
+      const consent = d.consent === 'ja';
+      btn.disabled = true; st.textContent = 'Sender …';
+      const body = {
+        niche: 'smv', name: d.name, company: d.company, email: d.email, phone: '',
+        message: toLeadMessage(answers, lastResult, consent),
+        utm_source: 'ai-tjek', utm_campaign: '',
+      };
+      try {
+        const r = await fetch('https://bot.birkenborg.dev/internal/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+        if (!r.ok) throw new Error(String(r.status));
+        st.textContent = consent
+          ? 'Tak. Du får resultatet og et forslag til næste skridt på mail.'
+          : 'Tak. Du får kun resultatet på mail.';
+        st.className = 'status fok';
+        form.reset();
+      } catch {
+        st.textContent = 'Noget gik galt. Skriv direkte til philip@birkenborg.dev.';
+        btn.disabled = false;
+      }
+    });
+
+    void questions;
+  }
+</script>
+
+<style is:global>
+  .tjek{padding:clamp(18px,4vw,56px) 0 clamp(36px,6vw,80px);background:radial-gradient(800px 380px at 92% -20%,rgb(255 214 77/.22),transparent 62%),var(--paper)}
+  .tjek-card{max-width:760px;margin-inline:auto;background:var(--sheet);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,4vw,40px);box-shadow:0 30px 60px -40px rgb(20 38 34/.45)}
+  .tjek-card h1{font:560 clamp(2rem,7vw,3.4rem)/1.05 var(--f-serif);letter-spacing:-.025em;margin:10px 0 14px}
+  .tjek-lede{font-size:1.05rem;color:var(--ink2);max-width:56ch}
+  .tjek-facts{list-style:none;padding:0;display:grid;gap:6px;margin:18px 0 22px;color:var(--mute);font-size:15px}
+  .tjek-facts li{padding-left:22px;position:relative}
+  .tjek-facts li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--mark);box-shadow:0 0 0 2px var(--ink)}
+  .tjek-disc{margin-top:16px;font-size:13.5px;color:var(--mute)}
+  .tjek-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .tjek-back{background:none;border:0;cursor:pointer;font:600 14.5px var(--f-sans);min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--mark);text-decoration-thickness:2px}
+  .tjek-count{font:500 12.5px var(--f-mono);color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+  .tjek-bar{height:6px;border-radius:99px;background:var(--salvie2);overflow:hidden;margin:2px 0 clamp(14px,3vw,26px)}
+  .tjek-bar i{display:block;height:100%;width:0;background:var(--spruce);border-radius:99px;transition:width .45s var(--spring)}
+  .tjek-q{font:500 clamp(1.3rem,4.6vw,1.9rem)/1.2 var(--f-serif);margin-bottom:clamp(12px,2.5vw,20px);outline:none}
+  .tjek-opts{display:grid;gap:8px}
+  .tjek-opts button{min-height:52px;padding:10px 16px;text-align:left;border-radius:12px;border:1.5px solid var(--ink);background:#fff;cursor:pointer;font:500 16px/1.3 var(--f-sans);transition:background .2s,transform .35s var(--spring),box-shadow .2s}
+  .tjek-opts button:hover{background:var(--salvie);transform:translateX(3px)}
+  .tjek-opts button:active{transform:scale(.98)}
+  .tjek-opts button[aria-pressed=true]{background:var(--mark);box-shadow:0 0 0 2px var(--ink) inset}
+  .tjek-level{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;margin:10px 0 22px;padding:16px 18px;border-radius:12px;background:var(--salvie)}
+  .tjek-level h2{font:560 clamp(1.6rem,5vw,2.2rem)/1.1 var(--f-serif);outline:none}
+  .tjek-dot{width:44px;height:44px;border-radius:50%;background:var(--mute);box-shadow:0 0 0 4px #fff inset}
+  .tjek-level[data-level=groen]{background:var(--ok-bg)}.tjek-level[data-level=groen] .tjek-dot{background:var(--ok)}
+  .tjek-level[data-level=gul]{background:var(--warn-bg)}.tjek-level[data-level=gul] .tjek-dot{background:#B07A00}
+  .tjek-level[data-level=roed]{background:var(--bad-bg)}.tjek-level[data-level=roed] .tjek-dot{background:var(--bad)}
+  .tjek-h3{font:500 1.35rem/1.2 var(--f-serif);margin-bottom:10px}
+  .tjek-risks{list-style:none;padding:0;display:grid;gap:12px;counter-reset:rk}
+  .tjek-risks li{counter-increment:rk;display:grid;gap:6px;padding:14px 16px 14px 56px;position:relative;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .tjek-risks li::before{content:counter(rk);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--mark);display:grid;place-items:center;font:500 13px var(--f-mono)}
+  .tjek-risks b{font-weight:650;font-size:16.5px}
+  .tjek-risks p{font-size:14.5px;color:var(--ink2)}
+  .tjek-risks .tjek-step-next{color:var(--ink)}
+  .tjek-reco{margin:22px 0;padding:18px;border-radius:12px;background:var(--ink);color:var(--on-dark);display:grid;gap:10px}
+  .tjek-reco h3{font:500 1.35rem/1.2 var(--f-serif)}
+  .tjek-reco p{color:var(--on-dark-mute);font-size:15px}
+  .tjek-reco b{color:var(--on-dark)}
+  .tjek-reco .tjek-price{font:400 12.5px var(--f-mono)}
+  .tjek-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+  .tjek-cta .btn{white-space:nowrap}
+  .tjek-cta .btn.ghost{color:var(--on-dark);box-shadow:inset 0 0 0 1.5px var(--on-dark)}
+  .tjek-cta .btn.ghost:hover{background:var(--on-dark);color:var(--ink)}
+  .tjek-send{border:1.5px solid var(--ink);border-radius:12px;padding:0 16px;margin-bottom:16px}
+  .tjek-send summary{cursor:pointer;font-weight:600;min-height:52px;display:flex;align-items:center}
+  .tjek-send form{display:grid;gap:12px;padding-bottom:16px}
+  .tjek-send .fld.hp{position:absolute;left:-9999px}
+  .tjek-send .status{font:500 13px var(--f-mono);min-height:1.2em}
+  .tjek-send button:disabled{opacity:.5;cursor:not-allowed}
+  .tjek-check{display:grid;grid-template-columns:24px 1fr;gap:10px;font-size:14.5px;align-items:start}
+  .tjek-check input{width:22px;height:22px;margin-top:2px;accent-color:var(--spruce)}
+  .tjek-ns{padding:12px;background:var(--warn-bg);border-radius:8px;margin-bottom:12px}
+  @media(max-width:560px){.tjek-risks li{padding-left:16px;padding-top:52px}}
+</style>
