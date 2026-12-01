@@ -2,17 +2,15 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
-import Motif from '../../components/Motif.astro';
+import FilmHero from '../../components/FilmHero.astro';
 import Gallery from '../../components/Gallery.astro';
 import ContactBand from '../../components/ContactBand.astro';
 import { FILM } from '../../lib/film';
 
 const all = (await getCollection('projekter', ({ data }) => data.status !== 'archived')).sort((a, b) => a.data.order - b.data.order);
-const featured = all.find(p => p.id === 'retsklar') ?? all[0];
-const rest = all.filter(p => p !== featured);
+const slugOf = (p: { id: string }) => p.id.replace(/\.md$/, '');
 const PAGE_TITLE = 'Projekter · birkenborg.dev';
 const PAGE_DESC = 'Det, jeg bygger med AI: Retsklar, HQ og flere. Med optagelser af de rigtige produkter og ærlige begrænsninger.';
-const slugOf = (p: { id: string }) => p.id.replace(/\.md$/, '');
 const CTA = '/kontakt/?omraade=ai&emne=L%C3%B8sning';
 ---
 <Base title={PAGE_TITLE}>
@@ -25,37 +23,31 @@ const CTA = '/kontakt/?omraade=ai&emne=L%C3%B8sning';
       <div>
         <p class="crumb">Projekter</p>
         <h1 id="h1">Det, jeg bygger, <em>kan du se.</em></h1>
-        <p class="lede">Rigtige optagelser af rigtige produkter. Status står, som den er, også når produktet endnu ikke har brugere.</p>
-        <div class="cta"><a class="btn mk" href={CTA}>Få bygget en løsning til din virksomhed</a></div>
+        <p class="lede">Rigtige optagelser af rigtige produkter. Status står, som den er.</p>
+        <div class="cta"><a class="btn mk" href={CTA}>Beskriv din opgave</a><a class="lnk" href="#alle">Se alle projekter →</a></div>
       </div>
-      <Motif kind="projekter" label="Skitse af en skærmoptagelse med en afspilningsknap" />
+      <FilmHero src="/media/retsklar-helbredstjek.webm" poster="/media/retsklar-helbredstjek.jpg" url="retsklar.dk/helbredstjek" label="Skærmoptagelse af helbredstjekket på retsklar.dk" caption="Retsklar: de første trin af helbredstjekket. Optaget på det rigtige site, intet indsendt." />
     </div>
   </section>
 
-  <Gallery id="film" items={[FILM.helbred, FILM.forside, FILM.chat, FILM.skrifter, FILM.hq]} heading="Optaget, ikke illustreret." intro="Kun det valgte klip spiller. Intet hentes, før du scroller hertil." />
+  <Gallery id="film" items={[FILM.forside, FILM.chat, FILM.skrifter]} heading="Flere optagelser." intro="Kun det valgte klip spiller, og intet hentes, før du scroller hertil." />
 
-  <section class="sec" aria-labelledby="h-udv">
+  <section class="sec" id="alle" aria-labelledby="h-alle">
     <div class="wrap">
-      <div class="sh"><span class="eyebrow">Fremhævet</span><h2 id="h-udv">{featured.data.title}</h2><p>{featured.data.summary}</p></div>
-      <a class="card" href={`/projekter/${slugOf(featured)}/`} style="max-width:640px"><span class="tagx">{featured.data.pill_label}</span><h3>Læs casen</h3><p>Problem, løsning, verificeret effekt og begrænsninger.</p><span class="go">Åbn →</span></a>
-    </div>
-  </section>
-
-  <section class="sec alt" aria-labelledby="h-ovr">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Øvrige</span><h2 id="h-ovr">Flere ting jeg har bygget.</h2></div>
+      <div class="sh"><h2 id="h-alle">Alle projekter.</h2></div>
       <div class="pgrid">
-        {rest.map(p => (
+        {all.map(p => (
           <a class="pcard" href={`/projekter/${slugOf(p)}/`}>
-            <span class="st">{p.data.pill_label}</span>
+            <span class="st" data-s={p.data.status}>{p.data.pill_label}</span>
             <h3>{p.data.title}</h3>
             <p>{p.data.summary}</p>
+            <span class="go">Læs casen →</span>
           </a>
         ))}
       </div>
-      <p class="note" style="margin-top:22px">Jeg har også samlet et <a href="https://birkenborg.gumroad.com/l/wuashc?utm_source=birkenborg.dev&amp;utm_medium=site&amp;utm_campaign=promptbibliotek" rel="noopener">dansk promptbibliotek</a>: 56 færdige prompts og en kort guide, skrevet på dansk. 99 kr.</p>
+      <p class="note" style="margin-top:22px">Jeg har også samlet et <a class="u-link" href="https://birkenborg.gumroad.com/l/wuashc?utm_source=birkenborg.dev&amp;utm_medium=site&amp;utm_campaign=promptbibliotek" rel="noopener">dansk promptbibliotek</a>: 56 færdige prompts og en kort guide, skrevet på dansk. 99 kr.</p>
     </div>
   </section>
 
-  <ContactBand title="Skal der bygges noget til din virksomhed?" text="Fortæl, hvad opgaven er. Jeg siger, om det kan løses, hvad det kræver, og hvad det koster." cta="Få bygget en løsning til din virksomhed" href={CTA} />
+  <ContactBand title="Skal der bygges noget til din virksomhed?" text="Fortæl, hvad opgaven er. Jeg siger, om det kan løses, hvad det kræver, og hvad det koster." href={CTA} />
 </Base>

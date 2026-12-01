@@ -1,20 +1,18 @@
 ---
-title: "Document package"
+title: "Dokumentpakke"
 status: internal
-pill_label: "Internal · v3"
-summary: "Pipeline der genererer juridiske dokumenter i korrekt format automatisk. Bruger templates, custom skills og en god dosis fejltolerance."
+pill_label: "Internt værktøj · version 3"
+summary: "Pipeline, der genererer juridiske dokumenter i det rigtige format automatisk, med skabeloner, egne færdigheder og indbygget fejltolerance."
 featured: false
 order: 30
 ---
 
-# Document package
+## Overblik
 
-Internt værktøj, ikke et produkt. Her er pipeline-overblikket.
+Et internt værktøj, ikke et produkt. Pipelinen kører i fem trin:
 
-## Pipeline-overblik
-
-1. Trigger fra Outlook-mail eller manuel input
-2. Template-valg via classifier
-3. Variable-extraction fra kilde-dokumenter
-4. Render til DOCX/PDF i korrekt firma-format
-5. Output til SharePoint i auto-genereret folder
+1. Udløses af en mail i Outlook eller manuelt input.
+2. Vælger skabelon med en klassifikator.
+3. Henter variable ud af kildedokumenterne.
+4. Genererer DOCX eller PDF i det rigtige firmaformat.
+5. Lægger resultatet i en automatisk oprettet mappe i SharePoint.

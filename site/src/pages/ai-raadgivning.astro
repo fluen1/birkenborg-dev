@@ -1,8 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
-import Motif from '../components/Motif.astro';
-import QA from '../components/QA.astro';
+import PolicyDemo from '../components/PolicyDemo.astro';
 import Packages from '../components/Packages.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
 import ContactBand from '../components/ContactBand.astro';
@@ -48,62 +47,43 @@ const CTA = '/kontakt/?omraade=ai';
       <div>
         <p class="crumb"><a href="/raadgivning/">Rådgivning</a> / AI</p>
         <h1 id="h1">AI i virksomheden, <em>med styr på reglerne.</em></h1>
-        <p class="lede">Jeg hjælper virksomheder med at bruge AI uden at tabe jura og data på gulvet, og bygger løsningen, hvis den skal køre bagefter.</p>
-        <div class="cta"><a class="btn mk" href={CTA}>Få en vurdering af din opgave</a><a class="lnk" href="#pakke" style="color:var(--on-dark)">Se pakken →</a></div>
-        <p class="aud" style="margin-top:18px;color:var(--on-dark)"><b>Kun for virksomheder</b> · der lægges ikke moms oven i</p>
+        <p class="lede">Medarbejderne bruger allerede AI. Spørgsmålet er, om det sker med jeres data og uden regler. Jeg hjælper virksomheder med at bruge AI uden at tabe jura og data på gulvet, og bygger løsningen, hvis den skal køre bagefter.</p>
+        <div class="cta"><a class="btn mk" href={CTA}>Beskriv din opgave</a><a class="lnk" href="#pakke">Se pakken →</a></div>
+        <p class="aud on-dark"><b>Kun for virksomheder</b> · Der lægges ikke moms oven i</p>
       </div>
-      <Motif kind="ai" label="Skitse af kilde, verifikation og resultat samt et dokument med AI-regler" />
+      <aside class="herofacts dk" aria-label="AI-regler for medarbejdere">
+        <h2 class="hf-h">AI-regler for medarbejdere</h2>
+        <ul>
+          <li><b>AI-politik</b><span>Tilpasset jeres virksomhed.</span></li>
+          <li><b>Retningslinjer for data</b><span>Hvad der må og ikke må ind i værktøjerne.</span></li>
+          <li><b>1 times undervisning</b><span>Så reglerne bliver til vaner.</span></li>
+        </ul>
+        <p class="hf-p">6.495 kr.</p>
+      </aside>
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="h-problem">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Problemet</span><h2 id="h-problem">Medarbejderne bruger allerede AI.</h2><p>Spørgsmålet er, om det sker med jeres data, uden regler og uden at nogen har taget stilling til, hvad der må gå ind i værktøjerne. Det er en risiko, ikke et forbud.</p></div>
-    </div>
-  </section>
+  <PolicyDemo />
 
   <section class="sec alt" id="pakke" aria-labelledby="h-pk">
     <div class="wrap">
-      <div class="sh"><span class="eyebrow">Pakke og pris</span><h2 id="h-pk">AI-regler for medarbejdere.</h2><p>Fast pris, kendt omfang. AI-politik, retningslinjer for data og 1 times undervisning.</p></div>
-      <div style="max-width:720px"><Packages only="ai" /></div>
-    </div>
-  </section>
-
-  <QA />
-
-  <section class="sec" aria-labelledby="h-forloeb">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Forløb</span><h2 id="h-forloeb">Fra afklaring til drift.</h2></div>
-      <ol class="met">
-        <li><h3>Gratis afklaring</h3><p>20 minutter om jeres AI-brug og hvad der skal besluttes. Ikke juridisk rådgivning. I får skriftligt, hvad jeg har forstået.</p></li>
-        <li><h3>Leverance</h3><p>AI-politikken, retningslinjerne for data og undervisningen, tilpasset jeres virksomhed.</p></li>
-        <li><h3>Implementering</h3><p>Skal en løsning også bygges, får I et fast tilbud efter afklaringen. Jeg bygger selv inden for de juridiske rammer.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="sec alt" aria-labelledby="h-case">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Cases</span><h2 id="h-case">Bygget, ikke bare rådgivet.</h2></div>
-      <div class="cards c2">
-        <a class="card" href="/projekter/retsklar/"><span class="tagx">Retsklar · bygget</span><h3>Juridisk helbredstjek til SMV'er</h3><p>25 spørgsmål, fem områder og en rapport med lovhenvisninger.</p><span class="go">Se casen →</span></a>
-        <a class="card" href="/projekter/hq/"><span class="tagx">HQ · bygget · privat</span><h3>Min autonome AI-organisation</h3><p>Agenter med synlig kvalitetssikring. Ikke et produkt.</p><span class="go">Se casen →</span></a>
-      </div>
+      <div class="sh"><h2 id="h-pk">Fast pris, kendt omfang.</h2><p>Skal en løsning bygges i stedet, får I et fast tilbud efter afklaringen.</p></div>
+      <Packages only="ai" />
     </div>
   </section>
 
   <section class="sec" aria-labelledby="h-faq">
     <div class="wrap">
-      <div class="sh"><span class="eyebrow">Spørgsmål</span><h2 id="h-faq">Ofte stillede spørgsmål.</h2></div>
+      <div class="sh"><h2 id="h-faq">Ofte stillede spørgsmål.</h2></div>
       <div class="faq">
         {faq.map(f => <details><summary>{f.q}</summary><div>{f.a}</div></details>)}
       </div>
     </div>
   </section>
 
-  <section class="sec alt" aria-label="Ikke advokat">
+  <section class="sec alt short" aria-label="Jurist, ikke advokat">
     <div class="wrap"><NotAdvokat id="ikke-advokat" /></div>
   </section>
 
-  <ContactBand title="Få en vurdering af din opgave." text="Beskriv opgaven kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." cta="Få en vurdering af din opgave" href={CTA} />
+  <ContactBand title="Beskriv din opgave." text="Beskriv opgaven kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." href={CTA} />
 </Base>

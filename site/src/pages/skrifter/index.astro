@@ -3,19 +3,18 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import StructuredData from '../../components/StructuredData.astro';
-import Motif from '../../components/Motif.astro';
 import PostRow from '../../components/PostRow.astro';
 import ContactBand from '../../components/ContactBand.astro';
-import { AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear } from '../../lib/posts';
+import { TOPICS, postUrl, topicOf, isPublished } from '../../lib/posts';
 
-const sorted = (await getCollection('posts', ({ data }) => data.status === 'published')).sort((a, b) => +b.data.publish_at - +a.data.publish_at);
-const featured = sorted[0];
+const sorted = (await getCollection('posts', ({ data }) => isPublished({ data }))).sort((a, b) => +b.data.publish_at - +a.data.publish_at);
 const counts = TOPICS.map(t => ({ ...t, n: sorted.filter(p => topicOf(p) === t.key).length })).filter(t => t.n > 0);
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/skrifter/`;
 const PAGE_TITLE = 'Skrifter · birkenborg.dev';
-const PAGE_DESC = `Artikler om jura og AI i virksomheder. ${sorted.length} stykker. Artikler, HQ har skrevet, er mærket som AI-udarbejdede.`;
+const PAGE_DESC = `Artikler om jura og AI i virksomheder. ${sorted.length} skrifter. Artikler, HQ har skrevet, er mærket som AI-udarbejdede.`;
+const kind = (i: number) => (i === 0 ? 'f' : i <= 6 ? 'c' : 'r');
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -38,51 +37,37 @@ const PAGE_DESC = `Artikler om jura og AI i virksomheder. ${sorted.length} stykk
     />
   </Fragment>
 
-  <section class="phero sage" aria-labelledby="h1">
-    <div class="wrap">
-      <div>
+  <section class="phero sage skr-head" aria-labelledby="h1">
+    <div class="wrap" data-archive>
+      <div class="skr-title">
         <p class="crumb">Skrifter</p>
         <h1 id="h1">Fagarkivet. <em>Søg, filtrér, læs.</em></h1>
-        <p class="lede">Artikler om jura og AI i virksomheder. Det, HQ har skrevet, er mærket, så du altid kan se, hvem der står bag.</p>
-        <div class="cta"><a class="btn" href="/juridisk-raadgivning/">Find rådgivning inden for dit emne</a></div>
       </div>
-      <Motif kind="arkiv" label="Skitse af en stak artikler med en AI-mærkning" />
+      <div class="skr-tools">
+        <div class="search">
+          <label for="q">Søg i skrifterne</label>
+          <input id="q" type="search" placeholder="fx ansvar, GDPR, leje" autocomplete="off" />
+        </div>
+        <div class="filters" role="group" aria-label="Filtrér efter emne">
+          <button type="button" class="chip2" data-topic="" aria-pressed="true">Alle</button>
+          {counts.map(t => <button type="button" class="chip2" data-topic={t.key} aria-pressed="false">{t.label} ({t.n})</button>)}
+        </div>
+        <p class="note"><span data-count>{sorted.length}</span> skrifter</p>
+      </div>
     </div>
   </section>
 
-  <section class="sec" aria-label="Arkiv">
-    <div class="wrap" data-archive>
-      {featured && (
-        <a class="featured" href={postUrl(featured)}>
-          <div>
-            <p class="eyebrow" style="color:var(--on-dark-mute);margin-bottom:10px">Seneste · {dkDateYear(featured.data.publish_at)}</p>
-            <h2>{featured.data.title}</h2>
-            {featured.data.excerpt && <p style="margin-top:12px">{featured.data.excerpt}</p>}
-            {featured.data.ai_written && <p style="margin-top:14px"><span class="aipill">{AI_LABEL}</span></p>}
-          </div>
-          <div class="viz" aria-hidden="true">
-            <svg viewBox="0 0 320 120" style="width:100%;height:auto"><path d="M20 28H300M20 54H260M20 80H290M20 106H200" stroke="rgb(241 245 241/.2)" stroke-width="2" fill="none" stroke-linecap="round" /><rect x="20" y="46" width="130" height="14" fill="#FFD64D" /></svg>
-          </div>
-        </a>
-      )}
-
-      <div class="search">
-        <label for="q">Søg i skrifterne</label>
-        <input id="q" type="search" placeholder="fx ansvar, GDPR, leje" autocomplete="off" />
-      </div>
-      <div class="filters" role="group" aria-label="Filtrér efter emne">
-        <button type="button" class="chip2" data-topic="" aria-pressed="true">Alle</button>
-        {counts.map(t => <button type="button" class="chip2" data-topic={t.key} aria-pressed="false">{t.label} ({t.n})</button>)}
-      </div>
-      <p class="note" style="margin-bottom:8px"><span data-count>{sorted.length}</span> skrifter</p>
-      <ul class="alist big">
-        {sorted.map(p => (
-          <li data-topic={topicOf(p)} data-q={`${p.data.title} ${(p.data.tags ?? []).join(' ')} ${p.data.excerpt ?? ''}`.toLowerCase()}>
-            <PostRow post={p} showTopic />
+  <section class="sec arc-sec" aria-label="Arkiv">
+    <div class="wrap" data-archive-list>
+      <ul class="arc" data-arc>
+        {sorted.map((p, i) => (
+          <li class={`k-${kind(i)}`} data-i={i} data-topic={topicOf(p)} data-q={`${p.data.title} ${(p.data.tags ?? []).join(' ')} ${p.data.excerpt ?? ''}`.toLowerCase()}>
+            <PostRow post={p} showTopic excerpt />
           </li>
         ))}
       </ul>
       <p class="empty" data-none hidden>Ingen skrifter matcher. Prøv et andet søgeord eller vælg «Alle».</p>
+      <p class="more-wrap"><button type="button" class="btn ghost" data-more>Vis flere</button></p>
     </div>
   </section>
 

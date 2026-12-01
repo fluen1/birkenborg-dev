@@ -14,11 +14,18 @@ Små og mellemstore virksomheder ved sjældent, hvor de juridiske huller er. En 
 
 ## Løsning
 
-Retsklar er et selvbetjent helbredstjek. Virksomheden besvarer 25 spørgsmål fordelt på fem områder: GDPR og databeskyttelse, ansættelsesret, selskabsforhold, kontrakter og bogføring. Svarene vurderes juridisk, og systemet bygger en rapport med status pr. område, identificerede forhold med lovhenvisning (paragraf og lovnavn) og en prioriteret handlingsplan.
+Retsklar er et selvbetjent helbredstjek. Virksomheden besvarer 25 spørgsmål fordelt på fem områder: GDPR og databeskyttelse, ansættelsesret, selskabsforhold, kontrakter og bogføring. Svarene vurderes juridisk, og systemet bygger en rapport med status pr. område, forhold med lovhenvisning (paragraf og lovnavn) og en prioriteret handlingsplan.
 
-## Verificeret effekt
+## Det er verificeret
 
-Retsklar er bygget og kører på retsklar.dk. Der er endnu ikke målt effekt hos rigtige kunder, og jeg kalder det derfor ikke «i drift for brugere». Det, der er verificeret, er selve flowet: optagelsen viser det rigtige site, og eksempelrapporten på sitet bygger på eksempeldata, ikke en rigtig kunde.
+### Funktionen
+
+- Flowet kører på retsklar.dk. Optagelserne på denne side er optaget på det rigtige site, og der er ikke indsendt noget.
+- Rapporten henviser til paragraf og lovnavn ved hvert fund.
+
+### Kundeeffekt
+
+Der er endnu ikke målt effekt hos rigtige kunder, og jeg kalder derfor ikke Retsklar «i drift for brugere».
 
 ## Begrænsninger
 
@@ -28,6 +35,6 @@ Retsklar er bygget og kører på retsklar.dk. Der er endnu ikke målt effekt hos
 
 ## Det jeg lærte
 
-- Jura kan godt formidles som brugeroplevelse, hvis spørgsmålene er korte og konkrete.
+- Jura kan formidles som brugeroplevelse, hvis spørgsmålene er korte og konkrete.
 - AI-genererede rapporter skal kunne forklare hvorfor. Ellers stoler folk ikke på dem.
 - Prisarkitekturen driver brug mere end teknikken.

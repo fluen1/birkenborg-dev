@@ -36,7 +36,7 @@ Jeg ser ofte lejere behandle afståelsesretten som en juridisk detalje. Det er e
 
 Tænk på det sådan: hvis du har en uopsigelig lejekontrakt med ti år tilbage på en god beliggenhed til en markedskonform leje, og du har ret til at afstå lejemålet — så har du et aktiv, der kan kapitaliseres. En køber betaler for retten til at træde ind i dine vilkår. Forskellen i goodwill kan løbe op i hundredtusinder, for nogle lejemål millioner.
 
-Omvendt: en kontrakt uden afståelsesret gør din virksomhed afhængig af udlejers velvilje. Og velvilje er et dårligt forhandlingsgrundlag. Udlejer ved, at du er tvunget til at lukke, og kan enten nægte overdragelsen eller kræve en "nøglepenge"-lignende betaling for at acceptere den nye lejer. Du ender med at dele dit salgsProvenu med udlejer — eller miste det helt.
+Omvendt: en kontrakt uden afståelsesret gør din virksomhed afhængig af udlejers velvilje. Og velvilje er et dårligt forhandlingsgrundlag. Udlejer ved, at du er tvunget til at lukke, og kan enten nægte overdragelsen eller kræve en "nøglepenge"-lignende betaling for at acceptere den nye lejer. Du ender med at dele dit salgsprovenu med udlejer — eller miste det helt.
 
 ## Sådan forhandles afståelsesretten ind
 

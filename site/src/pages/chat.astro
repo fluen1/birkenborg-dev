@@ -4,7 +4,7 @@ import MetaTags from '../components/MetaTags.astro';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/chat/`;
-const PAGE_TITLE = 'Chat med Philip · birkenborg.dev';
+const PAGE_TITLE = 'Spørg AI om fagarkivet · birkenborg.dev';
 const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar med citation-link. Drevet af Anthropic Claude over sitets korpus.';
 ---
 
@@ -24,21 +24,21 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
           <span class="chat-dot offline" data-chat-dot></span>
           <span class="chat-online offline" data-chat-online>Tjekker…</span>
         </div>
-        <h1>Snak med Philip om hans skrifter</h1>
+        <h1>Spørg AI om fagarkivet</h1>
         <p class="chat-lede">
-          Bot'en kender alt på <a href="/skrifter/">/skrifter</a>. Den citerer kilder.
-          Den giver ikke juridisk rådgivning. Samtalen gemmes ikke — genindlæs siden for at starte forfra.
+          Du taler med en AI, ikke med Philip. Den kender alt på <a href="/skrifter/">/skrifter</a> og citerer kilderne.
+          Den giver ikke juridisk rådgivning, og svarene er ikke gennemgået af Philip. Samtalen gemmes ikke.
         </p>
       </header>
 
       <section class="chat-thread" data-thread aria-live="polite" aria-label="Samtale">
         <div class="empty-hint" data-empty>
-          Skriv et spørgsmål nedenfor for at starte. Eksempler:
-          <ul>
-            <li>"Hvad skal en lille virksomhed have styr på i GDPR?"</li>
-            <li>"Hvorfor dokumenterer jurister anderledes end udviklere?"</li>
-            <li>"Hvilke agents bruger du dagligt?"</li>
-          </ul>
+          <p>Vælg et spørgsmål, eller skriv dit eget:</p>
+          <div class="sugs">
+            <button type="button" data-sug>Hvad skal en lille virksomhed have styr på i GDPR?</button>
+            <button type="button" data-sug>Hvorfor dokumenterer jurister anderledes end udviklere?</button>
+            <button type="button" data-sug>Hvilke AI-agenter bruger du dagligt?</button>
+          </div>
         </div>
       </section>
 
@@ -48,11 +48,11 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
           name="message"
           rows="2"
           maxlength="2000"
-          placeholder="Skriv en besked... (Enter sender, Shift+Enter ny linje)"
+          placeholder="Skriv dit spørgsmål til AI. Enter sender."
           aria-label="Skriv din besked"
         ></textarea>
         <button type="submit" data-submit aria-label="Send">
-          <span data-submit-label>Send →</span>
+          <span data-submit-label>Send</span>
         </button>
       </form>
 
@@ -187,7 +187,7 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
 
     const label = document.createElement('span');
     label.className = 'role sr-only';
-    label.textContent = m.role === 'user' ? 'Du:' : 'Philip:';
+    label.textContent = m.role === 'user' ? 'Du:' : 'AI:';
 
     const body = document.createElement('div');
     body.className = 'body';
@@ -219,7 +219,7 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
     inflight = busy;
     submit.disabled = busy;
     input.disabled = busy;
-    submitLabel.textContent = busy ? 'Sender…' : 'Send →';
+    submitLabel.textContent = busy ? 'Sender…' : 'Send';
   }
 
   async function send(content: string): Promise<void> {
@@ -415,6 +415,12 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
     void send(content);
   });
 
+  document.querySelectorAll<HTMLButtonElement>('[data-sug]').forEach((b) => b.addEventListener('click', () => {
+    if (inflight) return;
+    input.value = b.textContent ?? '';
+    form.requestSubmit();
+  }));
+
   input.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       input.value = '';
@@ -489,7 +495,7 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
   .empty-hint {
     color: var(--gray-400);
     font-size: 14px;
-    border: 1px dashed var(--gray-100);
+    border: 1px solid var(--salvie2);
     border-radius: var(--r-md);
     padding: 22px 26px;
     background: var(--cream-warm);
@@ -505,7 +511,7 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
     display: grid;
     grid-template-columns: 1fr auto;
     gap: 12px;
-    align-items: end;
+    align-items: stretch;
   }
   .chat-form textarea {
     font-family: var(--font-serif);
@@ -525,7 +531,8 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
     box-shadow: 0 0 0 3px rgba(217, 119, 87, .15);
   }
   .chat-form button {
-    padding: 14px 22px;
+    padding: 0 26px;
+    min-height: 56px;
     border: none;
     border-radius: var(--r-md);
     background: var(--ink);
@@ -605,7 +612,7 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
     position: relative;
   }
   .chat-thread .bubble-assistant::before {
-    content: "Philip Birkenborg svarer";
+    content: "AI svarer, ikke Philip";
     display: block;
     font-family: var(--font-mono);
     font-size: 10.5px;

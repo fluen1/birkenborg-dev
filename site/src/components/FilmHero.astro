@@ -1,0 +1,15 @@
+---
+// Enkelt optagelse i hero: intet hentes, før den er i viewport. Pause/afspil-knap, poster ved reduced-motion og saveData.
+interface Props { src: string; poster: string; url: string; label: string; caption?: string }
+const { src, poster, url, label, caption } = Astro.props;
+---
+<figure class="filmhero" data-film>
+  <div class="screen">
+    <div class="bar2"><span class="tc-l">{url}</span><span class="tc-r">Optaget</span></div>
+    <div class="vid">
+      <video muted playsinline loop preload="none" poster={poster} width="640" height="400" data-src={src} aria-label={label}></video>
+      <button class="pp" type="button" aria-label="Afspil optagelsen">Afspil</button>
+    </div>
+  </div>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

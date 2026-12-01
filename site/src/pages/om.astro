@@ -5,41 +5,40 @@ import matter from 'gray-matter';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
-import Motif from '../components/Motif.astro';
+import Portrait from '../components/Portrait.astro';
 import ContactBand from '../components/ContactBand.astro';
-import { AI_LABEL, postUrl, dkDateYear } from '../lib/posts';
+import { isPublished } from '../lib/posts';
 
 interface Role { role: string; company: string; period: string; location?: string; current?: boolean; bullets?: string[] }
 const raw = await fs.readFile(path.resolve('../content/cv.md'), 'utf-8');
 const cv = matter(raw).data as { experience: Role[]; education: { degree: string; school: string; years: string }[]; languages: { name: string; level: string }[]; tools: string[] };
 
-const posts = (await getCollection('posts', ({ data }) => data.status === 'published' && !data.privacy_flag)).sort((a, b) => +b.data.publish_at - +a.data.publish_at);
-const latest = posts[0];
-const company = (c: string) => (c === 'Dansk virksomhed' ? 'En dansk virksomhed' : c);
+const posts = await getCollection('posts', ({ data }) => isPublished({ data }));
+const company = (c: string) => (c === 'Dansk virksomhed' ? 'en dansk virksomhed' : c);
 
 const PAGE_TITLE = 'Om Philip Birkenborg · birkenborg.dev';
-const PAGE_DESC = 'Cand.merc.jur. og Legal Counsel, der rådgiver om jura og bygger AI-systemer til juridisk arbejde. Erfaring, metode og projekter.';
+const PAGE_DESC = 'Cand.merc.jur. og Legal Counsel, der rådgiver om jura og bygger AI-systemer til juridisk arbejde. Erfaring og uddannelse.';
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
     <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url="https://birkenborg.dev/om/" type="website" />
   </Fragment>
 
-  <section class="phero sage" aria-labelledby="h1">
+  <section class="phero sage about" aria-labelledby="h1">
     <div class="wrap">
       <div>
         <p class="crumb">Om</p>
-        <h1 id="h1">Jurist først. <em>Bygger bagefter.</em></h1>
+        <h1 id="h1">To fagligheder. <em>Én tilgang til problemløsning.</em></h1>
         <p class="lede">Jeg er cand.merc.jur. og Legal Counsel i en dansk virksomhed. Ved siden af bygger jeg AI-systemer til juridisk arbejde. Rådgivningen drives som bibeskæftigelse.</p>
-        <div class="cta"><a class="btn" href="/kontakt/">Tag kontakt</a><a class="lnk" href="#erfaring">Se erfaring →</a></div>
+        <div class="cta"><a class="btn" href="/kontakt/">Beskriv din opgave</a><a class="lnk" href="#erfaring">Se erfaring →</a></div>
       </div>
-      <Motif kind="om" label="En tidslinje fra uddannelse til Legal Counsel og AI" />
+      <Portrait size="lg" />
     </div>
   </section>
 
   <section class="sec" id="erfaring" aria-labelledby="h-erf">
     <div class="wrap">
-      <div class="sh"><span class="eyebrow">Erfaring</span><h2 id="h-erf">Fra myndighed og bank til AI.</h2></div>
+      <div class="sh"><h2 id="h-erf">Fra myndighed og bank til AI.</h2></div>
       <div class="om">
         <ol class="tl">
           {cv.experience.map(r => (
@@ -56,47 +55,11 @@ const PAGE_DESC = 'Cand.merc.jur. og Legal Counsel, der rådgiver om jura og byg
             {cv.languages.map(l => <div><dt>Sprog</dt><dd>{l.name}: {l.level}</dd></div>)}
             <div><dt>Værktøj</dt><dd>{cv.tools.join(', ')}</dd></div>
           </dl>
+          <p class="note"><a class="u-link" href="/skrifter/">Fagarkivet</a> har {posts.length} skrifter om jura og AI. <a class="u-link" href="/projekter/">Projekterne</a> viser, hvad jeg har bygget.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="sec alt" aria-labelledby="h-met">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Metode</span><h2 id="h-met">Sådan arbejder jeg.</h2></div>
-      <ol class="met">
-        <li><h3>Afklaring</h3><p>En kort samtale om opgaven. Skriftligt, hvad jeg har forstået.</p></li>
-        <li><h3>Leverance</h3><p>Konkrete rettelser og prioritering, med kilder.</p></li>
-        <li><h3>Implementering</h3><p>Bygges løsningen, gør jeg det selv inden for de juridiske rammer.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="h-proj">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Projekter</span><h2 id="h-proj">Det, jeg har bygget.</h2></div>
-      <div class="cards c2">
-        <a class="card" href="/projekter/retsklar/"><span class="tagx">Retsklar · bygget</span><h3>Juridisk helbredstjek til SMV'er</h3><p>Se optagelse og begrænsninger.</p><span class="go">Se casen →</span></a>
-        <a class="card" href="/projekter/hq/"><span class="tagx">HQ · bygget · privat</span><h3>Autonom AI-organisation</h3><p>Agenter med synlig kvalitetssikring.</p><span class="go">Se casen →</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec alt" id="lige-nu" aria-labelledby="h-nu">
-    <div class="wrap">
-      <div class="sh"><span class="eyebrow">Lige nu</span><h2 id="h-nu">Seneste fra arkivet.</h2></div>
-      <div class="lige" style="max-width:720px">
-        {latest && (
-          <a href={postUrl(latest)}>
-            <small>Seneste skrift · {dkDateYear(latest.data.publish_at)}</small>
-            <h3>{latest.data.title}</h3>
-            {latest.data.ai_written && <span class="aipill" style="justify-self:start">{AI_LABEL}</span>}
-          </a>
-        )}
-        <a href="/skrifter/"><small>Arkivet</small><h3>{posts.length} skrifter om jura og AI</h3></a>
-      </div>
-    </div>
-  </section>
-
-  <ContactBand title="Tag kontakt." text="Beskriv din opgave kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." cta="Tag kontakt" />
+  <ContactBand title="Tag kontakt." text="Beskriv din opgave kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." />
 </Base>

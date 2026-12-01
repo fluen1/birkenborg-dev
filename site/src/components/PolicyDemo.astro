@@ -1,0 +1,37 @@
+---
+// Uddrag af en AI-politik. Punkterne folder sig ud til konkrete medarbejderinstrukser (JS: ét ad gangen ved visning;
+// uden JS og med reduced-motion står alt foldet ud).
+const points = [
+  { n: 1, h: 'Personoplysninger i AI-værktøjer', rule: 'Der må ikke indtastes personoplysninger i AI-værktøjer, medmindre værktøjet er godkendt af virksomheden.', todo: ['Skriv ikke kunders navne, e-mailadresser eller CPR-numre i et AI-værktøj.', 'Skriv «kunden» eller «medarbejderen» i stedet for et navn.', 'Er du i tvivl, så spørg den ansvarlige, før du sender noget af sted.'] },
+  { n: 2, h: 'Fortrolige oplysninger', rule: 'Forretningshemmeligheder, tilbud og kontrakter behandles som fortrolige og deles kun med godkendte værktøjer.', todo: ['Upload ikke kontrakter eller prislister i værktøjer, der ikke er på listen.', 'Brug den godkendte konto, ikke din private.', 'Gem aldrig fortrolige tekster i en delt samtale.'] },
+  { n: 3, h: 'Kontrol af output', rule: 'Medarbejderen er ansvarlig for det, der bruges. AI-output kontrolleres, før det sendes eller træffes beslutninger på det.', todo: ['Læs svaret igennem og tjek tal, navne og henvisninger mod kilden.', 'Send aldrig AI-tekst til en kunde uden at have læst den.', 'Skriv i dokumentet, hvis AI har hjulpet med udkastet.'] },
+  { n: 4, h: 'Godkendte værktøjer', rule: 'Kun værktøjer på virksomhedens liste må bruges til arbejde.', todo: ['Tjek listen, før du prøver et nyt værktøj.', 'Foreslå nye værktøjer til den ansvarlige i stedet for at tilmelde dig selv.', 'Brug ikke gratis versioner til arbejdsopgaver.'] },
+];
+---
+<section class="sec policy" id="politik" aria-labelledby="h-politik" data-policy>
+  <div class="wrap">
+    <div class="sh">
+      <h2 id="h-politik">Fra politik til medarbejderinstruks.</h2>
+      <p>En AI-politik hjælper kun, hvis medarbejderen kan se, hvad den betyder på en almindelig tirsdag. Sådan folder jeg hvert punkt ud.</p>
+    </div>
+    <p class="ex1"><b>Eksempel</b> · Fiktiv Virksomhed ApS, uddrag af AI-politik</p>
+    <div class="pol-doc">
+      <ol>
+        {points.map((p, i) => (
+          <li class="pol-pt" data-open={i === 0 ? 'true' : undefined}>
+            <button type="button" class="pol-sum" aria-expanded="true" aria-controls={`pol-${p.n}`}>
+              <i>§ {p.n}</i><span><b>{p.h}</b><em>{p.rule}</em></span><s aria-hidden="true"></s>
+            </button>
+            <div class="pol-body" id={`pol-${p.n}`}>
+              <div>
+                <p class="lbl2">Det betyder for dig</p>
+                <ul>{p.todo.map(t => <li>{t}</li>)}</ul>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+    <p class="note">Opdigtet til illustration. Den rigtige politik tilpasses jeres værktøjer, data og arbejdsgange.</p>
+  </div>
+</section>

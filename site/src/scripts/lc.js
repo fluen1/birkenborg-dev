@@ -118,10 +118,15 @@
       const apply = () => {
         btns.forEach(x => x.setAttribute('aria-pressed', x === b));
         caps.forEach(c => (c.hidden = c.dataset.for !== b.dataset.id));
-        cur = b; load(b);
+        cur = b; load(b); if (gi) gi.textContent = idx() + 1;
       };
       vt(apply);
     }
+    const gi = $('[data-gi]', g);
+    const idx = () => btns.indexOf(cur);
+    const step = d => select(btns[(idx() + d + btns.length) % btns.length]);
+    $('.gprev', g)?.addEventListener('click', () => step(-1));
+    $('.gnext', g)?.addEventListener('click', () => step(1));
     btns.forEach(b => b.addEventListener('click', () => select(b)));
     pp.addEventListener('click', () => { vid.paused ? playSafe(vid) : vid.pause(); });
     vid.addEventListener('play', setPP); vid.addEventListener('pause', setPP);
@@ -135,48 +140,56 @@
   }
   $$('[data-gallery]').forEach(initGallery);
 
-  /* ---------- 4 · sådan tester jeg ---------- */
-  function initQA(q) {
-    const steps = $$('.qs', q);
-    let run = 0, started = false;
-    function set(i) { steps.forEach((s, k) => { s.classList.toggle('done', k < i); s.classList.toggle('on', k === i); }); }
-    async function play() {
-      const id = ++run;
-      set(-1);
-      await wait(rm ? 0 : 250);
-      for (let i = 0; i < steps.length; i++) {
-        if (id !== run) return;
-        set(i);
-        await wait(2000);
-      }
-      if (id === run) steps.forEach(s => { s.classList.remove('on'); s.classList.add('done'); });
-    }
-    const rp = $('.replay', q); if (rp) rp.addEventListener('click', play);
-    if (rm) { steps.forEach(s => s.classList.add('done')); return; }
-    steps.forEach(s => s.classList.remove('done', 'on'));
-    onView(q, v => { if (v && !started) { started = true; play(); } }, { threshold: .35 });
-  }
-  $$('[data-qa]').forEach(initQA);
+  /* ---------- film i hero: hentes først i viewport ---------- */
+  $$('[data-film]').forEach(fm => {
+    const v = $('video', fm), pp = $('.pp', fm);
+    let ready = false;
+    const setPP = () => { pp.textContent = v.paused ? 'Afspil' : 'Pause'; pp.setAttribute('aria-label', v.paused ? 'Afspil optagelsen' : 'Sæt optagelsen på pause'); };
+    const ensure = () => { if (ready) return; ready = true; const s = document.createElement('source'); s.src = v.dataset.src; s.type = 'video/webm'; v.appendChild(s); v.load(); };
+    pp.addEventListener('click', () => { ensure(); v.paused ? playSafe(v) : v.pause(); });
+    v.addEventListener('play', setPP); v.addEventListener('pause', setPP);
+    onView(fm, vis => {
+      if (vis) { if (!rm && !saveData) { ensure(); playSafe(v); } } else v.pause();
+    }, { threshold: .4, rootMargin: '0px 0px 80px 0px' });
+    setPP();
+  });
 
-  /* ---------- 5 · levende fagarkiv ---------- */
-  function initArkiv(a) {
-    const btns = $$('.topics button', a), panels = $$('.tpanel', a);
-    function live(p) { const v = $('.tviz', p); if (!v) return; v.classList.remove('live'); void v.getBoundingClientRect(); v.classList.add('live'); }
-    function pick(b) {
-      const t = b.dataset.t;
+  /* ---------- faner (rådgivning) ---------- */
+  $$('[data-tabs]').forEach(t => {
+    const tabs = $$('[role=tab]', t), pans = $$('[role=tabpanel]', t);
+    const pick = (b, focus) => {
       const apply = () => {
-        btns.forEach(x => x.setAttribute('aria-pressed', x === b));
-        panels.forEach(p => (p.hidden = p.dataset.t !== t));
-        live($(`.tpanel[data-t="${t}"]`, a));
+        tabs.forEach(x => { const on = x === b; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; });
+        pans.forEach(p => (p.hidden = p.id !== b.getAttribute('aria-controls')));
       };
-      vt(apply);
-    }
-    btns.forEach(b => b.addEventListener('click', () => { if (b.getAttribute('aria-pressed') !== 'true') pick(b); }));
-    if (rm) return;
-    let first = true;
-    onView(a, v => { if (v && first) { first = false; live(panels.find(p => !p.hidden)); } }, { threshold: .3 });
-  }
-  $$('[data-arkiv]').forEach(initArkiv);
+      vt(apply); if (focus) b.focus();
+    };
+    tabs.forEach((b, i) => {
+      b.addEventListener('click', () => pick(b));
+      b.addEventListener('keydown', e => {
+        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (d) { e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); }
+        if (e.key === 'Home') { e.preventDefault(); pick(tabs[0], true); }
+        if (e.key === 'End') { e.preventDefault(); pick(tabs[tabs.length - 1], true); }
+      });
+    });
+    if (location.hash === '#ai') pick(tabs[1]);
+  });
+
+  /* ---------- AI-politik: punkterne folder sig ud ---------- */
+  $$('[data-policy]').forEach(p => {
+    const pts = $$('.pol-pt', p);
+    const set = (pt, open) => { pt.classList.toggle('open', open); $('.pol-sum', pt).setAttribute('aria-expanded', open); };
+    pts.forEach(pt => $('.pol-sum', pt).addEventListener('click', () => { run++; set(pt, !pt.classList.contains('open')); }));
+    let run = 0, started = false;
+    if (rm) { pts.forEach(pt => set(pt, true)); return; }
+    pts.forEach(pt => set(pt, false));
+    onView(p, async v => {
+      if (!v || started) return; started = true;
+      const id = ++run;
+      for (const pt of pts) { if (id !== run) return; set(pt, true); await wait(1100); }
+    }, { threshold: .35 });
+  });
 
   /* ---------- samtykke til analytics (GA4 først efter accept) ---------- */
   const GA = 'G-ED5CV08513';
@@ -208,21 +221,29 @@
     const picks = $$('.areapick button');
     const ctx = $('.ctx');
     const sel = $('select[name=omraade]', f);
-    function pickArea(k) {
+    const pk = $('select[name=pakke]', f);
+    function pickArea(k, keepPkg) {
       const apply = () => {
         picks.forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
         if (ctx) { $('h3', ctx).textContent = contexts[k][0]; $('p', ctx).textContent = contexts[k][1]; }
-        if (picks.length) {
-          $$('option', sel).forEach(o => { o.hidden = o.dataset.k !== k; o.disabled = o.dataset.k !== k; });
-          const first = $$('option', sel).find(o => !o.disabled); if (first) sel.value = first.value;
-        }
+        $$('option', sel).forEach(o => { o.hidden = o.dataset.k !== k; o.disabled = o.dataset.k !== k; });
+        const first = $$('option', sel).find(o => !o.disabled); if (first) sel.value = first.value;
+        $$('option', pk).forEach(o => { const ok = o.dataset.k === 'all' || o.dataset.k === k; o.hidden = !ok; o.disabled = !ok; });
+        if (!keepPkg) pk.value = '';
       };
       vt(apply);
     }
     picks.forEach(b => b.addEventListener('click', () => pickArea(b.dataset.k)));
+    pk.addEventListener('change', () => {
+      const o = pk.selectedOptions[0];
+      if (o && o.dataset.area) { sel.value = o.dataset.area; }
+    });
     const q = new URLSearchParams(location.search);
-    const k0 = q.get('omraade') === 'ai' ? 'ai' : 'jura';
+    const pkg = q.get('pakke');
+    const pkgOpt = pkg && $$('option', pk).find(o => o.value === pkg);
+    const k0 = pkgOpt && pkgOpt.dataset.k !== 'all' ? pkgOpt.dataset.k : (q.get('omraade') === 'ai' ? 'ai' : 'jura');
     pickArea(k0);
+    if (pkgOpt) { pk.value = pkgOpt.value; if (pkgOpt.dataset.area) sel.value = pkgOpt.dataset.area; }
     const subj = q.get('emne'), ref = q.get('artikel');
     const ta = $('textarea', f);
     if (ta && (subj || ref) && !ta.value) ta.value = (subj ? 'Emne: ' + subj.slice(0, 120) + '\n' : '') + (ref ? 'Artikel: ' + ref.slice(0, 200) + '\n' : '') + '\n';
@@ -233,36 +254,46 @@
       const d = Object.fromEntries(new FormData(f).entries());
       if (d.website) return; // honeypot
       btn.disabled = true; st.textContent = 'Sender …'; st.className = 'status';
-      const body = { niche: 'smv', name: d.name, company: d.company, email: d.email, phone: '', message: 'Område: ' + d.omraade + '\n\n' + d.message, utm_source: q.get('utm_source') || '', utm_campaign: q.get('utm_campaign') || '' };
+      const pkgName = pk.selectedOptions[0] && pk.value ? pk.selectedOptions[0].textContent : '';
+      const body = { niche: 'smv', name: d.name, company: d.company, email: d.email, phone: '', message: 'Område: ' + d.omraade + (pkgName ? '\nPakke: ' + pkgName : '') + '\n\n' + d.message, utm_source: q.get('utm_source') || '', utm_campaign: q.get('utm_campaign') || '' };
       try {
         const r = await fetch('https://bot.birkenborg.dev/internal/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
         if (!r.ok) throw new Error(r.status);
         if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_niche: 'smv', lead_source: body.utm_source || 'direct' });
         st.textContent = 'Tak. Jeg vender tilbage med, hvad jeg har forstået, og hvad næste skridt er.'; st.className = 'status fok'; f.reset(); pickArea(k0);
       } catch (_) {
-        st.textContent = 'Noget gik galt. Skriv direkte til philip@birkenborg.dev.'; btn.disabled = false;
+        st.textContent = 'Noget gik galt. Skriv direkte til philip@birkenborg.dev.'; st.className = 'status ferr'; btn.disabled = false;
       }
     });
   });
 
-  /* ---------- skrifter: søgning og emnefilter ---------- */
-  $$('[data-archive]').forEach(a => {
-    const items = $$('[data-topic]', a), chips = $$('.chip2', a), inp = $('input[type=search]', a), cnt = $('[data-count]', a), none = $('[data-none]', a);
-    let topic = new URLSearchParams(location.search).get('emne') || '';
+  /* ---------- skrifter: søgning, emnefilter og «Vis flere» ---------- */
+  (() => {
+    const arc = $('[data-arc]'); if (!arc) return;
+    const items = $$('li', arc), chips = $$('.chip2'), inp = $('#q'), cnt = $('[data-count]'), none = $('[data-none]'), more = $('[data-more]');
+    const STEP = 12, HEAD = 7; // fremhævet + 6 kort, derefter kompakt liste
+    let topic = new URLSearchParams(location.search).get('emne') || '', shown = STEP;
     function apply() {
-      const t = (inp ? inp.value : '').trim().toLowerCase(); let n = 0;
-      items.forEach(i => { const ok = (!topic || i.dataset.topic === topic) && (!t || i.dataset.q.includes(t)); i.hidden = !ok; if (ok) n++; });
+      const t = (inp ? inp.value : '').trim().toLowerCase();
+      const filtering = !!(topic || t);
+      arc.classList.toggle('filtering', filtering);
+      const hits = items.filter(i => (!topic || i.dataset.topic === topic) && (!t || i.dataset.q.includes(t)));
+      const limit = filtering ? shown : HEAD + shown;
+      items.forEach(i => { i.hidden = true; });
+      hits.forEach((i, n) => { i.hidden = n >= limit; });
       chips.forEach(c => c.setAttribute('aria-pressed', (c.dataset.topic || '') === topic));
-      if (cnt) cnt.textContent = n; if (none) none.hidden = n > 0;
+      if (cnt) cnt.textContent = hits.length; if (none) none.hidden = hits.length > 0;
+      if (more) more.parentElement.hidden = hits.length <= limit;
     }
     chips.forEach(c => c.addEventListener('click', () => {
-      topic = c.dataset.topic || '';
+      topic = c.dataset.topic || ''; shown = STEP;
       const u = new URL(location.href); topic ? u.searchParams.set('emne', topic) : u.searchParams.delete('emne'); history.replaceState(null, '', u);
       vt(apply);
     }));
-    if (inp) inp.addEventListener('input', apply);
+    if (inp) inp.addEventListener('input', () => { shown = STEP; apply(); });
+    if (more) more.addEventListener('click', () => { shown += STEP; apply(); });
     apply();
-  });
+  })();
 
   /* ---------- video i løbende sektioner: pause uden for viewport ---------- */
   $$('video[data-lazy]').forEach(v => {
@@ -282,8 +313,9 @@
     map.forEach((_, id) => { const h = document.getElementById(id); if (h) io.observe(h); });
   }
   const rb = $('.readbar .trk i');
-  if (rb && !(CSS.supports && CSS.supports('animation-timeline: scroll()') && !rm)) {
-    const upd = () => { const h = document.documentElement; rb.style.setProperty('--rp', Math.min(1, h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight))); };
-    addEventListener('scroll', upd, { passive: true }); upd();
+  if (rb) {
+    let tick = false;
+    const upd = () => { tick = false; const h = document.documentElement; rb.style.setProperty('--rp', Math.min(1, h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)).toFixed(4)); };
+    addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true }); upd();
   }
 })();

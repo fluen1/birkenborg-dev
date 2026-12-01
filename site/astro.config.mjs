@@ -11,7 +11,7 @@ export default defineConfig({
     '/arbejd-sammen': '/raadgivning/',
     '/smv': '/raadgivning/',
     '/cv': '/om/#erfaring',
-    '/now': '/om/#lige-nu',
+    '/now': '/om/',
   },
   integrations: [sitemap({ filter: (page) => !page.includes('/undersoegelse') })],
   markdown: {

@@ -1,0 +1,50 @@
+---
+// Annoteret klausul, før og efter, med juridisk begrundelse. Annoteringerne tegnes ind ved scroll (CSS view-timeline).
+// Uden scroll-timeline, uden JS og med reduced-motion står alle markeringer færdigtegnet.
+const rows = [
+  {
+    n: 1,
+    before: ['Leverandøren er ', 'ikke ansvarlig for tab, uanset årsag', '.'],
+    after: ['Leverandørens ansvar er ', 'begrænset til de seneste 12 måneders betaling', ', dog ikke ved forsæt eller grov uagtsomhed.'],
+    title: 'Ansvaret har ingen grænse at stå på',
+    why: 'Ansvar for forsæt og grov uagtsomhed kan som udgangspunkt ikke fraskrives, og en så bred frasigelse risikerer at blive tilsidesat efter aftalelovens § 36. Jeg skriver en klar grænse ind, så begge parter ved, hvad risikoen koster.',
+    ref: 'Aftalelovens § 36',
+  },
+  {
+    n: 2,
+    before: ['Leverandøren må ', 'bruge kundens data til at forbedre sine tjenester', '.'],
+    after: ['Leverandøren behandler ', 'kundens data kun efter kundens instruks', ' i henhold til den vedlagte databehandleraftale.'],
+    title: 'Dine data bliver leverandørens råstof',
+    why: 'Bestemmer leverandøren selv formålet, bliver den dataansvarlig for den behandling og skal have sit eget grundlag. Du skal kunne forklare, hvorfor kundernes oplysninger ligger dér.',
+    ref: 'GDPR art. 28, stk. 10',
+  },
+  {
+    n: 3,
+    before: ['Aftalen ', 'kan opsiges af leverandøren med 14 dages varsel', ', men binder kunden i 12 måneder.'],
+    after: ['Leverandøren kan opsige med ', '6 måneders varsel', ', og kunden kan hente alle sine data i 30 dage efter ophør.'],
+    title: 'Kun den ene part kan gå',
+    why: 'Kort varsel for den ene part og binding for den anden giver en skæv aftale. Midt i driften står du uden system og uden dine data. Jeg lægger et rimeligt varsel og en exit-ret ind.',
+    ref: 'Ophør og exit',
+  },
+];
+---
+<section class="sec clause" id="klausul" aria-labelledby="h-klausul">
+  <div class="wrap">
+    <div class="sh">
+      <h2 id="h-klausul">En klausul, før og efter.</h2>
+      <p>Sådan ser det ud, når jeg gennemgår en leverandøraftale: hvad der står, hvad det koster dig, og hvad jeg ville have skrevet i stedet.</p>
+    </div>
+    <p class="ex1"><b>Eksempel</b> · Fiktiv Virksomhed ApS, leverandøraftale for et it-system</p>
+    <div class="cl-head" aria-hidden="true"><span>Før</span><span>Efter</span><span>Hvorfor</span></div>
+    <div class="cl-rows">
+      {rows.map(r => (
+        <article class="cl-row" style={`--k:${r.n}`}>
+          <div class="cl-col before"><span class="lab">Før</span><p>{r.before[0]}<mark class="mk-b">{r.before[1]}</mark>{r.before[2]}</p></div>
+          <div class="cl-col after"><span class="lab">Efter</span><p>{r.after[0]}<mark class="mk-a">{r.after[1]}</mark>{r.after[2]}</p></div>
+          <div class="cl-col why"><span class="lab">Hvorfor</span><h3><i>{r.n}</i>{r.title}</h3><p>{r.why}</p><small class="ref">{r.ref}</small></div>
+        </article>
+      ))}
+    </div>
+    <p class="note">Opdigtet til illustration. Ingen afgørelse af din sag; en rigtig gennemgang læser hele aftalen.</p>
+  </div>
+</section>

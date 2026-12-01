@@ -1,5 +1,6 @@
 ---
 // Filmisk produktgalleri: kun det valgte klip spiller, intet hentes før scroll.
+// Alle miniaturer er synlige (ingen afskæring), og der er synlig navigation (forrige/næste og tæller).
 interface Item { id: string; kind: 'video' | 'text'; v?: string; poster?: string; url?: string; tag: string; title: string; text: string; bullets: string[]; link?: [string, string]; big?: string; note?: string }
 interface Props { items: Item[]; heading: string; intro: string; id?: string }
 const { items, heading, intro, id = 'film' } = Astro.props;
@@ -7,19 +8,24 @@ const first = items[0];
 ---
 <section class="sec dark film" id={id} aria-labelledby={`${id}-h`} data-gallery>
   <div class="wrap">
-    <div class="sh"><span class="eyebrow"><b>Film</b> optaget, ikke illustreret</span><h2 id={`${id}-h`}>{heading}</h2><p set:html={intro} /></div>
+    <div class="sh"><h2 id={`${id}-h`}>{heading}</h2><p set:html={intro} /></div>
     <div class="stagev">
       <div>
         <div class="screen">
           <div class="bar2"><span class="tc-l">{first.url}</span><span class="tc-r">{first.tag}</span></div>
-          <div class="vid"><video muted playsinline loop preload="none" poster={first.poster} width="960" height="600" aria-label={`Skærmoptagelse: ${first.title}`}></video><button class="pp" type="button" aria-label="Afspil optagelsen">Afspil</button></div>
+          <div class="vid"><video muted playsinline loop preload="none" poster={first.poster} width="640" height="400" aria-label={`Skærmoptagelse: ${first.title}`}></video><button class="pp" type="button" aria-label="Afspil optagelsen">Afspil</button></div>
           <div class="txtframe" hidden><div><b></b><span></span></div></div>
         </div>
-        <div class="picker" role="group" aria-label="Vælg optagelse" style="margin-top:12px">
+        <div class="gnav">
+          <button type="button" class="gprev" aria-label="Forrige optagelse">←</button>
+          <span class="gcount" aria-live="polite"><b data-gi>1</b> / {items.length}</span>
+          <button type="button" class="gnext" aria-label="Næste optagelse">→</button>
+        </div>
+        <div class="picker" role="group" aria-label="Vælg optagelse">
           {items.map((it, i) => (
             <button type="button" data-id={it.id} data-kind={it.kind} aria-pressed={i === 0 ? 'true' : 'false'} data-v={it.v} data-poster={it.poster} data-url={it.url} data-tag={it.tag} data-title={it.title} data-big={it.big} data-note={it.note}>
-              {it.poster ? <img src={it.poster} alt="" width="72" height="45" loading="lazy" /> : <span class="th">privat</span>}
-              <span>{it.title}<small>{it.tag}</small></span>
+              {it.poster ? <img src={it.poster} alt="" width="80" height="50" loading="lazy" /> : <span class="th">privat</span>}
+              <span class="pt">{it.title}<small>{it.tag}</small></span>
             </button>
           ))}
         </div>

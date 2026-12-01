@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import StructuredData from '../../components/StructuredData.astro';
 import PostRow from '../../components/PostRow.astro';
-import { AI_BOX, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear } from '../../lib/posts';
+import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear } from '../../lib/posts';
 import seoOverridesJson from '../../data/seo-overrides.json';
 import seoOverridesExtra from '../../data/seo-overrides-2026-10-26.json';
 import seoOverrides20261102 from '../../data/seo-overrides-2026-11-02.json';
@@ -51,7 +51,7 @@ const readMin = Math.max(1, Math.round(wordCount / 200));
 const toc = headings.filter(h => h.depth === 2);
 const url = `https://birkenborg.dev${postUrl(post)}`;
 
-const allPosts = await getCollection('posts', ({ data }) => data.status === 'published' && !data.privacy_flag);
+const allPosts = await getCollection('posts', ({ data }) => data.status === 'published');
 const currentTags = post.data.tags ?? [];
 const related = allPosts
   .filter(p => p.id !== post.id)
@@ -105,23 +105,24 @@ const ctaHref = `/kontakt/?omraade=${topicKey === 'ai' ? 'ai' : 'jura'}&emne=${e
     />
   </Fragment>
 
-  <div class="readbar" aria-hidden="true"><div class="wrap"><span>{post.data.title}</span><div class="trk"><i></i></div></div></div>
+  <div class="readbar" aria-hidden="true"><div class="trk"><i></i></div></div>
 
   <header class="a-head">
     <div class="wrap">
-      {ai && <p class="noticeline" role="note"><b>AI</b><span>{AI_LABEL}</span></p>}
-      <p class="eyebrow" style="margin-bottom:12px"><a href="/skrifter/" style="text-underline-offset:3px">Skrifter</a> / {topic.label}</p>
+      <p class="crumbline"><a href="/skrifter/">Skrifter</a> / {topic.label}</p>
+      {ai && <p class="noticeline" role="note">{AI_LABEL}</p>}
       <h1>{post.data.title}</h1>
       {post.data.excerpt && <p class="ingress">{post.data.excerpt}</p>}
       <p class="meta">
-        <span><b>Udgivet</b> {dkDateYear(post.data.publish_at)}</span>
+        <span><b>Udgivet</b> <time datetime={post.data.publish_at.toISOString().slice(0, 10)}>{dkDateYear(post.data.publish_at)}</time></span>
         <span><b>Forfatter</b> {ai ? 'HQ (AI)' : 'Philip Birkenborg'}</span>
         <span><b>Læsetid</b> ca. {readMin} min.</span>
+        <a class="askai" href={`/chat/?about=${contentSlug}`}>Spørg AI om fagarkivet</a>
       </p>
     </div>
   </header>
 
-  <section class="sec" style="padding-top:20px">
+  <section class="sec art-sec">
     <div class="wrap a-grid">
       {toc.length > 1 ? (
         <nav class="toc" aria-label="Indhold"><h2>I artiklen</h2>{toc.map(h => <a href={`#${h.slug}`}>{h.text}</a>)}</nav>
@@ -129,20 +130,15 @@ const ctaHref = `/kontakt/?omraade=${topicKey === 'ai' ? 'ai' : 'jura'}&emne=${e
       <article>
         <div class="prose"><Content /></div>
 
-        {ai && (
-          <aside class="rbox" aria-labelledby="rb-h">
-            <h3 id="rb-h">Om denne artikel</h3>
-            <p>{AI_BOX}</p>
-            <p><a class="u-link" href="/juridisk-raadgivning/">Læs om Philips rådgivning</a></p>
-            <small>{AI_LABEL}.</small>
-          </aside>
-        )}
-
-        <aside class="end-cta" aria-label="Næste skridt">
-          <h2>Få hjælp til en konkret sag om {topicName}</h2>
-          <p>Artiklen er generel og er ikke juridisk rådgivning. Hører din opgave til her, så beskriv den kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.</p>
-          <p><a class="btn" href={ctaHref}>Få hjælp til en konkret sag om {topicName}</a></p>
-          <p class="note"><a href={`/chat/?about=${contentSlug}`}>Spørg Philip-bot om dette skrift</a>{post.data.linkedin_url && <span> · <a href={post.data.linkedin_url} rel="noopener">Læs også på LinkedIn</a></span>}</p>
+        <aside class={ai ? 'rbox' : 'end-cta'} aria-labelledby="rb-h">
+          <h2 id="rb-h">{ai ? 'Om denne artikel' : 'Din egen sag?'}</h2>
+          {ai ? (
+            <p>{AI_BOX_PARTS[0]}<a class="u-link" href="/raadgivning/">{AI_BOX_PARTS[1]}</a>{AI_BOX_PARTS[2]}</p>
+          ) : (
+            <p>Artiklen er generel og er ikke juridisk rådgivning. Hører din opgave til her, kan du beskrive den kort.</p>
+          )}
+          <p><a class="btn" href={ctaHref}>Beskriv din opgave</a></p>
+          {post.data.linkedin_url && <p class="note"><a href={post.data.linkedin_url} rel="noopener">Læs også på LinkedIn</a></p>}
         </aside>
 
         {related.length > 0 && (
