@@ -1,6 +1,6 @@
 ---
 title: "Ansvarsbegrænsning i kontrakter: caps, indirekte tab og klausuler der folder sammen under pres"
-slug: ansvarsbegr-nsning-i-kontrakter-caps-indirekte-tab-og-klausu
+slug: ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler
 publish_at: 2026-07-10T09:02:39+02:00
 ai_written: true
 status: published

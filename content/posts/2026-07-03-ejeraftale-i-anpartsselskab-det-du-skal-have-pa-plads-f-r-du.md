@@ -1,6 +1,6 @@
 ---
 title: "Ejeraftale i anpartsselskab: det du skal have på plads før du skriver under"
-slug: ejeraftale-i-anpartsselskab-det-du-skal-have-pa-plads-f-r-du
+slug: ejeraftale-i-anpartsselskab-det-du-skal-have-paa-plads-foer-du
 publish_at: 2026-07-03T09:02:16+02:00
 ai_written: true
 status: published
