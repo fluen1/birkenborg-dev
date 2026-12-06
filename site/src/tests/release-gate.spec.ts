@@ -32,7 +32,7 @@ for (const width of [390, 1280]) {
 test('mærkning og forbehold er intakte', async ({ page }) => {
   await page.goto('/raadgivning/');
   await expect(page.locator('main')).toContainText('Kun for virksomheder');
-  await expect(page.locator('main')).toContainText('Der lægges ikke moms oven i');
+  await expect(page.locator('main')).toContainText('Alle priser er ekskl. moms');
   for (const url of ['/juridisk-raadgivning/', '/ai-raadgivning/', '/kontakt/']) {
     await page.goto(url);
     await expect(page.locator('.notadv')).toContainText('ikke advokat');
@@ -56,24 +56,75 @@ test('forsiden: eksempel/fiktiv højst én gang i hero-kortet, navn øverst, ing
 test('pakke-forvalg i kontaktformularen', async ({ page }) => {
   await page.goto('/kontakt/?pakke=ai-regler');
   await expect(page.locator('#f-p')).toHaveValue('ai-regler');
-  await expect(page.locator('#f-o')).toHaveValue('AI-regler for medarbejdere');
   await page.goto('/kontakt/?pakke=kontrakt-tjek');
   await expect(page.locator('#f-p')).toHaveValue('kontrakt-tjek');
-  await expect(page.locator('#f-o')).toHaveValue('Kontrakter');
+  await page.goto('/kontakt/?pakke=fast-jurist');
+  await expect(page.locator('#f-p')).toHaveValue('fast-jurist');
+  const groups = await page.locator('#f-p optgroup').evaluateAll(els => els.map(e => e.getAttribute('label')));
+  expect(groups).toEqual(['Er du i tvivl?', 'Ejere og selskab', 'Jeg skal ansætte', 'En medarbejder skal stoppe', 'Jeg skal skrive under', 'Salg, data og AI', 'Fast jurist']);
+});
+
+test('CVR-nummer er påkrævet og skal være 8 cifre', async ({ page }) => {
+  await page.goto('/kontakt/');
+  await expect(page.locator('#f-c')).toHaveAttribute('required', '');
+  await page.fill('#f-n', 'Test');
+  await page.fill('#f-v', 'Test ApS');
+  await page.fill('#f-e', 'test@example.dk');
+  await page.fill('#f-m', 'Test');
+  await page.fill('#f-c', '1234');
+  await page.click('button[type=submit]');
+  await expect(page.locator('#f-c')).toHaveJSProperty('validity.valid', false);
+  await expect(page.locator('.status')).not.toContainText('Tak.');
+});
+
+test('prisside: alle ydelser har en Bestil-knap, ingen fra-priser, ingen gamle formuleringer', async ({ page }) => {
+  await page.goto('/raadgivning/');
+  const btns = await page.locator('.pitem .btn').evaluateAll(els => els.map(e => [e.getAttribute('href'), e.textContent?.trim()]));
+  expect(btns.length).toBe(20);
+  for (const [href, txt] of btns) {
+    expect(href).toMatch(/^\/kontakt\/\?pakke=[a-z0-9-]+$/);
+    expect(txt).toMatch(/^Bestil /);
+  }
+  const text = await page.locator('main').innerText();
+  expect(text).toContain('Levering inden for 5 hverdage');
+  expect(text).toContain('AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.');
+  expect(text).toContain('De første 5 kunder får 20 % rabat');
+  expect(text).not.toMatch(/\bfra \d/i);
+  await expect(page.locator('.pitem').first()).toContainText('995');
+  await expect(page.locator('#pakke-fast-jurist')).toContainText('595');
+});
+
+test('ingen gamle formuleringer på sitet', async ({ page }) => {
+  for (const url of ['/', '/raadgivning/', '/juridisk-raadgivning/', '/ai-raadgivning/', '/ai-tjek/', '/kontakt/', '/forretningsbetingelser/']) {
+    await page.goto(url);
+    const text = await page.locator('body').innerText();
+    expect(text, url).not.toContain('Ingen timepris og intet abonnement');
+    expect(text, url).not.toContain('lægges ikke moms oven i');
+    expect(text, url).not.toContain('ikke momsregistreret');
+  }
+});
+
+test('forsiden: ny H1, fire priskort og ingen artikelfeed', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('h1')).toHaveText('Erhvervsjurist til fast pris for nye og små virksomheder.');
+  await expect(page.locator('.pricards .pcard')).toHaveCount(4);
+  const hrefs = await page.locator('.pricards .pcard').evaluateAll(els => els.map(e => e.getAttribute('href')));
+  expect(hrefs).toEqual(['/kontakt/?pakke=spoerg-erhvervsjurist', '/kontakt/?pakke=ansaettelseskontrakt', '/kontakt/?pakke=kontrakt-tjek', '/kontakt/?pakke=startpakke-aps']);
+  await expect(page.locator('.arkteaser')).toHaveCount(0);
+  await expect(page.locator('.hero .who')).toContainText('Jurist, cand.merc.jur.');
+  await expect(page.locator('a[href="/raadgivning/"]').first()).toBeVisible();
 });
 
 test('pakkekort sender videre med ?pakke=', async ({ page }) => {
   await page.goto('/juridisk-raadgivning/');
-  const hrefs = await page.locator('.pkg .btn').evaluateAll(els => els.map(e => e.getAttribute('href')));
-  expect(hrefs).toEqual(['/kontakt/?pakke=kontrakt-tjek', '/kontakt/?pakke=ansaettelsespakke']);
-});
-
-test('faner på /raadgivning skifter leverance', async ({ page }) => {
-  await page.goto('/raadgivning/');
-  await expect(page.locator('#pan-jura')).toBeVisible();
-  await page.click('#tab-ai');
-  await expect(page.locator('#pan-ai')).toBeVisible();
-  await expect(page.locator('#pan-jura')).toBeHidden();
+  const hrefs = await page.locator('.pitem .btn').evaluateAll(els => els.map(e => e.getAttribute('href')));
+  expect(hrefs.length).toBeGreaterThan(15);
+  expect(hrefs).toContain('/kontakt/?pakke=kontrakt-tjek');
+  expect(hrefs).toContain('/kontakt/?pakke=ansaettelseskontrakt');
+  for (const h of hrefs) expect(h).toMatch(/^\/kontakt\/\?pakke=[a-z0-9-]+$/);
+  await page.goto('/ai-raadgivning/');
+  const ai = await page.locator('.pitem .btn').evaluateAll(els => els.map(e => e.getAttribute('href')));
+  expect(ai).toContain('/kontakt/?pakke=ai-regler');
 });
 
 test('/skrifter: filter lige under overskrift, datoer med årstal, ordret AI-mærke', async ({ page }) => {
@@ -123,15 +174,11 @@ test('portræt vises, når philip.jpg findes', async ({ page }) => {
 
 test('svartid, leveringstid og nye fagområder', async ({ page }) => {
   await page.goto('/kontakt/');
-  await expect(page.locator('form')).toContainText('Du får svar inden for 1 hverdag.');
-  const opts = await page.locator('#f-o option').allTextContents();
-  expect(opts).toEqual(expect.arrayContaining(['Selskabsret', 'Andet formueretligt']));
-  for (const url of ['/juridisk-raadgivning/', '/ai-raadgivning/']) {
-    await page.goto(url);
-    const txt = await page.locator('main').innerText();
-    expect((txt.match(/Leveringstid aftales, når opgaven bekræftes\./g) ?? []).length, url).toBe(1);
-  }
+  await expect(page.locator('form')).toContainText('Du får svar inden for 2 hverdage.');
+  const opts = await page.locator('#f-p option').allTextContents();
+  expect(opts.join('|')).toContain('Ejeraftale');
   await page.goto('/juridisk-raadgivning/');
-  await expect(page.locator('main')).toContainText('Selskabsret og andre formueretlige opgaver løses på tilbud');
+  await expect(page.locator('main')).toContainText('Levering inden for 5 hverdage');
+  await expect(page.locator('main')).toContainText('1.250 kr./t ekskl. moms');
   expect((await page.locator('body').innerText()).toLowerCase()).not.toContain('inkasso');
 });
