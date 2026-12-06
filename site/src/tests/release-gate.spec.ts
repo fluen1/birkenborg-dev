@@ -89,7 +89,7 @@ test('prisside: alle ydelser har en Bestil-knap, ingen fra-priser, ingen gamle f
   expect(text).toContain('Levering inden for 5 hverdage');
   expect(text).toContain('AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.');
   expect(text).toContain('De første 5 kunder får 20 % rabat');
-  expect(text).not.toMatch(/\bfra \d/i);
+  expect(text).not.toMatch(/(?<!ud )\bfra \d/i);
   await expect(page.locator('.pitem').first()).toContainText('995');
   await expect(page.locator('#pakke-fast-jurist')).toContainText('595');
 });

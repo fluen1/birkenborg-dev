@@ -37,7 +37,7 @@ const shown = GROUPS.filter(g => groups.includes(g.id));
 ))}
 {tilbud && (
   <div class="pfoot2">
-    <p class="tilbud-rabat"><b>Tilbud:</b> {TILBUD}</p>
-    <p class="price-note">Kun for virksomheder · {MOMS} {TIMEPRIS} <a href="/forretningsbetingelser/">Forretningsbetingelser</a></p>
+    <p class="tilbud-rabat"><b>Tilbud:</b>{' '}{TILBUD}</p>
+    <p class="price-note">Kun for virksomheder · {MOMS}{' '}{TIMEPRIS}{' '}<a href="/forretningsbetingelser/">Forretningsbetingelser</a></p>
   </div>
 )}
