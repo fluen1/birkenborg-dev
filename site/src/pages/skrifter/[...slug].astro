@@ -61,7 +61,9 @@ const related = allPosts
   .slice(0, 3)
   .map(r => r.p);
 const topicName = topic.label.toLowerCase();
-const ctaHref = `/kontakt/?omraade=${topicKey === 'ai' ? 'ai' : 'jura'}&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
+const ctaPackage = topicKey === 'ansaettelse' ? 'ansaettelsespakke' : topicKey === 'ai' ? 'ai-regler' : 'kontrakt-tjek';
+const serviceHref = topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/';
+const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
 ---
 <Base title={pageTitle}>
   <Fragment slot="head">
@@ -78,7 +80,7 @@ const ctaHref = `/kontakt/?omraade=${topicKey === 'ai' ? 'ai' : 'jura'}&emne=${e
       data={{
         headline: post.data.title,
         datePublished: post.data.publish_at.toISOString(),
-        dateModified: post.data.publish_at.toISOString(),
+        dateModified: (post.data.updated ?? post.data.publish_at).toISOString(),
         author: ai
           ? { '@type': 'Organization', name: 'HQ (AI-system hos Birkenborg Rådgivning)' }
           : { '@type': 'Person', name: 'Philip Birkenborg', url: 'https://birkenborg.dev/' },
@@ -117,7 +119,7 @@ const ctaHref = `/kontakt/?omraade=${topicKey === 'ai' ? 'ai' : 'jura'}&emne=${e
         <span><b>Udgivet</b> <time datetime={post.data.publish_at.toISOString().slice(0, 10)}>{dkDateYear(post.data.publish_at)}</time></span>
         <span><b>Forfatter</b> {ai ? 'HQ (AI)' : 'Philip Birkenborg'}</span>
         <span><b>Læsetid</b> ca. {readMin} min.</span>
-        <a class="askai" href={`/chat/?about=${contentSlug}`}>Spørg AI om fagarkivet</a>
+        <a class="askai" rel="nofollow" href={`/chat/?about=${contentSlug}`}>Spørg AI om fagarkivet</a>
       </p>
     </div>
   </header>
@@ -138,6 +140,7 @@ const ctaHref = `/kontakt/?omraade=${topicKey === 'ai' ? 'ai' : 'jura'}&emne=${e
             <p>Artiklen er generel og er ikke juridisk rådgivning. Hører din opgave til her, kan du beskrive den kort.</p>
           )}
           <p><a class="btn" href={ctaHref}>Beskriv din opgave</a></p>
+          <p class="note">Se <a class="u-link" href={serviceHref}>{topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser'}</a> eller <a class="u-link" href={`/kontakt/?pakke=${ctaPackage}`}>bestil direkte</a>.</p>
           {post.data.linkedin_url && <p class="note"><a href={post.data.linkedin_url} rel="noopener">Læs også på LinkedIn</a></p>}
         </aside>
 

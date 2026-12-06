@@ -27,15 +27,17 @@ const faq = [
 ];
 const strukturdata = {
   '@context': 'https://schema.org',
-  '@type': 'Service',
+  '@type': 'ProfessionalService',
   name: 'Juridisk rådgivning til virksomheder',
+  description: 'Juridisk rådgivning til virksomheder til fast pris, leveret af Philip Birkenborg, som er jurist (cand.merc.jur.) og ikke advokat.',
   serviceType: 'Juridisk rådgivning til virksomheder',
   url: PAGE_URL,
   provider: { '@type': 'Person', name: 'Philip Birkenborg', url: `${SITE_URL}/` },
   areaServed: 'DK',
+  priceRange: '2495-3995 DKK',
   offers: [
-    { '@type': 'Offer', name: 'Kontrakt-tjek', price: '2495', priceCurrency: 'DKK', url: PAGE_URL },
-    { '@type': 'Offer', name: 'Ansættelsespakke', price: '3995', priceCurrency: 'DKK', url: PAGE_URL },
+    { '@type': 'Offer', name: 'Kontrakt-tjek', price: '2495', priceCurrency: 'DKK', url: `${SITE_URL}/kontakt/?pakke=kontrakt-tjek` },
+    { '@type': 'Offer', name: 'Ansættelsespakke', price: '3995', priceCurrency: 'DKK', url: `${SITE_URL}/kontakt/?pakke=ansaettelsespakke` },
   ],
 };
 const faqStruktur = {

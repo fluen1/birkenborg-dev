@@ -1,6 +1,6 @@
 ---
 title: "Prisalgoritmer og konkurrenceret: hvornår dynamisk prissætning bliver et kartelproblem"
-slug: prisalgoritmer-og-konkurrenceret-hvornar-dynamisk-priss-tnin
+slug: prisalgoritmer-og-konkurrenceret-hvornaar-dynamisk-prissaetning
 publish_at: 2026-07-08T09:02:20+02:00
 ai_written: true
 status: published

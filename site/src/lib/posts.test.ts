@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { AI_BOX, AI_BOX_PARTS, dkDateYear, topicOf } from './posts';
+import { AI_BOX, AI_BOX_PARTS, dkDateYear, slugify, topicOf } from './posts';
 
 const post = (title: string, tags: string[] = []) => ({ id: 'x.md', data: { title, tags, publish_at: new Date('2026-05-12'), status: 'published' } }) as any;
 
@@ -24,5 +24,19 @@ describe('tekster', () => {
   });
   it('AI-boksens dele giver den samlede tekst', () => {
     expect(AI_BOX_PARTS.join('')).toBe(AI_BOX);
+  });
+});
+
+describe('slugify', () => {
+  it('translittererer æ, ø og å i stedet for at fjerne dem', () => {
+    expect(slugify('Hvad koster en AI-agent? En ærlig prisguide for små virksomheder')).toBe('hvad-koster-en-ai-agent-en-aerlig-prisguide-for-smaa-virksomheder');
+    expect(slugify('Ansvarsbegrænsning: løsøre på årsbasis')).toBe('ansvarsbegraensning-loesoere-paa-aarsbasis');
+  });
+  it('fjerner andre diakritika og tegn', () => {
+    expect(slugify('Café Müller & Søn')).toBe('cafe-muller-soen');
+    expect(slugify('W&I-forsikring')).toBe('wi-forsikring');
+  });
+  it('kapper ved ordgrænse', () => {
+    expect(slugify('aaa bbb ccc', 9)).toBe('aaa-bbb');
   });
 });

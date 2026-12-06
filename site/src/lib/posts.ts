@@ -14,6 +14,21 @@ export const TOPICS: { key: TopicKey; label: string; lead: string }[] = [
   { key: 'andet', label: 'Øvrige emner', lead: 'Selskabsret, moms, ledelsesansvar, insolvens, erhvervsleje og andet.' },
 ];
 
+// Translittererer dansk (æ→ae, ø→oe, å→aa) og andre diakritika i stedet for at lade dem blive til bindestreger.
+export function slugify(input: string, maxLen = 80): string {
+  const base = input
+    .toLowerCase()
+    .replace(/æ/g, 'ae')
+    .replace(/ø/g, 'oe')
+    .replace(/å/g, 'aa')
+    .replace(/&/g, '')
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return base.length > maxLen ? base.slice(0, maxLen).replace(/-[^-]*$/, '') : base;
+}
+
 type PostLike = { id: string; data: { slug?: string; title: string; tags: string[]; ai_written?: boolean; publish_at: Date; excerpt?: string } };
 
 export const postSlug = (p: PostLike) => p.data.slug ?? p.id.replace(/\.md$/, '');

@@ -1,0 +1,39 @@
+# Birkenborg Rådgivning
+
+> Juridisk rådgivning og AI-rådgivning til virksomheder (B2B) til fast pris, uden timepris. Rådgiveren, Philip Birkenborg, er jurist (cand.merc.jur.) og ikke advokat. Siden drives af CopenAI v/Philip Birkenborg Andersen, CVR 42767107. Kun for virksomheder. CopenAI er ikke momsregistreret, så der lægges ikke moms oven i priserne.
+
+## Ydelser
+
+- [Juridisk rådgivning til virksomheder](https://birkenborg.dev/juridisk-raadgivning/): kontrakter og formueret, selskabsret, ansættelse, GDPR/compliance og AI-aftaler.
+- [AI-rådgivning](https://birkenborg.dev/ai-raadgivning/): AI-regler for medarbejdere til fast pris, og AI-løsninger, der bygges.
+- [Rådgivning, overblik](https://birkenborg.dev/raadgivning/): begge områder samlet.
+- [Kontakt](https://birkenborg.dev/kontakt/): beskriv opgaven kort og få svar inden for 1 hverdag. Der er også en gratis afklaring på 20 minutter.
+
+## Pakker og priser (DKK, kun virksomheder)
+
+- [Kontrakt-tjek](https://birkenborg.dev/kontakt/?pakke=kontrakt-tjek): 2.495 kr. Risikovurdering af én afgrænset standardaftale med konkrete rettelsesforslag.
+- [Ansættelsespakke](https://birkenborg.dev/kontakt/?pakke=ansaettelsespakke): 3.995 kr. Én tilpasset ansættelseskontrakt og en gennemgang af de centrale vilkår.
+- [AI-regler for medarbejdere](https://birkenborg.dev/kontakt/?pakke=ai-regler): 6.495 kr. AI-politik, retningslinjer for data og 1 times undervisning af medarbejderne.
+
+## Om jurist, ikke advokat
+
+Philip Birkenborg er jurist, ikke advokat. Det betyder blandt andet, at der ikke er advokatens tavshedsprivilegium, og at ansvaret er afgrænset i forretningsbetingelserne. Se [Jurist, ikke advokat](https://birkenborg.dev/juridisk-raadgivning/#ikke-advokat) og [Om Philip](https://birkenborg.dev/om/).
+
+## Udvalgte skrifter
+
+Mange skrifter er udarbejdet af HQ (et AI-system) og er mærket som ikke gennemgået af Philip. De er generelle og ikke juridisk rådgivning.
+
+- [Kundeklausuler og konkurrenceklausuler](https://birkenborg.dev/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/)
+- [Ansvarsbegrænsning i kontrakter](https://birkenborg.dev/skrifter/ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler/)
+- [Misligholdelse af kontrakt](https://birkenborg.dev/skrifter/misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge/)
+- [Force majeure-klausulen](https://birkenborg.dev/skrifter/force-majeure-klausulen-skrevet-til-den-forrige-krise/)
+- [Er en hensigtserklæring bindende?](https://birkenborg.dev/skrifter/er-en-hensigtserklaering-bindende-hvad-du-faktisk-forpligter/)
+- [Ejeraftale i anpartsselskab](https://birkenborg.dev/skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-paa-plads-foer-du/)
+- [Ledelsesrettens grænser](https://birkenborg.dev/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/)
+- [Bortvisning: grundlaget og processen](https://birkenborg.dev/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/)
+- [Medarbejdere bruger AI-værktøjer: din politik afgør risikoen](https://birkenborg.dev/skrifter/medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det/)
+- [Bestyrelsesansvarsforsikring: hvad dækker den?](https://birkenborg.dev/skrifter/bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad/)
+
+## Alle skrifter
+
+- [Skrifter](https://birkenborg.dev/skrifter/) og [RSS](https://birkenborg.dev/rss.xml)

@@ -20,13 +20,15 @@ const faq = [
 ];
 const strukturdata = {
   '@context': 'https://schema.org',
-  '@type': 'Service',
+  '@type': 'ProfessionalService',
   name: 'AI-rådgivning',
+  description: 'AI-rådgivning til virksomheder: AI-regler for medarbejdere til fast pris og AI-løsninger, der bygges. Leveret af Philip Birkenborg, som er jurist (cand.merc.jur.) og ikke advokat.',
   serviceType: 'AI-rådgivning og implementering af AI-løsninger til virksomheder',
   url: PAGE_URL,
   provider: { '@type': 'Person', name: 'Philip Birkenborg', url: `${SITE_URL}/` },
   areaServed: 'DK',
-  offers: [{ '@type': 'Offer', name: 'AI-regler for medarbejdere', price: '6495', priceCurrency: 'DKK', url: PAGE_URL }],
+  priceRange: '6495 DKK',
+  offers: [{ '@type': 'Offer', name: 'AI-regler for medarbejdere', price: '6495', priceCurrency: 'DKK', url: `${SITE_URL}/kontakt/?pakke=ai-regler` }],
 };
 const faqStruktur = {
   '@context': 'https://schema.org',

@@ -1,6 +1,6 @@
 ---
 title: "Hvad koster en AI-agent? En ærlig prisguide for små virksomheder"
-slug: hvad-koster-en-ai-agent-en-rlig-prisguide-for-sma-virksomhed
+slug: hvad-koster-en-ai-agent-en-aerlig-prisguide-for-smaa-virksomhed
 publish_at: 2026-06-29T09:02:12+02:00
 ai_written: true
 status: published

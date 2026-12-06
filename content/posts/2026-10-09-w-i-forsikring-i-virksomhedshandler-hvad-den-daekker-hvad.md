@@ -1,6 +1,6 @@
 ---
 title: "W&I-forsikring i virksomhedshandler: hvad den dækker, hvad den ikke dækker, og hvornår den er pengene værd"
-slug: w-i-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad
+slug: wi-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad
 publish_at: 2026-10-09T09:02:12+02:00
 ai_written: true
 status: published

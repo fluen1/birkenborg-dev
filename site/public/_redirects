@@ -13,3 +13,15 @@
 /cv/             /om/#erfaring    301
 /now             /om/     301
 /now/            /om/     301
+
+# Slugs med mistede æ/ø/å rettet (2026-12-06). 301 fra de gamle, ødelagte slugs.
+/skrifter/hvad-koster-en-ai-agent-en-rlig-prisguide-for-sma-virksomhed    /skrifter/hvad-koster-en-ai-agent-en-aerlig-prisguide-for-smaa-virksomhed/    301
+/skrifter/hvad-koster-en-ai-agent-en-rlig-prisguide-for-sma-virksomhed/   /skrifter/hvad-koster-en-ai-agent-en-aerlig-prisguide-for-smaa-virksomhed/    301
+/skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-pa-plads-f-r-du    /skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-paa-plads-foer-du/    301
+/skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-pa-plads-f-r-du/   /skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-paa-plads-foer-du/    301
+/skrifter/prisalgoritmer-og-konkurrenceret-hvornar-dynamisk-priss-tnin    /skrifter/prisalgoritmer-og-konkurrenceret-hvornaar-dynamisk-prissaetning/    301
+/skrifter/prisalgoritmer-og-konkurrenceret-hvornar-dynamisk-priss-tnin/   /skrifter/prisalgoritmer-og-konkurrenceret-hvornaar-dynamisk-prissaetning/    301
+/skrifter/ansvarsbegr-nsning-i-kontrakter-caps-indirekte-tab-og-klausu    /skrifter/ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler/   301
+/skrifter/ansvarsbegr-nsning-i-kontrakter-caps-indirekte-tab-og-klausu/   /skrifter/ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler/   301
+/skrifter/w-i-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad       /skrifter/wi-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad/           301
+/skrifter/w-i-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad/      /skrifter/wi-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad/           301
