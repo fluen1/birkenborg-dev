@@ -1,41 +1,69 @@
 ---
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
-import HubTabs from '../components/HubTabs.astro';
+import PriceGroups from '../components/PriceGroups.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
 import ContactBand from '../components/ContactBand.astro';
+import { GROUPS } from '../lib/packages';
 
-const PAGE_TITLE = 'Rådgivning: jura og AI · birkenborg.dev';
-const PAGE_DESC = 'Birkenborg Rådgivning: juridisk rådgivning og AI-rådgivning til virksomheder, med faste priser. Kun for virksomheder.';
+const SITE_URL = 'https://birkenborg.dev';
+const PAGE_URL = `${SITE_URL}/raadgivning/`;
+const PAGE_TITLE = 'Priser: erhvervsjurist til fast pris · birkenborg.dev';
+const PAGE_DESC = 'Prisliste for juridisk rådgivning til virksomheder: kontrakter, ansættelse, selskab, GDPR og AI-regler til fast pris. Alle priser er ekskl. moms. Kun for virksomheder.';
+const faq = [
+  { q: 'Er priserne faste?', a: 'Ja. Hver ydelse har en fast pris ekskl. moms. Større opgaver, der ikke står på prislisten, løses på tilbud ud fra 1.250 kr./t ekskl. moms.' },
+  { q: 'Hvad gælder for hver ydelse?', a: 'Levering inden for 5 hverdage efter betaling og modtaget materiale, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, og nye ønsker er tillæg. AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.' },
+  { q: 'Hvad er Fast jurist?', a: 'Fast jurist koster 595 kr./md. ekskl. moms: kun skriftligt, op til 30 minutter om måneden, svar inden for 3 hverdage. Ubrugte minutter overføres ikke, der er ingen binding, og jeg har højst 8 kunder ad gangen.' },
+  { q: 'Er du advokat?', a: 'Nej. Jeg er jurist, cand.merc.jur., og ikke advokat. Boksen længere nede forklarer, hvad det betyder.' },
+];
+const strukturdata = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
-    <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url="https://birkenborg.dev/raadgivning/" type="website" />
+    <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={PAGE_URL} type="website" />
+    <script type="application/ld+json" set:html={JSON.stringify(strukturdata)} />
   </Fragment>
 
   <section class="phero compact" aria-labelledby="h1">
     <div class="wrap">
       <div>
-        <p class="crumb">Rådgivning</p>
-        <h1 id="h1">Jura og AI, <em>ét sted.</em></h1>
-        <p class="lede">Birkenborg Rådgivning hjælper virksomheder med aftaler og formueret, selskabsret, ansættelse, GDPR og AI. Fordi jeg også bygger løsningerne, stopper rådgivningen ikke ved anbefalingen.</p>
-        <div class="cta"><a class="btn" href="/kontakt/">Beskriv din opgave</a></div>
+        <p class="crumb">Priser</p>
+        <h1 id="h1">Fast pris pr. ydelse, <em>grupperet efter din situation.</em></h1>
+        <p class="lede">Find den situation, der ligner din. Er du i tvivl, så start med at spørge en erhvervsjurist.</p>
+        <div class="cta"><a class="btn" href="/kontakt/">Beskriv din opgave</a><a class="lnk" href="#gruppe-fast">Fast jurist →</a></div>
+        <p class="aud"><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</p>
       </div>
-      <aside class="herofacts" aria-label="Kort om rådgivningen">
+      <aside class="herofacts" aria-label="Situationer">
+        <h2 class="hf-h">Hop til din situation</h2>
         <ul>
-          <li><b>Faste priser</b><span>Ingen timepris og intet abonnement.</span></li>
-          <li><b>Kun for virksomheder</b><span>Der lægges ikke moms oven i.</span></li>
-          <li><b>Jurist og bygger</b><span>Rådgivningen kan fortsætte som en løsning, der kører.</span></li>
+          {GROUPS.map(g => <li><a href={`#gruppe-${g.id}`}><b>{g.n}</b></a></li>)}
         </ul>
       </aside>
     </div>
   </section>
 
-  <HubTabs />
+  <section class="sec" id="prisliste" aria-label="Prisliste">
+    <div class="wrap">
+      <PriceGroups />
+    </div>
+  </section>
+
+  <section class="sec alt" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="sh"><h2 id="h-faq">Spørgsmål om priser.</h2></div>
+      <div class="faq">
+        {faq.map(f => <details><summary>{f.q}</summary><div>{f.a}</div></details>)}
+      </div>
+    </div>
+  </section>
 
   <section class="sec short" aria-label="Ikke advokat">
     <div class="wrap"><NotAdvokat variant="line" /></div>
   </section>
 
-  <ContactBand title="Ikke sikker på, hvor din opgave hører til?" />
+  <ContactBand title="Ikke sikker på, hvor din opgave hører til?" text="Skriv kort, hvad det drejer sig om. Du får svar inden for 2 hverdage." />
 </Base>
