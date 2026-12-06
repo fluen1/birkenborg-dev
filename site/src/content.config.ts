@@ -7,6 +7,7 @@ const posts = defineCollection({
     title: z.string(),
     slug: z.string().optional(),
     publish_at: z.coerce.date(),
+    updated: z.coerce.date().optional(),
     status: z.enum(['draft', 'scheduled', 'published', 'aborted']).default('draft'),
     tags: z.array(z.string()).default([]),
     privacy_flag: z.boolean().default(false),
