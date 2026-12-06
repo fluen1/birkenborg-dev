@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 
 test('forsiden har hero, sagsmappe og kvalitetssikring', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('h1')).toContainText('Jeg rådgiver om jura');
+  await expect(page.locator('h1')).toContainText('Erhvervsjurist til fast pris');
   await expect(page.locator('figure.dossier')).toBeVisible();
   await expect(page.locator('body')).not.toContainText('Sådan tester jeg');
 });

@@ -215,54 +215,35 @@
   $$('[data-consent-open]').forEach(b => b.addEventListener('click', () => { if (cb) cb.hidden = false; }));
 
   /* ---------- kontaktformular → lead-endpoint ---------- */
-  const contexts = {
-    jura: ['Juridisk rådgivning', 'Kontrakter og formueret, selskabsret, ansættelse, GDPR/compliance og AI-aftaler. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.'],
-    ai: ['AI-rådgivning', 'AI-regler for medarbejdere eller en løsning, der skal bygges. Prisindikation får du i svaret.']
-  };
   $$('form[data-lead]').forEach(f => {
-    const picks = $$('.areapick button');
-    const ctx = $('.ctx');
-    const sel = $('select[name=omraade]', f);
     const pk = $('select[name=pakke]', f);
-    function pickArea(k, pre) {
-      const apply = () => {
-        picks.forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
-        if (ctx) { $('h3', ctx).textContent = contexts[k][0]; $('p', ctx).textContent = contexts[k][1]; }
-        $$('option', sel).forEach(o => { o.hidden = o.dataset.k !== k; o.disabled = o.dataset.k !== k; });
-        const first = $$('option', sel).find(o => !o.disabled); if (first) sel.value = first.value;
-        $$('option', pk).forEach(o => { const ok = o.dataset.k === 'all' || o.dataset.k === k; o.hidden = !ok; o.disabled = !ok; });
-        if (pre) { if (pre.area) sel.value = pre.area; pk.value = pre.pkg; } else pk.value = '';
-      };
-      vt(apply);
-    }
-    picks.forEach(b => b.addEventListener('click', () => pickArea(b.dataset.k)));
-    pk.addEventListener('change', () => {
-      const o = pk.selectedOptions[0];
-      if (o && o.dataset.area) { sel.value = o.dataset.area; }
-    });
+    const cvrEl = $('input[name=cvr]', f);
     const q = new URLSearchParams(location.search);
-    const pkg = q.get('pakke');
+    // ?pakke=<slug> forvælger ydelsen
+    const pkg = q.get('pakke') || '';
     const pkgOpt = pkg && $$('option', pk).find(o => o.value === pkg);
-    const k0 = pkgOpt && pkgOpt.dataset.k !== 'all' ? pkgOpt.dataset.k : (q.get('omraade') === 'ai' ? 'ai' : 'jura');
-    const pre = pkgOpt ? { pkg: pkgOpt.value, area: pkgOpt.dataset.area } : null;
-    pickArea(k0, pre);
+    const preselect = () => { pk.value = pkgOpt ? pkgOpt.value : ''; };
+    preselect();
     const subj = q.get('emne'), ref = q.get('artikel');
+    cvrEl.addEventListener('input', () => cvrEl.setCustomValidity(''));
     const ta = $('textarea', f);
     if (ta && (subj || ref) && !ta.value) ta.value = (subj ? 'Emne: ' + subj.slice(0, 120) + '\n' : '') + (ref ? 'Artikel: ' + ref.slice(0, 200) + '\n' : '') + '\n';
     f.addEventListener('submit', async e => {
       e.preventDefault();
       const st = $('.status', f), btn = $('button[type=submit]', f);
+      cvrEl.value = cvrEl.value.replace(/\s+/g, '');
+      cvrEl.setCustomValidity(/^\d{8}$/.test(cvrEl.value) ? '' : 'CVR-nummer skal være 8 cifre.');
       if (!f.reportValidity()) return;
       const d = Object.fromEntries(new FormData(f).entries());
       if (d.website) return; // honeypot
       btn.disabled = true; st.textContent = 'Sender …'; st.className = 'status';
       const pkgName = pk.selectedOptions[0] && pk.value ? pk.selectedOptions[0].textContent : '';
-      const body = { niche: 'smv', name: d.name, company: d.company, email: d.email, phone: '', message: 'Område: ' + d.omraade + (pkgName ? '\nPakke: ' + pkgName : '') + '\n\n' + d.message, utm_source: q.get('utm_source') || '', utm_campaign: q.get('utm_campaign') || '' };
+      const body = { niche: 'smv', name: d.name, company: d.company, cvr: d.cvr, email: d.email, phone: '', message: 'CVR: ' + d.cvr + (pkgName ? '\nYdelse: ' + pkgName : '') + '\n\n' + d.message, utm_source: q.get('utm_source') || '', utm_campaign: q.get('utm_campaign') || '' };
       try {
         const r = await fetch('https://bot.birkenborg.dev/internal/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
         if (!r.ok) throw new Error(r.status);
         if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_niche: 'smv', lead_source: body.utm_source || 'direct' });
-        st.textContent = 'Tak. Jeg vender tilbage med, hvad jeg har forstået, og hvad næste skridt er.'; st.className = 'status fok'; f.reset(); pickArea(k0, pre);
+        st.textContent = 'Tak. Jeg vender tilbage med, hvad jeg har forstået, og hvad næste skridt er.'; st.className = 'status fok'; f.reset(); preselect();
       } catch (_) {
         st.textContent = 'Noget gik galt. Skriv direkte til philip@birkenborg.dev.'; st.className = 'status ferr'; btn.disabled = false;
       }

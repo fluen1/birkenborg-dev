@@ -1,0 +1,43 @@
+---
+// Ydelsesmenuen, grupperet efter situation. Alle priser er faste og ekskl. moms.
+// Hver ydelse har en CTA «Bestil …» til /kontakt/?pakke=<slug>.
+import { GROUPS, inGroup, priceOf, RAMMER, AI_LINJE, MOMS, TILBUD, TIMEPRIS } from '../lib/packages';
+interface Props { groups?: string[]; rammer?: boolean; tilbud?: boolean }
+const { groups = GROUPS.map(g => g.id), rammer = true, tilbud = true } = Astro.props;
+const shown = GROUPS.filter(g => groups.includes(g.id));
+---
+{rammer && (
+  <aside class="rammer" aria-label="Det gælder for hver ydelse">
+    <h3>Det gælder for hver ydelse</h3>
+    <ul>
+      {RAMMER.map(r => <li>{r}</li>)}
+    </ul>
+    <p class="ai-linje">{AI_LINJE}</p>
+  </aside>
+)}
+{shown.map(g => (
+  <section class={`pgroup${g.id === 'indgang' ? ' entry' : ''}`} id={`gruppe-${g.id}`} aria-labelledby={`gh-${g.id}`}>
+    <header>
+      <h3 id={`gh-${g.id}`}>{g.n}</h3>
+      <p>{g.intro}</p>
+    </header>
+    <div class="pitems">
+      {inGroup(g.id).map(p => (
+        <article class="pitem" id={`pakke-${p.slug}`}>
+          <h4>{p.n}</h4>
+          <p class="pr"><b>{p.p}</b> {p.unit ?? 'kr.'} <span>ekskl. moms</span></p>
+          <p class="pd">{p.d}</p>
+          {p.list && <ul class="pl">{p.list.map(x => <li>{x}</li>)}</ul>}
+          {p.note && <p class="pn">{p.note}</p>}
+          <a class="btn" href={`/kontakt/?pakke=${p.slug}`}>Bestil {p.b}</a>
+        </article>
+      ))}
+    </div>
+  </section>
+))}
+{tilbud && (
+  <div class="pfoot2">
+    <p class="tilbud-rabat"><b>Tilbud:</b>{' '}{TILBUD}</p>
+    <p class="price-note">Kun for virksomheder · {MOMS}{' '}{TIMEPRIS}{' '}<a href="/forretningsbetingelser/">Forretningsbetingelser</a></p>
+  </div>
+)}

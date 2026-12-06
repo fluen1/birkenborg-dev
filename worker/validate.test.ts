@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { validateMessages } from './validate';
+import { validateMessages, validateCvr, validateLead } from './validate';
 
 describe('validateMessages', () => {
   it('accepterer en enkelt user-besked', () => {
@@ -79,5 +79,44 @@ describe('validateMessages', () => {
   it('afviser hvis content mangler', () => {
     const result = validateMessages([{ role: 'user' }]);
     expect(result.ok).toBe(false);
+  });
+});
+
+describe('validateCvr', () => {
+  it('accepterer 8 cifre', () => {
+    expect(validateCvr('42767107')).toEqual({ ok: true, cvr: '42767107' });
+  });
+  it('fjerner mellemrum', () => {
+    expect(validateCvr('4276 7107')).toEqual({ ok: true, cvr: '42767107' });
+  });
+  it('afviser for få eller for mange cifre', () => {
+    expect(validateCvr('1234567').ok).toBe(false);
+    expect(validateCvr('123456789').ok).toBe(false);
+  });
+  it('afviser bogstaver og tom værdi', () => {
+    expect(validateCvr('1234567a').ok).toBe(false);
+    expect(validateCvr('').ok).toBe(false);
+    expect(validateCvr(undefined).ok).toBe(false);
+  });
+});
+
+describe('validateLead', () => {
+  const ok = { name: 'A', company: 'B ApS', cvr: '42767107', email: 'a@b.dk', message: 'Hej' };
+  it('accepterer en komplet henvendelse', () => {
+    expect(validateLead(ok).ok).toBe(true);
+  });
+  it('afviser uden CVR-nummer', () => {
+    const { cvr, ...rest } = ok;
+    const r = validateLead(rest);
+    expect(r.ok).toBe(false);
+    if (!r.ok) expect(r.error).toMatch(/cvr/);
+  });
+  it('afviser ugyldigt CVR-nummer', () => {
+    expect(validateLead({ ...ok, cvr: '123' }).ok).toBe(false);
+  });
+  it('afviser manglende felter og ugyldig e-mail', () => {
+    expect(validateLead({ ...ok, company: ' ' }).ok).toBe(false);
+    expect(validateLead({ ...ok, email: 'ikke-en-mail' }).ok).toBe(false);
+    expect(validateLead(null).ok).toBe(false);
   });
 });

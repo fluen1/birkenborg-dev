@@ -1,26 +1,96 @@
-// Pakker (KRAV.md). Priser er endelige; ingen leveringstid, før ejeren har bekræftet den.
-export type Pkg = { slug: string; k: 'jura' | 'ai'; n: string; p: string; area: string; problem: string; omfang: string; leverance: string; note?: string };
+// Ydelsesmenu (ejerens beslutning 7/12). Alle priser er faste og ekskl. moms. Ingen «fra»-priser.
+// Én kilde til prissiden, de to rådgivningssider, kontaktformularen, forsiden og schema.
+export type Group = { id: string; n: string; intro: string };
+export type Pkg = {
+  slug: string;
+  g: string;            // gruppe-id
+  n: string;            // navn
+  b: string;            // kort navn til knappen «Bestil …»
+  p: string;            // pris som tekst, fx «1.995»
+  unit?: string;        // standard «kr.»
+  d: string;            // hvad du får (kort)
+  list?: string[];      // fast liste, hvis ydelsen er afgrænset ved en liste
+  note?: string;
+};
+
+export const GROUPS: Group[] = [
+  { id: 'indgang', n: 'Er du i tvivl?', intro: 'Start her, hvis du ikke ved, hvad du har brug for.' },
+  { id: 'ejere', n: 'Ejere og selskab', intro: 'Når I stifter, ændrer eller overdrager et selskab.' },
+  { id: 'ansaette', n: 'Jeg skal ansætte', intro: 'Fra første kontrakt til personalehåndbog.' },
+  { id: 'stoppe', n: 'En medarbejder skal stoppe', intro: 'Arbejdsgiverens side. Du udfylder et kort skema med de faktiske forhold.' },
+  { id: 'skrive-under', n: 'Jeg skal skrive under', intro: 'Aftalen ligger klar, og du vil vide, hvad den kan koste dig.' },
+  { id: 'salg-data-ai', n: 'Salg, data og AI', intro: 'Vilkår til jeres kunder, databehandling og regler for medarbejdernes AI-brug.' },
+  { id: 'fast', n: 'Fast jurist', intro: 'Løbende, skriftlig hjælp til en fast månedlig pris.' },
+];
 
 export const PACKAGES: Pkg[] = [
-  {
-    slug: 'kontrakt-tjek', k: 'jura', n: 'Kontrakt-tjek', p: '2.495', area: 'Kontrakter',
-    problem: 'Du skal underskrive en leverandør- eller kundeaftale og ved ikke, hvad i den der kan koste dig.',
-    omfang: 'Én afgrænset standardaftale, fx en leverandøraftale eller en samarbejdsaftale.',
-    leverance: 'En risikovurdering med de klausuler, der bør rettes, og konkrete rettelsesforslag.',
-  },
-  {
-    slug: 'ansaettelsespakke', k: 'jura', n: 'Ansættelsespakke', p: '3.995', area: 'Ansættelse',
-    problem: 'Du skal ansætte, og kontrakten er enten forældet eller skrevet af en, der ikke kender jeres virksomhed.',
-    omfang: 'Én ansættelseskontrakt og de centrale vilkår omkring den.',
-    leverance: 'En tilpasset ansættelseskontrakt og en gennemgang af de centrale vilkår.',
-  },
-  {
-    slug: 'ai-regler', k: 'ai', n: 'AI-regler for medarbejdere', p: '6.495', area: 'AI-regler for medarbejdere',
-    problem: 'Medarbejderne bruger allerede AI, men ingen har sagt, hvad der må gå ind i værktøjerne.',
-    omfang: 'Hele virksomheden: ét sæt regler, som alle kan følge.',
-    leverance: 'AI-politik, retningslinjer for data og 1 times undervisning af medarbejderne.',
-    note: 'Praktisk risikoreduktion, ikke «lovpligtig dokumentation».',
-  },
+  // Indgang
+  { slug: 'spoerg-erhvervsjurist', g: 'indgang', n: 'Spørg en erhvervsjurist', b: 'Spørg en erhvervsjurist', p: '995',
+    d: 'Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage.',
+    note: 'Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.' },
+  // Ejere og selskab
+  { slug: 'startpakke-aps', g: 'ejere', n: 'Startpakke ApS', b: 'Startpakke ApS', p: '7.495',
+    d: 'Vedtægter, ejeraftale for 2 ejere og B2B salgs- og leveringsbetingelser.',
+    note: 'Løsdele ville koste 8.485 kr.' },
+  { slug: 'vedtaegter', g: 'ejere', n: 'Vedtægter eller vedtægtsændring', b: 'vedtægter', p: '1.495',
+    d: 'Nye vedtægter eller en ændring af jeres nuværende.' },
+  { slug: 'ejeraftale', g: 'ejere', n: 'Ejeraftale', b: 'ejeraftale', p: '4.495',
+    d: 'Ejeraftale for 2 ejere, inklusive 1 møde og 1 rettelsesrunde.' },
+  { slug: 'ip-overdragelse', g: 'ejere', n: 'IP-overdragelse fra stifter', b: 'IP-overdragelse', p: '995',
+    d: 'Aftale, der overdrager stifterens rettigheder til selskabet.' },
+  { slug: 'direktoerkontrakt', g: 'ejere', n: 'Direktørkontrakt', b: 'direktørkontrakt', p: '2.495',
+    d: 'Kontrakt mellem selskabet og direktøren.' },
+  // Ansættelse
+  { slug: 'ansaettelseskontrakt', g: 'ansaette', n: 'Ansættelseskontrakt', b: 'ansættelseskontrakt', p: '1.995',
+    d: 'Tilpasset én stilling og jeres overenskomst, inklusive 20 minutters telefongennemgang.' },
+  { slug: 'konkurrenceklausul', g: 'ansaette', n: 'Konkurrence- eller kundeklausul', b: 'klausul', p: '495', unit: 'kr. som tilvalg',
+    d: 'Klausul tilføjet ansættelseskontrakten.' },
+  { slug: 'personalehaandbog', g: 'ansaette', n: 'Personalehåndbog', b: 'personalehåndbog', p: '2.995',
+    d: 'En fast liste med højst 8 politikker.',
+    list: ['Ferie og fravær', 'Sygdom og sygemelding', 'Arbejdstid og afspadsering', 'IT-, mail- og AI-brug', 'Tavshedspligt og databeskyttelse', 'Gaver og interessekonflikter', 'Hjemmearbejde', 'Krænkende adfærd'] },
+  { slug: 'ansaettelsespakke', g: 'ansaette', n: 'Ansættelsespakke', b: 'ansættelsespakke', p: '4.495',
+    d: 'Ansættelseskontrakt og personalehåndbog samlet.' },
+  // Stop
+  { slug: 'advarsel-opsigelse', g: 'stoppe', n: 'Advarsel eller opsigelse', b: 'skrivelse', p: '1.495',
+    d: 'Skrivelsen til medarbejderen. Du udfylder et kort skema med de faktiske forhold.' },
+  { slug: 'fratraedelsesaftale', g: 'stoppe', n: 'Fratrædelsesaftale', b: 'fratrædelsesaftale', p: '1.995',
+    d: 'Aftalen set fra arbejdsgiverens side.' },
+  // Skrive under
+  { slug: 'kontrakt-tjek', g: 'skrive-under', n: 'Kontrakt-tjek, op til 10 sider', b: 'Kontrakt-tjek', p: '2.495',
+    d: 'Risikovurdering af én aftale med de klausuler, der bør rettes, og konkrete rettelsesforslag.' },
+  { slug: 'kontrakt-tjek-stor', g: 'skrive-under', n: 'Kontrakt-tjek, 11 til 30 sider', b: 'stort Kontrakt-tjek', p: '3.995',
+    d: 'Samme gennemgang af en længere aftale.' },
+  { slug: 'nda', g: 'skrive-under', n: 'NDA', b: 'NDA', p: '1.495',
+    d: 'Fortrolighedsaftale tilpasset jeres situation.' },
+  { slug: 'samarbejdsaftale', g: 'skrive-under', n: 'Samarbejds-, konsulent- eller leverandøraftale', b: 'aftale', p: '2.495',
+    d: 'Aftale udarbejdet til jeres samarbejde.' },
+  // Salg, data og AI
+  { slug: 'salgsbetingelser', g: 'salg-data-ai', n: 'B2B salgs- og leveringsbetingelser', b: 'salgsbetingelser', p: '2.495',
+    d: 'Vilkår til jeres erhvervskunder. Ikke til forbrugere.' },
+  { slug: 'databehandleraftale', g: 'salg-data-ai', n: 'Databehandleraftale', b: 'databehandleraftale', p: '1.495',
+    d: 'Aftale mellem jer og en leverandør eller kunde, der behandler persondata.' },
+  { slug: 'ai-regler', g: 'salg-data-ai', n: 'AI-regler for medarbejdere', b: 'AI-regler', p: '7.995',
+    d: 'AI-politik, retningslinjer for data og 1 times undervisning af medarbejderne.',
+    note: 'Praktisk risikoreduktion, ikke «lovpligtig dokumentation».' },
+  // Fast jurist
+  { slug: 'fast-jurist', g: 'fast', n: 'Fast jurist', b: 'Fast jurist', p: '595', unit: 'kr./md.',
+    d: 'Kun skriftligt, op til 30 minutter om måneden, svar inden for 3 hverdage.',
+    list: ['Ubrugte minutter overføres ikke', 'Ingen binding', 'Højst 8 kunder ad gangen'] },
 ];
 
 export const packageBySlug = (s: string) => PACKAGES.find(p => p.slug === s);
+export const inGroup = (g: string) => PACKAGES.filter(p => p.g === g);
+export const groupsByIds = (ids: string[]) => GROUPS.filter(g => ids.includes(g.id));
+export const priceOf = (p: Pkg) => `${p.p} ${p.unit ?? 'kr.'}`;
+
+// Standardrammer for hver ydelse (undtagen Fast jurist og Spørg en erhvervsjurist, som har egne rammer).
+export const RAMMER = [
+  'Levering inden for 5 hverdage efter betaling og modtaget materiale.',
+  '1 rettelsesrunde inden for 14 dage.',
+  'Ingen forhandling med modparten.',
+  'Nye ønsker er tillæg.',
+];
+export const AI_LINJE = 'AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.';
+export const MOMS = 'Alle priser er ekskl. moms.';
+export const TILBUD = 'De første 5 kunder får 20 % rabat mod en udtalelse, vi må bruge på siden.';
+export const TIMEPRIS = 'Større opgaver løses på tilbud ud fra 1.250 kr./t ekskl. moms.';

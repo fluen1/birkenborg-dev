@@ -2,14 +2,15 @@
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
 import ClauseDemo from '../components/ClauseDemo.astro';
-import Packages from '../components/Packages.astro';
+import PriceGroups from '../components/PriceGroups.astro';
+import { PACKAGES } from '../lib/packages';
 import NotAdvokat from '../components/NotAdvokat.astro';
 import ContactBand from '../components/ContactBand.astro';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/juridisk-raadgivning/`;
 const PAGE_TITLE = 'Juridisk rådgivning til virksomheder · birkenborg.dev';
-const PAGE_DESC = 'Juridisk rådgivning til virksomheder: kontrakter og formueret, selskabsret, ansættelse, GDPR/compliance og AI-aftaler. Faste pakker fra 2.495 kr., kun for virksomheder.';
+const PAGE_DESC = 'Juridisk rådgivning til virksomheder: kontrakter og formueret, selskabsret, ansættelse, GDPR/compliance og AI-aftaler. Faste priser pr. ydelse, alle ekskl. moms. Kun for virksomheder.';
 
 const omraader = [
   { id: 'kontrakter', navn: 'Kontrakter og formueret', kort: 'Aftaler og formueretlige spørgsmål', tekst: 'Kommercielle kontrakter, leverandøraftaler og samarbejdsaftaler og andre formueretlige spørgsmål, udarbejdet eller gennemgået med blik for ansvar, data og exit.' },
@@ -19,26 +20,31 @@ const omraader = [
   { id: 'ai-aftaler', navn: 'AI-aftaler', kort: 'Leverandørvilkår og AI-brug', tekst: 'Leverandørvilkår, AI-brug i virksomheden og ansvar, når værktøjerne leverer beslutningsgrundlaget.' },
 ];
 const faq = [
-  { q: 'Hvad koster juridisk rådgivning?', a: 'Rådgivningen sælges i faste pakker: Kontrakt-tjek 2.495 kr. og Ansættelsespakke 3.995 kr. Priserne gælder kun for virksomheder, og der lægges ikke moms oven i (CopenAI er ikke momsregistreret). Den gratis afklaring på 20 minutter afklarer opgave, pris og leveringstid.' },
-  { q: 'Er afklaringen juridisk rådgivning?', a: 'Nej. Afklaringen er en kort samtale, der afklarer, hvad opgaven er, hvad den koster, og hvor lang tid den tager.' },
-  { q: 'Kan jeg få hjælp til en enkelt kontrakt?', a: 'Ja. Kontrakt-tjekket er netop til en afgrænset standardaftale, fx en leverandøraftale.' },
-  { q: 'Hvem rådgiver du?', a: 'Virksomheder, typisk uden egen juridisk afdeling. Rådgivningen er ikke til privatpersoner.' },
-  { q: 'Er du advokat?', a: 'Nej. Jeg er jurist og Legal Counsel. Boksen længere nede forklarer, hvad det betyder, og hvornår jeg henviser til en advokat.' },
+  { q: 'Hvad koster juridisk rådgivning?', a: 'Hver ydelse har en fast pris. Spørg en erhvervsjurist koster 995 kr., Ansættelseskontrakt 1.995 kr., Kontrakt-tjek af en aftale på op til 10 sider 2.495 kr. og Startpakke ApS 7.495 kr. Alle priser er ekskl. moms og gælder kun for virksomheder.' },
+  { q: 'Hvad er Spørg en erhvervsjurist?', a: 'Et skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage til 995 kr. ekskl. moms. Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.' },
+  { q: 'Hvad gælder for hver ydelse?', a: 'Levering inden for 5 hverdage efter betaling og modtaget materiale, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, og nye ønsker er tillæg.' },
+  { q: 'Kan jeg få hjælp til en enkelt kontrakt?', a: 'Ja. Kontrakt-tjekket er til én aftale: op til 10 sider koster 2.495 kr. ekskl. moms, 11 til 30 sider 3.995 kr. ekskl. moms.' },
+  { q: 'Hvem rådgiver du?', a: 'Virksomheder, typisk uden egen juridisk afdeling. Rådgivningen er ikke til privatpersoner, og du oplyser dit CVR-nummer, når du bestiller.' },
+  { q: 'Er du advokat?', a: 'Nej. Jeg er jurist, cand.merc.jur., og ikke advokat. Boksen længere nede forklarer, hvad det betyder, og hvornår jeg henviser til en advokat.' },
 ];
 const strukturdata = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
   name: 'Juridisk rådgivning til virksomheder',
-  description: 'Juridisk rådgivning til virksomheder til fast pris, leveret af Philip Birkenborg, som er jurist og ikke advokat.',
+  description: 'Juridisk rådgivning til virksomheder til fast pris ekskl. moms, leveret af Philip Birkenborg, som er jurist, cand.merc.jur., og ikke advokat.',
   serviceType: 'Juridisk rådgivning til virksomheder',
   url: PAGE_URL,
   provider: { '@type': 'Person', name: 'Philip Birkenborg', url: `${SITE_URL}/` },
   areaServed: 'DK',
-  priceRange: '2495-3995 DKK',
-  offers: [
-    { '@type': 'Offer', name: 'Kontrakt-tjek', price: '2495', priceCurrency: 'DKK', url: `${SITE_URL}/kontakt/?pakke=kontrakt-tjek` },
-    { '@type': 'Offer', name: 'Ansættelsespakke', price: '3995', priceCurrency: 'DKK', url: `${SITE_URL}/kontakt/?pakke=ansaettelsespakke` },
-  ],
+  priceRange: '495-7495 DKK',
+  offers: PACKAGES.filter(p => p.g !== 'fast' && p.slug !== 'ai-regler').map(p => ({
+    '@type': 'Offer',
+    name: p.n,
+    price: p.p.replace('.', ''),
+    priceCurrency: 'DKK',
+    priceSpecification: { '@type': 'PriceSpecification', price: p.p.replace('.', ''), priceCurrency: 'DKK', valueAddedTaxIncluded: false },
+    url: `${SITE_URL}/kontakt/?pakke=${p.slug}`,
+  })),
 };
 const faqStruktur = {
   '@context': 'https://schema.org',
@@ -61,7 +67,7 @@ const CTA = '/kontakt/?omraade=jura';
         <h1 id="h1">Aftalen, <em>læst som den skal.</em></h1>
         <p class="lede">Juridisk rådgivning til virksomheder uden egen juridisk afdeling: kontrakter og formueret, selskabsret, ansættelse, GDPR/compliance og AI-aftaler. De fleste underskriver vilkår uden at have læst det, der afgør ansvaret, når noget går galt. Jeg læser det og siger, hvad der bør rettes.</p>
         <div class="cta"><a class="btn" href={CTA}>Beskriv din opgave</a><a class="lnk" href="#pakker">Se pakker og priser →</a></div>
-        <p class="aud"><b>Kun for virksomheder</b> · Der lægges ikke moms oven i</p>
+        <p class="aud"><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</p>
       </div>
       <aside class="herofacts" aria-label="Fem fagområder">
         <h2 class="hf-h">Fem fagområder</h2>
@@ -93,9 +99,10 @@ const CTA = '/kontakt/?omraade=jura';
 
   <section class="sec alt" id="pakker" aria-labelledby="h-pk">
     <div class="wrap">
-      <div class="sh"><h2 id="h-pk">Fast pris, kendt omfang.</h2><p>Ingen timepris og intet abonnement.</p></div>
-      <Packages only="jura" />
-      <p class="tilbud">Selskabsret og andre formueretlige opgaver løses på tilbud: <a class="u-link" href={CTA}>Beskriv din opgave</a></p>
+      <div class="sh"><h2 id="h-pk">Fast pris pr. ydelse.</h2><p>Grupperet efter situation. <a class="u-link" href="/raadgivning/">Se hele prislisten</a>, også Fast jurist.</p></div>
+      <PriceGroups groups={['indgang', 'ejere', 'ansaette', 'stoppe', 'skrive-under', 'salg-data-ai']} tilbud={false} />
+      <p class="price-note">Kun for virksomheder · Alle priser er ekskl. moms. <a href="/forretningsbetingelser/">Forretningsbetingelser</a></p>
+      <p class="tilbud">Andre juridiske opgaver løses på tilbud ud fra 1.250 kr./t ekskl. moms: <a class="u-link" href={CTA}>Beskriv din opgave</a></p>
     </div>
   </section>
 

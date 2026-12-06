@@ -1,26 +1,21 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
 import StructuredData from '../components/StructuredData.astro';
 import Dossier from '../components/Dossier.astro';
 import Gallery from '../components/Gallery.astro';
-import ArkivTeaser from '../components/ArkivTeaser.astro';
-import ContactBand from '../components/ContactBand.astro';
 import Portrait from '../components/Portrait.astro';
 import LeadForm from '../components/LeadForm.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
 import { FILM } from '../lib/film';
-import { isPublished } from '../lib/posts';
-
-const posts = (await getCollection('posts', ({ data }) => isPublished({ data })))
-  .sort((a, b) => +b.data.publish_at - +a.data.publish_at);
+import { packageBySlug, RAMMER, AI_LINJE, TILBUD } from '../lib/packages';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_TITLE = 'Erhvervsjurist til fast pris | Philip Birkenborg';
-const PAGE_DESC = 'Philip Birkenborg er jurist (ikke advokat) og rådgiver virksomheder om kontrakter, ansættelse og AI-regler til fast pris. Ingen timepris.';
+const PAGE_DESC = 'Erhvervsjurist til fast pris for nye og små virksomheder: kontrakter, ansættelse, selskab og GDPR. Alle priser er ekskl. moms. Philip Birkenborg er jurist, cand.merc.jur., ikke advokat.';
 
 const film = [FILM.helbred, FILM.forside];
+const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 'startpakke-aps'].map(s => packageBySlug(s)!);
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -30,80 +25,89 @@ const film = [FILM.helbred, FILM.forside];
       data={{
         name: 'Philip Birkenborg',
         url: `${SITE_URL}/`,
-        jobTitle: 'Legal Counsel',
-        description: 'Legal Counsel, der rådgiver om jura og bygger AI-systemer til juridisk arbejde.',
-        knowsAbout: ['Kontraktret', 'Ansættelsesret', 'GDPR og compliance', 'AI-aftaler', 'AI og legal tech'],
+        jobTitle: 'Jurist, cand.merc.jur.',
+        description: 'Jurist, cand.merc.jur., der rådgiver virksomheder om jura til fast pris og bygger AI-systemer til juridisk arbejde.',
+        knowsAbout: ['Kontraktret', 'Ansættelsesret', 'Selskabsret', 'GDPR og compliance', 'AI-aftaler', 'AI og legal tech'],
         sameAs: ['https://www.linkedin.com/in/philip-birkenborg-509794172/', 'https://github.com/fluen1'],
       }}
     />
   </Fragment>
 
-  <section class="hero" aria-labelledby="h1">
+  <section class="hero pris" aria-labelledby="h1">
     <div class="wrap">
       <div class="copy">
-        <p class="who"><b>Philip Birkenborg</b><span>Legal Counsel</span></p>
-        <h1 id="h1">Jeg rådgiver om jura. <em>Jeg bygger med AI.</em></h1>
-        <p class="lede">Juridisk rådgivning til virksomheder og AI-systemer, der omsætter komplekse problemer til praktiske løsninger.</p>
+        <p class="who"><b>Philip Birkenborg</b><span>Jurist, cand.merc.jur.</span></p>
+        <h1 id="h1">Erhvervsjurist til fast pris for nye og små virksomheder.</h1>
+        <p class="lede">Kontrakter, ansættelse, selskab og GDPR. Du får svar på din henvendelse inden for 2 hverdage.</p>
         <div class="cta">
           <a class="btn" href="/kontakt/">Beskriv din opgave</a>
-          <a class="lnk" href="#film">Se hvad jeg bygger →</a>
+          <a class="lnk" href="/raadgivning/">Se hele prislisten →</a>
         </div>
-        <p class="aud"><b>Kun for virksomheder</b> · Der lægges ikke moms oven i</p>
+        <p class="aud"><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</p>
       </div>
-      <Dossier />
+      <aside class="herofacts" aria-label="Sådan er det at bestille">
+        <h2 class="hf-h">Det gælder for hver ydelse</h2>
+        <ul>
+          {RAMMER.map(r => <li><span>{r}</span></li>)}
+        </ul>
+        <p class="note">{AI_LINJE}</p>
+      </aside>
     </div>
   </section>
 
-  <section class="sec" id="raadgivning" aria-labelledby="h-raad">
+  <section class="sec" id="priser" aria-labelledby="h-pris">
     <div class="wrap">
-      <div class="sh"><h2 id="h-raad">Rådgivning til virksomheder.</h2><p>Fordi jeg både er jurist og bygger løsningerne selv, stopper rådgivningen ikke ved anbefalingen.</p></div>
-      <div class="cards c2 teasers">
-        <a class="card tease" href="/juridisk-raadgivning/">
-          <h3>Juridisk rådgivning</h3>
-          <p>Kontrakter og formueret, selskabsret, ansættelse, GDPR/compliance og AI-aftaler til virksomheder uden egen juridisk afdeling.</p>
-          <span class="from">Faste pakker fra <b>2.495 kr.</b></span>
-          <span class="go">Se den juridiske rådgivning →</span>
-        </a>
-        <a class="card tease" href="/ai-raadgivning/">
-          <h3>AI-rådgivning</h3>
-          <p>AI-regler som medarbejderne kan følge, og løsninger bygget, hvis de skal køre bagefter.</p>
-          <span class="from">AI-regler for medarbejdere <b>6.495 kr.</b></span>
-          <span class="go">Se AI-rådgivningen →</span>
-        </a>
+      <div class="sh"><h2 id="h-pris">Fire ydelser, faste priser.</h2><p>De mest bestilte. Alle priser er ekskl. moms.</p></div>
+      <div class="pricards">
+        {kort.map(p => (
+          <a class="pcard" href={`/kontakt/?pakke=${p.slug}`}>
+            <h3>{p.n}</h3>
+            <p class="pr"><b>{p.p}</b> {p.unit ?? 'kr.'} <span>ekskl. moms</span></p>
+            <p class="pd">{p.d}</p>
+            <span class="go">Bestil {p.b} →</span>
+          </a>
+        ))}
       </div>
-      <p class="note aside">Kun for virksomheder · Der lægges ikke moms oven i.</p>
-    </div>
-  </section>
-
-  <Gallery id="film" items={film} heading="Retsklar i praksis." intro="Det, jeg bygger, kan du se. Retsklar er offentlig, og optagelserne viser det rigtige produkt. Alle projekter ligger under <a href='/projekter/'>Projekter</a>." />
-
-  <section class="sec short hqtease" aria-labelledby="h-hq">
-    <div class="wrap">
-      <div class="hqrow">
-        <div>
-          <h2 id="h-hq">HQ: min autonome AI-organisation.</h2>
-          <p>Modellen beslutter. Koden giver den hukommelse, sanser og hænder. Arbejdet foregår i sager med leverancer, et budget der sætter tempoet, og godkendelser hos ejeren. Artiklerne her på siden er kun én af opgaverne.</p>
-          <p><a class="u-link" href="/projekter/hq/">Se hvordan HQ er bygget</a></p>
-        </div>
+      <div class="pricards-foot">
+        <a class="btn ghost" href="/raadgivning/">Se hele prislisten</a>
+        <p class="note">{TILBUD}</p>
       </div>
     </div>
   </section>
 
-  <ContactBand title="Skal der bygges eller vurderes noget?" text="Beskriv opgaven kort. Du får svar med, hvad jeg har forstået, og hvad næste skridt er." />
-
-  <ArkivTeaser posts={posts} count={posts.length} />
-
-  <section class="sec" id="om" aria-labelledby="h-om">
+  <section class="sec alt" id="om" aria-labelledby="h-om">
     <div class="wrap">
       <div class="aboutrow">
         <Portrait size="md" />
         <div>
           <h2 id="h-om">Hvem du får at gøre med.</h2>
           <dl class="fakta">
-            <div><dt>Erfaring</dt><dd>Legal Counsel i en dansk virksomhed. Tidligere bank, myndighed og compliance.</dd></div>
-            <div><dt>Ved siden af</dt><dd>Bygger AI-systemer til juridisk arbejde: Retsklar og HQ.</dd></div>
+            <div><dt>Uddannelse</dt><dd>Jurist, cand.merc.jur.</dd></div>
+            <div><dt>Erfaring</dt><dd>Jurist i en dansk virksomhed. Tidligere bank, myndighed og compliance.</dd></div>
+            <div><dt>Arbejdsform</dt><dd>AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.</dd></div>
           </dl>
           <p><a class="u-link" href="/om/">Læs mere om mig</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="bygger" aria-labelledby="h-bygger">
+    <div class="wrap">
+      <div class="sh"><h2 id="h-bygger">Det, jeg også bygger.</h2><p>Ved siden af rådgivningen bygger jeg AI-systemer til juridisk arbejde. Retsklar kan du prøve selv.</p></div>
+      <Dossier />
+    </div>
+  </section>
+
+  <Gallery id="film" items={film} heading="Retsklar i praksis." intro="Retsklar er offentlig, og optagelserne viser det rigtige produkt. Alle projekter ligger under <a href='/projekter/'>Projekter</a>." />
+
+  <section class="sec short hqtease" aria-labelledby="h-hq">
+    <div class="wrap">
+      <div class="hqrow">
+        <div>
+          <h2 id="h-hq">HQ: min autonome AI-organisation.</h2>
+          <p>Modellen beslutter. Koden giver den hukommelse, sanser og hænder. Arbejdet foregår i sager med leverancer, et budget der sætter tempoet, og godkendelser hos ejeren.</p>
+          <p><a class="u-link" href="/projekter/hq/">Se hvordan HQ er bygget</a></p>
         </div>
       </div>
     </div>
@@ -114,7 +118,7 @@ const film = [FILM.helbred, FILM.forside];
       <div class="kontakt">
         <div class="intro">
           <h2 id="kontakt-h">Skriv, hvad opgaven er.</h2>
-          <p>Skriv kort, hvad opgaven drejer sig om. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.</p>
+          <p>Skriv kort, hvad opgaven drejer sig om. Du får svar inden for 2 hverdage med, hvad jeg har forstået, og hvad næste skridt er.</p>
           <p class="direct"><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><a href="tel:+4560481579">60 48 15 79</a></p>
           <div class="notadv-wrap"><NotAdvokat variant="line" /></div>
         </div>
