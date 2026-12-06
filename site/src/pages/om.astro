@@ -17,7 +17,7 @@ const posts = await getCollection('posts', ({ data }) => isPublished({ data }));
 const company = (c: string) => (c === 'Dansk virksomhed' ? 'en dansk virksomhed' : c);
 
 const PAGE_TITLE = 'Om Philip Birkenborg · birkenborg.dev';
-const PAGE_DESC = 'Cand.merc.jur. og Legal Counsel, der rådgiver om jura og bygger AI-systemer til juridisk arbejde. Erfaring og uddannelse.';
+const PAGE_DESC = 'Legal Counsel, der rådgiver om jura og bygger AI-systemer til juridisk arbejde. Erfaring og uddannelse.';
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -29,7 +29,7 @@ const PAGE_DESC = 'Cand.merc.jur. og Legal Counsel, der rådgiver om jura og byg
       <div>
         <p class="crumb">Om</p>
         <h1 id="h1">To fagligheder. <em>Én tilgang til problemløsning.</em></h1>
-        <p class="lede">Jeg er cand.merc.jur. og Legal Counsel i en dansk virksomhed. Ved siden af bygger jeg AI-systemer til juridisk arbejde. Rådgivningen drives som bibeskæftigelse.</p>
+        <p class="lede">Jeg er Legal Counsel i en dansk virksomhed. Ved siden af bygger jeg AI-systemer til juridisk arbejde. Rådgivningen drives som bibeskæftigelse.</p>
         <div class="cta"><a class="btn" href="/kontakt/">Beskriv din opgave</a><a class="lnk" href="#erfaring">Se erfaring →</a></div>
       </div>
       <Portrait size="lg" />

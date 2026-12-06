@@ -5,12 +5,12 @@ interface Props { id?: string; variant?: 'full' | 'line' }
 const { id = 'ikke-advokat', variant = 'full' } = Astro.props;
 ---
 {variant === 'line' ? (
-  <p class="notadv-line">Jeg er jurist (cand.merc.jur.), ikke advokat. <a class="u-link" href="/juridisk-raadgivning/#ikke-advokat">Hvad betyder det?</a></p>
+  <p class="notadv-line">Jeg er jurist, ikke advokat. <a class="u-link" href="/juridisk-raadgivning/#ikke-advokat">Hvad betyder det?</a></p>
 ) : (
   <aside class="notadv" id={id} aria-labelledby={`${id}-h`}>
     <div class="notadv-head">
       <h3 id={`${id}-h`}>Jurist, ikke advokat</h3>
-      <p>Jeg er cand.merc.jur. Det har nogle konsekvenser, som du skal kende, før du vælger mig.</p>
+      <p>Jeg er jurist og Legal Counsel, men ikke advokat. Det har nogle konsekvenser, som du skal kende, før du vælger mig.</p>
     </div>
     <div class="notadv-cols">
       <div>

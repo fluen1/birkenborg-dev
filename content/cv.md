@@ -2,7 +2,7 @@
 title: CV
 updated: 2026-05-05
 name: "Philip Birkenborg Andersen"
-tagline: "Cand.merc.(jur.) · Legal Counsel"
+tagline: "Legal Counsel"
 location: "København"
 
 experience:
