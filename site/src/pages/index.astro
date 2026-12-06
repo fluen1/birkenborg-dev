@@ -17,8 +17,8 @@ const posts = (await getCollection('posts', ({ data }) => isPublished({ data }))
   .sort((a, b) => +b.data.publish_at - +a.data.publish_at);
 
 const SITE_URL = 'https://birkenborg.dev';
-const PAGE_TITLE = 'Philip Birkenborg · Jeg rådgiver om jura. Jeg bygger med AI.';
-const PAGE_DESC = 'Juridisk rådgivning til virksomheder og AI-systemer, der omsætter komplekse problemer til praktiske løsninger.';
+const PAGE_TITLE = 'Erhvervsjurist til fast pris | Philip Birkenborg';
+const PAGE_DESC = 'Philip Birkenborg er jurist (ikke advokat) og rådgiver virksomheder om kontrakter, ansættelse og AI-regler til fast pris. Ingen timepris.';
 
 const film = [FILM.helbred, FILM.forside];
 ---
