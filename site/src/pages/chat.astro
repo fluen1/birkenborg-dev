@@ -240,6 +240,11 @@ const PAGE_DESC = 'Stil spørgsmål til Philips skrifter og få streamede svar m
 
     const assistantMsg: Message = { role: 'assistant', content: '' };
 
+    // Første spørgsmål i en samtale tælles som en henvendelse i GA4 (kun med samtykke; gtag findes ellers ikke).
+    if (messages.filter((m) => m.role === 'user').length === 1) {
+      (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'chat_start', { emne: aboutSlug ?? 'generel' });
+    }
+
     setBusy(true);
 
     let res: Response;

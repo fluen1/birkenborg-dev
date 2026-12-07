@@ -214,6 +214,16 @@
   });
   $$('[data-consent-open]').forEach(b => b.addEventListener('click', () => { if (cb) cb.hidden = false; }));
 
+  /* ---------- henvendelser i GA4: mail, telefon og klik til kontaktsiden (kun med samtykke) ---------- */
+  document.addEventListener('click', e => {
+    if (typeof window.gtag !== 'function') return;
+    const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+    const href = a.getAttribute('href') || '';
+    if (href.startsWith('mailto:')) window.gtag('event', 'contact_click', { method: 'email' });
+    else if (href.startsWith('tel:')) window.gtag('event', 'contact_click', { method: 'phone' });
+    else if (/^\/kontakt\/?(\?|#|$)/.test(href)) window.gtag('event', 'kontakt_cta', { link_text: (a.textContent || '').trim().slice(0, 60) });
+  }, true);
+
   /* ---------- kontaktformular → lead-endpoint ---------- */
   $$('form[data-lead]').forEach(f => {
     const pk = $('select[name=pakke]', f);

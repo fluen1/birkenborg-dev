@@ -159,6 +159,7 @@ const questions: Q[] = [
         body: JSON.stringify(payload),
       });
       if (!res.ok) throw new Error(`status ${res.status}`);
+      (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'survey_submit');
       form.hidden = true;
       tak.hidden = false;
       tak.focus();

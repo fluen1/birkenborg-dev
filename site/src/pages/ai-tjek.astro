@@ -180,6 +180,7 @@ const PAGE_DESC = 'Gratis AI-tjek på 3 minutter for danske virksomheder: 12 kor
       try {
         const r = await fetch('https://bot.birkenborg.dev/internal/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
         if (!r.ok) throw new Error(String(r.status));
+        (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'generate_lead', { form_niche: 'ai-tjek', lead_source: 'ai-tjek', opfoelgning: consent ? 'ja' : 'nej' });
         st.textContent = consent
           ? 'Tak. Du får resultatet og et forslag til næste skridt på mail.'
           : 'Tak. Du får kun resultatet på mail.';
