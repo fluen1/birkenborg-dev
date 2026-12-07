@@ -11,6 +11,7 @@ export type Pkg = {
   d: string;            // hvad du får (kort)
   list?: string[];      // fast liste, hvis ydelsen er afgrænset ved en liste
   note?: string;
+  page?: string;        // ydelsesside med mere om ydelsen, fx '/ejeraftale/'
 };
 
 export const GROUPS: Group[] = [
@@ -29,21 +30,21 @@ export const PACKAGES: Pkg[] = [
     d: 'Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage.',
     note: 'Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.' },
   // Ejere og selskab
-  { slug: 'startpakke-aps', g: 'ejere', n: 'Startpakke ApS', b: 'Startpakke ApS', p: '7.495',
+  { slug: 'startpakke-aps', page: '/ejeraftale/', g: 'ejere', n: 'Startpakke ApS', b: 'Startpakke ApS', p: '7.495',
     d: 'Vedtægter, ejeraftale for 2 ejere og B2B salgs- og leveringsbetingelser.',
     note: 'Løsdele ville koste 8.485 kr.' },
   { slug: 'vedtaegter', g: 'ejere', n: 'Vedtægter eller vedtægtsændring', b: 'vedtægter', p: '1.495',
     d: 'Nye vedtægter eller en ændring af jeres nuværende.' },
-  { slug: 'ejeraftale', g: 'ejere', n: 'Ejeraftale', b: 'ejeraftale', p: '4.495',
+  { slug: 'ejeraftale', page: '/ejeraftale/', g: 'ejere', n: 'Ejeraftale', b: 'ejeraftale', p: '4.495',
     d: 'Ejeraftale for 2 ejere, inklusive 1 møde og 1 rettelsesrunde.' },
   { slug: 'ip-overdragelse', g: 'ejere', n: 'IP-overdragelse fra stifter', b: 'IP-overdragelse', p: '995',
     d: 'Aftale, der overdrager stifterens rettigheder til selskabet.' },
   { slug: 'direktoerkontrakt', g: 'ejere', n: 'Direktørkontrakt', b: 'direktørkontrakt', p: '2.495',
     d: 'Kontrakt mellem selskabet og direktøren.' },
   // Ansættelse
-  { slug: 'ansaettelseskontrakt', g: 'ansaette', n: 'Ansættelseskontrakt', b: 'ansættelseskontrakt', p: '1.995',
+  { slug: 'ansaettelseskontrakt', page: '/ansaettelseskontrakt/', g: 'ansaette', n: 'Ansættelseskontrakt', b: 'ansættelseskontrakt', p: '1.995',
     d: 'Tilpasset én stilling og jeres overenskomst, inklusive 20 minutters telefongennemgang.' },
-  { slug: 'konkurrenceklausul', g: 'ansaette', n: 'Konkurrence- eller kundeklausul', b: 'klausul', p: '495', unit: 'kr. som tilvalg',
+  { slug: 'konkurrenceklausul', page: '/konkurrenceklausul/', g: 'ansaette', n: 'Konkurrence- eller kundeklausul', b: 'klausul', p: '495', unit: 'kr. som tilvalg',
     d: 'Klausul tilføjet ansættelseskontrakten.' },
   { slug: 'personalehaandbog', g: 'ansaette', n: 'Personalehåndbog', b: 'personalehåndbog', p: '2.995',
     d: 'En fast liste med højst 8 politikker.',
@@ -51,9 +52,9 @@ export const PACKAGES: Pkg[] = [
   { slug: 'ansaettelsespakke', g: 'ansaette', n: 'Ansættelsespakke', b: 'ansættelsespakke', p: '4.495',
     d: 'Ansættelseskontrakt og personalehåndbog samlet.' },
   // Stop
-  { slug: 'advarsel-opsigelse', g: 'stoppe', n: 'Advarsel eller opsigelse', b: 'skrivelse', p: '1.495',
+  { slug: 'advarsel-opsigelse', page: '/opsigelse-af-medarbejder/', g: 'stoppe', n: 'Advarsel eller opsigelse', b: 'skrivelse', p: '1.495',
     d: 'Skrivelsen til medarbejderen. Du udfylder et kort skema med de faktiske forhold.' },
-  { slug: 'fratraedelsesaftale', g: 'stoppe', n: 'Fratrædelsesaftale', b: 'fratrædelsesaftale', p: '1.995',
+  { slug: 'fratraedelsesaftale', page: '/fratraedelsesaftale/', g: 'stoppe', n: 'Fratrædelsesaftale', b: 'fratrædelsesaftale', p: '1.995',
     d: 'Aftalen set fra arbejdsgiverens side.' },
   // Skrive under
   { slug: 'kontrakt-tjek', g: 'skrive-under', n: 'Kontrakt-tjek, op til 10 sider', b: 'Kontrakt-tjek', p: '2.495',
@@ -62,12 +63,12 @@ export const PACKAGES: Pkg[] = [
     d: 'Samme gennemgang af en længere aftale.' },
   { slug: 'nda', g: 'skrive-under', n: 'NDA', b: 'NDA', p: '1.495',
     d: 'Fortrolighedsaftale tilpasset jeres situation.' },
-  { slug: 'samarbejdsaftale', g: 'skrive-under', n: 'Samarbejds-, konsulent- eller leverandøraftale', b: 'aftale', p: '2.495',
+  { slug: 'samarbejdsaftale', page: '/samarbejdsaftale/', g: 'skrive-under', n: 'Samarbejds-, konsulent- eller leverandøraftale', b: 'aftale', p: '2.495',
     d: 'Aftale udarbejdet til jeres samarbejde.' },
   // Salg, data og AI
   { slug: 'salgsbetingelser', g: 'salg-data-ai', n: 'B2B salgs- og leveringsbetingelser', b: 'salgsbetingelser', p: '2.495',
     d: 'Vilkår til jeres erhvervskunder. Ikke til forbrugere.' },
-  { slug: 'databehandleraftale', g: 'salg-data-ai', n: 'Databehandleraftale', b: 'databehandleraftale', p: '1.495',
+  { slug: 'databehandleraftale', page: '/databehandleraftale/', g: 'salg-data-ai', n: 'Databehandleraftale', b: 'databehandleraftale', p: '1.495',
     d: 'Aftale mellem jer og en leverandør eller kunde, der behandler persondata.' },
   { slug: 'ai-regler', g: 'salg-data-ai', n: 'AI-regler for medarbejdere', b: 'AI-regler', p: '7.995',
     d: 'AI-politik, retningslinjer for data og 1 times undervisning af medarbejderne.',
