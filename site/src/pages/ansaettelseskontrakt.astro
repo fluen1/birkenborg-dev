@@ -1,0 +1,87 @@
+---
+import ServicePage from '../components/ServicePage.astro';
+import { packageBySlug } from '../lib/packages';
+
+const kontrakt = packageBySlug('ansaettelseskontrakt')!;
+const klausul = packageBySlug('konkurrenceklausul')!;
+
+const faq = [
+  { q: 'Hvad koster en ansættelseskontrakt?', a: `En ansættelseskontrakt tilpasset én stilling og jeres overenskomst koster ${kontrakt.p} kr. ekskl. moms, inklusive 20 minutters telefongennemgang. En konkurrence- eller kundeklausul kan tilføjes for ${klausul.p} kr. ekskl. moms.` },
+  { q: 'Hvornår skal medarbejderen have sin ansættelseskontrakt?', a: 'De vigtigste oplysninger, fx løn, arbejdstid, prøvetid og stillingsbeskrivelse, skal medarbejderen have skriftligt senest 7 kalenderdage efter starten. Resten, fx opsigelsesvarsler og overenskomst, senest 1 måned efter (ansættelsesbevislovens § 3, stk. 1).' },
+  { q: 'Kan en timelønnet medarbejder være funktionær?', a: 'Ja. Efter funktionærlovens § 1 afhænger det af arbejdets art, og af at medarbejderen arbejder mere end 8 timer om ugen i gennemsnit under arbejdsgiverens instruktion. Lønformen afgør det ikke.' },
+  { q: 'Hvad sker der, hvis medarbejderen ikke får en ansættelseskontrakt?', a: 'Medarbejderen kan få en godtgørelse på op til 13 ugers løn og op til 20 ugers løn ved skærpende omstændigheder. Er manglen undskyldelig og uden konkret betydning, er godtgørelsen højst 1.000 kr. (ansættelsesbevislovens § 13).' },
+  { q: 'Skal en konkurrenceklausul stå i ansættelseskontrakten?', a: 'Klausulen og dens betingelser, herunder kompensationen, skal gives skriftligt. En konkurrenceklausul kræver desuden, at medarbejderen har en helt særlig betroet stilling. Reglerne står i ansættelsesklausulloven.' },
+];
+---
+<ServicePage
+  path="/ansaettelseskontrakt/"
+  title="Ansættelseskontrakt til fast pris | Philip Birkenborg"
+  description="Ansættelseskontrakt tilpasset stillingen og jeres overenskomst. Hvad den skal indeholde, funktionær eller timelønnet, og typiske fejl. Fast pris."
+  crumb="Ansættelseskontrakt"
+  h1="Ansættelseskontrakt"
+  h1em="til én stilling, til fast pris."
+  lede="Kontrakten skal opfylde ansættelsesbevisloven, passe til stillingen og sige det, loven ikke siger af sig selv. Her er, hvad den skal indeholde, hvor det typisk går galt, og hvad det koster at få den lavet."
+  service="Ansættelseskontrakt"
+  packages={['ansaettelseskontrakt', 'konkurrenceklausul']}
+  toc={[
+    { id: 'indhold', text: 'Hvad kontrakten skal indeholde' },
+    { id: 'funktionaer', text: 'Funktionær eller timelønnet' },
+    { id: 'vilkaar', text: 'Vilkår, der kun gælder, hvis de står der' },
+    { id: 'fejl', text: 'Typiske fejl' },
+    { id: 'hjaelp', text: 'Hvornår du skal have hjælp' },
+  ]}
+  faq={faq}
+  related={[
+    { href: '/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/', title: 'Kundeklausuler og konkurrenceklausuler: hvad der skal til for at de holder' },
+    { href: '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', title: 'Ledelsesrettens grænser: hvor meget kan du ændre uden at det bliver en opsigelse?' },
+    { href: '/raadgivning/', title: 'Alle ydelser og priser' },
+  ]}
+  sources={[
+    { href: 'https://www.retsinformation.dk/eli/lta/2023/501', title: 'Lov om ansættelsesbeviser og visse arbejdsvilkår (lov nr. 501 af 16. maj 2023)' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2017/1002', title: 'Funktionærloven (LBK nr. 1002 af 24. august 2017)' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2015/1565', title: 'Lov om ansættelsesklausuler (lov nr. 1565 af 15. december 2015)' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2023/1093', title: 'Ophavsretsloven (LBK nr. 1093 af 20. august 2023)' },
+  ]}
+>
+  <h2 id="indhold">Hvad en ansættelseskontrakt skal indeholde</h2>
+  <p>Ansætter du en medarbejder, der i gennemsnit arbejder mere end 3 timer om ugen over 4 uger, skal du give skriftlige oplysninger om de væsentlige vilkår. Det følger af ansættelsesbevislovens § 1 og § 3. Ansættelseskontrakten er den måde, de fleste virksomheder opfylder pligten på.</p>
+  <p>Oplysningerne kommer i to tempi. De vigtigste skal medarbejderen have senest 7 kalenderdage efter starten, resten senest 1 måned efter. Listen i § 3, stk. 2, omfatter blandt andet:</p>
+  <ul>
+    <li>navn og adresse på arbejdsgiver og medarbejder samt arbejdsstedet</li>
+    <li>stillingsbetegnelse eller en beskrivelse af arbejdet</li>
+    <li>startdato og, ved tidsbegrænset ansættelse, den forventede varighed</li>
+    <li>prøvetidens længde og vilkår</li>
+    <li>løn, tillæg, pension og lønnens udbetalingsterminer</li>
+    <li>den normale arbejdstid og ordninger for overarbejde</li>
+    <li>fravær med løn og opsigelsesvarsler, eller reglerne herom</li>
+    <li>hvilke overenskomster der gælder for ansættelsen</li>
+  </ul>
+  <p>Ændrer du senere et af vilkårene, skal medarbejderen have skriftlig besked senest den dag, ændringen træder i kraft (§ 5). Er ændringen væsentlig, kan den svare til en opsigelse og kræve varsel. Det handler artiklen om ledelsesrettens grænser om.</p>
+
+  <h2 id="funktionaer">Funktionær eller timelønnet</h2>
+  <p>Funktionærloven gælder blandt andet for handels- og kontorpersonale, teknisk og klinisk personale og ledere, der arbejder mere end 8 timer om ugen i gennemsnit og er underlagt arbejdsgiverens instruktion (§ 1). Det er arbejdets art og timetallet, der afgør det. Lønformen gør ikke. En ansættelseskontrakt for en timelønnet medarbejder kan derfor godt være en funktionærkontrakt med funktionærlovens opsigelsesvarsler.</p>
+  <p>Er medarbejderen ikke funktionær, følger opsigelsesvarslerne typisk af overenskomsten eller af kontrakten selv. Er arbejdstiden helt eller overvejende uforudsigelig, skal kontrakten også oplyse om garanterede betalte timer, de tidsrum, hvor medarbejderen kan kaldes ind, og varslet før en vagt (ansættelsesbevislovens § 3, stk. 2, nr. 12).</p>
+  <p>Funktionærlovens varsler for opsigelse fra arbejdsgiverens side står i en tabel på siden om <a href="/opsigelse-af-medarbejder/">opsigelse af medarbejder</a>.</p>
+
+  <h2 id="vilkaar">Vilkår, der kun gælder, hvis de står der</h2>
+  <p>Ud over minimumsoplysningerne er der vilkår, som kun kan bruges, hvis de er aftalt skriftligt:</p>
+  <ul>
+    <li><strong>120-dages-reglen.</strong> Du kan opsige en funktionær med 1 måneds varsel, når vedkommende har fået løn under sygdom i 120 dage inden for 12 måneder. Det kræver en skriftlig aftale i kontrakten (funktionærlovens § 5, stk. 2).</li>
+    <li><strong>Kunde- og konkurrenceklausuler.</strong> De skal gives skriftligt, og medarbejderen skal have kompensation. Se <a href="/konkurrenceklausul/">konkurrenceklausul</a> for kravene.</li>
+    <li><strong>Rettigheder.</strong> Ophavsretten til edb-programmer, som en medarbejder laver som led i arbejdet, overgår til arbejdsgiveren (ophavsretslovens § 59). For tekster, design og andet bør kontrakten sige, hvem der ejer resultatet.</li>
+    <li><strong>Tavshedspligt, IT og hjemmearbejde.</strong> Regler, der skal gælde for den enkelte, bør stå i kontrakten eller i en personalehåndbog, kontrakten henviser til.</li>
+  </ul>
+
+  <h2 id="fejl">Typiske fejl</h2>
+  <ul>
+    <li><strong>Prøvetid, der ikke virker som tiltænkt.</strong> Funktionærlovens korte varsel på 14 dage gælder kun, når det er aftalt, at ansættelsen er på prøve, og ansættelsen ikke varer ud over 3 måneder (§ 2, stk. 5). Prøvetiden kan efter ansættelsesbevisloven som udgangspunkt højst være 6 måneder (§ 6).</li>
+    <li><strong>Kontrakten kommer for sent.</strong> Medarbejderen kan få en godtgørelse på op til 13 ugers løn og op til 20 ugers løn ved skærpende omstændigheder (ansættelsesbevislovens § 13).</li>
+    <li><strong>En klausul uden kompensation.</strong> En kunde- eller konkurrenceklausul uden de skriftlige oplysninger og den kompensation, loven kræver, er ikke gyldig.</li>
+    <li><strong>Forkert eller manglende overenskomst.</strong> Kontrakten skal oplyse, hvilke overenskomster der gælder, og vilkårene må ikke stride mod dem.</li>
+    <li><strong>En kopieret skabelon.</strong> En kontrakt fra en anden virksomhed passer sjældent til jeres arbejdstid, løn og overenskomst.</li>
+  </ul>
+
+  <h2 id="hjaelp">Hvornår du skal have hjælp</h2>
+  <p>En standardkontrakt kan række langt for en enkel stilling. Få den tilpasset, når det er jeres første ansættelse, når der er en overenskomst, når stillingen har kunde- eller konkurrenceklausul, når arbejdstiden er uforudsigelig, eller når medarbejderen skal arbejde i udlandet i mere end 4 uger. Så skal en række oplysninger gives inden afrejsen (ansættelsesbevislovens § 4).</p>
+  <p>Ansættelseskontrakten koster {kontrakt.p} kr. ekskl. moms og er tilpasset én stilling og jeres overenskomst, inklusive 20 minutters telefongennemgang. En konkurrence- eller kundeklausul er et tilvalg til {klausul.p} kr. ekskl. moms. Skal I også have regler for ferie, sygdom og IT, findes en ansættelsespakke med personalehåndbog på <a href="/raadgivning/#gruppe-ansaette">prislisten</a>.</p>
+</ServicePage>

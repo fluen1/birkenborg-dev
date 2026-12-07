@@ -1,0 +1,86 @@
+---
+import ServicePage from '../components/ServicePage.astro';
+import { packageBySlug } from '../lib/packages';
+
+const skrivelse = packageBySlug('advarsel-opsigelse')!;
+const fratraedelse = packageBySlug('fratraedelsesaftale')!;
+
+const faq = [
+  { q: 'Hvad er opsigelsesvarslet for en funktionær?', a: 'Fra arbejdsgiverens side 1 måned i de første 6 måneder, derefter 3 måneder. Varslet stiger med 1 måned for hvert tredje ansættelsesår, dog højst til 6 måneder, og fratrædelsen sker ved udgangen af en måned (funktionærlovens § 2, stk. 2 og 3). Under en aftalt prøvetid på højst 3 måneder er varslet 14 dage (§ 2, stk. 5).' },
+  { q: 'Skal en opsigelse være skriftlig?', a: 'Ja, for funktionærer. Opsigelsen skal være meddelt skriftligt senest den sidste dag i den måned, efter hvis udløb varslet begynder at løbe. Funktionæren kan kræve at få årsagen oplyst skriftligt (funktionærlovens § 2, stk. 7).' },
+  { q: 'Hvornår skal arbejdsgiveren betale godtgørelse for usaglig opsigelse?', a: 'Når funktionæren har været ansat i mindst 1 år, og opsigelsen ikke er rimeligt begrundet i funktionærens eller virksomhedens forhold. Godtgørelsen kan normalt højst være halvdelen af opsigelsesvarslet, men op til 3 måneders løn, hvis funktionæren er fyldt 30 år, 4 måneders løn efter 10 års ansættelse og 6 måneders løn efter 15 år (funktionærlovens § 2 b).' },
+  { q: 'Hvad er 120-dages-reglen?', a: 'Er det aftalt skriftligt i kontrakten, kan en funktionær opsiges med 1 måneds varsel, når vedkommende har fået løn under sygdom i 120 dage inden for 12 måneder. Opsigelsen skal ske i umiddelbar tilknytning til den 120. sygedag og mens funktionæren stadig er syg (funktionærlovens § 5, stk. 2).' },
+  { q: `Hvad koster en opsigelsesskrivelse?`, a: `Advarsel eller opsigelse koster ${skrivelse.p} kr. ekskl. moms. Du udfylder et kort skema med de faktiske forhold, og du får skrivelsen til medarbejderen.` },
+];
+---
+<ServicePage
+  path="/opsigelse-af-medarbejder/"
+  title="Opsigelse af medarbejder og varsler | Philip Birkenborg"
+  description="Opsigelse af medarbejder: opsigelsesvarsler for funktionærer i en tabel, 120-dages-reglen og godtgørelse efter § 2 b. Opsigelsesskrivelse til fast pris."
+  crumb="Opsigelse af medarbejder"
+  h1="Opsigelse af medarbejder:"
+  h1em="varsler, regler og skrivelse."
+  lede="Når en medarbejder skal stoppe, afgør varslet, skriftligheden og begrundelsen, om opsigelsen holder. Her er funktionærlovens opsigelsesvarsler, reglerne arbejdsgivere oftest overser, og en fast pris på skrivelsen."
+  service="Advarsel eller opsigelse"
+  packages={['advarsel-opsigelse', 'fratraedelsesaftale']}
+  toc={[
+    { id: 'varsler', text: 'Opsigelsesvarsler for funktionærer' },
+    { id: 'form', text: 'Skriftlighed og frister' },
+    { id: 'begrundelse', text: 'Begrundelse og godtgørelse' },
+    { id: '120-dage', text: '120-dages-reglen' },
+    { id: 'fejl', text: 'Typiske fejl' },
+    { id: 'hjaelp', text: 'Hvornår du skal have hjælp' },
+  ]}
+  faq={faq}
+  related={[
+    { href: '/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/', title: 'Bortvisning: grundlaget holder oftere end du tror, processen gør det ikke' },
+    { href: '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', title: 'Ledelsesrettens grænser: hvor meget kan du ændre uden at det bliver en opsigelse?' },
+    { href: '/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/', title: 'Kundeklausuler og konkurrenceklausuler: hvad der skal til for at de holder' },
+  ]}
+  sources={[
+    { href: 'https://www.retsinformation.dk/eli/lta/2017/1002', title: 'Funktionærloven (LBK nr. 1002 af 24. august 2017), §§ 2, 2 a, 2 b og 5' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2015/1565', title: 'Lov om ansættelsesklausuler (lov nr. 1565 af 15. december 2015), § 11' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2024/942', title: 'Ligebehandlingsloven (LBK nr. 942 af 19. juli 2024), §§ 9 og 16' },
+  ]}
+>
+  <h2 id="varsler">Opsigelsesvarsler for funktionærer</h2>
+  <p>For funktionærer står arbejdsgiverens opsigelsesvarsler i funktionærlovens § 2. Varslet afhænger af, hvor længe medarbejderen har været ansat, og fratrædelsen sker altid ved udgangen af en måned.</p>
+  <table>
+    <thead><tr><th scope="col">Ansættelsestid ved fratrædelsen</th><th scope="col">Varsel fra arbejdsgiveren</th></tr></thead>
+    <tbody>
+      <tr><td>Aftalt prøvetid, ansættelsen varer højst 3 måneder</td><td>14 dage</td></tr>
+      <tr><td>Under 6 måneder</td><td>1 måned</td></tr>
+      <tr><td>Fra 6 måneder til 3 år</td><td>3 måneder</td></tr>
+      <tr><td>Fra 3 år til 6 år</td><td>4 måneder</td></tr>
+      <tr><td>Fra 6 år til 9 år</td><td>5 måneder</td></tr>
+      <tr><td>9 år eller mere</td><td>6 måneder</td></tr>
+    </tbody>
+  </table>
+  <p>Grundlaget er § 2, stk. 2 og 3: 1 måned i de første 6 måneder, derefter 3 måneder, som forhøjes med 1 måned for hvert tredje ansættelsesår, dog højst til 6 måneder. Ansættelsestiden regnes frem til fratrædelsen, så opsigelsesperioden tæller med. Opsiger du en funktionær efter 2 år og 9 måneders ansættelse, har vedkommende 3 års ansættelse ved fratrædelsen, og varslet er 4 måneder.</p>
+  <p>Funktionæren selv kan opsige med 1 måneds varsel til udgangen af en måned (§ 2, stk. 6). For medarbejdere, der ikke er funktionærer, følger varslerne af overenskomsten eller af ansættelseskontrakten.</p>
+
+  <h2 id="form">Skriftlighed og frister</h2>
+  <p>Opsigelsen af en funktionær skal være meddelt skriftligt senest den sidste dag i den måned, efter hvis udløb varslet begynder at løbe (§ 2, stk. 7). Kommer opsigelsen den 1. i måneden i stedet for den sidste i måneden før, rykker fratrædelsen en hel måned. Beder funktionæren om det, skal du oplyse årsagen til opsigelsen skriftligt.</p>
+  <p>En advarsel har ingen lovbestemt form, men den skal være klar: hvad der er sket, hvad du forventer fremover, og at gentagelse kan føre til opsigelse. Skriv den, så den kan læses af en udenforstående.</p>
+
+  <h2 id="begrundelse">Begrundelse og godtgørelse efter § 2 b</h2>
+  <p>Har funktionæren været ansat i mindst 1 år, skal opsigelsen være rimeligt begrundet i funktionærens eller virksomhedens forhold. Er den ikke det, skal du betale en godtgørelse efter funktionærlovens § 2 b. Den kan normalt højst svare til lønnen for halvdelen af opsigelsesvarslet. Er funktionæren fyldt 30 år, kan den dog udgøre op til 3 måneders løn, efter 10 års ansættelse op til 4 måneders løn og efter 15 år op til 6 måneders løn.</p>
+  <p>Virksomhedens forhold er typisk nedskæringer og omstruktureringer. Medarbejderens forhold er fx samarbejdsproblemer eller utilfredsstillende arbejde, hvor en forudgående advarsel ofte er en del af den rimelige begrundelse.</p>
+  <p>Har funktionæren været uafbrudt ansat i 12 eller 17 år, skal du desuden betale en fratrædelsesgodtgørelse på henholdsvis 1 og 3 måneders løn (§ 2 a).</p>
+
+  <h2 id="120-dage">120-dages-reglen</h2>
+  <p>Er det aftalt skriftligt i ansættelseskontrakten, kan du opsige en funktionær med 1 måneds varsel til udgangen af en måned, når vedkommende inden for 12 på hinanden følgende måneder har fået løn under sygdom i i alt 120 dage (funktionærlovens § 5, stk. 2). Opsigelsen skal ske i umiddelbar tilknytning til den 120. sygedag og mens funktionæren stadig er syg. Venter du, gælder det almindelige varsel.</p>
+
+  <h2 id="fejl">Typiske fejl</h2>
+  <ul>
+    <li><strong>Varslet regnes fra opsigelsesdagen.</strong> Det er ansættelsestiden ved fratrædelsen, der tæller.</li>
+    <li><strong>Opsigelsen kommer en dag for sent.</strong> Så rykker fratrædelsen en måned.</li>
+    <li><strong>120-dages-reglen bruges uden skriftlig aftale</strong>, eller efter at medarbejderen er raskmeldt.</li>
+    <li><strong>Særlig beskyttelse overses.</strong> Du må ikke afskedige på grund af graviditet, barsel eller adoption (ligebehandlingslovens § 9). Sker opsigelsen under graviditet eller barsel, skal du som udgangspunkt bevise, at den ikke skyldes disse forhold (§ 16, stk. 4).</li>
+    <li><strong>Konkurrenceklausulen glemmes.</strong> Opsiger du, uden at medarbejderen har givet rimelig anledning til det, er en konkurrenceklausul ikke gyldig (ansættelsesklausullovens § 11, stk. 1).</li>
+  </ul>
+
+  <h2 id="hjaelp">Hvornår du skal have hjælp</h2>
+  <p>Få skrivelsen kontrolleret, når medarbejderen har været ansat i mere end 1 år, når opsigelsen skyldes medarbejderens forhold, når der er sygdom, graviditet eller barsel i billedet, eller når kontrakten har en klausul. Overvejer du at bortvise, så læs artiklen om bortvisning først. Skal sagen for retten, henviser jeg til en advokat.</p>
+  <p>Advarsel eller opsigelse koster {skrivelse.p} kr. ekskl. moms. Du udfylder et kort skema med de faktiske forhold og får skrivelsen til medarbejderen. Vil I hellere aftale fratrædelsen, er en <a href="/fratraedelsesaftale/">fratrædelsesaftale</a> {fratraedelse.p} kr. ekskl. moms.</p>
+</ServicePage>

@@ -29,6 +29,7 @@ const shown = GROUPS.filter(g => groups.includes(g.id));
           <p class="pd">{p.d}</p>
           {p.list && <ul class="pl">{p.list.map(x => <li>{x}</li>)}</ul>}
           {p.note && <p class="pn">{p.note}</p>}
+          {p.page && <a class="go" href={p.page} aria-label={`Læs mere om ${p.n.toLowerCase()}`}>Læs mere →</a>}
           <a class="btn" href={`/kontakt/?pakke=${p.slug}`}>Bestil {p.b}</a>
         </article>
       ))}

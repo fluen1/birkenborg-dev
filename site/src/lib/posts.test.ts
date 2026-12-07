@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { AI_BOX, AI_BOX_PARTS, dkDateYear, slugify, topicOf } from './posts';
+import { AI_BOX, AI_BOX_PARTS, dkDateYear, servicePkgOf, slugify, topicOf } from './posts';
+import { packageBySlug } from './packages';
 
 const post = (title: string, tags: string[] = []) => ({ id: 'x.md', data: { title, tags, publish_at: new Date('2026-05-12'), status: 'published' } }) as any;
 
@@ -15,6 +16,26 @@ describe('topicOf', () => {
     expect(topicOf(post('Whistleblowerordning: en død postkasse'))).toBe('gdpr');
     expect(topicOf(post('Force majeure-klausulen'))).toBe('kontrakter');
     expect(topicOf(post('Kan AI indgå aftaler?'))).toBe('ai');
+  });
+});
+
+describe('servicePkgOf', () => {
+  it('peger artikler på den matchende ydelsesside', () => {
+    expect(servicePkgOf(post('Kundeklausuler og konkurrenceklausuler: hvad der skal til'))).toBe('konkurrenceklausul');
+    expect(servicePkgOf(post('Ejeraftale i anpartsselskab'))).toBe('ejeraftale');
+    expect(servicePkgOf(post('Bortvisning: grundlaget holder oftere end du tror'))).toBe('advarsel-opsigelse');
+    expect(servicePkgOf(post('Ledelsesrettens grænser: hvor meget kan du ændre'))).toBe('advarsel-opsigelse');
+    expect(servicePkgOf(post('GDPR og AI i klinikker'))).toBe('databehandleraftale');
+    expect(servicePkgOf(post('Eksklusivaftale med leverandør'))).toBe('samarbejdsaftale');
+  });
+  it('har en ydelsesside for hver match', () => {
+    for (const slug of ['konkurrenceklausul', 'ejeraftale', 'fratraedelsesaftale', 'advarsel-opsigelse', 'databehandleraftale', 'samarbejdsaftale', 'ansaettelseskontrakt']) {
+      expect(packageBySlug(slug)?.page, slug).toMatch(/^\/[a-z-]+\/$/);
+    }
+  });
+  it('lader andre artikler være', () => {
+    expect(servicePkgOf(post('Force majeure-klausulen'))).toBeUndefined();
+    expect(servicePkgOf(post('Holdingselskab: hvornår giver strukturen mening'))).toBeUndefined();
   });
 });
 

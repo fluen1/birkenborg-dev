@@ -1,0 +1,81 @@
+---
+import ServicePage from '../components/ServicePage.astro';
+import { packageBySlug } from '../lib/packages';
+
+const dba = packageBySlug('databehandleraftale')!;
+const tjek = packageBySlug('kontrakt-tjek')!;
+
+const faq = [
+  { q: 'Hvornår skal man have en databehandleraftale?', a: 'Når en leverandør behandler personoplysninger på jeres vegne og efter jeres instruks, fx et lønsystem, en hostingudbyder eller et CRM-system. Så skal behandlingen være reguleret af en kontrakt efter databeskyttelsesforordningens artikel 28, stk. 3.' },
+  { q: 'Skal databehandleraftalen være skriftlig?', a: 'Ja. Aftalen skal foreligge skriftligt, og det omfatter elektronisk form (artikel 28, stk. 9). En aftale, I accepterer elektronisk hos leverandøren, kan derfor være tilstrækkelig, hvis indholdet opfylder artikel 28.' },
+  { q: 'Har Datatilsynet en skabelon til databehandleraftaler?', a: 'Ja. Datatilsynet vedtog i december 2019 standardkontraktbestemmelser efter artikel 28, stk. 8. Det er ikke et krav at bruge dem, men aftalen skal opfylde mindstekravene i artikel 28. EU-Kommissionen har også fastsat standardkontraktbestemmelser (gennemførelsesafgørelse (EU) 2021/915).' },
+  { q: 'Må databehandleren bruge underdatabehandlere?', a: 'Kun med forudgående specifik eller generel skriftlig godkendelse fra den dataansvarlige. Ved en generel godkendelse skal databehandleren varsle ændringer, så I kan gøre indsigelse (artikel 28, stk. 2).' },
+  { q: 'Hvad koster en databehandleraftale?', a: `En databehandleraftale mellem jer og en leverandør eller kunde koster ${dba.p} kr. ekskl. moms. Skal I i stedet have gennemgået leverandørens egen aftale, er det et Kontrakt-tjek til ${tjek.p} kr. ekskl. moms.` },
+];
+---
+<ServicePage
+  path="/databehandleraftale/"
+  title="Databehandleraftale til fast pris | Philip Birkenborg"
+  description="Databehandleraftale efter GDPR artikel 28: hvornår den kræves, hvad den skal indeholde, Datatilsynets skabelon og typiske fejl. Fast pris ekskl. moms."
+  crumb="Databehandleraftale"
+  h1="Databehandleraftale"
+  h1em="efter artikel 28, til fast pris."
+  lede="Behandler en leverandør personoplysninger for jer, skal der være en databehandleraftale. Her er, hvornår den kræves, hvad den skal indeholde efter databeskyttelsesforordningen, og hvad Datatilsynets skabelon kan bruges til."
+  service="Databehandleraftale"
+  packages={['databehandleraftale', 'kontrakt-tjek']}
+  toc={[
+    { id: 'hvornaar', text: 'Hvornår kræves en databehandleraftale' },
+    { id: 'indhold', text: 'Hvad aftalen skal indeholde' },
+    { id: 'datatilsynet', text: 'Datatilsynets skabelon' },
+    { id: 'fejl', text: 'Typiske fejl' },
+    { id: 'hjaelp', text: 'Hvornår du skal have hjælp' },
+  ]}
+  faq={faq}
+  related={[
+    { href: '/skrifter/gdpr-og-ai-i-klinikker-hvad-du-faktisk-skal-have-styr-pa/', title: 'GDPR og AI i klinikker: hvad du faktisk skal have styr på' },
+    { href: '/skrifter/medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det/', title: 'Medarbejdere bruger AI-værktøjer: din politik afgør, om det bliver en risiko eller en fordel' },
+    { href: '/skrifter/ai-kontraktgennemgang-hvad-det-faktisk-kan-og-hvor-du-stadig/', title: 'AI-kontraktgennemgang: hvad det faktisk kan, og hvor du stadig hænger på den selv' },
+  ]}
+  sources={[
+    { href: 'https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32016R0679', title: 'Databeskyttelsesforordningen (EU) 2016/679, artikel 28 og 83' },
+    { href: 'https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2019/dec/standardkontraktsbestemmelser-vedtaget-af-datatilsynet', title: 'Datatilsynet: Standardkontraktsbestemmelser vedtaget af Datatilsynet (december 2019)' },
+    { href: 'https://www.datatilsynet.dk/regler-og-vejledning/grundlaeggende-begreber/rollefordeling-dataansvarlig-og-databehandler', title: 'Datatilsynet: Rollefordeling, dataansvarlig og databehandler' },
+    { href: 'https://eur-lex.europa.eu/eli/dec_impl/2021/915/oj/dan', title: 'Kommissionens gennemførelsesafgørelse (EU) 2021/915 om standardkontraktbestemmelser' },
+  ]}
+>
+  <h2 id="hvornaar">Hvornår kræves en databehandleraftale</h2>
+  <p>En databehandler er en leverandør, der behandler personoplysninger på jeres vegne og efter jeres instruks. Det kan være et lønsystem, en hostingudbyder, et CRM-system, et bogføringsprogram eller en AI-tjeneste, som medarbejderne lægger kundedata ind i. Når det er tilfældet, skal behandlingen være reguleret af en kontrakt, der binder databehandleren over for jer (databeskyttelsesforordningens artikel 28, stk. 3).</p>
+  <p>Ansvaret ligger hos den dataansvarlige. I må kun bruge databehandlere, der kan stille de fornødne garantier for passende tekniske og organisatoriske sikkerhedsforanstaltninger (artikel 28, stk. 1). Er I selv leverandør og behandler data for jeres kunder, er det jer, der er databehandler, og kunden vil bede jer underskrive.</p>
+  <p>Ikke alle leverandører er databehandlere. Bestemmer leverandøren selv, hvorfor og hvordan oplysningerne behandles, er den typisk selvstændig dataansvarlig. Datatilsynets vejledning om rollefordeling er det bedste sted at starte, hvis I er i tvivl.</p>
+
+  <h2 id="indhold">Hvad aftalen skal indeholde</h2>
+  <p>Artikel 28, stk. 3, kræver, at aftalen beskriver genstanden for og varigheden af behandlingen, dens karakter og formål, typen af personoplysninger og kategorierne af registrerede samt jeres rettigheder og forpligtelser. Aftalen skal navnlig fastsætte, at databehandleren:</p>
+  <ul>
+    <li>kun behandler oplysningerne efter dokumenteret instruks, også når det gælder overførsel til lande uden for EU</li>
+    <li>sikrer, at de personer, der behandler oplysningerne, har tavshedspligt</li>
+    <li>gennemfører de sikkerhedsforanstaltninger, artikel 32 kræver</li>
+    <li>kun bruger underdatabehandlere efter reglerne i stk. 2 og 4</li>
+    <li>hjælper jer med at besvare de registreredes anmodninger, fx om indsigt og sletning</li>
+    <li>hjælper jer med sikkerhed, brud på persondatasikkerheden og konsekvensanalyser (artikel 32 til 36)</li>
+    <li>sletter eller tilbageleverer oplysningerne, når samarbejdet slutter</li>
+    <li>stiller de oplysninger til rådighed, der viser, at reglerne overholdes, og giver mulighed for revision og inspektion</li>
+  </ul>
+  <p>Aftalen skal foreligge skriftligt, og elektronisk form er tilstrækkelig (artikel 28, stk. 9). Bruger databehandleren selv en underdatabehandler, skal de samme forpligtelser videreføres i en aftale, og den oprindelige databehandler hæfter fuldt over for jer (artikel 28, stk. 4).</p>
+
+  <h2 id="datatilsynet">Datatilsynets skabelon</h2>
+  <p>Datatilsynet vedtog i december 2019 standardkontraktbestemmelser til databehandleraftaler efter artikel 28, stk. 8. Datatilsynet skriver selv, at det ikke er et krav at bruge dem, men at aftalen skal overholde mindstekravene i artikel 28. EU-Kommissionen har desuden fastsat standardkontraktbestemmelser i gennemførelsesafgørelse (EU) 2021/915.</p>
+  <p>Skabelonen er et godt udgangspunkt. Den udfyldes dog ikke af sig selv. Bilagene om behandlingens formål, typer af oplysninger, sikkerhedsniveau, underdatabehandlere og tilsyn er dér, aftalen bliver konkret, og dér de fleste fejl sker.</p>
+
+  <h2 id="fejl">Typiske fejl</h2>
+  <ul>
+    <li><strong>Ingen aftale med de små leverandører.</strong> Nyhedsbrevsværktøjet, bookingsystemet og AI-tjenesten bliver glemt, selv om de behandler kundedata.</li>
+    <li><strong>Tomme bilag.</strong> Standardteksten er underskrevet, men beskrivelsen af behandlingen og sikkerheden mangler.</li>
+    <li><strong>Ukendte underdatabehandlere.</strong> I har givet en generel godkendelse uden at vide, hvem der behandler data, eller hvor.</li>
+    <li><strong>Overførsel uden for EU uden grundlag.</strong> Instruksen skal også dække overførsler til tredjelande.</li>
+    <li><strong>Leverandøren bruger data til egne formål.</strong> Fastlægger en databehandler selv formålene med behandlingen, anses den for dataansvarlig for den behandling (artikel 28, stk. 10).</li>
+  </ul>
+  <p>Overtrædelser af databehandlerreglerne hører til de bestemmelser, hvor bøden kan udgøre op til 10 mio. euro eller 2 % af den samlede globale årlige omsætning, hvis det beløb er højere (artikel 83, stk. 4).</p>
+
+  <h2 id="hjaelp">Hvornår du skal have hjælp</h2>
+  <p>Få hjælp, når I skal have en aftale med en leverandør, der ikke selv har en, når en kunde beder jer om at underskrive deres, når der behandles følsomme oplysninger, eller når data sendes uden for EU. En databehandleraftale koster {dba.p} kr. ekskl. moms. Har leverandøren en aftale, I skal tage stilling til, er et <a href="/raadgivning/#gruppe-skrive-under">Kontrakt-tjek</a> den rigtige ydelse.</p>
+</ServicePage>

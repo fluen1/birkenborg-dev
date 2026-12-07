@@ -1,0 +1,77 @@
+---
+import ServicePage from '../components/ServicePage.astro';
+import { packageBySlug } from '../lib/packages';
+
+const aftale = packageBySlug('fratraedelsesaftale')!;
+const skrivelse = packageBySlug('advarsel-opsigelse')!;
+
+const faq = [
+  { q: 'Hvad er en fratrædelsesaftale?', a: 'En aftale mellem arbejdsgiver og medarbejder om, hvordan ansættelsen slutter: fratrædelsesdato, løn, fritstilling, godtgørelse, ferie, klausuler og udstyr. Den bruges i stedet for eller sammen med en opsigelse.' },
+  { q: 'Kan en fratrædelsesaftale give medarbejderen mindre end funktionærloven?', a: 'Nej. Funktionærlovens bestemmelser kan ikke ved aftale fraviges til ugunst for funktionæren (§ 21). Aftalen kan give mere, fx længere fritstilling eller en højere godtgørelse, men ikke mindre end loven.' },
+  { q: 'Skal medarbejderen have fratrædelsesgodtgørelse?', a: 'Efter funktionærlovens § 2 a skal en funktionær, der har været uafbrudt ansat i samme virksomhed i 12 eller 17 år, have henholdsvis 1 og 3 måneders løn ved fratrædelsen, når vedkommende opsiges. Ud over det kan parterne aftale en godtgørelse.' },
+  { q: 'Hvad sker der med en konkurrenceklausul ved fratrædelsen?', a: 'Opsiger arbejdsgiveren, uden at medarbejderen har givet rimelig anledning til det, er en konkurrenceklausul ikke gyldig, men medarbejderen har krav på engangsbeløbet (ansættelsesklausullovens § 11, stk. 1). Aftalen bør sige klart, om klausuler gælder, og hvad der betales.' },
+  { q: 'Hvad koster en fratrædelsesaftale?', a: `En fratrædelsesaftale set fra arbejdsgiverens side koster ${aftale.p} kr. ekskl. moms. Prisen omfatter ikke forhandling med medarbejderen eller dennes rådgiver.` },
+];
+---
+<ServicePage
+  path="/fratraedelsesaftale/"
+  title="Fratrædelsesaftale til fast pris | Philip Birkenborg"
+  description="Fratrædelsesaftale set fra arbejdsgiverens side: hvad den skal indeholde, hvad den ikke kan fravige, og typiske fejl. Fast pris ekskl. moms."
+  crumb="Fratrædelsesaftale"
+  h1="Fratrædelsesaftale"
+  h1em="set fra arbejdsgiverens side."
+  lede="En fratrædelsesaftale afslutter ansættelsen på aftalte vilkår i stedet for en ensidig opsigelse. Den skal være præcis, for det, der ikke står i den, kan blive et krav bagefter."
+  service="Fratrædelsesaftale"
+  packages={['fratraedelsesaftale', 'advarsel-opsigelse']}
+  toc={[
+    { id: 'hvornaar', text: 'Hvornår en fratrædelsesaftale giver mening' },
+    { id: 'indhold', text: 'Hvad aftalen skal indeholde' },
+    { id: 'graenser', text: 'Det kan aftalen ikke' },
+    { id: 'fejl', text: 'Typiske fejl' },
+    { id: 'hjaelp', text: 'Hvornår du skal have hjælp' },
+  ]}
+  faq={faq}
+  related={[
+    { href: '/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/', title: 'Bortvisning: grundlaget holder oftere end du tror, processen gør det ikke' },
+    { href: '/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/', title: 'Kundeklausuler og konkurrenceklausuler: hvad der skal til for at de holder' },
+    { href: '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', title: 'Ledelsesrettens grænser: hvor meget kan du ændre uden at det bliver en opsigelse?' },
+  ]}
+  sources={[
+    { href: 'https://www.retsinformation.dk/eli/lta/2017/1002', title: 'Funktionærloven (LBK nr. 1002 af 24. august 2017), §§ 2, 2 a, 2 b og 21' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2015/1565', title: 'Lov om ansættelsesklausuler (lov nr. 1565 af 15. december 2015), §§ 8, 10 og 11' },
+  ]}
+>
+  <h2 id="hvornaar">Hvornår en fratrædelsesaftale giver mening</h2>
+  <p>En opsigelse er en ensidig meddelelse. En fratrædelsesaftale er en aftale, som begge parter skriver under på. Den giver mening, når I vil have en rolig afslutning, når der er tvivl om, hvorvidt en opsigelse er rimeligt begrundet, eller når der er bonus, aktier, klausuler eller udstyr, der skal gøres op.</p>
+  <p>For arbejdsgiveren er gevinsten forudsigelighed: en kendt slutdato, et kendt beløb og en afklaring af de krav, medarbejderen ellers kunne rejse bagefter. For medarbejderen er det typisk fritstilling, en godtgørelse eller en anbefaling.</p>
+
+  <h2 id="indhold">Hvad aftalen skal indeholde</h2>
+  <ul>
+    <li><strong>Opsigelse og fratrædelsesdato.</strong> Hvem der har opsagt, hvornår, og hvilken dag ansættelsen slutter. Tag udgangspunkt i det varsel, medarbejderen har krav på, se <a href="/opsigelse-af-medarbejder/">opsigelsesvarsler for funktionærer</a>.</li>
+    <li><strong>Arbejdspligt og fritstilling.</strong> Om medarbejderen skal arbejde i opsigelsesperioden, og fra hvilken dag vedkommende eventuelt er fritstillet.</li>
+    <li><strong>Løn og modregning.</strong> At løn, pension og andre goder betales til fratrædelsen, og om løn fra et nyt job i fritstillingsperioden skal modregnes.</li>
+    <li><strong>Godtgørelse.</strong> Beløbet og hvad det dækker. Hvis medarbejderen har krav på fratrædelsesgodtgørelse efter funktionærlovens § 2 a, bør aftalen sige, om beløbet indeholder den.</li>
+    <li><strong>Ferie, bonus og aktier.</strong> Hvordan optjent ferie afvikles eller afregnes, og hvad der sker med bonus, provision og aktie- eller optionsordninger.</li>
+    <li><strong>Klausuler.</strong> Om kunde- eller konkurrenceklausuler fortsat gælder, og hvilken kompensation der betales.</li>
+    <li><strong>Udstyr, data og tavshedspligt.</strong> Aflevering af computer, telefon og adgange, sletning af firmadata og fortsat tavshedspligt.</li>
+    <li><strong>Reference og meddelelse.</strong> Hvad kolleger og kunder får at vide, og om der gives en udtalelse.</li>
+    <li><strong>Endelig afgørelse.</strong> At aftalen er en fuld og endelig afgørelse af parternes mellemværende, med de undtagelser, der skal stå i den.</li>
+  </ul>
+
+  <h2 id="graenser">Det kan aftalen ikke</h2>
+  <p>Funktionærlovens bestemmelser kan ikke ved aftale fraviges til ugunst for funktionæren (§ 21). Aftalen kan derfor ikke give et kortere opsigelsesvarsel end § 2, en lavere fratrædelsesgodtgørelse end § 2 a, hvor den gælder, eller mindre løn i opsigelsesperioden, end loven giver.</p>
+  <p>Klausulerne følger også loven. Opsiger arbejdsgiveren, uden at medarbejderen har givet rimelig anledning til det, er en konkurrenceklausul ikke gyldig, og medarbejderen har stadig krav på engangsbeløbet (ansættelsesklausullovens § 11, stk. 1). En ren kundeklausul kan fortsat gælde, og så skal kompensationen betales. Vil I af med en klausul, kan arbejdsgiveren opsige den med 1 måneds varsel til udgangen af en måned, men engangsbeløbet skal betales, hvis medarbejderen fratræder inden 6 måneder efter, og de øvrige betingelser er opfyldt (§ 10).</p>
+
+  <h2 id="fejl">Typiske fejl</h2>
+  <ul>
+    <li><strong>Uklart, hvad godtgørelsen dækker.</strong> Står det ikke klart, om beløbet indeholder fratrædelsesgodtgørelse eller godtgørelse for usaglig opsigelse, kan medarbejderen rejse kravet bagefter.</li>
+    <li><strong>Fritstilling uden ord om modregning.</strong> Så er det uklart, om løn fra et nyt job skal trækkes fra.</li>
+    <li><strong>Klausulen glemmes.</strong> Kompensationen for de første 2 måneder skal udbetales senest ved fratrædelsen (ansættelsesklausullovens § 8, stk. 3).</li>
+    <li><strong>Ingen endelighedsklausul.</strong> Uden den er det uklart, om der er flere krav i spil.</li>
+    <li><strong>Pres for en hurtig underskrift.</strong> Giv medarbejderen tid til at læse aftalen. En aftale, der er indgået under pres, er lettere at angribe.</li>
+  </ul>
+
+  <h2 id="hjaelp">Hvornår du skal have hjælp</h2>
+  <p>Få aftalen udarbejdet, når medarbejderen har været ansat i mange år, når der er klausuler, bonus eller aktier, når der er sygdom, graviditet eller barsel i billedet, eller når medarbejderen har en rådgiver med. Ydelsen er aftalen set fra arbejdsgiverens side. Forhandling med medarbejderen er ikke med i prisen, og skal sagen for retten, henviser jeg til en advokat.</p>
+  <p>En fratrædelsesaftale koster {aftale.p} kr. ekskl. moms. Skal du kun bruge selve opsigelsen eller en advarsel, koster skrivelsen {skrivelse.p} kr. ekskl. moms.</p>
+</ServicePage>

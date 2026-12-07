@@ -63,3 +63,19 @@ export const AI_BOX_PARTS: [string, string, string] = [
   'Philips rådgivning',
   '.',
 ];
+
+// Ydelse, som artiklens CTA peger på, når titlen matcher en ydelse med egen side (deterministisk).
+// Den første match vinder. Siden hentes fra packages.ts (feltet page).
+const SERVICE_RULES: [RegExp, string][] = [
+  [/kundeklausul|konkurrenceklausul/, 'konkurrenceklausul'],
+  [/ejeraftale/, 'ejeraftale'],
+  [/fratrædelse/, 'fratraedelsesaftale'],
+  [/bortvisning|opsigelse|ledelsesret/, 'advarsel-opsigelse'],
+  [/databehandl|gdpr/, 'databehandleraftale'],
+  [/samarbejdsaftale|konsulentaftale|leverandør/, 'samarbejdsaftale'],
+  [/ansættelseskontrakt|ansættelse/, 'ansaettelseskontrakt'],
+];
+export function servicePkgOf(p: PostLike): string | undefined {
+  const title = p.data.title.toLowerCase();
+  return SERVICE_RULES.find(([re]) => re.test(title))?.[1];
+}

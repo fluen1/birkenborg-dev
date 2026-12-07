@@ -1,0 +1,91 @@
+---
+import ServicePage from '../components/ServicePage.astro';
+import { packageBySlug } from '../lib/packages';
+
+const klausul = packageBySlug('konkurrenceklausul')!;
+const kontrakt = packageBySlug('ansaettelseskontrakt')!;
+
+const faq = [
+  { q: 'Hvornår er en konkurrenceklausul gyldig?', a: 'Når medarbejderen har en helt særlig betroet stilling, skriftligt har fået oplyst, hvorfor klausulen er påkrævet, har været ansat i mindst 6 måneder, får kompensation, ikke bindes i mere end 12 måneder efter fratrædelsen og skriftligt har fået oplysningerne udleveret (ansættelsesklausullovens § 5).' },
+  { q: 'Hvor meget kompensation skal medarbejderen have?', a: 'Mindst 40 % af månedslønnen for en klausul på op til 6 måneder og mindst 60 % for en klausul på op til 12 måneder. En kombineret konkurrence- og kundeklausul kan højst gælde i 6 måneder og kræver mindst 60 %. De første 2 måneder betales som et engangsbeløb senest ved fratrædelsen (§§ 8 og 9).' },
+  { q: 'Kan arbejdsgiveren opsige en konkurrenceklausul?', a: 'Ja, med 1 måneds varsel til udløbet af en måned (§ 10, stk. 1). Fratræder medarbejderen inden 6 måneder efter opsigelsen, har vedkommende dog stadig krav på engangsbeløbet, hvis ansættelsen har varet mere end 3 måneder, og fratrædelsen skyldes forhold, der ville have gjort klausulen gældende (§ 10, stk. 2).' },
+  { q: 'Gælder klausulen, hvis jeg opsiger medarbejderen?', a: 'En konkurrenceklausul er ikke gyldig, hvis arbejdsgiveren opsiger, uden at medarbejderen har givet rimelig anledning til det. Medarbejderen har stadig krav på engangsbeløbet (§ 11, stk. 1). Efter ordlyden rammer reglen ikke en ren kundeklausul.' },
+  { q: 'Hvad koster det at få en klausul?', a: `En konkurrence- eller kundeklausul koster ${klausul.p} kr. ekskl. moms som tilvalg til en ansættelseskontrakt. Ansættelseskontrakten koster ${kontrakt.p} kr. ekskl. moms.` },
+];
+---
+<ServicePage
+  path="/konkurrenceklausul/"
+  title="Konkurrenceklausul: regler og pris | Philip Birkenborg"
+  description="Konkurrenceklausul og kundeklausul efter ansættelsesklausulloven: betingelser, kompensation på 40 og 60 %, opsigelse af klausulen og pris."
+  crumb="Konkurrenceklausul"
+  h1="Konkurrenceklausul"
+  h1em="og kundeklausul, der holder."
+  lede="En konkurrenceklausul koster kompensation og holder kun, hvis lovens betingelser er opfyldt. Her er reglerne i ansættelsesklausulloven, hvad klausulen koster, og hvordan den opsiges."
+  service="Konkurrence- eller kundeklausul"
+  packages={['konkurrenceklausul', 'ansaettelseskontrakt']}
+  toc={[
+    { id: 'typer', text: 'Tre slags klausuler' },
+    { id: 'betingelser', text: 'Betingelserne' },
+    { id: 'kompensation', text: 'Kompensation' },
+    { id: 'opsigelse', text: 'Opsigelse af konkurrenceklausul' },
+    { id: 'bortfald', text: 'Når klausulen ikke gælder' },
+    { id: 'hjaelp', text: 'Hvornår du skal have hjælp' },
+  ]}
+  faq={faq}
+  related={[
+    { href: '/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/', title: 'Kundeklausuler og konkurrenceklausuler: hvad der skal til for at de holder, og hvad de koster dig' },
+    { href: '/skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-paa-plads-foer-du/', title: 'Ejeraftale i anpartsselskab: konkurrenceklausuler mellem ejere' },
+    { href: '/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/', title: 'Bortvisning: grundlaget holder oftere end du tror, processen gør det ikke' },
+  ]}
+  sources={[
+    { href: 'https://www.retsinformation.dk/eli/lta/2015/1565', title: 'Lov om ansættelsesklausuler (lov nr. 1565 af 15. december 2015)' },
+  ]}
+>
+  <h2 id="typer">Tre slags klausuler</h2>
+  <p>Ansættelsesklausulloven (lov nr. 1565 af 15. december 2015) gælder for alle lønmodtagere og for klausuler aftalt den 1. januar 2016 eller senere. Loven skelner mellem tre typer (§ 1, stk. 2):</p>
+  <ul>
+    <li><strong>Konkurrenceklausul.</strong> Medarbejderen må efter fratrædelsen ikke drive eller tage ansættelse i konkurrerende virksomhed.</li>
+    <li><strong>Kundeklausul.</strong> Medarbejderen må efter fratrædelsen ikke tage ansættelse hos eller have erhvervsmæssig kontakt med den tidligere arbejdsgivers kunder og andre forretningsforbindelser.</li>
+    <li><strong>Kombineret klausul.</strong> Begge dele i samme periode.</li>
+  </ul>
+  <p>Er klausulen aftalt før 2016, gælder de tidligere regler (§ 12, stk. 5).</p>
+
+  <h2 id="betingelser">Betingelserne</h2>
+  <p>En <strong>konkurrenceklausul</strong> er kun gyldig, når alle betingelser i § 5 er opfyldt. Medarbejderen skal</p>
+  <ul>
+    <li>have en helt særlig betroet stilling eller have indgået en aftale om udnyttelse af en opfindelse</li>
+    <li>skriftligt have fået oplyst, hvilke forhold i stillingen der gør klausulen påkrævet</li>
+    <li>have været ansat uafbrudt i mindst 6 måneder</li>
+    <li>have kompensation, mens klausulen gælder</li>
+    <li>ikke være bundet i mere end 12 måneder fra fratrædelsen</li>
+    <li>skriftligt have fået oplysningerne udleveret</li>
+  </ul>
+  <p>En <strong>kundeklausul</strong> kræver ikke en særligt betroet stilling. Til gengæld kan den kun omfatte kunder, medarbejderen har været i forretningsmæssig forbindelse med inden for de seneste 12 måneder før opsigelsen (§ 6, stk. 1). Når medarbejderen siger op eller afskediges, skal arbejdsgiveren udlevere en liste over de kunder, klausulen omfatter (§ 6, stk. 2). Kravene om 6 måneders ansættelse, kompensation, højst 12 måneder og skriftlighed gælder også her.</p>
+  <p>En <strong>kombineret klausul</strong> kan højst gælde i 6 måneder fra fratrædelsen, og betingelserne for begge typer skal være opfyldt (§ 7).</p>
+
+  <h2 id="kompensation">Kompensation</h2>
+  <p>Kompensationen regnes af lønnen pr. måned på fratrædelsestidspunktet:</p>
+  <table>
+    <thead><tr><th scope="col">Klausul</th><th scope="col">Mindst pr. måned</th><th scope="col">Ved andet passende arbejde, fra 3. måned</th></tr></thead>
+    <tbody>
+      <tr><td>Kunde- eller konkurrenceklausul, op til 6 måneder</td><td>40 %</td><td>16 %</td></tr>
+      <tr><td>Kunde- eller konkurrenceklausul, op til 12 måneder</td><td>60 %</td><td>24 %</td></tr>
+      <tr><td>Kombineret klausul, højst 6 måneder</td><td>60 %</td><td>24 %</td></tr>
+    </tbody>
+  </table>
+  <p>Kompensationen for de første 2 måneder betales som et engangsbeløb senest ved fratrædelsen, uanset om medarbejderen får nyt arbejde (§ 8, stk. 3, og § 9, stk. 2). Søger medarbejderen ikke aktivt andet passende arbejde, bortfalder den løbende kompensation, men ikke engangsbeløbet. En klausul på 12 måneder til en medarbejder med 50.000 kr. i månedsløn koster altså mindst 60.000 kr. ved fratrædelsen alene.</p>
+
+  <h2 id="opsigelse">Opsigelse af konkurrenceklausul</h2>
+  <p>Arbejdsgiveren kan opsige en konkurrence- eller kundeklausul med 1 måneds varsel til udløbet af en måned (§ 10, stk. 1). Men fratræder medarbejderen inden 6 måneder efter, at klausulen er opsagt, har vedkommende stadig krav på engangsbeløbet. Det gælder, når fratrædelsen sker mere end 3 måneder efter tiltrædelsen, og skyldes forhold, der ville have givet arbejdsgiveren ret til at gøre klausulen gældende (§ 10, stk. 2). Opsiger du en klausul, du ikke længere har brug for, i god tid, slipper du for at betale.</p>
+
+  <h2 id="bortfald">Når klausulen ikke gælder</h2>
+  <ul>
+    <li><strong>Opsigelse uden rimelig anledning.</strong> Opsiger arbejdsgiveren, uden at medarbejderen har givet rimelig anledning til det, er en konkurrenceklausul og konkurrencedelen af en kombineret klausul ikke gyldig, men engangsbeløbet skal betales (§ 11, stk. 1). Efter ordlyden rammer reglen ikke en ren kundeklausul.</li>
+    <li><strong>For bred klausul.</strong> En konkurrenceklausul er ikke bindende, i det omfang den går videre end påkrævet eller på urimelig måde begrænser medarbejderens adgang til erhverv (§ 11, stk. 2).</li>
+    <li><strong>Berettiget bortvisning.</strong> Klausulen kan opretholdes, men retten til kompensation bortfalder (§ 11, stk. 4).</li>
+  </ul>
+
+  <h2 id="hjaelp">Hvornår du skal have hjælp</h2>
+  <p>Typiske fejl er en konkurrenceklausul til en medarbejder uden særligt betroet stilling, en klausul på mere end 12 måneder, en kundeklausul, der dækker hele kundekartoteket, og manglende skriftlige oplysninger. Overvej, om en kundeklausul dækker det reelle problem, før du vælger den bredere konkurrenceklausul.</p>
+  <p>En konkurrence- eller kundeklausul koster {klausul.p} kr. ekskl. moms som tilvalg til en <a href="/ansaettelseskontrakt/">ansættelseskontrakt</a> til {kontrakt.p} kr. ekskl. moms. En længere gennemgang af reglerne står i artiklen <a href="/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/">Kundeklausuler og konkurrenceklausuler: hvad der skal til for at de holder</a>.</p>
+</ServicePage>
