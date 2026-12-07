@@ -4,7 +4,8 @@ import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import StructuredData from '../../components/StructuredData.astro';
 import PostRow from '../../components/PostRow.astro';
-import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear } from '../../lib/posts';
+import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf } from '../../lib/posts';
+import { packageBySlug } from '../../lib/packages';
 import seoOverridesJson from '../../data/seo-overrides.json';
 import seoOverridesExtra from '../../data/seo-overrides-2026-10-26.json';
 import seoOverrides20261102 from '../../data/seo-overrides-2026-11-02.json';
@@ -61,8 +62,11 @@ const related = allPosts
   .slice(0, 3)
   .map(r => r.p);
 const topicName = topic.label.toLowerCase();
-const ctaPackage = topicKey === 'ansaettelse' ? 'ansaettelsespakke' : topicKey === 'ai' ? 'ai-regler' : 'kontrakt-tjek';
-const serviceHref = topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/';
+// Matcher artiklen en ydelse med egen side, peger CTA'en dertil. Ellers på emnets rådgivningsside.
+const servicePkg = servicePkgOf(post) ? packageBySlug(servicePkgOf(post)!) : undefined;
+const ctaPackage = servicePkg?.slug ?? (topicKey === 'ansaettelse' ? 'ansaettelsespakke' : topicKey === 'ai' ? 'ai-regler' : 'kontrakt-tjek');
+const serviceHref = servicePkg?.page ?? (topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/');
+const serviceLabel = servicePkg ? `${servicePkg.n.toLowerCase()} til fast pris` : topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser';
 const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
 ---
 <Base title={pageTitle}>
@@ -140,7 +144,7 @@ const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.l
             <p>Artiklen er generel og er ikke juridisk rådgivning. Hører din opgave til her, kan du beskrive den kort.</p>
           )}
           <p><a class="btn" href={ctaHref}>Beskriv din opgave</a></p>
-          <p class="note">Se <a class="u-link" href={serviceHref}>{topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser'}</a> eller <a class="u-link" href={`/kontakt/?pakke=${ctaPackage}`}>bestil direkte</a>.</p>
+          <p class="note">Se <a class="u-link" href={serviceHref}>{serviceLabel}</a> eller <a class="u-link" href={`/kontakt/?pakke=${ctaPackage}`}>bestil direkte</a>.</p>
           {post.data.linkedin_url && <p class="note"><a href={post.data.linkedin_url} rel="noopener">Læs også på LinkedIn</a></p>}
         </aside>
 
