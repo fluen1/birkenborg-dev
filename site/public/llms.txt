@@ -9,6 +9,18 @@
 - [AI-rådgivning](https://birkenborg.dev/ai-raadgivning/): AI-regler for medarbejdere til fast pris, og AI-løsninger, der bygges.
 - [Kontakt](https://birkenborg.dev/kontakt/): beskriv opgaven kort og få svar inden for 2 hverdage. CVR-nummer oplyses ved bestilling.
 
+## Ydelsessider
+
+Én side pr. ydelse med indhold, typiske fejl, fast pris og kilder.
+
+- [Ansættelseskontrakt](https://birkenborg.dev/ansaettelseskontrakt/): krav efter ansættelsesbevisloven, funktionær eller timelønnet, klausuler og typiske fejl.
+- [Opsigelse af medarbejder](https://birkenborg.dev/opsigelse-af-medarbejder/): funktionærlovens opsigelsesvarsler i en tabel, 120-dages-reglen og godtgørelse efter § 2 b.
+- [Fratrædelsesaftale](https://birkenborg.dev/fratraedelsesaftale/): indhold set fra arbejdsgiverens side, og hvad aftalen ikke kan fravige.
+- [Databehandleraftale](https://birkenborg.dev/databehandleraftale/): krav efter GDPR artikel 28 og Datatilsynets standardkontraktbestemmelser.
+- [Konkurrenceklausul](https://birkenborg.dev/konkurrenceklausul/): betingelser, kompensation og opsigelse efter ansættelsesklausulloven.
+- [Samarbejdsaftale](https://birkenborg.dev/samarbejdsaftale/): samarbejds-, konsulent- og leverandøraftaler, rettigheder og jobklausuler.
+- [Ejeraftale](https://birkenborg.dev/ejeraftale/): ejeraftale for ApS, forholdet til vedtægterne og Startpakke ApS.
+
 ## Priser (DKK, ekskl. moms, kun virksomheder)
 
 Hver ydelse har en fast pris. Standardrammer: levering inden for 5 hverdage efter betaling og modtaget materiale, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, nye ønsker er tillæg. AI skriver første udkast. Jeg gennemgår og står inde for hvert ord. De første 5 kunder får 20 % rabat mod en udtalelse, vi må bruge på siden.

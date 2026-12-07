@@ -2,7 +2,16 @@ import { test, expect } from '@playwright/test';
 
 // Releasegate for Living Counsel runde 2: ingen vandret overflow, CTA'er på én linje,
 // ingen engelske labels, ingen abstrakte motiver, mærkning og forbehold intakte, reduced-motion virker.
-const PAGES = ['/', '/raadgivning/', '/juridisk-raadgivning/', '/ai-raadgivning/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/projekter/atlas/', '/projekter/kernebyg/', '/projekter/chainhub/', '/projekter/document-package/', '/skrifter/', '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', '/om/', '/kontakt/', '/chat/', '/hq/', '/ai-tjek/', '/forretningsbetingelser/', '/privatlivspolitik/'];
+const SERVICE_PAGES = [
+  { url: '/ansaettelseskontrakt/', pakke: 'ansaettelseskontrakt', pris: '1.995' },
+  { url: '/opsigelse-af-medarbejder/', pakke: 'advarsel-opsigelse', pris: '1.495' },
+  { url: '/fratraedelsesaftale/', pakke: 'fratraedelsesaftale', pris: '1.995' },
+  { url: '/databehandleraftale/', pakke: 'databehandleraftale', pris: '1.495' },
+  { url: '/konkurrenceklausul/', pakke: 'konkurrenceklausul', pris: '495' },
+  { url: '/samarbejdsaftale/', pakke: 'samarbejdsaftale', pris: '2.495' },
+  { url: '/ejeraftale/', pakke: 'ejeraftale', pris: '4.495' },
+];
+const PAGES = ['/', '/raadgivning/', '/juridisk-raadgivning/', '/ai-raadgivning/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/projekter/atlas/', '/projekter/kernebyg/', '/projekter/chainhub/', '/projekter/document-package/', '/skrifter/', '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', '/om/', '/kontakt/', '/chat/', '/hq/', '/ai-tjek/', '/forretningsbetingelser/', '/privatlivspolitik/', ...SERVICE_PAGES.map(s => s.url)];
 const ENGLISH = /\b(Shipped|Alpha|Internal|Document package|issues|agents)\b/;
 
 for (const width of [390, 1280]) {
@@ -181,4 +190,31 @@ test('svartid, leveringstid og nye fagområder', async ({ page }) => {
   await expect(page.locator('main')).toContainText('Levering inden for 5 hverdage');
   await expect(page.locator('main')).toContainText('1.250 kr./t ekskl. moms');
   expect((await page.locator('body').innerText()).toLowerCase()).not.toContain('inkasso');
+});
+
+test('ydelsessider: én H1, prisboks, schema, forbehold og ingen tankestreger', async ({ page }) => {
+  for (const s of SERVICE_PAGES) {
+    await page.goto(s.url);
+    await expect(page.locator('h1')).toHaveCount(1);
+    const title = await page.title();
+    expect(title.length, s.url).toBeLessThanOrEqual(60);
+    const desc = await page.locator('meta[name=description]').getAttribute('content');
+    expect(desc!.length, s.url).toBeLessThanOrEqual(155);
+    const btn = page.locator(`#pris a.btn[href="/kontakt/?pakke=${s.pakke}"]`);
+    await expect(btn).toHaveText(new RegExp(`^Bestil .+, ${s.pris.replace('.', '\\.')} kr\\. ekskl\\. moms`));
+    const types = await page.locator('script[type="application/ld+json"]').evaluateAll(els => els.map(e => JSON.parse(e.textContent!)['@type']));
+    expect(types).toEqual(expect.arrayContaining(['Service', 'FAQPage', 'BreadcrumbList']));
+    const service = await page.locator('script[type="application/ld+json"]').evaluateAll(els => els.map(e => JSON.parse(e.textContent!)).find(d => d['@type'] === 'Service'));
+    expect(service.offers[0].priceSpecification.valueAddedTaxIncluded).toBe(false);
+    expect(service.offers[0].price).toBe(s.pris.replace('.', ''));
+    const text = await page.locator('main').innerText();
+    expect(text).toContain('Generel information, ikke rådgivning i en konkret sag.');
+    expect(text).toContain('Levering inden for 5 hverdage');
+    expect(text).not.toMatch(/[–—]/);
+    expect(text.toLowerCase()).not.toMatch(/jeg ser ofte|i min praksis/);
+    await expect(page.locator('main a[href="/raadgivning/"]').first()).toBeAttached();
+    expect(await page.locator('main a[href^="/skrifter/"]').count()).toBeGreaterThanOrEqual(2);
+  }
+  await page.goto('/raadgivning/');
+  for (const s of SERVICE_PAGES) await expect(page.locator(`#pakke-${s.pakke} a.go[href="${s.url}"]`)).toHaveCount(1);
 });
