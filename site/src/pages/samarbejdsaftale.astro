@@ -1,0 +1,78 @@
+---
+import ServicePage from '../components/ServicePage.astro';
+import { packageBySlug } from '../lib/packages';
+
+const aftale = packageBySlug('samarbejdsaftale')!;
+const nda = packageBySlug('nda')!;
+const tjek = packageBySlug('kontrakt-tjek')!;
+
+const faq = [
+  { q: 'Hvad er en samarbejdsaftale?', a: 'En aftale mellem to eller flere virksomheder om, hvordan de arbejder sammen: hvem leverer hvad, til hvilken pris, hvem ejer resultatet, hvem bærer ansvaret, og hvordan samarbejdet slutter. Konsulent- og leverandøraftaler er varianter af det samme.' },
+  { q: 'Hvem ejer det, en konsulent laver?', a: 'Udgangspunktet er, at ophavsmanden beholder rettighederne, medmindre de overdrages. Overdrages en ret til en bestemt udnyttelse, giver det ikke ret til andre udnyttelser (ophavsretslovens § 53, stk. 3). Reglen om, at edb-programmer overgår til arbejdsgiveren, gælder kun for ansatte (§ 59). Aftalen bør derfor sige det udtrykkeligt.' },
+  { q: 'Må vi aftale, at vi ikke ansætter hinandens medarbejdere?', a: 'Som hovedregel nej. En aftale mellem virksomheder om at hindre eller begrænse en medarbejders mulighed for at blive ansat i en anden virksomhed er en jobklausul, og den er ikke gyldig (ansættelsesklausullovens § 3). Der er en snæver undtagelse ved forhandlinger om virksomhedsoverdragelse (§ 4).' },
+  { q: 'Kan en konsulent få en konkurrenceklausul?', a: 'Ja, men den er ikke bindende, i det omfang den går videre end påkrævet eller på urimelig måde begrænser adgangen til erhverv. Det gælder også for andre end lønmodtagere (ansættelsesklausullovens § 11, stk. 2 og 3).' },
+  { q: 'Hvad koster en samarbejdsaftale?', a: `En samarbejds-, konsulent- eller leverandøraftale koster ${aftale.p} kr. ekskl. moms. Skal I kun have en fortrolighedsaftale, koster en NDA ${nda.p} kr. ekskl. moms.` },
+];
+---
+<ServicePage
+  path="/samarbejdsaftale/"
+  title="Samarbejdsaftale til fast pris | Philip Birkenborg"
+  description="Samarbejdsaftale, konsulentaftale eller leverandøraftale: hvad den skal indeholde, rettigheder, ansvar og typiske fejl. Fast pris ekskl. moms."
+  crumb="Samarbejdsaftale"
+  h1="Samarbejdsaftale"
+  h1em="skrevet til jeres samarbejde."
+  lede="Et samarbejde mellem virksomheder går ofte godt i lang tid uden papir. Aftalen er til den dag, det ikke gør. Her er, hvad en samarbejdsaftale skal indeholde, og hvor den typisk er for tynd."
+  service="Samarbejds-, konsulent- eller leverandøraftale"
+  packages={['samarbejdsaftale', 'nda']}
+  labels={{ samarbejdsaftale: 'samarbejdsaftale' }}
+  toc={[
+    { id: 'hvornaar', text: 'Hvornår I skal have en aftale' },
+    { id: 'indhold', text: 'Hvad aftalen skal indeholde' },
+    { id: 'rettigheder', text: 'Rettigheder og medarbejdere' },
+    { id: 'fejl', text: 'Typiske fejl' },
+    { id: 'hjaelp', text: 'Hvornår du skal have hjælp' },
+  ]}
+  faq={faq}
+  related={[
+    { href: '/skrifter/ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler/', title: 'Ansvarsbegrænsning i kontrakter: caps, indirekte tab og klausuler, der folder sammen under pres' },
+    { href: '/skrifter/misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge/', title: 'Misligholdelse af kontrakt: beføjelserne har en rækkefølge' },
+    { href: '/skrifter/eksklusivaftale-med-leverandoer-hvornaar-er-den-lovlig-og/', title: 'Eksklusivaftale med leverandør: hvornår er den lovlig?' },
+  ]}
+  sources={[
+    { href: 'https://www.retsinformation.dk/eli/lta/2023/1093', title: 'Ophavsretsloven (LBK nr. 1093 af 20. august 2023), §§ 53 og 59' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2015/1565', title: 'Lov om ansættelsesklausuler (lov nr. 1565 af 15. december 2015), §§ 3, 4 og 11' },
+  ]}
+>
+  <h2 id="hvornaar">Hvornår I skal have en aftale</h2>
+  <p>En samarbejdsaftale regulerer forholdet mellem to eller flere selvstændige virksomheder. Det kan være et partnerskab om et fælles produkt, en ekstern konsulent, der skal løse en opgave, eller en leverandør, der leverer en ydelse løbende. Navnet betyder mindre end indholdet.</p>
+  <p>I skal have en skriftlig aftale, når samarbejdet varer mere end en enkelt opgave, når der skabes noget, en af jer skal eje bagefter, når en part får adgang til kunder, data eller forretningshemmeligheder, eller når en fejl kan koste mere end selve vederlaget.</p>
+
+  <h2 id="indhold">Hvad aftalen skal indeholde</h2>
+  <ul>
+    <li><strong>Parter og formål.</strong> Hvem der er parter, og hvad samarbejdet skal opnå.</li>
+    <li><strong>Ydelser og leverancer.</strong> Hvad hver part leverer, hvornår, og hvordan det godkendes.</li>
+    <li><strong>Pris og betaling.</strong> Fast pris eller timer, fakturering, betalingsfrist og udlæg.</li>
+    <li><strong>Rettigheder.</strong> Hvem der ejer det, der skabes, og hvad den anden part må bruge det til.</li>
+    <li><strong>Fortrolighed og data.</strong> Hvad der er fortroligt, hvor længe, og en databehandleraftale, hvis en part behandler persondata for den anden.</li>
+    <li><strong>Ansvar.</strong> Hvem der hæfter for fejl og forsinkelse, et loft over ansvaret og hvad der gælder for indirekte tab.</li>
+    <li><strong>Misligholdelse.</strong> Hvad der sker, når en part ikke leverer, og hvornår aftalen kan hæves.</li>
+    <li><strong>Varighed og ophør.</strong> Løbetid, opsigelsesvarsel og hvad der skal afleveres, når samarbejdet slutter.</li>
+    <li><strong>Lovvalg og tvister.</strong> Dansk ret og om tvister afgøres ved domstolene eller ved voldgift.</li>
+  </ul>
+
+  <h2 id="rettigheder">Rettigheder og medarbejdere</h2>
+  <p>Udgangspunktet efter ophavsretsloven er, at den, der skaber et værk, ejer rettighederne, indtil de overdrages. Overdrager ophavsmanden en ret til at udnytte værket på en bestemt måde, giver det ikke ret til andre måder (§ 53, stk. 3). Reglen om, at ophavsretten til edb-programmer overgår til arbejdsgiveren, gælder kun for ansatte (§ 59). Køber I kode, tekster eller design hos en konsulent, skal aftalen derfor sige udtrykkeligt, hvilke rettigheder I får.</p>
+  <p>Mange samarbejdsaftaler indeholder et forbud mod at ansætte hinandens medarbejdere. En aftale mellem virksomheder, der skal hindre eller begrænse en medarbejders mulighed for at blive ansat i en anden virksomhed, er en jobklausul, og den er ikke gyldig (ansættelsesklausullovens § 3). Undtagelsen gælder kun ved forhandlinger om virksomhedsoverdragelse (§ 4). En konkurrenceklausul over for en selvstændig konsulent er heller ikke bindende, i det omfang den går videre end påkrævet eller på urimelig måde begrænser adgangen til erhverv (§ 11, stk. 2 og 3).</p>
+
+  <h2 id="fejl">Typiske fejl</h2>
+  <ul>
+    <li><strong>Rettighederne står der ikke.</strong> Så ejer konsulenten typisk stadig det, I har betalt for.</li>
+    <li><strong>Leverancen er beskrevet for løst.</strong> Uden en klar beskrivelse er det svært at sige, hvornår der er leveret, og hvornår der er misligholdelse.</li>
+    <li><strong>Ubegrænset ansvar.</strong> Et loft over ansvaret beskytter begge parter, men kun hvis det er skrevet, så det holder.</li>
+    <li><strong>Ingen exit.</strong> Uden løbetid og opsigelsesvarsel er det uklart, hvordan I kommer ud af samarbejdet.</li>
+    <li><strong>Ansættelsesforbud mellem virksomhederne.</strong> Det er som hovedregel ugyldigt, se ovenfor.</li>
+  </ul>
+
+  <h2 id="hjaelp">Hvornår du skal have hjælp</h2>
+  <p>Få aftalen udarbejdet, når samarbejdet er vigtigt for forretningen, når der skabes noget, der skal ejes, eller når der deles kunder og data. En samarbejds-, konsulent- eller leverandøraftale udarbejdet til jeres samarbejde koster {aftale.p} kr. ekskl. moms. Har modparten sendt et udkast, er et Kontrakt-tjek til {tjek.p} kr. ekskl. moms den rigtige ydelse. Forhandling med modparten er ikke med i prisen.</p>
+</ServicePage>
