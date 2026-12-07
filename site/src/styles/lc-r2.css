@@ -655,7 +655,9 @@ footer .wrap{gap:clamp(20px,3vw,32px)}
 @media(min-width:960px){.svc-box{align-self:center}}
 .svc-box .pitem.main{border-left:4px solid var(--spruce)}
 .svc-box .pitem h2{font:500 1.25rem/1.2 var(--f-serif)}
-.svc-box .btn,.end-cta .btn{white-space:normal;text-align:center;line-height:1.3;padding-block:10px}
+.svc-box .pitem,.svc-cta{container-type:inline-size}
+.svc-box .btn,.svc-cta .btn{gap:0}
+@container (max-width:459px){.btn-pris{display:none}}
 .rammer .pn{margin-top:8px;font-size:13.5px;color:var(--mute)}
 .svc-rel{list-style:none;padding:0;display:grid;gap:10px}
 .svc-src h2{font:500 12px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}

@@ -36,6 +36,10 @@ const offers = packages.map(s => {
 const tilvalg = (p: Pkg) => (p.unit ?? '').includes('tilvalg');
 const amount = (p: Pkg) => p.p.replace('.', '');
 const bestil = (p: Pkg) => `Bestil ${labels[p.slug] ?? p.b}${tilvalg(p) ? ' som tilvalg' : ''}, ${p.p} kr. ekskl. moms`;
+// Knappen står på én linje (sitets CTA-regel). På smalle skærme skjules prisdelen visuelt,
+// fordi prisen står lige over knappen; aria-label bærer altid hele teksten.
+const bestilHead = (p: Pkg) => `Bestil ${labels[p.slug] ?? p.b}${tilvalg(p) ? ' som tilvalg' : ''}`;
+const bestilTail = (p: Pkg) => `, ${p.p} kr. ekskl. moms`;
 const href = (p: Pkg) => `/kontakt/?pakke=${p.slug}`;
 const main = offers[0];
 
@@ -101,7 +105,7 @@ const crumbLd = {
             <p class="pd">{p.d}</p>
             {p.list && <ul class="pl">{p.list.map(x => <li>{x}</li>)}</ul>}
             {p.note && <p class="pn">{p.note}</p>}
-            <a class="btn" href={href(p)}>{bestil(p)}</a>
+            <a class="btn" href={href(p)} aria-label={bestil(p)}>{bestilHead(p)}<span class="btn-pris">{bestilTail(p)}</span></a>
           </article>
         ))}
       </aside>
@@ -121,10 +125,10 @@ const crumbLd = {
           <p class="pn">Kun for virksomheder · {MOMS} {TIMEPRIS}</p>
         </aside>
 
-        <aside class="end-cta" aria-labelledby="bestil-h">
+        <aside class="end-cta svc-cta" aria-labelledby="bestil-h">
           <h2 id="bestil-h">{main.n} til fast pris</h2>
           <p>{main.d} Du får en fast pris på forhånd.</p>
-          <p><a class="btn" href={href(main)}>{bestil(main)}</a></p>
+          <p><a class="btn" href={href(main)} aria-label={bestil(main)}>{bestilHead(main)}<span class="btn-pris">{bestilTail(main)}</span></a></p>
           <p class="note">Se <a class="u-link" href="/raadgivning/">hele prislisten</a> eller <a class="u-link" href="/forretningsbetingelser/">forretningsbetingelserne</a>.</p>
         </aside>
 

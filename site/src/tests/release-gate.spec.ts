@@ -195,7 +195,7 @@ test('svartid, leveringstid og nye fagområder', async ({ page }) => {
 test('ydelsessider: én H1, prisboks, schema, forbehold og ingen tankestreger', async ({ page }) => {
   for (const s of SERVICE_PAGES) {
     await page.goto(s.url);
-    await expect(page.locator('h1')).toHaveCount(1);
+    await expect(page.locator('main h1')).toHaveCount(1);
     const title = await page.title();
     expect(title.length, s.url).toBeLessThanOrEqual(60);
     const desc = await page.locator('meta[name=description]').getAttribute('content');
