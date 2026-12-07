@@ -35,7 +35,7 @@ const offers = packages.map(s => {
 });
 const tilvalg = (p: Pkg) => (p.unit ?? '').includes('tilvalg');
 const amount = (p: Pkg) => p.p.replace('.', '');
-const bestil = (p: Pkg) => `Bestil ${labels[p.slug] ?? p.b}, ${p.p} kr. ekskl. moms${tilvalg(p) ? ' som tilvalg' : ''}`;
+const bestil = (p: Pkg) => `Bestil ${labels[p.slug] ?? p.b}${tilvalg(p) ? ' som tilvalg' : ''}, ${p.p} kr. ekskl. moms`;
 const href = (p: Pkg) => `/kontakt/?pakke=${p.slug}`;
 const main = offers[0];
 
