@@ -106,6 +106,7 @@ const crumbLd = {
             {p.list && <ul class="pl">{p.list.map(x => <li>{x}</li>)}</ul>}
             {p.note && <p class="pn">{p.note}</p>}
             <a class="btn" href={href(p)} aria-label={bestil(p)}>{bestilHead(p)}<span class="btn-pris">{bestilTail(p)}</span></a>
+            <p class="pn">Ingen betaling nu. Du får svar inden for 2 hverdage.</p>
           </article>
         ))}
       </aside>
