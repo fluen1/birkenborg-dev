@@ -670,3 +670,31 @@ footer .wrap{gap:clamp(20px,3vw,32px)}
 @media(min-width:700px){.oplist{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1040px){.oplist{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .oplist li{min-height:44px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* CRO 8/12: slank cookiebjalke, kontekst-CTA i artikler, formularfejl, tak-panel, beregner foer priskort */
+.consent{left:0;right:0;bottom:0;max-width:none;border-radius:12px 12px 0 0;padding:8px 14px;grid-template-columns:1fr auto;align-items:center;gap:6px 16px;font-size:13px;line-height:1.35}
+.consent p{margin:0}
+.consent div{flex-wrap:nowrap;gap:8px}
+.consent .btn{min-height:44px;padding-inline:14px;font-size:14px;white-space:nowrap}
+@media(max-width:560px){.consent{grid-template-columns:1fr;padding:8px 12px;gap:4px}.consent div{justify-content:flex-end}}
+.mid-cta:not(.placed){display:none}
+.mid-cta{margin:2em 0;padding:clamp(14px,2vw,20px);border:1px solid var(--salvie2);border-left:4px solid var(--spruce);border-radius:12px;background:var(--salvie);display:grid;gap:8px;font:400 1rem/1.5 var(--f-sans)}
+.mid-cta p{margin:0;color:var(--ink2)}
+.mid-cta .mc-h{font:500 1.2rem/1.2 var(--f-serif);color:var(--ink)}
+.mc-act{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.rbox .note,.end-cta .note{font-size:13.5px}
+.ferrmsg{display:block;margin-top:4px;font:600 13.5px/1.35 var(--f-sans);color:var(--bad,#a3261b)}
+.dark .ferrmsg{color:#ffb4a8}
+.form [aria-invalid=true]{outline:2px solid var(--bad,#a3261b);outline-offset:1px}
+.form .thanks{display:grid;gap:10px;padding:clamp(16px,2.4vw,24px);border:1.5px solid var(--ok,#2f6b4f);border-radius:12px;background:var(--ok-bg,rgb(255 255 255/.08))}
+.form .thanks h2{font:500 1.5rem/1.15 var(--f-serif);margin:0}
+.form .thanks p{margin:0}
+.rammer-line{margin-top:14px;max-width:70ch}
+.hero.pris .wrap{grid-template-columns:1fr}
+.calc-sec{padding-top:clamp(20px,3vw,36px);padding-bottom:0}
+.calc-sec .ov{max-width:880px}
+.svc-box.calc-first{margin-top:clamp(16px,2.4vw,28px)}
+@media(min-width:960px){.svc-box.calc-first{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start}}
+.svc-box .pitem.sec2{background:transparent;box-shadow:none;opacity:.96}
+.ov-cta .mc-act{margin-top:6px}
+.ov-cta{margin:14px 0 16px}

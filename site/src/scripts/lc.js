@@ -207,27 +207,59 @@
   const setC = v => { try { localStorage.setItem('bd-consent', v); } catch {} };
   const cb = $('.consent');
   if (getC() === 'yes') loadGA();
-  else if (cb && !getC()) cb.hidden = false;
+  else if (cb && !getC()) {
+    // Banneret vises først efter første scroll eller 8 sekunder, så det ikke dækker handlingen på første skærm.
+    const reveal = () => { removeEventListener('scroll', reveal); if (!getC()) cb.hidden = false; };
+    addEventListener('scroll', reveal, { passive: true, once: true });
+    setTimeout(reveal, 8000);
+  }
   if (cb) cb.addEventListener('click', e => {
     const b = e.target.closest('[data-consent]'); if (!b) return;
     setC(b.dataset.consent); cb.hidden = true; if (b.dataset.consent === 'yes') loadGA();
   });
   $$('[data-consent-open]').forEach(b => b.addEventListener('click', () => { if (cb) cb.hidden = false; }));
 
-  /* ---------- henvendelser i GA4: mail, telefon og klik til kontaktsiden (kun med samtykke) ---------- */
+  /* ---------- måling uden samtykke: kun tællere, ingen cookies, intet id, ingen persondata ---------- */
+  // Sendes til /api/funnel i sitets egen worker (daglige tællere pr. hændelse, ydelse og kilde).
+  const track = (ev, extra = {}) => {
+    try {
+      const b = JSON.stringify({ ev, ...extra });
+      if (navigator.sendBeacon) navigator.sendBeacon('/api/funnel', new Blob([b], { type: 'text/plain' }));
+      else fetch('/api/funnel', { method: 'POST', body: b, keepalive: true }).catch(() => {});
+    } catch {}
+  };
+  const ga = (name, params) => { if (typeof window.gtag === 'function') window.gtag(name, params); };
+  const paramsOf = href => { try { return new URL(href, location.origin).searchParams; } catch { return new URLSearchParams(); } };
+
+  /* ---------- henvendelser: klik til kontaktsiden, mail og telefon ---------- */
   document.addEventListener('click', e => {
-    if (typeof window.gtag !== 'function') return;
     const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     const href = a.getAttribute('href') || '';
-    if (href.startsWith('mailto:')) window.gtag('event', 'contact_click', { method: 'email' });
-    else if (href.startsWith('tel:')) window.gtag('event', 'contact_click', { method: 'phone' });
-    else if (/^\/kontakt\/?(\?|#|$)/.test(href)) window.gtag('event', 'kontakt_cta', { link_text: (a.textContent || '').trim().slice(0, 60) });
+    const tagged = a.dataset.track;
+    if (href.startsWith('mailto:')) ga('contact_click', { method: 'email' });
+    else if (href.startsWith('tel:')) ga('contact_click', { method: 'phone' });
+    else if (/^\/kontakt\/?(\?|#|$)/.test(href)) {
+      const hp = paramsOf(href), pakke = hp.get('pakke') || '';
+      ga('kontakt_cta', { link_text: (a.textContent || '').trim().slice(0, 60), pakke });
+      track('cta', { pakke, src: location.pathname });
+      if (tagged) { ga(tagged, { pakke }); track(tagged, { pakke, src: location.pathname }); }
+    }
   }, true);
 
   /* ---------- kontaktformular → lead-endpoint ---------- */
+  // Tjekliste pr. ydelse: forudfylder beskrivelsen med spørgsmål, så henvendelsen kommer med de faktiske forhold.
+  // Teksten kan overskrives. Ingen oplysninger er forudfyldt, kun spørgsmål.
+  const CHECK = {
+    'advarsel-opsigelse': ['Ansættelsesdato:', 'Stilling:', 'Er medarbejderen funktionær (ja/nej/ved ikke):', 'Hvad er der sket:', 'Tidligere advarsler (ja/nej, hvornår):', 'Overenskomst (ja/nej):', 'Sygdom, graviditet eller barsel i spil (ja/nej):', 'Ønsket fratrædelsesdato:'],
+    'fratraedelsesaftale': ['Ansættelsesdato:', 'Stilling:', 'Opsagt eller ikke endnu:', 'Ønsket fratrædelsesdato:', 'Hvad er I enige om, og hvad er uafklaret:'],
+    'ansaettelseskontrakt': ['Stilling:', 'Startdato:', 'Løn og arbejdstid:', 'Overenskomst (ja/nej):', 'Prøvetid, konkurrence- eller kundeklausul ønsket (ja/nej):'],
+    'kontrakt-tjek': ['Hvilken type kontrakt:', 'Antal sider:', 'Din rolle (kunde eller leverandør):', 'Frist for underskrift:', 'Hvad bekymrer dig mest:'],
+    'ejeraftale': ['Antal ejere og ejerandele:', 'Selskabsform:', 'Hvad skal aftalen især afklare:'],
+  };
   $$('form[data-lead]').forEach(f => {
     const pk = $('select[name=pakke]', f);
     const cvrEl = $('input[name=cvr]', f);
+    const ta = $('textarea', f);
     const q = new URLSearchParams(location.search);
     // ?pakke=<slug> forvælger ydelsen
     const pkg = q.get('pakke') || '';
@@ -235,27 +267,72 @@
     const preselect = () => { pk.value = pkgOpt ? pkgOpt.value : ''; };
     preselect();
     const subj = q.get('emne'), ref = q.get('artikel');
-    cvrEl.addEventListener('input', () => cvrEl.setCustomValidity(''));
-    const ta = $('textarea', f);
-    if (ta && (subj || ref) && !ta.value) ta.value = (subj ? 'Emne: ' + subj.slice(0, 120) + '\n' : '') + (ref ? 'Artikel: ' + ref.slice(0, 200) + '\n' : '') + '\n';
+    const buildText = () => (subj ? 'Emne: ' + subj.slice(0, 400) + '\n' : '') + (ref ? 'Artikel: ' + ref.slice(0, 200) + '\n' : '') + (CHECK[pk.value] ? (subj || ref ? '\n' : '') + CHECK[pk.value].join('\n') + '\n' : '');
+    let auto = '';
+    // Beskrivelsen er kun pligtfelt, når der ikke er valgt en ydelse.
+    const syncRequired = () => { if (ta) ta.required = !pk.value; };
+    const fill = () => {
+      if (!ta) return;
+      if (ta.value.trim() === auto.trim()) { auto = buildText(); ta.value = auto; }
+    };
+    if (ta) { auto = buildText(); if (!ta.value) ta.value = auto; }
+    syncRequired();
+    pk.addEventListener('change', () => { syncRequired(); fill(); });
+
+    // fejl ved feltet, ikke browserens standardbobler
+    const LABEL = { name: 'Skriv dit navn.', company: 'Skriv virksomhedens navn.', email: 'Skriv en gyldig mailadresse, fx navn@firma.dk.', cvr: 'CVR-nummer er 8 cifre, eller lad feltet stå tomt.', message: 'Beskriv kort, hvad opgaven drejer sig om, eller vælg en ydelse ovenfor.' };
+    const clearErr = el => {
+      el.removeAttribute('aria-invalid');
+      const m = el.parentElement && el.parentElement.querySelector('.ferrmsg'); if (m) m.remove();
+    };
+    const showErr = el => {
+      clearErr(el);
+      el.setAttribute('aria-invalid', 'true');
+      const m = document.createElement('span'); m.className = 'ferrmsg'; m.id = el.id + '-e'; m.textContent = LABEL[el.name] || 'Tjek feltet.';
+      el.parentElement.appendChild(m);
+      el.setAttribute('aria-describedby', ((el.getAttribute('aria-describedby') || '').replace(/\s*\S+-e\b/, '') + ' ' + m.id).trim());
+    };
+    $$('input, textarea, select', f).forEach(el => el.addEventListener('input', () => { if (el.hasAttribute('aria-invalid')) clearErr(el); if (el === cvrEl) cvrEl.setCustomValidity(''); }));
+
+    let started = false;
+    f.addEventListener('focusin', () => {
+      if (started) return; started = true;
+      ga('form_start', { pakke: pk.value }); track('form_start', { pakke: pk.value, src: ref || q.get('utm_source') || location.pathname });
+    });
+
     f.addEventListener('submit', async e => {
       e.preventDefault();
       const st = $('.status', f), btn = $('button[type=submit]', f);
       cvrEl.value = cvrEl.value.replace(/\s+/g, '');
-      cvrEl.setCustomValidity(/^\d{8}$/.test(cvrEl.value) ? '' : 'CVR-nummer skal være 8 cifre.');
-      if (!f.reportValidity()) return;
+      cvrEl.setCustomValidity(!cvrEl.value || /^\d{8}$/.test(cvrEl.value) ? '' : 'CVR-nummer skal være 8 cifre.');
+      const bad = $$('input, textarea, select', f).filter(el => el.name && el.name !== 'website' && !el.checkValidity());
+      $$('[aria-invalid]', f).forEach(clearErr);
+      if (bad.length) {
+        bad.forEach(showErr); bad[0].focus();
+        st.textContent = ''; st.className = 'status';
+        ga('form_error', { field: bad[0].name, pakke: pk.value }); track('form_error', { pakke: pk.value, field: bad[0].name });
+        return;
+      }
       const d = Object.fromEntries(new FormData(f).entries());
       if (d.website) return; // honeypot
       btn.disabled = true; st.textContent = 'Sender …'; st.className = 'status';
+      ga('form_submit', { pakke: pk.value }); track('form_submit', { pakke: pk.value });
       const pkgName = pk.selectedOptions[0] && pk.value ? pk.selectedOptions[0].textContent : '';
-      const body = { niche: 'smv', name: d.name, company: d.company, cvr: d.cvr, email: d.email, phone: '', message: 'CVR: ' + d.cvr + (pkgName ? '\nYdelse: ' + pkgName : '') + '\n\n' + d.message, utm_source: q.get('utm_source') || '', utm_campaign: q.get('utm_campaign') || '' };
+      const body = { niche: 'smv', name: d.name, company: d.company, email: d.email, phone: '', message: (d.cvr ? 'CVR: ' + d.cvr + '\n' : '') + (pkgName ? 'Ydelse: ' + pkgName + '\n' : '') + '\n' + (d.message || ''), utm_source: q.get('utm_source') || '', utm_campaign: q.get('utm_campaign') || '' };
+      if (d.cvr) body.cvr = d.cvr;
       try {
         const r = await fetch('https://bot.birkenborg.dev/internal/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
         if (!r.ok) throw new Error(r.status);
-        if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_niche: 'smv', lead_source: body.utm_source || 'direct' });
-        st.textContent = 'Tak. Jeg vender tilbage med, hvad jeg har forstået, og hvad næste skridt er.'; st.className = 'status fok'; f.reset(); preselect();
+        ga('generate_lead', { form_niche: 'smv', lead_source: body.utm_source || 'direct', pakke: pk.value, artikel: ref || '' });
+        track('lead_ok', { pakke: pk.value, src: ref || body.utm_source || location.pathname });
+        const th = $('.thanks', f);
+        if (th) {
+          [...f.children].forEach(c => { c.hidden = c !== th; });
+          th.hidden = false; th.setAttribute('tabindex', '-1'); th.focus();
+        } else { st.textContent = 'Tak. Jeg vender tilbage med, hvad jeg har forstået, og hvad næste skridt er.'; st.className = 'status fok'; }
       } catch (_) {
         st.textContent = 'Noget gik galt. Skriv direkte til philip@birkenborg.dev.'; st.className = 'status ferr'; btn.disabled = false;
+        track('form_error', { pakke: pk.value, field: 'send' });
       }
     });
   });
@@ -295,6 +372,17 @@
       else v.pause();
     }, { threshold: .3 });
   });
+
+  /* ---------- artikel: kontekst-CTA midt i teksten (efter første H2-afsnit, ellers ved ca. 40 %) ---------- */
+  const mid = $('[data-midcta]'), prose = $('.prose');
+  if (mid && prose) {
+    const kids = [...prose.children];
+    const h2s = kids.filter(k => k.tagName === 'H2');
+    let at = null;
+    if (h2s.length >= 2) at = h2s[1];                       // lige før andet H2, dvs. efter første afsnit
+    else if (kids.length >= 6) at = kids[Math.floor(kids.length * 0.4)];
+    if (at) { prose.insertBefore(mid, at); mid.classList.add('placed'); }
+  }
 
   /* ---------- artikel: indholdsfortegnelse ---------- */
   const toc = $$('.toc a');

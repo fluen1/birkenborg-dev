@@ -7,7 +7,7 @@ import OrgSchema from '../../components/OrgSchema.astro';
 import { orgRef, personRef } from '../../lib/schema';
 import PostRow from '../../components/PostRow.astro';
 import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf, servicePageOf } from '../../lib/posts';
-import { packageBySlug } from '../../lib/packages';
+import { packageBySlug, priceOf } from '../../lib/packages';
 import seoOverridesJson from '../../data/seo-overrides.json';
 
 type SeoOverride = { title?: string; description?: string };
@@ -67,6 +67,10 @@ const ctaPackage = servicePkg?.slug ?? (topicKey === 'ansaettelse' ? 'ansaettels
 const serviceHref = (servicePkg && servicePageOf(servicePkg.slug)) ?? (topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/');
 const serviceLabel = servicePkg ? `${servicePkg.slug === 'kontrakt-tjek' ? 'kontrakt-tjek' : servicePkg.n.toLowerCase()} til fast pris` : topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser';
 const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
+const afklaringHref = `/kontakt/?pakke=afklaring&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
+// Tilbuddet i artiklen: den ydelse, artiklen peger på, med pris og leveringsramme fra packages.ts.
+const offerPkg = packageBySlug(ctaPackage)!;
+const offerPrice = `Fast pris: ${priceOf(offerPkg)}, ekskl. moms.`;
 ---
 <Base title={pageTitle}>
   <Fragment slot="head">
@@ -122,7 +126,7 @@ const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.l
       {post.data.excerpt && <p class="ingress">{post.data.excerpt}</p>}
       <p class="meta">
         <span><b>Udgivet</b> <time datetime={post.data.publish_at.toISOString().slice(0, 10)}>{dkDateYear(post.data.publish_at)}</time></span>
-        <span><b>Forfatter</b> {ai ? 'HQ (AI)' : 'Philip Birkenborg'}</span>
+        <span><b>Forfatter</b> Philip Birkenborg</span>
         <span><b>Læsetid</b> ca. {readMin} min.</span>
         <a class="askai" rel="nofollow" href={`/chat/?about=${contentSlug}`}>Spørg AI om fagarkivet</a>
       </p>
@@ -137,15 +141,22 @@ const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.l
       <article>
         <div class="prose"><Content /></div>
 
+        <aside class="mid-cta" data-midcta aria-label="Hjælp til din opgave">
+          <p class="mc-h">Har du en opgave som den her?</p>
+          <p><b>{offerPkg.n}.</b> {offerPkg.d} {offerPrice}</p>
+          <p class="mc-act"><a class="btn" href={serviceHref}>Se hvad du får</a><a class="lnk" href={afklaringHref}>Usikker? Gratis afklaring på 15 minutter</a></p>
+        </aside>
+
         <aside class={ai ? 'rbox' : 'end-cta'} aria-labelledby="rb-h">
-          <h2 id="rb-h">{ai ? 'Om denne artikel' : 'Din egen sag?'}</h2>
-          {ai ? (
-            <p>{AI_BOX_PARTS[0]}<a class="u-link" href="/raadgivning/">{AI_BOX_PARTS[1]}</a>{AI_BOX_PARTS[2]}</p>
-          ) : (
-            <p>Artiklen er generel og er ikke juridisk rådgivning. Hører din opgave til her, kan du beskrive den kort.</p>
-          )}
-          <p><a class="btn" href={ctaHref}>Beskriv din opgave</a></p>
+          <h2 id="rb-h">{offerPkg.n} til fast pris</h2>
+          <p>{offerPkg.d} {offerPrice}</p>
+          <p class="mc-act"><a class="btn" href={ctaHref}>Beskriv din opgave</a><a class="lnk" href={afklaringHref}>Usikker? Gratis afklaring på 15 minutter</a></p>
           <p class="note">Se <a class="u-link" href={serviceHref}>{serviceLabel}</a> eller <a class="u-link" href={`/kontakt/?pakke=${ctaPackage}`}>bestil direkte</a>.</p>
+          {ai ? (
+            <p class="note">{AI_BOX_PARTS[0]}<a class="u-link" href="/raadgivning/">{AI_BOX_PARTS[1]}</a>{AI_BOX_PARTS[2]}</p>
+          ) : (
+            <p class="note">Artiklen er generel og er ikke juridisk rådgivning.</p>
+          )}
           {post.data.linkedin_url && <p class="note"><a href={post.data.linkedin_url} rel="noopener">Læs også på LinkedIn</a></p>}
         </aside>
 

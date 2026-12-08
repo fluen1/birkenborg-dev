@@ -18,7 +18,7 @@ export const GROUPS: Group[] = [
   { id: 'indgang', n: 'Er du i tvivl?', intro: 'Start her, hvis du ikke ved, hvad du har brug for.' },
   { id: 'ejere', n: 'Ejere og selskab', intro: 'Når I stifter, ændrer eller overdrager et selskab.' },
   { id: 'ansaette', n: 'Jeg skal ansætte', intro: 'Fra første kontrakt til personalehåndbog.' },
-  { id: 'stoppe', n: 'En medarbejder skal stoppe', intro: 'Arbejdsgiverens side. Du udfylder et kort skema med de faktiske forhold.' },
+  { id: 'stoppe', n: 'En medarbejder skal stoppe', intro: 'Arbejdsgiverens side. Du udfylder en kort tjekliste med de faktiske forhold i bestillingen.' },
   { id: 'skrive-under', n: 'Jeg skal skrive under', intro: 'Aftalen ligger klar, og du vil vide, hvad den kan koste dig.' },
   { id: 'salg-data-ai', n: 'Salg, data og AI', intro: 'Vilkår til jeres kunder, databehandling og regler for medarbejdernes AI-brug.' },
   { id: 'fast', n: 'Fast jurist', intro: 'Løbende, skriftlig hjælp til en fast månedlig pris.' },
@@ -53,7 +53,7 @@ export const PACKAGES: Pkg[] = [
     d: 'Ansættelseskontrakt og personalehåndbog samlet.' },
   // Stop
   { slug: 'advarsel-opsigelse', page: '/opsigelse-af-medarbejder/', g: 'stoppe', n: 'Advarsel eller opsigelse', b: 'skrivelse', p: '1.495',
-    d: 'Skrivelsen til medarbejderen. Du udfylder et kort skema med de faktiske forhold.' },
+    d: 'Skrivelsen til medarbejderen. Du udfylder en kort tjekliste med de faktiske forhold i bestillingen.' },
   { slug: 'fratraedelsesaftale', page: '/fratraedelsesaftale/', g: 'stoppe', n: 'Fratrædelsesaftale', b: 'fratrædelsesaftale', p: '1.995',
     d: 'Aftalen set fra arbejdsgiverens side.' },
   // Skrive under

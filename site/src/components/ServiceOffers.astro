@@ -1,0 +1,21 @@
+---
+// Priskort for en ydelsesside. Bruges i heroen (standard) eller under beregneren (secondary),
+// hvor den første ydelse er det primære kort og de øvrige står som sekundære.
+import type { Pkg } from '../lib/packages';
+import { bestilAria, bestilHead, bestilTail, bestilHref } from '../lib/service-cta';
+interface Props { offers: Pkg[]; labels?: Record<string, string>; secondary?: boolean }
+const { offers, labels = {}, secondary = false } = Astro.props;
+---
+<aside class={`svc-box${secondary ? ' calc-first' : ''}`} id="pris" aria-label="Pris">
+  {offers.map((p, i) => (
+    <article class={`pitem${i === 0 ? ' main' : ''}${secondary && i > 0 ? ' sec2' : ''}`} id={`pakke-${p.slug}`}>
+      <h2>{p.n}</h2>
+      <p class="pr"><b>{p.p}</b> {p.unit ?? 'kr.'} <span>ekskl. moms</span></p>
+      <p class="pd">{p.d}</p>
+      {p.list && <ul class="pl">{p.list.map(x => <li>{x}</li>)}</ul>}
+      {p.note && <p class="pn">{p.note}</p>}
+      <a class={secondary && i > 0 ? 'btn ghost' : 'btn'} href={bestilHref(p)} aria-label={bestilAria(p, labels)}>{bestilHead(p, labels)}<span class="btn-pris">{bestilTail(p)}</span></a>
+      <p class="pn">Ingen betaling nu. Du får svar inden for 2 hverdage.</p>
+    </article>
+  ))}
+</aside>

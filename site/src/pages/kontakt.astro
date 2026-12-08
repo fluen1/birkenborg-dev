@@ -4,6 +4,7 @@ import MetaTags from '../components/MetaTags.astro';
 import LeadForm from '../components/LeadForm.astro';
 import Portrait from '../components/Portrait.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
+import { TILBUD } from '../lib/packages';
 
 const PAGE_TITLE = 'Kontakt · birkenborg.dev';
 const PAGE_DESC = 'Beskriv din opgave til Birkenborg Rådgivning. Du får svar med, hvad jeg har forstået, og hvad næste skridt er. Kun for virksomheder.';
@@ -25,15 +26,17 @@ const PAGE_DESC = 'Beskriv din opgave til Birkenborg Rådgivning. Du får svar m
         <div class="k-bottom">
           <h2>Næste skridt</h2>
           <ol class="next">
-            <li><span><b>Du sender henvendelsen</b>Kort og uden følsomme oplysninger.</span></li>
-            <li><span><b>Du får svar inden for 2 hverdage</b>Med, hvad jeg har forstået, og hvilken ydelse på prislisten der passer.</span></li>
-            <li><span><b>Gratis afklaring på 15 minutter</b>Opgave, pris og leveringstid. Ikke juridisk rådgivning.</span></li>
+            <li><span>Du sender henvendelsen. Kort og uden følsomme oplysninger.</span></li>
+            <li><span>Du får svar inden for 2 hverdage med, hvad jeg har forstået, og hvilken ydelse på prislisten der passer. Prisen er fast.</span></li>
+            <li><span>Når opgaven er aftalt, får du en faktura med 8 dages betalingsfrist. Jeg går i gang, når betalingen er modtaget, og leveringstiden regnes fra den dag (<a class="u-link" href="/forretningsbetingelser/#pkt-6-2">punkt 6.2</a>).</span></li>
+            <li><span>Er du i tvivl, om opgaven passer, så vælg <a class="u-link" href="/kontakt/?pakke=afklaring">gratis afklaring på 15 minutter</a>. Opgave, pris og leveringstid. Ikke juridisk rådgivning.</span></li>
           </ol>
           <div class="k-who">
             <Portrait size="sm" />
             <p class="direct"><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><a href="tel:+4560481579">60 48 15 79</a></p>
           </div>
           <p class="note">Birkenborg Rådgivning drives af CopenAI v/Philip Birkenborg Andersen, CVR 42767107.</p>
+          <p class="note">{TILBUD}</p>
         </div>
       </div>
       <div class="k-notadv"><NotAdvokat id="ikke-advokat" /></div>
