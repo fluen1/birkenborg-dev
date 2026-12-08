@@ -43,7 +43,9 @@ const plainBody = (post.body ?? '')
 const snippetCut = plainBody.lastIndexOf(' ', 157) > 100 ? plainBody.lastIndexOf(' ', 157) : 157;
 const snippet = plainBody.length > 160 ? `${plainBody.slice(0, snippetCut).trim()}…` : plainBody;
 const metaDescription = seoOverride?.description ?? post.data.excerpt ?? (plainBody.length >= 70 ? snippet : post.data.title);
-const pageTitle = `${seoOverride?.title ?? post.data.title} · birkenborg.dev`;
+// Brand-suffikset tages kun med, hvis hele titlen holder sig inden for 60 tegn, så søgeordet ikke afkortes.
+const baseTitle = seoOverride?.title ?? post.data.title;
+const pageTitle = `${baseTitle} · birkenborg.dev`.length <= 60 ? `${baseTitle} · birkenborg.dev` : baseTitle;
 const wordCount = (post.body ?? '').replace(/[*#`>\[\]_]/g, '').trim().split(/\s+/).filter(Boolean).length;
 const readMin = Math.max(1, Math.round(wordCount / 200));
 const toc = headings.filter(h => h.depth === 2);

@@ -1,7 +1,31 @@
 {
   "bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad": {
-    "title": "Bestyrelsesansvarsforsikring (D&O): hvad dækker den, og hvad dækker den ikke?",
-    "description": "Bestyrelsesansvarsforsikring dækker dit personlige ansvar, men kun inden for policens rammer. Side A, B og C forklaret, de klassiske undtagelser, og hvad du skal spørge om, før du siger ja til en bestyrelsespost."
+    "title": "Bestyrelsesansvarsforsikring (D&O): hvad dækker den?",
+    "description": "Bestyrelsesansvarsforsikring dækker dit personlige ansvar inden for policens rammer. Side A, B og C, klassiske undtagelser og hvad du skal spørge om."
+  },
+  "ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler": {
+    "title": "Ansvarsbegrænsning i kontrakter: caps og indirekte tab",
+    "description": "Caps, fraskrivelse af indirekte tab og undtagelser lyder som beskyttelse, men folder ofte sammen under pres. Se, hvad du reelt aftaler."
+  },
+  "holdingselskab-hvornaar-giver-strukturen-mening-og-hvornaar": {
+    "title": "Holdingselskab: hvornår giver strukturen mening?",
+    "description": "Et holdingselskab kan beskytte formuen og give skattemæssig fleksibilitet, men for mange er det ekstra administration. Se, hvornår det giver mening."
+  },
+  "momsfradrag-ved-blandede-aktiviteter-hvorfor-vi-tager-bare": {
+    "title": "Momsfradrag ved blandede aktiviteter: undgå fejlen",
+    "description": "Delvis momsfradragsret kræver direkte henføring, korrekt omsætningsbrøk og løbende opfølgning. Ellers betaler du for meget eller skylder mere end du tror."
+  },
+  "wi-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad": {
+    "title": "W&I-forsikring i virksomhedshandler: hvad dækker den?",
+    "description": "W&I-forsikring flytter garantirisiko fra sælger til forsikringsselskabet, men dækker ikke alt. Se, hvad den dækker, og hvornår den er pengene værd."
+  },
+  "erhvervslejekontrakt-de-faldgruber-du-opdager-for-sent": {
+    "title": "Erhvervslejekontrakt: faldgruberne du opdager for sent",
+    "description": "Erhvervslejeloven er fravigelig, og det er lejerens problem. Se faldgruberne, fra reguleringsklausuler til istandsættelseskrav ved fraflytning."
+  },
+  "jurist-bygger-dokumentation": {
+    "title": "Jurist bygger dokumentation: kode, jura og hukommelse",
+    "description": "Jurister dokumenterer for at kunne stå inde for det i retten. Her er, hvorfor jeg dokumenterer min kode, så jeg kan huske, hvad den gør."
   },
   "afstaaelsesret-i-erhvervslejemaal-dit-lejemaals-skjulte": {
     "title": "Afståelsesret i erhvervslejemål: sådan sikrer du den",
