@@ -24,6 +24,7 @@ const faq = [
   lede="Indtast ansættelsesdato og opsigelsesdato, så får du varslet, den præcise fratrædelsesdato og de regler, der ellers kan koste penge. Gratis, uden mail, og intet gemmes."
   service="Advarsel eller opsigelse"
   packages={['advarsel-opsigelse', 'spoerg-erhvervsjurist']}
+  calcFirst
   toc={[
     { id: 'beregner', text: 'Beregner' },
     { id: 'tabel', text: 'Opsigelsesvarsler i en tabel' },
@@ -41,6 +42,7 @@ const faq = [
     { href: 'https://www.retsinformation.dk/eli/lta/2017/1002', title: 'Funktionærloven (LBK nr. 1002 af 24. august 2017), §§ 1, 2, 2 a og 2 b' },
   ]}
 >
+  <Fragment slot="calc">
   <section id="beregner" class="ov" aria-labelledby="ov-h">
     <h2 id="ov-h">Beregn opsigelsesvarslet</h2>
     <form class="ov-form" data-ov novalidate>
@@ -69,17 +71,22 @@ const faq = [
         <div><dt>Fratrædelsesdato</dt><dd data-fratraed></dd></div>
         <div><dt>Ansættelsestid ved fratrædelsen</dt><dd data-anc></dd></div>
       </dl>
+      <div class="ov-cta" data-cta>
+        <p>Skal opsigelsen holde? Jeg skriver opsigelsen ud fra dine oplysninger for {skrivelse.p} kr. ekskl. moms. Beregningen følger med i din henvendelse.</p>
+        <p class="mc-act">
+          <a class="btn mk" data-track="beregner_cta" data-cta-main href={`/kontakt/?pakke=${skrivelse.slug}`}>Bestil opsigelsesskrivelsen, {skrivelse.p} kr. ekskl. moms</a>
+          <a class="btn ghost" data-track="beregner_cta" data-cta-check hidden href={`/kontakt/?pakke=${spoerg.slug}`}>Få beregningen kontrolleret: Spørg en erhvervsjurist, {spoerg.p} kr. ekskl. moms</a>
+          <a class="lnk" data-track="beregner_cta" data-cta-afk href="/kontakt/?pakke=afklaring">Usikker? Gratis afklaring på 15 minutter</a>
+        </p>
+      </div>
       <p data-forkl></p>
       <p class="ov-regel" data-regel></p>
       <ul class="ov-notes" data-notes></ul>
-      <div class="ov-cta" data-cta>
-        <p>Skal opsigelsen holde? Jeg skriver opsigelsen ud fra dine oplysninger for {skrivelse.p} kr. ekskl. moms.</p>
-        <a class="btn mk" href="/opsigelse-af-medarbejder/#pris">Se opsigelsesskrivelsen</a>
-      </div>
       <p class="ov-cta-m" data-cta-m hidden>Er du selv ansat og i tvivl om dit varsel, så kontakt din fagforening eller en advokat. Jeg rådgiver kun virksomheder.</p>
     </div>
     <p class="ov-disc">Vejledende beregning efter funktionærloven. Den tager ikke højde for længere varsler i kontrakten, overenskomster, 120-dages-reglen, tjenesteboliger eller særlig beskyttelse ved fx graviditet og barsel. Ved ejerskifte tæller ansættelsen hos den tidligere ejer med.</p>
   </section>
+  </Fragment>
 
   <h2 id="tabel">Opsigelsesvarsler for funktionærer i en tabel</h2>
   <table>
@@ -146,6 +153,20 @@ const faq = [
       if (r.saglighed2b) add('Funktionæren har været ansat i mindst 1 år, så opsigelsen skal være rimeligt begrundet. Ellers kan der skulle betales godtgørelse efter § 2 b.');
       notes.hidden = notes.childElementCount === 0;
       q('[data-cta]').hidden = part !== 'arbejdsgiver';
+      // Resultatet følger med til formularen (emne). Ingen datoer: emnet står i URL'en og må ikke indeholde personoplysninger.
+      const emne = `Opsigelsesvarsel: ${r.varselTekst}, ${part}${r.graensetilfaelde ? ', grænsetilfælde' : ''}${r.saglighed2b ? ', § 2 b' : ''}`;
+      const withEmne = (slug: string) => `/kontakt/?pakke=${slug}&emne=${encodeURIComponent(emne)}&artikel=${encodeURIComponent('/opsigelsesvarsel/')}`;
+      const main = q<HTMLAnchorElement>('[data-cta-main]');
+      const chk = q<HTMLAnchorElement>('[data-cta-check]');
+      const afk = q<HTMLAnchorElement>('[data-cta-afk]');
+      main.href = withEmne('advarsel-opsigelse');
+      chk.href = withEmne('spoerg-erhvervsjurist');
+      afk.href = withEmne('afklaring');
+      // Grænsetilfælde og § 2 b-risiko: kontrol af beregningen er det nærmeste skridt.
+      const flagged = !!(r.graensetilfaelde || r.saglighed2b);
+      chk.hidden = !flagged;
+      chk.className = flagged ? 'btn mk' : 'btn ghost';
+      main.className = flagged ? 'btn ghost' : 'btn mk';
       q('[data-cta-m]').hidden = part !== 'medarbejder';
       res.hidden = false;
       q('[data-varsel]').closest('div')!.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

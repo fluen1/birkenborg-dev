@@ -73,9 +73,9 @@ test('pakke-forvalg i kontaktformularen', async ({ page }) => {
   expect(groups).toEqual(['Er du i tvivl?', 'Ejere og selskab', 'Jeg skal ansætte', 'En medarbejder skal stoppe', 'Jeg skal skrive under', 'Salg, data og AI', 'Fast jurist']);
 });
 
-test('CVR-nummer er påkrævet og skal være 8 cifre', async ({ page }) => {
+test('CVR-nummer er valgfrit, men skal være 8 cifre, hvis det oplyses', async ({ page }) => {
   await page.goto('/kontakt/');
-  await expect(page.locator('#f-c')).toHaveAttribute('required', '');
+  await expect(page.locator('#f-c')).not.toHaveAttribute('required', '');
   await page.fill('#f-n', 'Test');
   await page.fill('#f-v', 'Test ApS');
   await page.fill('#f-e', 'test@example.dk');

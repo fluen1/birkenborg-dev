@@ -10,7 +10,7 @@ import Portrait from '../components/Portrait.astro';
 import LeadForm from '../components/LeadForm.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
 import { FILM } from '../lib/film';
-import { packageBySlug, priceOf, RAMMER, AI_LINJE, TILBUD, SERVICE_PAGES } from '../lib/packages';
+import { packageBySlug, priceOf, RAMMER, AI_LINJE, SERVICE_PAGES } from '../lib/packages';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_TITLE = 'Erhvervsjurist til fast pris for små virksomheder';
@@ -48,13 +48,6 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
         </div>
         <p class="aud"><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</p>
       </div>
-      <aside class="herofacts" aria-label="Sådan er det at bestille">
-        <h2 class="hf-h">Det gælder for hver ydelse</h2>
-        <ul>
-          {RAMMER.map(r => <li><span>{r}</span></li>)}
-        </ul>
-        <p class="note">{AI_LINJE}</p>
-      </aside>
     </div>
   </section>
 
@@ -73,8 +66,9 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
       </div>
       <div class="pricards-foot">
         <a class="btn ghost" href="/raadgivning/">Se hele prislisten</a>
-        <p class="note">{TILBUD}</p>
+        <a class="lnk" href="/kontakt/?pakke=afklaring">Usikker? Gratis afklaring på 15 minutter</a>
       </div>
+      <p class="note rammer-line">{RAMMER.join(' ')} {AI_LINJE}</p>
     </div>
   </section>
 
@@ -106,6 +100,20 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
     </div>
   </section>
 
+  <section class="sec dark" id="kontakt" aria-labelledby="kontakt-h">
+    <div class="wrap">
+      <div class="kontakt">
+        <div class="intro">
+          <h2 id="kontakt-h">Skriv, hvad opgaven er.</h2>
+          <p>Skriv kort, hvad opgaven drejer sig om. Du får svar inden for 2 hverdage med, hvad jeg har forstået, og hvad næste skridt er.</p>
+          <p class="direct"><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><a href="tel:+4560481579">60 48 15 79</a></p>
+          <div class="notadv-wrap"><NotAdvokat variant="line" /></div>
+        </div>
+        <LeadForm />
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="bygger" aria-labelledby="h-bygger">
     <div class="wrap">
       <div class="sh"><h2 id="h-bygger">Det, jeg også bygger.</h2><p>Ved siden af rådgivningen bygger jeg AI-systemer til juridisk arbejde. Retsklar kan du prøve selv.</p></div>
@@ -119,24 +127,10 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
     <div class="wrap">
       <div class="hqrow">
         <div>
-          <h2 id="h-hq">HQ: min autonome AI-organisation.</h2>
-          <p>Modellen beslutter. Koden giver den hukommelse, sanser og hænder. Arbejdet foregår i sager med leverancer, et budget der sætter tempoet, og godkendelser hos ejeren.</p>
+          <h2 id="h-hq">HQ, min AI-organisation.</h2>
+          <p>HQ arbejder i sager med leverancer. Et budget sætter tempoet, og jeg godkender det, der skal ud. Modellen træffer beslutningerne, og koden giver den hukommelse og adgang til værktøjer.</p>
           <p><a class="u-link" href="/projekter/hq/">Se hvordan HQ er bygget</a></p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec dark" id="kontakt" aria-labelledby="kontakt-h">
-    <div class="wrap">
-      <div class="kontakt">
-        <div class="intro">
-          <h2 id="kontakt-h">Skriv, hvad opgaven er.</h2>
-          <p>Skriv kort, hvad opgaven drejer sig om. Du får svar inden for 2 hverdage med, hvad jeg har forstået, og hvad næste skridt er.</p>
-          <p class="direct"><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a><a href="tel:+4560481579">60 48 15 79</a></p>
-          <div class="notadv-wrap"><NotAdvokat variant="line" /></div>
-        </div>
-        <LeadForm />
       </div>
     </div>
   </section>

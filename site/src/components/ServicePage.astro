@@ -5,6 +5,8 @@ import Base from '../layouts/Base.astro';
 import MetaTags from './MetaTags.astro';
 import NotAdvokat from './NotAdvokat.astro';
 import ContactBand from './ContactBand.astro';
+import ServiceOffers from './ServiceOffers.astro';
+import { bestilAria, bestilHead, bestilTail, bestilHref } from '../lib/service-cta';
 import { getCollection } from 'astro:content';
 import { postUrl, postsForService } from '../lib/posts';
 import OrgSchema from './OrgSchema.astro';
@@ -27,23 +29,21 @@ interface Props {
   faq: { q: string; a: string }[];
   related: Link[];                  // artikler i /skrifter/
   sources: Link[];                  // primære kilder
+  calcFirst?: boolean;              // beregneren (slot «calc») står før priskortene; kun første ydelse er primær
 }
 
-const { path, title, description, crumb, h1, h1em, lede, service, packages, labels = {}, toc, faq, related, sources } = Astro.props;
+const { path, title, description, crumb, h1, h1em, lede, service, packages, labels = {}, toc, faq, related, sources, calcFirst = false } = Astro.props;
 const url = `${SITE_URL}${path}`;
 const offers = packages.map(s => {
   const p = packageBySlug(s);
   if (!p) throw new Error(`Ukendt pakke: ${s}`);
   return p;
 });
-const tilvalg = (p: Pkg) => (p.unit ?? '').includes('tilvalg');
 const amount = (p: Pkg) => p.p.replace('.', '');
-const bestil = (p: Pkg) => `Bestil ${labels[p.slug] ?? p.b}${tilvalg(p) ? ' som tilvalg' : ''}, ${p.p} kr. ekskl. moms`;
 // Knappen står på én linje (sitets CTA-regel). På smalle skærme skjules prisdelen visuelt,
-// fordi prisen står lige over knappen; aria-label bærer altid hele teksten.
-const bestilHead = (p: Pkg) => `Bestil ${labels[p.slug] ?? p.b}${tilvalg(p) ? ' som tilvalg' : ''}`;
-const bestilTail = (p: Pkg) => `, ${p.p} kr. ekskl. moms`;
-const href = (p: Pkg) => `/kontakt/?pakke=${p.slug}`;
+// fordi prisen står lige over knappen; aria-label bærer altid hele teksten (se lib/service-cta.ts).
+const bestil = (p: Pkg) => bestilAria(p, labels);
+const href = bestilHref;
 const main = offers[0];
 // «Læs også»: artikler, der hører til ydelsen (samme matchning som artiklernes CTA, baglæns).
 // Artikler, der står i «Læs også», udgår af den håndvalgte liste, så et link ikke står to gange.
@@ -101,24 +101,25 @@ const crumbLd = breadcrumbNode([
         <nav class="crumb" aria-label="Brødkrummer"><a href="/">Forside</a> / <a href="/raadgivning/">Priser</a> / <span aria-current="page">{crumb}</span></nav>
         <h1 id="h1">{h1}{h1em && <> <em>{h1em}</em></>}</h1>
         <p class="lede">{lede}</p>
-        <div class="cta"><a class="btn" href="#pris">Se pris og bestil</a><a class="lnk" href="/raadgivning/">Alle priser →</a></div>
+        <div class="cta">
+          {calcFirst ? <a class="btn" href="#beregner">Beregn nu</a> : <a class="btn" href="#pris">Se pris og bestil</a>}
+          {calcFirst && <a class="lnk" href="#pris">Se pris og bestil</a>}
+          <a class="lnk" href="/raadgivning/">Alle priser →</a>
+        </div>
         <p class="aud"><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</p>
       </div>
-      <aside class="svc-box" id="pris" aria-label="Pris">
-        {offers.map((p, i) => (
-          <article class={`pitem${i === 0 ? ' main' : ''}`} id={`pakke-${p.slug}`}>
-            <h2>{p.n}</h2>
-            <p class="pr"><b>{p.p}</b> {p.unit ?? 'kr.'} <span>ekskl. moms</span></p>
-            <p class="pd">{p.d}</p>
-            {p.list && <ul class="pl">{p.list.map(x => <li>{x}</li>)}</ul>}
-            {p.note && <p class="pn">{p.note}</p>}
-            <a class="btn" href={href(p)} aria-label={bestil(p)}>{bestilHead(p)}<span class="btn-pris">{bestilTail(p)}</span></a>
-            <p class="pn">Ingen betaling nu. Du får svar inden for 2 hverdage.</p>
-          </article>
-        ))}
-      </aside>
+      {!calcFirst && <ServiceOffers offers={offers} labels={labels} />}
     </div>
   </section>
+
+  {calcFirst && (
+    <section class="sec calc-sec" aria-label="Beregner og pris">
+      <div class="wrap">
+        <slot name="calc" />
+        <ServiceOffers offers={offers} labels={labels} secondary />
+      </div>
+    </section>
+  )}
 
   <section class="sec art-sec">
     <div class="wrap a-grid">
@@ -136,7 +137,7 @@ const crumbLd = breadcrumbNode([
         <aside class="end-cta svc-cta" aria-labelledby="bestil-h">
           <h2 id="bestil-h">{main.n} til fast pris</h2>
           <p>{main.d} Du får en fast pris på forhånd.</p>
-          <p><a class="btn" href={href(main)} aria-label={bestil(main)}>{bestilHead(main)}<span class="btn-pris">{bestilTail(main)}</span></a></p>
+          <p><a class="btn" href={href(main)} aria-label={bestil(main)}>{bestilHead(main, labels)}<span class="btn-pris">{bestilTail(main)}</span></a><a class="lnk" href="/kontakt/?pakke=afklaring">Usikker? Gratis afklaring på 15 minutter</a></p>
           <p class="note">Se <a class="u-link" href="/raadgivning/">hele prislisten</a> eller <a class="u-link" href="/forretningsbetingelser/">forretningsbetingelserne</a>.</p>
         </aside>
 

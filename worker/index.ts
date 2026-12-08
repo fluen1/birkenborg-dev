@@ -4,6 +4,7 @@
  * Routes:
  *   GET /api/activity   → JSON med GitHub-aktivitet sidste 30 dage + senest commit
  *   POST /api/chat      → chat-endpoint (Anthropic)
+ *   POST /api/funnel    → cookiefri tælling af henvendelsesflowet (se funnel.ts)
  *   alt andet           → fall-through til ASSETS (Astro static build)
  */
 
@@ -71,6 +72,11 @@ export default {
         { status },
         { headers: { 'cache-control': 'no-store', 'access-control-allow-origin': '*' } },
       );
+    }
+
+    if (url.pathname === "/api/funnel") {
+      const { handleFunnel } = await import("./funnel");
+      return handleFunnel(req, env);
     }
 
     if (url.pathname === "/api/chat") {

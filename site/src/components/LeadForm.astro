@@ -1,7 +1,8 @@
 ---
 // Kontaktformular med GDPR art. 13-oplysning. Intet samtykkefelt (art. 6(1)(b) og (f)).
 // Sender til bot-workerens /internal/lead; ydelsen lægges i beskedteksten. ?pakke=<slug> forvælger ydelsen.
-// CVR-nummer er påkrævet (8 cifre): rådgivningen er kun for virksomheder.
+// CVR-nummer er valgfrit (8 cifre, hvis det oplyses): rådgivningen er kun for virksomheder, og CVR kan slås op ud fra virksomhedens navn.
+// Beskrivelsen er kun pligtfelt, når ingen ydelse er valgt (lc.js).
 import { GROUPS, inGroup, priceOf } from '../lib/packages';
 ---
 <form class="form" data-lead novalidate>
@@ -11,7 +12,7 @@ import { GROUPS, inGroup, priceOf } from '../lib/packages';
     <div class="fld"><label for="f-v">Virksomhed</label><input id="f-v" name="company" required autocomplete="organization" /></div>
   </div>
   <div class="frow">
-    <div class="fld"><label for="f-c">CVR-nummer</label><input id="f-c" name="cvr" required inputmode="numeric" pattern="[0-9]{8}" maxlength="8" minlength="8" autocomplete="off" aria-describedby="f-c-h" /><span class="art13" id="f-c-h">8 cifre. Rådgivningen er kun for virksomheder.</span></div>
+    <div class="fld"><label for="f-c">CVR-nummer (valgfrit)</label><input id="f-c" name="cvr" inputmode="numeric" pattern="[0-9]{8}" maxlength="8" minlength="8" autocomplete="off" aria-describedby="f-c-h" /><span class="art13" id="f-c-h">8 cifre. Spring over, hvis du ikke har det ved hånden.</span></div>
     <div class="fld"><label for="f-e">E-mail</label><input id="f-e" name="email" type="email" required autocomplete="email" aria-describedby="f-e-h" /><span class="art13" id="f-e-h">Bruges kun til at svare på din henvendelse.</span></div>
   </div>
   <div class="fld"><label for="f-p">Ydelse</label>
@@ -25,7 +26,7 @@ import { GROUPS, inGroup, priceOf } from '../lib/packages';
       ))}
     </select>
   </div>
-  <div class="fld"><label for="f-m">Hvad drejer opgaven sig om?</label><textarea id="f-m" name="message" required aria-describedby="f-m-h"></textarea><span class="art13" id="f-m-h">Beskriv opgaven generelt. Send ikke helbredsoplysninger, CPR-numre, straffedomme, oplysninger om fagforeningsforhold eller fortrolige dokumenter.</span></div>
+  <div class="fld"><label for="f-m">Hvad drejer opgaven sig om?</label><textarea id="f-m" name="message" required aria-describedby="f-m-h"></textarea><span class="art13" id="f-m-h">Valgfri, hvis du har valgt en ydelse til fast pris. Beskriv opgaven generelt. Send ikke helbredsoplysninger, CPR-numre, straffedomme, oplysninger om fagforeningsforhold eller fortrolige dokumenter.</span></div>
   <div class="fld hp" aria-hidden="true"><label for="f-w">Lad feltet være tomt</label><input id="f-w" name="website" tabindex="-1" autocomplete="off" /></div>
   <div class="art13box" id="kontakt-art">
     <p><b>Sådan bruges dine oplysninger.</b> Ansvarlig er CopenAI v/Philip Birkenborg Andersen. Oplysningerne bruges kun til at besvare din henvendelse og forberede en eventuel aftale, på grundlag af art. 6(1)(b) og (f). Der indhentes intet samtykke. Se <a href="/privatlivspolitik/">privatlivspolitikken</a> og <a href="/forretningsbetingelser/">forretningsbetingelserne</a>. Henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt.</p>
@@ -35,6 +36,12 @@ import { GROUPS, inGroup, priceOf } from '../lib/packages';
     </details>
   </div>
   <button class="btn" type="submit">Send din henvendelse</button>
-  <p class="svartid">Du får svar inden for 2 hverdage.</p>
+  <p class="svartid">Du får svar inden for 2 hverdage. Ydelserne på prislisten har fast pris. Større opgaver løses på tilbud.</p>
   <p class="status" role="status" aria-live="polite"></p>
+  <div class="thanks" hidden>
+    <h2>Tak, din henvendelse er sendt.</h2>
+    <p>Jeg svarer inden for 2 hverdage på den mailadresse, du har skrevet. Svaret siger, hvad jeg har forstået, og hvilken ydelse på prislisten der passer.</p>
+    <p>Når opgaven er aftalt, får du en faktura med 8 dages betalingsfrist. Jeg går i gang, når betalingen er modtaget (<a href="/forretningsbetingelser/#pkt-6-2">forretningsbetingelserne, punkt 6.2</a>).</p>
+    <p>Skal der ændres noget i mellemtiden, kan du skrive til <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a>.</p>
+  </div>
 </form>
