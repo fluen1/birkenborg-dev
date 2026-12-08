@@ -56,7 +56,7 @@ test('footer har udbyder og CVR', async ({ page }) => {
 });
 
 test('alle sider returnerer 200', async ({ page }) => {
-  for (const url of ['/', '/skrifter/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/om/', '/chat/', '/kontakt/', '/raadgivning/', '/ai-raadgivning/', '/juridisk-raadgivning/', '/hq/', '/hq/privatliv/', '/ai-tjek/', '/forretningsbetingelser/', '/privatlivspolitik/', '/ansaettelseskontrakt/', '/opsigelse-af-medarbejder/', '/fratraedelsesaftale/', '/databehandleraftale/', '/konkurrenceklausul/', '/samarbejdsaftale/', '/ejeraftale/']) {
+  for (const url of ['/', '/skrifter/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/om/', '/chat/', '/kontakt/', '/raadgivning/', '/ai-raadgivning/', '/juridisk-raadgivning/', '/hq/', '/hq/privatliv/', '/ai-tjek/', '/forretningsbetingelser/', '/privatlivspolitik/', '/ansaettelseskontrakt/', '/opsigelse-af-medarbejder/', '/opsigelsesvarsel/', '/fratraedelsesaftale/', '/databehandleraftale/', '/konkurrenceklausul/', '/samarbejdsaftale/', '/ejeraftale/']) {
     const resp = await page.goto(url);
     expect(resp?.status(), url).toBe(200);
   }
