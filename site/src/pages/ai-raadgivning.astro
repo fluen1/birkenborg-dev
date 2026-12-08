@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
+import OrgSchema from '../components/OrgSchema.astro';
+import { orgRef } from '../lib/schema';
 import PolicyDemo from '../components/PolicyDemo.astro';
 import PriceGroups from '../components/PriceGroups.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
@@ -20,14 +22,14 @@ const faq = [
 ];
 const strukturdata = {
   '@context': 'https://schema.org',
-  '@type': 'ProfessionalService',
+  '@type': 'Service',
+  '@id': `${PAGE_URL}#service`,
   name: 'AI-rådgivning',
   description: 'AI-rådgivning til virksomheder: AI-regler for medarbejdere til fast pris og AI-løsninger, der bygges. Leveret af Philip Birkenborg, som er jurist og ikke advokat.',
   serviceType: 'AI-rådgivning og implementering af AI-løsninger til virksomheder',
   url: PAGE_URL,
-  provider: { '@type': 'Person', name: 'Philip Birkenborg', url: `${SITE_URL}/` },
+  provider: orgRef,
   areaServed: 'DK',
-  priceRange: '7995 DKK',
   offers: [{ '@type': 'Offer', name: 'AI-regler for medarbejdere', price: '7995', priceCurrency: 'DKK', priceSpecification: { '@type': 'PriceSpecification', price: '7995', priceCurrency: 'DKK', valueAddedTaxIncluded: false }, url: `${SITE_URL}/kontakt/?pakke=ai-regler` }],
 };
 const faqStruktur = {
@@ -40,6 +42,7 @@ const CTA = '/kontakt/?omraade=ai';
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
     <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={PAGE_URL} type="website" />
+    <OrgSchema />
     <script type="application/ld+json" set:html={JSON.stringify(strukturdata)} />
     <script type="application/ld+json" set:html={JSON.stringify(faqStruktur)} />
   </Fragment>

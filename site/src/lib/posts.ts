@@ -1,4 +1,5 @@
 // Fælles hjælpere til skrifter: slug, emne og AI-mærkning.
+import { packageBySlug } from './packages';
 // Emne-klassifikation er deterministisk (kode, ikke model) og bygger på tags + titel.
 export const AI_LABEL = 'Skrevet med AI (HQ), ikke gennemgået af Philip';
 export const AI_BOX =
@@ -64,18 +65,46 @@ export const AI_BOX_PARTS: [string, string, string] = [
   '.',
 ];
 
-// Ydelse, som artiklens CTA peger på, når titlen matcher en ydelse med egen side (deterministisk).
-// Den første match vinder. Siden hentes fra packages.ts (feltet page).
-const SERVICE_RULES: [RegExp, string][] = [
-  [/kundeklausul|konkurrenceklausul/, 'konkurrenceklausul'],
-  [/ejeraftale/, 'ejeraftale'],
-  [/fratrædelse/, 'fratraedelsesaftale'],
-  [/bortvisning|opsigelse|ledelsesret/, 'advarsel-opsigelse'],
-  [/databehandl|gdpr/, 'databehandleraftale'],
-  [/samarbejdsaftale|konsulentaftale|leverandør/, 'samarbejdsaftale'],
-  [/ansættelseskontrakt|ansættelse/, 'ansaettelseskontrakt'],
+// Ydelser, som en artikel hører til, ud fra titlen (deterministisk, ingen model).
+// Hver regel giver en liste: første element er hovedydelsen, resten er også relevante.
+// Artiklens CTA bruger den første ydelse fra den første regel, der matcher. Siderne hentes fra packages.ts (feltet page).
+const SERVICE_RULES: [RegExp, string[]][] = [
+  [/kundeklausul|konkurrenceklausul/, ['konkurrenceklausul', 'ansaettelseskontrakt']],
+  [/ejeraftale|kapitalejerlån|holdingselskab|earn-out/, ['ejeraftale', 'konkurrenceklausul']],
+  [/fratrædelse/, ['fratraedelsesaftale', 'advarsel-opsigelse']],
+  [/bortvisning|opsigelse|ledelsesret/, ['advarsel-opsigelse', 'fratraedelsesaftale', 'konkurrenceklausul', 'ansaettelseskontrakt']],
+  [/medarbejdere bruger/, ['ansaettelseskontrakt', 'databehandleraftale']],
+  [/databehandl|gdpr|persondata/, ['databehandleraftale']],
+  [/samarbejdsaftale|konsulentaftale|leverandør|eksklusivaftale|misligholdelse|ansvarsbegrænsning/, ['samarbejdsaftale', 'kontrakt-tjek']],
+  [/ansættelse/, ['ansaettelseskontrakt']],
+  [/afståelsesret|erhvervsleje|lejekontrakt|markedslejeregulering|force majeure|hensigtserklæring|kontraktgennemgang/, ['kontrakt-tjek']],
 ];
-export function servicePkgOf(p: PostLike): string | undefined {
+
+// Alle ydelser, artiklen matcher, i prioriteret rækkefølge uden dubletter.
+export function servicePkgsOf(p: PostLike): string[] {
   const title = p.data.title.toLowerCase();
-  return SERVICE_RULES.find(([re]) => re.test(title))?.[1];
+  const out: string[] = [];
+  for (const [re, slugs] of SERVICE_RULES) {
+    if (!re.test(title)) continue;
+    for (const s of slugs) if (!out.includes(s)) out.push(s);
+  }
+  return out;
+}
+export function servicePkgOf(p: PostLike): string | undefined {
+  return servicePkgsOf(p)[0];
+}
+
+// Siden, en ydelse linkes til. Kontrakt-tjek har ingen egen side og peger på prislisten.
+export function servicePageOf(slug: string): string | undefined {
+  return packageBySlug(slug)?.page ?? (slug === 'kontrakt-tjek' ? '/raadgivning/' : undefined);
+}
+
+// Artikler, der hører til en ydelse (baglæns af servicePkgsOf). Hovedmatch først, derefter nyeste først.
+export function postsForService<T extends PostLike>(posts: T[], slug: string, limit = 4): T[] {
+  return posts
+    .map(p => ({ p, idx: servicePkgsOf(p).indexOf(slug) }))
+    .filter(r => r.idx >= 0)
+    .sort((a, b) => Number(a.idx > 0) - Number(b.idx > 0) || +b.p.data.publish_at - +a.p.data.publish_at)
+    .slice(0, limit)
+    .map(r => r.p);
 }

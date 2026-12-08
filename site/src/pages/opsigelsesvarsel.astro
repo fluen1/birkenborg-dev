@@ -1,0 +1,177 @@
+---
+import ServicePage from '../components/ServicePage.astro';
+import { packageBySlug } from '../lib/packages';
+
+const skrivelse = packageBySlug('advarsel-opsigelse')!;
+const spoerg = packageBySlug('spoerg-erhvervsjurist')!;
+
+const faq = [
+  { q: 'Hvordan beregner jeg opsigelsesvarslet for en funktionær?', a: 'Find ansættelsestiden på fratrædelsesdagen, ikke på opsigelsesdagen. Ligger fratrædelsen inden for de første 6 måneder, er varslet 1 måned. Derefter er det 3 måneder, og varslet stiger med 1 måned for hvert tredje ansættelsesår, dog højst til 6 måneder. Fratrædelsen sker ved udgangen af en måned (funktionærlovens § 2, stk. 2 og 3).' },
+  { q: 'Hvornår skal opsigelsen senest komme frem?', a: 'Senest den sidste dag i måneden før varslet begynder at løbe. Kommer en opsigelse med 3 måneders varsel frem den 31. januar, fratræder medarbejderen den 30. april. Kommer den frem den 1. februar, rykker fratrædelsen til den 31. maj.' },
+  { q: 'Hvad er opsigelsesvarslet i prøvetiden?', a: 'Er der skriftligt aftalt en prøvetid på højst 3 måneder, kan arbejdsgiveren opsige med 14 dages varsel, så længe fratrædelsen ligger inden for prøvetiden. Fratrædelsen behøver ikke ligge ved en månedsudgang (funktionærlovens § 2, stk. 5). Funktionæren selv har intet lovbestemt varsel i prøvetiden, medmindre kontrakten siger andet (§ 2, stk. 6).' },
+  { q: 'Hvilket varsel har funktionæren, når hun eller han selv siger op?', a: 'Funktionæren kan opsige med 1 måneds varsel til fratræden ved udgangen af en måned, uanset hvor længe ansættelsen har varet (funktionærlovens § 2, stk. 6). Et længere varsel skal aftales skriftligt og kræver, at arbejdsgiverens varsel forlænges tilsvarende.' },
+  { q: 'Gælder beregningen for timelønnede?', a: 'Kun hvis medarbejderen er funktionær. Funktionærloven gælder blandt andet for handels- og kontorarbejde, teknisk og klinisk arbejde og arbejdsledere, der er under arbejdsgiverens instruktion og i gennemsnit arbejder mere end 8 timer om ugen. For andre medarbejdere følger varslerne af overenskomsten eller ansættelseskontrakten.' },
+  { q: 'Hvad koster det at få hjælp til opsigelsen?', a: `En opsigelsesskrivelse koster ${skrivelse.p} kr. ekskl. moms. Har du kun et enkelt spørgsmål om varslet, koster Spørg en erhvervsjurist ${spoerg.p} kr. ekskl. moms med svar inden for 2 hverdage.` },
+];
+---
+<ServicePage
+  path="/opsigelsesvarsel/"
+  title="Opsigelsesvarsel for funktionærer: beregner og tabel"
+  description="Beregn opsigelsesvarsel og fratrædelsesdato efter funktionærloven. Gratis beregner med prøvetid og godtgørelse, for arbejdsgivere og funktionærer."
+  crumb="Opsigelsesvarsel"
+  h1="Opsigelsesvarsel for funktionærer:"
+  h1em="beregn varsel og fratrædelsesdato."
+  lede="Indtast ansættelsesdato og opsigelsesdato, så får du varslet, den præcise fratrædelsesdato og de regler, der ellers kan koste penge. Gratis, uden mail, og intet gemmes."
+  service="Advarsel eller opsigelse"
+  packages={['advarsel-opsigelse', 'spoerg-erhvervsjurist']}
+  toc={[
+    { id: 'beregner', text: 'Beregner' },
+    { id: 'tabel', text: 'Opsigelsesvarsler i en tabel' },
+    { id: 'saadan', text: 'Sådan regnes varslet' },
+    { id: 'eksempler', text: 'Tre eksempler' },
+    { id: 'funktionaer', text: 'Hvem er funktionær?' },
+  ]}
+  faq={faq}
+  related={[
+    { href: '/opsigelse-af-medarbejder/', title: 'Opsigelse af medarbejder: varsler, regler og skrivelse' },
+    { href: '/fratraedelsesaftale/', title: 'Fratrædelsesaftale: når I hellere vil aftale fratrædelsen' },
+    { href: '/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/', title: 'Bortvisning: grundlaget holder oftere end du tror, processen gør det ikke' },
+  ]}
+  sources={[
+    { href: 'https://www.retsinformation.dk/eli/lta/2017/1002', title: 'Funktionærloven (LBK nr. 1002 af 24. august 2017), §§ 1, 2, 2 a og 2 b' },
+  ]}
+>
+  <section id="beregner" class="ov" aria-labelledby="ov-h">
+    <h2 id="ov-h">Beregn opsigelsesvarslet</h2>
+    <form class="ov-form" data-ov novalidate>
+      <fieldset class="ov-part">
+        <legend>Hvem opsiger?</legend>
+        <label><input type="radio" name="part" value="arbejdsgiver" checked /> Arbejdsgiveren</label>
+        <label><input type="radio" name="part" value="medarbejder" /> Funktionæren selv</label>
+      </fieldset>
+      <div class="ov-grid">
+        <div class="fld"><label for="ov-ansat">Første ansættelsesdag</label><input id="ov-ansat" name="ansat" type="date" required /></div>
+        <div class="fld"><label for="ov-opsagt">Opsigelsen kommer frem</label><input id="ov-opsagt" name="opsagt" type="date" required /></div>
+        <div class="fld"><label for="ov-proeve">Skriftligt aftalt prøvetid</label>
+          <select id="ov-proeve" name="proeve">
+            <option value="0">Ingen</option><option value="1">1 måned</option><option value="2">2 måneder</option><option value="3">3 måneder</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn mk" type="submit">Beregn varslet</button>
+      <p class="ov-err" role="alert" data-err hidden></p>
+    </form>
+
+    <div class="ov-res" data-res hidden aria-live="polite">
+      <p class="eyebrow">Resultat</p>
+      <dl class="ov-kpi">
+        <div><dt>Opsigelsesvarsel</dt><dd data-varsel></dd></div>
+        <div><dt>Fratrædelsesdato</dt><dd data-fratraed></dd></div>
+        <div><dt>Ansættelsestid ved fratrædelsen</dt><dd data-anc></dd></div>
+      </dl>
+      <p data-forkl></p>
+      <p class="ov-regel" data-regel></p>
+      <ul class="ov-notes" data-notes></ul>
+      <div class="ov-cta" data-cta>
+        <p>Skal opsigelsen holde? Jeg skriver opsigelsen ud fra dine oplysninger for {skrivelse.p} kr. ekskl. moms.</p>
+        <a class="btn mk" href="/opsigelse-af-medarbejder/#pris">Se opsigelsesskrivelsen</a>
+      </div>
+      <p class="ov-cta-m" data-cta-m hidden>Er du selv ansat og i tvivl om dit varsel, så kontakt din fagforening eller en advokat. Jeg rådgiver kun virksomheder.</p>
+    </div>
+    <p class="ov-disc">Vejledende beregning efter funktionærloven. Den tager ikke højde for længere varsler i kontrakten, overenskomster, 120-dages-reglen, tjenesteboliger eller særlig beskyttelse ved fx graviditet og barsel. Ved ejerskifte tæller ansættelsen hos den tidligere ejer med.</p>
+  </section>
+
+  <h2 id="tabel">Opsigelsesvarsler for funktionærer i en tabel</h2>
+  <table>
+    <thead><tr><th scope="col">Ansættelsestid ved fratrædelsen</th><th scope="col">Arbejdsgiverens varsel</th></tr></thead>
+    <tbody>
+      <tr><td>Fratrædelse inden for en skriftligt aftalt prøvetid (højst 3 måneder)</td><td>14 dage</td></tr>
+      <tr><td>Fratrædelse inden for de første 6 måneder</td><td>1 måned</td></tr>
+      <tr><td>Fra 6 måneder til 3 år</td><td>3 måneder</td></tr>
+      <tr><td>Fra 3 år til 6 år</td><td>4 måneder</td></tr>
+      <tr><td>Fra 6 år til 9 år</td><td>5 måneder</td></tr>
+      <tr><td>9 år eller mere</td><td>6 måneder</td></tr>
+    </tbody>
+  </table>
+  <p>Funktionæren selv har 1 måneds varsel til udgangen af en måned, uanset ansættelsestiden, og intet lovbestemt varsel i prøvetiden.</p>
+
+  <h2 id="saadan">Sådan regnes varslet</h2>
+  <p>Det mest almindelige fejltrin er at regne ansættelsestiden frem til opsigelsesdagen. Funktionærloven ser på ansættelsestiden ved fratrædelsen, så selve opsigelsesperioden tæller med. Derfor springer varslet allerede, når en funktionær opsiges efter 2 år og 9 måneder: Med 3 måneders varsel når ansættelsen op på 3 år, og så er varslet 4 måneder.</p>
+  <p>Varslet løber altid til udgangen af en måned, bortset fra i prøvetiden. Opsigelsen skal være kommet frem til modtageren senest den sidste dag i måneden før varslet begynder. En opsigelse, der kommer frem den 1. i måneden, giver derfor en hel måned ekstra løn.</p>
+  <p>Kontrakten kan give funktionæren bedre vilkår end loven, fx et længere varsel, men aldrig dårligere. Står der et længere varsel i kontrakten, er det det, der gælder.</p>
+
+  <h2 id="eksempler">Tre eksempler</h2>
+  <ul>
+    <li><strong>Ansat 15. januar 2026, opsagt 10. juni 2026.</strong> Med 1 måneds varsel ville fratrædelsen være 31. juli, efter de første 6 måneder, som slutter 14. juli. Varslet er derfor 3 måneder, og fratrædelsen er 30. september 2026.</li>
+    <li><strong>Ansat 1. januar 2020, opsagt 30. september 2022.</strong> Med 3 måneder ville ansættelsen nå 3 år ved fratrædelsen. Varslet er 4 måneder, og fratrædelsen er 31. januar 2023.</li>
+    <li><strong>Ansat 1. marts 2010, opsagt 8. december 2026.</strong> Varslet er 6 måneder, og fratrædelsen er 30. juni 2027. Efter 17 års ansættelse skal arbejdsgiveren desuden betale en fratrædelsesgodtgørelse på 3 måneders løn (§ 2 a).</li>
+  </ul>
+
+  <h2 id="funktionaer">Hvem er funktionær?</h2>
+  <p>Funktionærloven gælder blandt andet for medarbejdere, der arbejder med handels- og kontorarbejde, teknisk og klinisk arbejde eller som arbejdsledere, når de er under arbejdsgiverens instruktion og i gennemsnit arbejder mere end 8 timer om ugen (funktionærlovens § 1). Er medarbejderen ikke funktionær, følger varslerne af overenskomsten eller ansættelseskontrakten, og så kan beregneren ikke bruges.</p>
+  <p>Er du i tvivl om status, varsel eller godtgørelse i en konkret sag, så stil spørgsmålet til en erhvervsjurist for {spoerg.p} kr. ekskl. moms. Du får svar inden for 2 hverdage.</p>
+</ServicePage>
+
+<script>
+  import { beregn, type Part } from '../lib/opsigelsesvarsel';
+
+  const form = document.querySelector<HTMLFormElement>('[data-ov]');
+  const res = document.querySelector<HTMLElement>('[data-res]');
+  if (form && res) {
+    const q = <T extends HTMLElement>(s: string) => res.querySelector<T>(s)!;
+    const err = form.querySelector<HTMLElement>('[data-err]')!;
+    const opsagt = form.querySelector<HTMLInputElement>('#ov-opsagt')!;
+    opsagt.value = new Date().toISOString().slice(0, 10);
+    const dato = (s: string) => new Date(s + 'T12:00:00Z').toLocaleDateString('da-DK', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    let brugt = false;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      const part = fd.get('part') as Part;
+      const r = beregn({ part, ansat: String(fd.get('ansat') || ''), opsagt: String(fd.get('opsagt') || ''), proevetidMdr: Number(fd.get('proeve') || 0) });
+      if (!r.ok) { err.textContent = r.fejl; err.hidden = false; res.hidden = true; return; }
+      err.hidden = true;
+      q('[data-varsel]').textContent = r.varselTekst;
+      q('[data-fratraed]').textContent = dato(r.fratraedelse);
+      const a = r.ianciennitetVedFratraedelse;
+      q('[data-anc]').textContent = `${a.aar} år og ${a.mdr} ${a.mdr === 1 ? 'måned' : 'måneder'}`;
+      q('[data-forkl]').textContent = r.forklaring;
+      q('[data-regel]').textContent = r.regel;
+      const notes = q('[data-notes]');
+      notes.textContent = '';
+      const add = (t: string) => { const li = document.createElement('li'); li.textContent = t; notes.appendChild(li); };
+      if (r.senesteDagForSammeFratraedelse) add(`Opsigelsen skal være kommet frem senest ${dato(r.senesteDagForSammeFratraedelse)} for at give denne fratrædelsesdato. Kommer den senere, rykker fratrædelsen mindst en måned.`);
+      if (r.graensetilfaelde) add('Grænsetilfælde: datoerne ligger tæt på en grænse, hvor varslet skifter. Få beregningen kontrolleret, før opsigelsen sendes.');
+      if (r.godtgoerelse2a) add(`Fratrædelsesgodtgørelse: efter ${r.godtgoerelse2a === 3 ? '17' : '12'} års ansættelse skal arbejdsgiveren som udgangspunkt betale ${r.godtgoerelse2a} måneders løn ved fratrædelsen (§ 2 a).`);
+      if (r.saglighed2b) add('Funktionæren har været ansat i mindst 1 år, så opsigelsen skal være rimeligt begrundet. Ellers kan der skulle betales godtgørelse efter § 2 b.');
+      notes.hidden = notes.childElementCount === 0;
+      q('[data-cta]').hidden = part !== 'arbejdsgiver';
+      q('[data-cta-m]').hidden = part !== 'medarbejder';
+      res.hidden = false;
+      q('[data-varsel]').closest('div')!.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      if (!brugt && typeof (window as any).gtag === 'function') { (window as any).gtag('event', 'beregner_brug', { beregner: 'opsigelsesvarsel', part }); brugt = true; }
+    });
+  }
+</script>
+
+<style is:global>
+  .ov{margin:0 0 clamp(28px,5vw,48px);padding:clamp(16px,3.5vw,30px);border:1.5px solid var(--ink);border-radius:16px;background:var(--sheet);box-shadow:0 24px 50px -38px rgb(20 38 34/.5)}
+  .ov h2{margin-top:0}
+  .ov-part{border:0;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px 18px}
+  .ov-part legend{font-weight:600;margin-bottom:6px;padding:0}
+  .ov-part label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+  .ov-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-bottom:16px}
+  .ov .fld label{display:block;font-weight:600;font-size:14.5px;margin-bottom:4px}
+  .ov .fld input,.ov .fld select{width:100%;min-height:46px;padding:8px 12px;border:1.5px solid var(--ink);border-radius:10px;background:#fff;font:500 16px var(--f-sans)}
+  .ov-err{margin-top:10px;color:#a3261b;font-weight:600}
+  .ov-res{margin-top:22px;padding-top:20px;border-top:1px dashed var(--line)}
+  .ov-kpi{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:8px 0 14px}
+  .ov-kpi div{background:var(--paper);border-radius:12px;padding:12px 14px}
+  .ov-kpi dt{font:500 12.5px var(--f-mono);text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+  .ov-kpi dd{margin:4px 0 0;font:560 clamp(1.25rem,4vw,1.6rem)/1.15 var(--f-serif)}
+  .ov-regel{font:500 13px var(--f-mono);color:var(--mute)}
+  .ov-notes{padding-left:20px;display:grid;gap:6px}
+  .ov-cta{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--salvie2,var(--paper))}
+  .ov-cta p{margin:0 0 10px}
+  .ov-disc{margin-top:14px;font-size:13.5px;color:var(--mute)}
+</style>

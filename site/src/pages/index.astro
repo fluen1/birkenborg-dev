@@ -2,33 +2,36 @@
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
 import StructuredData from '../components/StructuredData.astro';
+import OrgSchema from '../components/OrgSchema.astro';
+import { WEBSITE_ID, orgRef } from '../lib/schema';
 import Dossier from '../components/Dossier.astro';
 import Gallery from '../components/Gallery.astro';
 import Portrait from '../components/Portrait.astro';
 import LeadForm from '../components/LeadForm.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
 import { FILM } from '../lib/film';
-import { packageBySlug, RAMMER, AI_LINJE, TILBUD } from '../lib/packages';
+import { packageBySlug, priceOf, RAMMER, AI_LINJE, TILBUD, SERVICE_PAGES } from '../lib/packages';
 
 const SITE_URL = 'https://birkenborg.dev';
-const PAGE_TITLE = 'Erhvervsjurist til fast pris | Philip Birkenborg';
-const PAGE_DESC = 'Erhvervsjurist til fast pris for nye og små virksomheder: kontrakter, ansættelse, selskab og GDPR. Alle priser er ekskl. moms. Philip Birkenborg er jurist, cand.merc.jur., ikke advokat.';
+const PAGE_TITLE = 'Erhvervsjurist til fast pris for små virksomheder';
+const PAGE_DESC = 'Fast pris på kontrakter, ansættelse, ejeraftale og GDPR til små virksomheder. Spørg en erhvervsjurist for 995 kr. ekskl. moms, svar inden 2 hverdage.';
 
 const film = [FILM.helbred, FILM.forside];
+const opgaver = SERVICE_PAGES.map(s => ({ label: s.label, p: packageBySlug(s.slug)! }));
 const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 'startpakke-aps'].map(s => packageBySlug(s)!);
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
     <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={`${SITE_URL}/`} type="website" />
+    <OrgSchema />
     <StructuredData
-      type="Person"
+      type="WebSite"
       data={{
-        name: 'Philip Birkenborg',
+        '@id': WEBSITE_ID,
+        name: 'birkenborg.dev',
         url: `${SITE_URL}/`,
-        jobTitle: 'Jurist, cand.merc.jur.',
-        description: 'Jurist, cand.merc.jur., der rådgiver virksomheder om jura til fast pris og bygger AI-systemer til juridisk arbejde.',
-        knowsAbout: ['Kontraktret', 'Ansættelsesret', 'Selskabsret', 'GDPR og compliance', 'AI-aftaler', 'AI og legal tech'],
-        sameAs: ['https://www.linkedin.com/in/philip-birkenborg-509794172/', 'https://github.com/fluen1'],
+        inLanguage: 'da-DK',
+        publisher: orgRef,
       }}
     />
   </Fragment>
@@ -72,6 +75,17 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
         <a class="btn ghost" href="/raadgivning/">Se hele prislisten</a>
         <p class="note">{TILBUD}</p>
       </div>
+    </div>
+  </section>
+
+  <section class="sec short" id="opgaver" aria-labelledby="h-opgaver">
+    <div class="wrap">
+      <div class="sh"><h2 id="h-opgaver">Typiske opgaver.</h2><p>Læs, hvad opgaven indebærer, før du bestiller.</p></div>
+      <ul class="oplist">
+        {opgaver.map(o => (
+          <li><a class="u-link" href={o.p.page}>{o.label}</a> <span class="note">{priceOf(o.p)} ekskl. moms</span></li>
+        ))}
+      </ul>
     </div>
   </section>
 

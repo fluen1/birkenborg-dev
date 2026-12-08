@@ -1,22 +1,62 @@
 {
   "bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad": {
-    "title": "Bestyrelsesansvarsforsikring: hvad dækker den?",
-    "description": "Hvad bestyrelsesansvarsforsikringen dækker, hvor grænserne går, og hvad du bør afklare, inden du regner med den."
+    "title": "Bestyrelsesansvarsforsikring (D&O): hvad dækker den?",
+    "description": "Bestyrelsesansvarsforsikring dækker dit personlige ansvar inden for policens rammer. Side A, B og C, klassiske undtagelser og hvad du skal spørge om."
+  },
+  "ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler": {
+    "title": "Ansvarsbegrænsning i kontrakter: caps og indirekte tab",
+    "description": "Caps, fraskrivelse af indirekte tab og undtagelser lyder som beskyttelse, men folder ofte sammen under pres. Se, hvad du reelt aftaler."
+  },
+  "holdingselskab-hvornaar-giver-strukturen-mening-og-hvornaar": {
+    "title": "Holdingselskab: hvornår giver strukturen mening?",
+    "description": "Et holdingselskab kan beskytte formuen og give skattemæssig fleksibilitet, men for mange er det ekstra administration. Se, hvornår det giver mening."
+  },
+  "momsfradrag-ved-blandede-aktiviteter-hvorfor-vi-tager-bare": {
+    "title": "Momsfradrag ved blandede aktiviteter: undgå fejlen",
+    "description": "Delvis momsfradragsret kræver direkte henføring, korrekt omsætningsbrøk og løbende opfølgning. Ellers betaler du for meget eller skylder mere end du tror."
+  },
+  "wi-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad": {
+    "title": "W&I-forsikring i virksomhedshandler: hvad dækker den?",
+    "description": "W&I-forsikring flytter garantirisiko fra sælger til forsikringsselskabet, men dækker ikke alt. Se, hvad den dækker, og hvornår den er pengene værd."
+  },
+  "erhvervslejekontrakt-de-faldgruber-du-opdager-for-sent": {
+    "title": "Erhvervslejekontrakt: faldgruberne du opdager for sent",
+    "description": "Erhvervslejeloven er fravigelig, og det er lejerens problem. Se faldgruberne, fra reguleringsklausuler til istandsættelseskrav ved fraflytning."
+  },
+  "jurist-bygger-dokumentation": {
+    "title": "Jurist bygger dokumentation: kode, jura og hukommelse",
+    "description": "Jurister dokumenterer for at kunne stå inde for det i retten. Her er, hvorfor jeg dokumenterer min kode, så jeg kan huske, hvad den gør."
   },
   "afstaaelsesret-i-erhvervslejemaal-dit-lejemaals-skjulte": {
-    "title": "Afståelsesret i erhvervslejemål",
-    "description": "Afståelsesretten i erhvervslejemål: hvad den betyder for dig som lejer, og hvad du skal se efter i din lejekontrakt."
+    "title": "Afståelsesret i erhvervslejemål: sådan sikrer du den",
+    "description": "Afståelsesret i erhvervslejemål (§ 55 erhvervslejeloven): hvornår udlejer kan sige nej, og hvad du som lejer skal sikre dig i kontrakten."
   },
   "er-en-hensigtserklaering-bindende-hvad-du-faktisk-forpligter": {
     "title": "Er en hensigtserklæring bindende?",
     "description": "Hvad en hensigtserklæring faktisk forpligter dig til, og hvornår den ikke gør. Læs hvad du skriver under på."
   },
   "moms-ved-salg-af-fast-ejendom-hvornaar-skal-du-opkraeve-og": {
-    "title": "Moms ved salg af fast ejendom",
-    "description": "Hvornår du skal opkræve moms ved salg af fast ejendom, og hvornår du ikke skal. Gennemgang af reglerne."
+    "title": "Moms ved salg af fast ejendom: hvornår skal du opkræve?",
+    "description": "Momsreglerne ved salg af fast ejendom er ikke ligetil. Læs, hvornår du skal opkræve moms, og hvad der gælder i din handel."
   },
   "markedslejeregulering-i-erhvervslejemaal-mekanismen-virker": {
-    "title": "Markedslejeregulering i erhvervslejemål",
-    "description": "Sådan virker markedslejereguleringen i erhvervslejemål, og hvad den betyder for lejen i din kontrakt."
+    "title": "Markedslejeregulering i erhvervslejemål: sådan virker den",
+    "description": "Markedslejereguleringen i erhvervslejemål har sin egen mekanisme. Læs, hvordan den virker, og hvad den betyder for lejen i dit lejemål."
+  },
+  "medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det": {
+    "title": "Medarbejdere bruger AI-værktøjer: din politik afgør det",
+    "description": "Når medarbejderne selv tager AI-værktøjer i brug, er det din politik, der sætter rammen. Læs, hvad du skal tage stilling til."
+  },
+  "hvidvaskloven-hvem-er-egentlig-omfattet-og-hvad-betyder-det": {
+    "title": "Hvidvaskloven: hvem er omfattet – og hvad kræver den?",
+    "description": "Hvidvaskloven omfatter flere virksomheder, end de fleste tror. Se hvem der er omfattet, hvilke pligter der følger, og hvad det betyder i praksis."
+  },
+  "due-diligence-med-ai-hvad-maskinen-faktisk-flytter-i-datarum": {
+    "title": "Due diligence med AI: hvad flytter maskinen i datarummet?",
+    "description": "AI kan gennemgå et helt datarum på kort tid – men hvad flytter den faktisk, og hvor skal mennesket stadig ind? Se hvad due diligence med AI reelt betyder."
+  },
+  "kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for": {
+    "title": "Konkurrenceklausul: hvad der skal til for at den holder",
+    "description": "En konkurrenceklausul holder kun, hvis vilkårene er rigtige. Se hvad der skal til for gyldighed, og hvilke faldgruber du skal undgå."
   }
 }

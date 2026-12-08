@@ -3,19 +3,16 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import StructuredData from '../../components/StructuredData.astro';
+import OrgSchema from '../../components/OrgSchema.astro';
+import { orgRef, personRef } from '../../lib/schema';
 import PostRow from '../../components/PostRow.astro';
-import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf } from '../../lib/posts';
+import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf, servicePageOf } from '../../lib/posts';
 import { packageBySlug } from '../../lib/packages';
 import seoOverridesJson from '../../data/seo-overrides.json';
-import seoOverridesExtra from '../../data/seo-overrides-2026-10-26.json';
-import seoOverrides20261102 from '../../data/seo-overrides-2026-11-02.json';
 
 type SeoOverride = { title?: string; description?: string };
-const seoOverrides = {
-  ...seoOverridesJson,
-  ...seoOverridesExtra,
-  ...seoOverrides20261102,
-} as unknown as Record<string, SeoOverride>;
+// Én fil med overstyringer (de tidligere dato-filer er samlet her, så ingen fil stille overskriver en anden).
+const seoOverrides = seoOverridesJson as unknown as Record<string, SeoOverride>;
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts', ({ data }) => data.status === 'published');
@@ -46,7 +43,9 @@ const plainBody = (post.body ?? '')
 const snippetCut = plainBody.lastIndexOf(' ', 157) > 100 ? plainBody.lastIndexOf(' ', 157) : 157;
 const snippet = plainBody.length > 160 ? `${plainBody.slice(0, snippetCut).trim()}…` : plainBody;
 const metaDescription = seoOverride?.description ?? post.data.excerpt ?? (plainBody.length >= 70 ? snippet : post.data.title);
-const pageTitle = `${seoOverride?.title ?? post.data.title} · birkenborg.dev`;
+// Brand-suffikset tages kun med, hvis hele titlen holder sig inden for 60 tegn, så søgeordet ikke afkortes.
+const baseTitle = seoOverride?.title ?? post.data.title;
+const pageTitle = `${baseTitle} · birkenborg.dev`.length <= 60 ? `${baseTitle} · birkenborg.dev` : baseTitle;
 const wordCount = (post.body ?? '').replace(/[*#`>\[\]_]/g, '').trim().split(/\s+/).filter(Boolean).length;
 const readMin = Math.max(1, Math.round(wordCount / 200));
 const toc = headings.filter(h => h.depth === 2);
@@ -65,8 +64,8 @@ const topicName = topic.label.toLowerCase();
 // Matcher artiklen en ydelse med egen side, peger CTA'en dertil. Ellers på emnets rådgivningsside.
 const servicePkg = servicePkgOf(post) ? packageBySlug(servicePkgOf(post)!) : undefined;
 const ctaPackage = servicePkg?.slug ?? (topicKey === 'ansaettelse' ? 'ansaettelsespakke' : topicKey === 'ai' ? 'ai-regler' : 'kontrakt-tjek');
-const serviceHref = servicePkg?.page ?? (topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/');
-const serviceLabel = servicePkg ? `${servicePkg.n.toLowerCase()} til fast pris` : topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser';
+const serviceHref = (servicePkg && servicePageOf(servicePkg.slug)) ?? (topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/');
+const serviceLabel = servicePkg ? `${servicePkg.slug === 'kontrakt-tjek' ? 'kontrakt-tjek' : servicePkg.n.toLowerCase()} til fast pris` : topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser';
 const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
 ---
 <Base title={pageTitle}>
@@ -85,10 +84,13 @@ const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.l
         headline: post.data.title,
         datePublished: post.data.publish_at.toISOString(),
         dateModified: (post.data.updated ?? post.data.publish_at).toISOString(),
+        '@id': `${url}#artikel`,
+        mainEntityOfPage: url,
+        // Philip er kun forfatter på artikler, han selv har skrevet. AI-mærkede artikler angiver HQ ærligt som ophav.
         author: ai
-          ? { '@type': 'Organization', name: 'HQ (AI-system hos Birkenborg Rådgivning)' }
-          : { '@type': 'Person', name: 'Philip Birkenborg', url: 'https://birkenborg.dev/' },
-        publisher: { '@type': 'Person', name: 'Philip Birkenborg' },
+          ? { '@type': 'Organization', name: 'HQ (AI-system hos birkenborg.dev)' }
+          : { '@type': 'Person', ...personRef, name: 'Philip Birkenborg' },
+        publisher: orgRef,
         description: metaDescription,
         url,
         image: post.data.image_url ?? 'https://birkenborg.dev/og/default.png',
@@ -99,6 +101,7 @@ const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.l
         ...(ai ? { disambiguatingDescription: AI_LABEL } : {}),
       }}
     />
+    <OrgSchema />
     <StructuredData
       type="BreadcrumbList"
       data={{
