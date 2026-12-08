@@ -136,7 +136,7 @@ export function beregn(inp: Input): Resultat | Fejl {
     regel: n === 1 ? 'Funktionærlovens § 2, stk. 2, nr. 1' : 'Funktionærlovens § 2, stk. 2 og 3',
     forklaring: n === 1
       ? 'Fratrædelsen ligger inden for de første 6 måneder af ansættelsen, så varslet er 1 måned til udgangen af en måned.'
-      : `Ansættelsestiden ved fratrædelsen er ${anc.aar} år og ${anc.mdr} måneder. Varslet er 3 måneder, forhøjet med 1 måned for hvert tredje ansættelsesår, dog højst 6 måneder. Fratrædelsen sker ved udgangen af en måned.`,
+      : `Ansættelsestiden ved fratrædelsen er ${anc.aar} år og ${anc.mdr} ${anc.mdr === 1 ? 'måned' : 'måneder'}. Varslet er 3 måneder, forhøjet med 1 måned for hvert tredje ansættelsesår, dog højst 6 måneder. Fratrædelsen sker ved udgangen af en måned.`,
     proevetid: false,
     godtgoerelse2a: mdrIAlt >= 204 ? 3 : mdrIAlt >= 144 ? 1 : 0,
     saglighed2b: opsagt >= addMonths(start, 12),
