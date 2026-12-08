@@ -141,7 +141,7 @@ test('/skrifter: filter lige under overskrift, datoer med årstal, ordret AI-mæ
   await expect(page.locator('#q')).toBeVisible();
   const first = await page.locator('[data-arc] li:not([hidden]) time').first().innerText();
   expect(first).toMatch(/\d{4}$/);
-  await expect(page.locator('[data-arc] .ai').first()).toHaveText('Skrevet med AI (HQ), ikke gennemgået af Philip');
+  await expect(page.locator('[data-arc] .ai').first()).toHaveText('Skrevet med AI, gennemgået af Philip Birkenborg');
   const nybolig = page.locator('[data-arc] li', { hasText: 'Nybolig fjerner Koglen' });
   await expect(nybolig).not.toContainText('AI-aftaler');
 });
