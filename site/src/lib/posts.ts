@@ -1,9 +1,9 @@
 // Fælles hjælpere til skrifter: slug, emne og AI-mærkning.
 import { packageBySlug } from './packages';
 // Emne-klassifikation er deterministisk (kode, ikke model) og bygger på tags + titel.
-export const AI_LABEL = 'Skrevet med AI (HQ), ikke gennemgået af Philip';
+export const AI_LABEL = 'Skrevet med AI, gennemgået af Philip Birkenborg';
 export const AI_BOX =
-  'Artiklen er udarbejdet af HQ og ikke personligt gennemgået af Philip. Har du behov for en individuel juridisk vurdering, kan du læse om Philips rådgivning.';
+  'Artiklen er skrevet med AI og gennemgået af Philip Birkenborg. Den er generel information, ikke rådgivning i en konkret sag. Har du behov for en individuel juridisk vurdering, kan du læse om Philips rådgivning.';
 
 export type TopicKey = 'kontrakter' | 'ansaettelse' | 'gdpr' | 'ai' | 'andet';
 
@@ -60,7 +60,7 @@ export const isPublished = (p: { data: { status: string } }) => p.data.status ==
 
 // AI-boksen delt i tre dele, så «Philips rådgivning» kan være et link. Samlet tekst = AI_BOX.
 export const AI_BOX_PARTS: [string, string, string] = [
-  'Artiklen er udarbejdet af HQ og ikke personligt gennemgået af Philip. Har du behov for en individuel juridisk vurdering, kan du læse om ',
+  'Artiklen er skrevet med AI og gennemgået af Philip Birkenborg. Den er generel information, ikke rådgivning i en konkret sag. Har du behov for en individuel juridisk vurdering, kan du læse om ',
   'Philips rådgivning',
   '.',
 ];

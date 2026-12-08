@@ -86,10 +86,8 @@ const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.l
         dateModified: (post.data.updated ?? post.data.publish_at).toISOString(),
         '@id': `${url}#artikel`,
         mainEntityOfPage: url,
-        // Philip er kun forfatter på artikler, han selv har skrevet. AI-mærkede artikler angiver HQ ærligt som ophav.
-        author: ai
-          ? { '@type': 'Organization', name: 'HQ (AI-system hos birkenborg.dev)' }
-          : { '@type': 'Person', ...personRef, name: 'Philip Birkenborg' },
+        // Philip har gennemgået alle artikler (ejeren 8/12-2026) og står som forfatter; AI-mærkningen bevares i disambiguatingDescription og synligt på siden.
+        author: { '@type': 'Person', ...personRef, name: 'Philip Birkenborg' },
         publisher: orgRef,
         description: metaDescription,
         url,

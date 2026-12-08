@@ -23,8 +23,8 @@ test('navigation til /skrifter virker', async ({ page }) => {
 
 test('HQ-artikel har AI-mærkning øverst og rådgivningsboks', async ({ page }) => {
   await page.goto('/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/');
-  await expect(page.locator('.noticeline')).toContainText('Skrevet med AI (HQ), ikke gennemgået af Philip');
-  await expect(page.locator('.rbox')).toContainText('ikke personligt gennemgået af Philip');
+  await expect(page.locator('.noticeline')).toContainText('Skrevet med AI, gennemgået af Philip Birkenborg');
+  await expect(page.locator('.rbox')).toContainText('gennemgået af Philip Birkenborg');
 });
 
 test('Philips egen artikel har ingen AI-mærkning', async ({ page }) => {

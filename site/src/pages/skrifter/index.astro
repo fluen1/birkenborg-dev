@@ -13,7 +13,7 @@ const counts = TOPICS.map(t => ({ ...t, n: sorted.filter(p => topicOf(p) === t.k
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/skrifter/`;
 const PAGE_TITLE = 'Skrifter · birkenborg.dev';
-const PAGE_DESC = `Artikler om jura og AI i virksomheder. ${sorted.length} skrifter. Artikler, HQ har skrevet, er mærket som AI-udarbejdede.`;
+const PAGE_DESC = `Artikler om jura og AI i virksomheder. ${sorted.length} skrifter. Artikler skrevet med AI er mærket og gennemgået af Philip.`;
 const kind = (i: number) => (i === 0 ? 'f' : i <= 6 ? 'c' : 'r');
 ---
 <Base title={PAGE_TITLE}>
