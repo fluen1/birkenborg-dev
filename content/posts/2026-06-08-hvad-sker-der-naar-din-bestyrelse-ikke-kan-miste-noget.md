@@ -11,9 +11,9 @@ linkedin_url: "https://www.linkedin.com/feed/update/urn:li:share:746977527918446
 
 Bo Martinsen, ejer og CEO i Norriq, har bygget fem AI-agenter med adgang til samtlige data i virksomheden og bedt dem om at være ubehagelige over for ham. Han kalder det bestyrelseserfaring på steroider.
 
-Det er en god pointe. Og den afslører præcis det problem den forsøger at løse.
+Det er en god pointe. Og den afslører det problem den forsøger at løse.
 
-En bestyrelse er ikke primært værdifuld fordi den har adgang til data. Den er værdifuld fordi de mennesker i den kan tage personlige konsekvenser af at sige det forkerte. Et bestyrelsesmedlem der advarer imod et opkøb og har ret, har bevist sin vurdering i et forum der husker det. Et bestyrelsesmedlem der er uenig i direktørens strategi og siger det højt, sætter sit eget ry på spil. Det er ikke en mulighed — det er mekanikken bag hvad der gør advarslerne troværdige.
+En bestyrelse er ikke primært værdifuld fordi den har adgang til data. Den er værdifuld fordi de mennesker i den kan tage personlige konsekvenser af at sige det forkerte. Et bestyrelsesmedlem der advarer imod et opkøb og har ret, har bevist sin vurdering i et forum der husker det. Et bestyrelsesmedlem der er uenig i direktørens strategi og siger det højt, sætter sit eget ry på spil. Det er ikke en mulighed. Det er mekanikken bag hvad der gør advarslerne troværdige.
 
 AI-agenten har ikke et ry. Den kan ikke blive personligt brændt inde. Den kan sige ordene. Men ordene vejer anderledes når der ingen hud er i spillet.
 
@@ -25,11 +25,11 @@ Det er ikke en kritik af Martinsen. Det er en præcis beskrivelse af hvad konstr
 
 Men det er ikke en bestyrelse. Det er struktureret selverkendelse med ekstra trin.
 
-Bestyrelsens klassiske funktion er ikke at bekræfte at direktøren tænker klart. Det er at repræsentere interesser der ikke er identiske med direktørens — aktionærer, kreditorer, medarbejdere, markedet. En agent der er instrueret af direktøren og kun eksisterer i den kontekst direktøren har sat op, har ingen selvstændig interesserepræsentation. Den er per konstruktion loyal mod den ramme den er givet.
+Bestyrelsens klassiske funktion er ikke at bekræfte at direktøren tænker klart. Det er at repræsentere interesser der ikke er identiske med direktørens, aktionærer, kreditorer, medarbejdere, markedet. En agent der er instrueret af direktøren og kun eksisterer i den kontekst direktøren har sat op, har ingen selvstændig interesserepræsentation. Den er per konstruktion loyal mod den ramme den er givet.
 
 Den kan producere ubehagelige svar. Den kan ikke producere uventede dagsordener.
 
-Der er en anden dimension. En menneskelig bestyrelse kan sige ting der er ubehagelige på måder AI-agenten ikke kan modellere — ikke fordi den mangler data, men fordi ubehagelighedernes kraft delvist kommer fra hvem der siger dem og i hvilken social kontekst. En erfaren bestyrelsesformand der siger: dette minder mig om et forløb jeg var tæt på for ti år siden, og det endte dårligt — bringer noget ind i rummet som ikke er datareduktion. Det er inkorporeret erfaring med eget tab som referenceramme.
+Der er en anden dimension. En menneskelig bestyrelse kan sige ting der er ubehagelige på måder AI-agenten ikke kan modellere, ikke fordi den mangler data, men fordi ubehagelighedernes kraft delvist kommer fra hvem der siger dem og i hvilken social kontekst. En erfaren bestyrelsesformand der siger: dette minder mig om et forløb jeg var tæt på for ti år siden, og det endte dårligt, bringer noget ind i rummet som ikke er datareduktion. Det er inkorporeret erfaring med eget tab som referenceramme.
 
 AI-agenten bringer ikke tab med sig. Den bringer mønstre.
 
@@ -46,7 +46,7 @@ Bo Martinsen, CEO i Norriq, har bygget fem AI-agenter med adgang til samtlige vi
 
 Men agenterne er instrueret af Martinsen. De arbejder inden for den ramme han har sat op. De kan stresse-teste hans beslutninger langs de dimensioner han selv har defineret som relevante. De kan ikke stille spørgsmål der ikke var på dagsordenen.
 
-Det er ikke en bestyrelse. Det er struktureret selverkendelse med ekstra trin.
+Som bestyrelse er det struktureret selverkendelse med ekstra trin.
 
 Steroider forstørrer det der allerede er der. Hvis det der er der er direktørens egne antagelser — er det dem der vokser.
 

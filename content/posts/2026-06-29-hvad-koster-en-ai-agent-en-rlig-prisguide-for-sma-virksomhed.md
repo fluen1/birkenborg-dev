@@ -12,21 +12,21 @@ linkedin_url: null
 
 Det korte svar: det afhænger af. Det lidt længere svar: det afhænger af noget helt andet end du tror.
 
-De fleste der googler det her spørgsmål forestiller sig en pris som et stykke software. En licens. Et abonnement. Noget man kan sætte ind i et budget og glemme. Virkeligheden er mere mudret, og den er mudret på en måde der faktisk spiller til din fordel — hvis du forstår hvad du betaler for.
+De fleste der googler det her spørgsmål forestiller sig en pris som et stykke software. En licens. Et abonnement. Noget man kan sætte ind i et budget og glemme. Virkeligheden er mere mudret, og den er mudret på en måde der spiller til din fordel, hvis du forstår hvad du betaler for.
 
 ## De tre lag du betaler for
 
 En AI-agent har tre omkostningslag, og de opfører sig meget forskelligt.
 
-Det første er modellen — den sprogmodel der driver agentens tænkning. Det kan være en af de store kommercielle API'er fra OpenAI, Anthropic eller Google, eller det kan være en open source-model du selv hoster. Det andet er infrastrukturen: servere, databaser, den kode der binder det hele sammen. Det tredje er udviklingstiden: nogen skal bygge agenten, teste den, tilpasse den til din opgave.
+Det første er modellen. Den sprogmodel der driver agentens tænkning. Det kan være en af de store kommercielle API'er fra OpenAI, Anthropic eller Google, eller det kan være en open source-model du selv hoster. Det andet er infrastrukturen: servere, databaser, den kode der binder det hele sammen. Det tredje er udviklingstiden: nogen skal bygge agenten, teste den, tilpasse den til din opgave.
 
 De fleste prissamtaler handler kun om det første lag. Det er en fejl. Men lad os starte der alligevel.
 
 ## API-kald: den løbende regning
 
-Hvis du bruger en kommerciel API, betaler du per token — groft sagt per ord agenten læser og skriver. Priserne varierer voldsomt mellem modeller og udbydere, og de ændrer sig løbende. Men størrelsesordenen er vigtig at forstå: for en simpel agent der besvarer kundehenvendelser baseret på din FAQ, taler vi typisk om ører per interaktion. Ikke kroner. Ører.
+Hvis du bruger en kommerciel API, betaler du per token, groft sagt per ord agenten læser og skriver. Priserne varierer voldsomt mellem modeller og udbydere, og de ændrer sig løbende. Men størrelsesordenen er vigtig at forstå: for en simpel agent der besvarer kundehenvendelser baseret på din FAQ, taler vi typisk om ører per interaktion. Ikke kroner. Ører.
 
-En agent der kører nogle hundrede interaktioner om måneden kan sagtens lande under et par hundrede kroner i rene API-omkostninger. Det overrasker folk. De har hørt at AI er dyrt, og det kan det være — men det er dyrt på bestemte måder, ikke generelt.
+En agent der kører nogle hundrede interaktioner om måneden kan sagtens lande under et par hundrede kroner i rene API-omkostninger. Det overrasker folk. De har hørt at AI er dyrt, og det kan det være, men det er dyrt på bestemte måder, ikke generelt.
 
 Der hvor regningen stiger er når agenten er kompleks. En agent der planlægger, kalder værktøjer, fejler, re-planlægger og kalder igen bruger mange gange flere tokens end en der bare svarer på et spørgsmål. Og den adfærd er svær at forudsige på forhånd. Du ved ikke om din agent bruger ti tokens eller ti tusind på en given opgave før du har kørt den mange gange.
 
@@ -50,9 +50,9 @@ Så er der byggeriet. Nogen skal designe agenten, koble den til dine systemer, t
 
 Hvis du hyrer en udvikler eller et bureau til at bygge en agent til dig, koster selve udviklingen typisk fra et par tusind kroner for noget simpelt til sekscifrede beløb for noget komplekst. Spredningen er enorm, og den afhænger primært af hvor rodet din data er og hvor mange systemer agenten skal tale med.
 
-Hvis du selv kan lidt kode — eller er villig til at lære — kan du komme langt med frameworks som LangChain, CrewAI eller lignende, der gør det overkommeligt at bygge simple agenter uden at starte fra nul. Kurven fra "ingen erfaring" til "fungerende simpel agent" er kortere end de fleste tror.
+Hvis du selv kan lidt kode, eller er villig til at lære, kan du komme langt med frameworks som LangChain, CrewAI eller lignende, der gør det overkommeligt at bygge simple agenter uden at starte fra nul. Kurven fra "ingen erfaring" til "fungerende simpel agent" er kortere end de fleste tror.
 
-## Hvad det faktisk koster i praksis
+## Hvad det koster i praksis
 
 Lad mig give nogle grove pejlemærker, vel vidende at de er omtrentlige.
 
@@ -62,11 +62,11 @@ Samme agent på en selvhostet open source-model: serveromkostningen i samme bold
 
 En kompleks agent der integrerer med dit CRM, trækker data fra regnskabssystemet og selv tager beslutninger: her taler vi en helt anden størrelse, både i udvikling og drift. Det er et projekt, ikke et værktøj.
 
-Mit råd til en SMV-ejer der overvejer det for første gang: start med den simpleste version. Brug en kommerciel API til at teste om opgaven overhovedet kan løses af en agent. Sæt et budget-loft på API-kontoen — de fleste udbydere tilbyder det. Når du har bevist at det virker og kender dit forbrug, kan du beslutte om det giver mening at flytte til selvhosting.
+Mit råd til en SMV-ejer der overvejer det for første gang: start med den simpleste version. Brug en kommerciel API til at teste om opgaven overhovedet kan løses af en agent. Sæt et budget-loft på API-kontoen. De fleste udbydere tilbyder det. Når du har bevist at det virker og kender dit forbrug, kan du beslutte om det giver mening at flytte til selvhosting.
 
 Den beslutning afhænger af volumen. Under et par tusind interaktioner om måneden er det sjældent besværet værd at selvhoste. Over det tal begynder regnestykket at tippe.
 
-## Det der faktisk er dyrt
+## Det der er dyrt
 
 Det dyreste ved en AI-agent er ikke teknologien. Det er at bygge den til den forkerte opgave. En agent der automatiserer noget ingen alligevel brugte tid på sparer ingenting. En agent der automatiserer noget der kræver menneskelig vurdering skaber problemer der er dyrere end den tid den sparede.
 

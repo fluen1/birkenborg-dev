@@ -21,7 +21,7 @@ I juridisk arbejde er dokumentet selve produktet. Det er præcist, det er formel
 
 I kode er dokumentationen en efterrationalisering. Den er skrevet efter det faktiske arbejde, den opdateres sjældent, og den forældes lydløst. Ingen advarer dig. Du åbner README'en og den beskriver en arkitektur der ikke eksisterer længere.
 
-Jeg har 30 forladte README'er. Det er ikke sløseri — det er strukturelt. Kode lever i sin egen kontekst og ændrer sig hele tiden. Dokumentationen gør det ikke per default.
+Jeg har 30 forladte README'er, og det skyldes strukturen, ikke sløseri. Kode lever i sin egen kontekst og ændrer sig hele tiden. Dokumentationen gør det ikke per default.
 
 Det er den del der overraskede mig mest da jeg begyndte at bygge egne systemer: min juridiske træning giver mig stor præcision i at skrive noget der holder. Den giver mig ingen disciplin til at holde det opdateret.
 
