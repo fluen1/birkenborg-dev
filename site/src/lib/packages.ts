@@ -27,7 +27,7 @@ export const GROUPS: Group[] = [
 export const PACKAGES: Pkg[] = [
   // Indgang
   { slug: 'spoerg-erhvervsjurist', g: 'indgang', n: 'Spørg en erhvervsjurist', b: 'Spørg en erhvervsjurist', p: '995',
-    d: 'Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage.',
+    d: 'Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage, regnet fra den dag betalingen og dit spørgsmål er modtaget.',
     note: 'Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.' },
   // Ejere og selskab
   { slug: 'startpakke-aps', page: '/ejeraftale/', g: 'ejere', n: 'Startpakke ApS', b: 'Startpakke ApS', p: '7.495',
