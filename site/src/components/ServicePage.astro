@@ -5,6 +5,8 @@ import Base from '../layouts/Base.astro';
 import MetaTags from './MetaTags.astro';
 import NotAdvokat from './NotAdvokat.astro';
 import ContactBand from './ContactBand.astro';
+import { getCollection } from 'astro:content';
+import { postUrl, postsForService } from '../lib/posts';
 import { packageBySlug, RAMMER, AI_LINJE, MOMS, TIMEPRIS, type Pkg } from '../lib/packages';
 
 type Link = { href: string; title: string };
@@ -42,6 +44,12 @@ const bestilHead = (p: Pkg) => `Bestil ${labels[p.slug] ?? p.b}${tilvalg(p) ? ' 
 const bestilTail = (p: Pkg) => `, ${p.p} kr. ekskl. moms`;
 const href = (p: Pkg) => `/kontakt/?pakke=${p.slug}`;
 const main = offers[0];
+// «Læs også»: artikler, der hører til ydelsen (samme matchning som artiklernes CTA, baglæns).
+// Artikler, der står i «Læs også», udgår af den håndvalgte liste, så et link ikke står to gange.
+const allPosts = await getCollection('posts', ({ data }) => data.status === 'published');
+const readAlso = postsForService(allPosts, main.slug, 4);
+const readAlsoHrefs = new Set(readAlso.map(p => postUrl(p)));
+const relatedRest = related.filter(r => !readAlsoHrefs.has(r.href));
 
 const serviceLd = {
   '@context': 'https://schema.org',
@@ -133,10 +141,17 @@ const crumbLd = {
           <p class="note">Se <a class="u-link" href="/raadgivning/">hele prislisten</a> eller <a class="u-link" href="/forretningsbetingelser/">forretningsbetingelserne</a>.</p>
         </aside>
 
-        {related.length > 0 && (
+        {readAlso.length > 0 && (
+          <aside class="rel" aria-labelledby="also-h">
+            <h2 id="also-h">Læs også</h2>
+            <ul class="svc-rel">{readAlso.map(p => <li><a class="u-link" href={postUrl(p)}>{p.data.title}</a></li>)}</ul>
+          </aside>
+        )}
+
+        {relatedRest.length > 0 && (
           <aside class="rel" aria-labelledby="rel-h">
             <h2 id="rel-h">Læs mere i skrifterne</h2>
-            <ul class="svc-rel">{related.map(r => <li><a class="u-link" href={r.href}>{r.title}</a></li>)}</ul>
+            <ul class="svc-rel">{relatedRest.map(r => <li><a class="u-link" href={r.href}>{r.title}</a></li>)}</ul>
           </aside>
         )}
       </article>

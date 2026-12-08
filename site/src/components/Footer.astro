@@ -1,5 +1,7 @@
 ---
+import { SERVICE_PAGES, packageBySlug } from '../lib/packages';
 const year = new Date().getFullYear();
+const ydelser = SERVICE_PAGES.map(s => ({ label: s.label, href: packageBySlug(s.slug)!.page! }));
 ---
 <footer>
   <div class="wrap">
@@ -26,6 +28,13 @@ const year = new Date().getFullYear();
           <li><a href="/chat/">Spørg AI om fagarkivet</a></li>
           <li><a href="/ai-tjek/">Gratis AI-tjek</a></li>
           <li><a href="/kontakt/">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="fc">
+        <h4>Ydelser</h4>
+        <ul class="flist">
+          {ydelser.map(y => <li><a href={y.href}>{y.label}</a></li>)}
+          <li><a href="/raadgivning/">Alle ydelser og priser</a></li>
         </ul>
       </div>
       <div class="fc">

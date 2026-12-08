@@ -8,13 +8,14 @@ import Portrait from '../components/Portrait.astro';
 import LeadForm from '../components/LeadForm.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
 import { FILM } from '../lib/film';
-import { packageBySlug, RAMMER, AI_LINJE, TILBUD } from '../lib/packages';
+import { packageBySlug, priceOf, RAMMER, AI_LINJE, TILBUD, SERVICE_PAGES } from '../lib/packages';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_TITLE = 'Erhvervsjurist til fast pris | Philip Birkenborg';
 const PAGE_DESC = 'Erhvervsjurist til fast pris for nye og små virksomheder: kontrakter, ansættelse, selskab og GDPR. Alle priser er ekskl. moms. Philip Birkenborg er jurist, cand.merc.jur., ikke advokat.';
 
 const film = [FILM.helbred, FILM.forside];
+const opgaver = SERVICE_PAGES.map(s => ({ label: s.label, p: packageBySlug(s.slug)! }));
 const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 'startpakke-aps'].map(s => packageBySlug(s)!);
 ---
 <Base title={PAGE_TITLE}>
@@ -72,6 +73,17 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
         <a class="btn ghost" href="/raadgivning/">Se hele prislisten</a>
         <p class="note">{TILBUD}</p>
       </div>
+    </div>
+  </section>
+
+  <section class="sec short" id="opgaver" aria-labelledby="h-opgaver">
+    <div class="wrap">
+      <div class="sh"><h2 id="h-opgaver">Typiske opgaver.</h2><p>Læs, hvad opgaven indebærer, før du bestiller.</p></div>
+      <ul class="oplist">
+        {opgaver.map(o => (
+          <li><a class="u-link" href={o.p.page}>{o.label}</a> <span class="note">{priceOf(o.p)} ekskl. moms</span></li>
+        ))}
+      </ul>
     </div>
   </section>
 

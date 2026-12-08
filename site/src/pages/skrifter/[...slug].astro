@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import StructuredData from '../../components/StructuredData.astro';
 import PostRow from '../../components/PostRow.astro';
-import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf } from '../../lib/posts';
+import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf, servicePageOf } from '../../lib/posts';
 import { packageBySlug } from '../../lib/packages';
 import seoOverridesJson from '../../data/seo-overrides.json';
 
@@ -60,8 +60,8 @@ const topicName = topic.label.toLowerCase();
 // Matcher artiklen en ydelse med egen side, peger CTA'en dertil. Ellers på emnets rådgivningsside.
 const servicePkg = servicePkgOf(post) ? packageBySlug(servicePkgOf(post)!) : undefined;
 const ctaPackage = servicePkg?.slug ?? (topicKey === 'ansaettelse' ? 'ansaettelsespakke' : topicKey === 'ai' ? 'ai-regler' : 'kontrakt-tjek');
-const serviceHref = servicePkg?.page ?? (topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/');
-const serviceLabel = servicePkg ? `${servicePkg.n.toLowerCase()} til fast pris` : topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser';
+const serviceHref = (servicePkg && servicePageOf(servicePkg.slug)) ?? (topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/');
+const serviceLabel = servicePkg ? `${servicePkg.slug === 'kontrakt-tjek' ? 'kontrakt-tjek' : servicePkg.n.toLowerCase()} til fast pris` : topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser';
 const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
 ---
 <Base title={pageTitle}>

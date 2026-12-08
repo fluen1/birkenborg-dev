@@ -95,3 +95,14 @@ export const AI_LINJE = 'AI skriver første udkast. Jeg gennemgår og står inde
 export const MOMS = 'Alle priser er ekskl. moms.';
 export const TILBUD = 'De første 5 kunder får 20 % rabat mod en udtalelse, vi må bruge på siden.';
 export const TIMEPRIS = 'Større opgaver løses på tilbud ud fra 1.250 kr./t ekskl. moms.';
+
+// De syv ydelsessider. Én kilde til footer, forside og tests. Etiketten er sidens korte navn i menuer.
+export const SERVICE_PAGES: { slug: string; label: string }[] = [
+  { slug: 'ansaettelseskontrakt', label: 'Ansættelseskontrakt' },
+  { slug: 'advarsel-opsigelse', label: 'Opsigelse af medarbejder' },
+  { slug: 'fratraedelsesaftale', label: 'Fratrædelsesaftale' },
+  { slug: 'konkurrenceklausul', label: 'Konkurrenceklausul' },
+  { slug: 'databehandleraftale', label: 'Databehandleraftale' },
+  { slug: 'samarbejdsaftale', label: 'Samarbejdsaftale' },
+  { slug: 'ejeraftale', label: 'Ejeraftale' },
+];
