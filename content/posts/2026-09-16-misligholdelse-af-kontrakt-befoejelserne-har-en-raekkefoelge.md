@@ -28,7 +28,7 @@ Når reklamationen er på plads, er det naturlige næste skridt at fastholde aft
 
 Men tålmodigheden er juridisk nødvendig. Fastholdelse og en rimelig frist til at afhjælpe er i de fleste tilfælde en betingelse for, at du senere kan ophæve. Springes det over, har du et problem: du har ophævet en kontrakt uden at give modparten mulighed for at præstere, og så er det pludselig dig, der har misligholdt.
 
-Sæt en konkret frist, "senest den 14. juni" er bedre end "snarest muligt", og beskriv præcis, hvad du forventer leveret. Hvis modparten overholder fristen, er problemet løst. Hvis ikke, har du dokumenteret, at du gav dem chancen.
+Sæt en konkret frist ("senest den 14. juni" er bedre end "snarest muligt") og beskriv præcis, hvad du forventer leveret. Hvis modparten overholder fristen, er problemet løst. Hvis ikke, har du dokumenteret, at du gav dem chancen.
 
 ## Forholdsmæssigt afslag og erstatning: de upopulære mellemstationer
 
@@ -42,7 +42,7 @@ Ophævelse er det mest indgribende du kan gøre. Du erklærer kontrakten for bor
 
 Hvad der er "væsentligt" er en konkret vurdering, og det er her mange sager ender i voldgift eller retten. Tommelfingerreglen: jo mere central ydelsen er, jo større afvigelsen er, og jo tydeligere du har dokumenteret problemet og givet modparten mulighed for at rette op, desto stærkere står du. Men der er ingen facitliste. En ophævelse er altid en risikovurdering.
 
-Formalia tæller. Ophævelsen skal meddeles klart og utvetydigt. Skriv aldrig noget i retning af "vi overvejer at ophæve", enten ophæver du, eller også gør du ikke. Og gør det skriftligt, med begrundelse og reference til de reklamationer og frister du allerede har sendt. Her høster du frugterne af den dokumentation, du lagde i de foregående trin.
+Formalia tæller. Ophævelsen skal meddeles klart og utvetydigt. Skriv aldrig noget i retning af "vi overvejer at ophæve": enten ophæver du, eller også gør du ikke. Og gør det skriftligt, med begrundelse og reference til de reklamationer og frister du allerede har sendt. Her høster du frugterne af den dokumentation, du lagde i de foregående trin.
 
 ## Hvorfor rækkefølgen afgør sagen
 

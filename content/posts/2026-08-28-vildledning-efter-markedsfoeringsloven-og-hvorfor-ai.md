@@ -30,7 +30,7 @@ Det lyder abstrakt, så lad mig konkretisere. En sprogmodel kan uden at blinke s
 
 Det accelererer en risiko, der altid har eksisteret. Marketingafdelinger har altid haft en tendens til at strække sandheden. Det er delvist jobbet. Men tempoet er nyt. Hvor en tekstforfatter producerede ti annoncer om ugen, kan et AI-værktøj producere hundrede om dagen. Hver enkelt af dem bærer en potentiel vildledningspåstand, som ingen har kvalitetssikret.
 
-## Ansvaret flytter sig ikke: men overfladen vokser
+## Ansvaret flytter sig ikke, men overfladen vokser
 
 Juridisk er ansvarsplaceringen klar. Virksomheden hæfter for sit markedsføringsmateriale. Det er ligegyldigt, om teksten er skrevet af en junior, en bureau-partner, en freelancer eller en API-integration til GPT-4. Forbrugerombudsmanden og domstolene vil se på det udsendte budskab og vurdere, om det er vildledende. Produktionsmetoden er irrelevant.
 

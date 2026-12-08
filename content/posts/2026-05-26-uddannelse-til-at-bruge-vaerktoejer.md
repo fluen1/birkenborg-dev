@@ -48,7 +48,7 @@ Stig Salskov Iversen fra Syddansk Erhvervsakademi kalder det en tsunami: første
 
 Men der er et hul. Rutineopgaverne er præcis dem der giver junior-ansatte erfaring nok til at blive senior-ansatte. Løse det nok gange selv, og du ved hvornår AI'ens svar er forkert. Lad AI løse det fra dag ét, og du har et CV der ser rigtigt ud uden at vide om det er rigtigt.
 
-Det er rationel adfærd i et system der ikke kan skelne de to fra hinanden.
+Det er ikke dovenskab. Det er rationel adfærd i et system der ikke kan skelne de to fra hinanden.
 
 🔗 birkenborg.dev/skrifter/uddannelse-til-at-bruge-vaerktoejer
 <!-- linkedin:end -->

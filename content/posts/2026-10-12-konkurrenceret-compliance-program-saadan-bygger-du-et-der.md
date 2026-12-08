@@ -14,7 +14,7 @@ De fleste konkurrenceretlige compliance-programmer er PDF-dokumenter, der lever 
 
 For virksomheder med reel markedsstyrke er det ikke et akademisk spørgsmål. Det er et forretningsproblem, der kan koste tocifrede millionbeløb i bøder, personligt ansvar for direktionen og den slags presseomtale, der får kunder til at ringe og spørge, om de skal finde en anden leverandør.
 
-## Hvorfor det lander på ledelsens bord: og bliver der
+## Hvorfor det lander på ledelsens bord, og bliver der
 
 Konkurrencereglerne rammer bredere, end de fleste ledelser tror. Forbuddet mod konkurrencebegrænsende aftaler fanger ikke bare klassiske karteller med hemmelige prislister. Det rammer også den sælger, der under en branchefrokost udveksler fremtidige prisplaner med en konkurrent. Den indkøbschef, der aftaler eksklusivitet med en leverandør uden at tænke over virksomhedens markedsandel. Den CEO, der sender en besked til en branchefælle om at "holde ro på markedet".
 

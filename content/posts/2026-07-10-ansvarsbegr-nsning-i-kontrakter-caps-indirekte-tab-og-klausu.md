@@ -28,7 +28,7 @@ Den mest udbredte form for ansvarsbegrænsning er en beløbsmæssig cap, et loft
 
 En cap fungerer intuitivt: uanset hvor galt det går, kan du højst komme til at betale X kroner. Det giver forudsigelighed for leverandøren og en kalkulerbar risiko for kunden. Så langt, så godt.
 
-Problemet opstår når du graver i detaljerne. For hvad dækker cappen? Gælder den per skadeforvoldende begivenhed eller samlet for hele kontraktperioden? Dækker den også dagbøder, konventionalbod og forsinkelsessanktioner, eller ligger de uden for cappen? Hvad med krav der udspringer af samme kontraktforhold men har forskellige retsgrundlag, misligholdelse, fejl i rådgivning, produktansvar?
+Problemet opstår når du graver i detaljerne. For hvad dækker cappen? Gælder den per skadeforvoldende begivenhed eller samlet for hele kontraktperioden? Dækker den også dagbøder, konventionalbod og forsinkelsessanktioner, eller ligger de uden for cappen? Hvad med krav der udspringer af samme kontraktforhold men har forskellige retsgrundlag: misligholdelse, fejl i rådgivning, produktansvar?
 
 Jeg ser regelmæssigt kontrakter hvor cappen er defineret så upræcist at begge parter har en plausibel fortolkning af dens rækkevidde. Det er ikke en akademisk finesse. Det er forskellen mellem en cap på kontraktens årsværdi og en cap der i praksis er ubegrænset, fordi hvert enkelt krav har sit eget loft.
 

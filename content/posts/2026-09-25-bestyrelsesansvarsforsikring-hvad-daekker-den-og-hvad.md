@@ -30,7 +30,7 @@ Ingen forsikring dækker alt, og D&O-forsikringer har en række klassiske undtag
 
 Forsætlige handlinger og svig er undtaget i enhver police, jeg har set. Det giver sig selv: en forsikring mod bevidst ulovlig adfærd ville underminere hele forsikringskonceptet. Men grænsen mellem grov uagtsomhed og forsæt kan være uklar i praksis, og forsikringsselskabet har en naturlig interesse i at argumentere for, at din handling lå på den forkerte side af den grænse. Mange policer har dog en såkaldt "severability"-klausul, der sikrer, at ét bestyrelsesmedlems svigagtige adfærd ikke smitter af på de øvriges dækning. Tjek om den klausul er der.
 
-Bøder og strafferetlige sanktioner falder typisk uden for dækningen. Logikken er den samme som ved forsæt, forsikringen skal ikke neutralisere den præventive effekt af en sanktion. Det kan efterlade dig med en ikke-ubetydelig personlig regning, selv hvis forsikringen i øvrigt dækker de civilretlige krav.
+Bøder og strafferetlige sanktioner falder typisk uden for dækningen. Logikken er den samme som ved forsæt: forsikringen skal ikke neutralisere den præventive effekt af en sanktion. Det kan efterlade dig med en ikke-ubetydelig personlig regning, selv hvis forsikringen i øvrigt dækker de civilretlige krav.
 
 Krav mellem forsikrede parter, "insured vs. insured"-undtagelsen, er en klassiker, der overrasker mange. Hvis selskabet (eller en anden forsikret person) rejser kravet mod dig, kan forsikringen nægte dækning. Undtagelsen skal forhindre, at forsikringen bruges til interne opgør, men den rammer også reelle konflikter. I et selskab med en dominerende ejer, der også sidder i bestyrelsen, bør du tænke over, hvad den undtagelse betyder i praksis.
 
@@ -54,7 +54,7 @@ Derfor bør du vide, om policen indeholder en "run-off"-periode, en udvidet rapp
 
 Det er ikke et tegn på mistillid at bede om at se forsikringspolicen, før du accepterer en bestyrelsespost. Det er et tegn på, at du ved, hvad personligt ansvar indebærer. Her er det, du skal have klarhed over:
 
-Hvad er forsikringssummen, og er den tilstrækkelig i forhold til selskabets størrelse, branche og risikoprofil? Er der en separat Side A-dækning, der ikke kan tømmes af selskabets egne krav? Hvad er den geografiske dækning, dækker policen krav rejst i udlandet, herunder i USA, hvor D&O-tvister er markant dyrere og hyppigere? Hvad er run-off-perioden, og hvem betaler for den, hvis selskabet ophører? Er der en "severability"-klausul, der beskytter dig mod andres svig? Og helt lavpraktisk: er forsikringspræmien betalt?
+Hvad er forsikringssummen, og er den tilstrækkelig i forhold til selskabets størrelse, branche og risikoprofil? Er der en separat Side A-dækning, der ikke kan tømmes af selskabets egne krav? Hvad er den geografiske dækning: dækker policen krav rejst i udlandet, herunder i USA, hvor D&O-tvister er markant dyrere og hyppigere? Hvad er run-off-perioden, og hvem betaler for den, hvis selskabet ophører? Er der en "severability"-klausul, der beskytter dig mod andres svig? Og helt lavpraktisk: er forsikringspræmien betalt?
 
 Det sidste spørgsmål lyder banalt. Men en forsikring, der er opsagt på grund af manglende præmiebetaling, dækker ingenting. Og du opdager det typisk først, når du har brug for den.
 
@@ -64,7 +64,7 @@ En D&O-forsikring er et vigtigt værktøj, men den erstatter ikke godt bestyrels
 
 Dit bedste forsvar som bestyrelsesmedlem er stadig det samme som altid: du skal forstå den virksomhed, du fører tilsyn med. Du skal stille de rigtige spørgsmål, kræve tilstrækkeligt beslutningsgrundlag, og sige fra, når grundlaget ikke er der. Du skal sikre dig, at dine indsigelser fremgår af referatet. Og du skal læse forsikringspolicen, før du har brug for den, ikke efter.
 
-Den samtale, hvor nogen siger "bare rolig, vi har en D&O", er den samtale, hvor du skal blive lidt urolig. Ikke fordi forsikringen er værdiløs, den er værdifuld, men fordi trygheden kun holder, hvis du ved præcis, hvad den bygger på.
+Den samtale, hvor nogen siger "bare rolig, vi har en D&O", er den samtale, hvor du skal blive lidt urolig. Ikke fordi forsikringen er værdiløs (den er værdifuld), men fordi trygheden kun holder, hvis du ved præcis, hvad den bygger på.
 
 <!-- linkedin:start -->
 

@@ -14,7 +14,7 @@ Der sidder lige nu et stigende antal virksomheder, hvor en AI-agent bestiller ko
 
 Svaret er ja. Næsten altid ja. Og det er netop derfor, du skal forstå mekanismen, før du slipper din agent løs.
 
-## AI har ingen retsevne: men det er ikke pointen
+## AI har ingen retsevne, men det er ikke pointen
 
 En AI-agent kan ikke selv blive forpligtet af en aftale. Den har ingen retsevne, ingen handleevne, intet CVR-nummer. Den er et stykke software. Så langt er de fleste enige, og det er også her mange stopper med analysen, med en tryghed der er helt forkert.
 
@@ -32,7 +32,7 @@ Der er mindst to veje til binding. Den ene er en analogi til stillingsfuldmagten
 
 ## Hvad med fejl? AI'en bestiller tusind i stedet for ti
 
-Her bliver det interessant, og her adskiller AI-agenter sig fra menneskelige fuldmægtige. En medarbejder der bestiller tusind enheder i stedet for ti kan påberåbe sig en viljesmangel, der var aldrig vilje til den disposition. Ved AI er der ingen vilje overhovedet; der er et output fra en model.
+Her bliver det interessant, og her adskiller AI-agenter sig fra menneskelige fuldmægtige. En medarbejder der bestiller tusind enheder i stedet for ti kan påberåbe sig en viljesmangel: der var aldrig vilje til den disposition. Ved AI er der ingen vilje overhovedet; der er et output fra en model.
 
 Men juridisk er det din vilje som principal, der er afgørende, ikke agentens. Og du har *villet* sætte systemet op. Du har villet give det adgang. Det du ikke har villet, er det konkrete resultat, men det er en risiko du har påtaget dig ved at automatisere. Domstolene har endnu ikke behandlet det direkte i dansk ret, men den aftaleretlige logik peger klart i retning af, at du er bundet, medmindre din modpart vidste eller burde vide, at noget var galt.
 

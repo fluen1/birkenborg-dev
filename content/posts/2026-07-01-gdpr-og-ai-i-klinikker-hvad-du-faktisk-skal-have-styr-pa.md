@@ -48,7 +48,7 @@ Og så er der det spørgsmål som overrasker folk: bruger udbyderen dine data ti
 
 ## Konsekvensanalyse: det dokument ingen gider lave
 
-Når du behandler sundhedsdata med ny teknologi, kræver persondataforordningen i mange tilfælde at du laver en konsekvensanalyse. På engelsk hedder det DPIA. Data Protection Impact Assessment. På dansk hedder det noget ingen frivilligt ville læse.
+Når du behandler sundhedsdata med ny teknologi, kræver persondataforordningen i mange tilfælde at du laver en konsekvensanalyse. På engelsk hedder det DPIA: Data Protection Impact Assessment. På dansk hedder det noget ingen frivilligt ville læse.
 
 Men indholdet er faktisk ret fornuftigt. Du skal beskrive hvad du gør, hvorfor du gør det, hvilke risici det indebærer for patienterne, og hvordan du håndterer dem. Det er ikke et akademisk dokument. Det er en struktureret måde at tvinge dig selv til at tænke igennem om det du laver giver mening.
 

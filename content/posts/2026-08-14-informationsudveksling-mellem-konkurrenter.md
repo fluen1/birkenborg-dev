@@ -34,7 +34,7 @@ Prisoplysninger. Næsten intet udløser hurtigere en konkurrencesag end deling a
 
 Kapacitet og produktion. Udveksling af oplysninger om, hvor meget man producerer, hvad kapacitetsudnyttelsen er, eller hvad man planlægger at udvide, kan reducere den strategiske usikkerhed mellem konkurrenter. Det er den usikkerhed, konkurrencereglerne beskytter.
 
-Kundefordeling og markedsopdeling. Enhver snak om hvem der betjener hvilke kunder, eller hvilke geografiske områder man "fokuserer på", er direkte farligt. Markedsopdeling betragtes som en hardcore-begrænsning, der er ingen effektivitetsargumenter, der redder dig.
+Kundefordeling og markedsopdeling. Enhver snak om hvem der betjener hvilke kunder, eller hvilke geografiske områder man "fokuserer på", er direkte farligt. Markedsopdeling betragtes som en hardcore-begrænsning. Der er ingen effektivitetsargumenter, der redder dig.
 
 Fremadrettede kommercielle strategier. Planer om produktlanceringer, ekspansion, investeringer eller budrunder. Det er her erfa-grupper kan gå galt: formålet er vidensdeling, men vidensdeling om fremtidig adfærd mellem konkurrenter er i praksis koordinering.
 

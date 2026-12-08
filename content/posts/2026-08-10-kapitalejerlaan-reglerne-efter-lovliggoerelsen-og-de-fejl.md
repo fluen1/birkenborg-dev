@@ -38,7 +38,7 @@ Fejl nummer ét er den uformelle hævning. Ejeren bruger selskabets dankort til 
 
 Fejl nummer to er manglende dokumentation. Selv når intentionen er rigtig, glemmer folk at lave en egentlig låneaftale. Uden skriftlig aftale med rentesats, afdragsprofil og løbetid kan du ikke dokumentere, at vilkårene er markedskonforme. Revisoren kan ikke attestere det, og Erhvervsstyrelsen vil ikke acceptere det.
 
-Fejl nummer tre er overskridelse af de frie reserver. Selskabet har måske haft et godt år, men de frie reserver er allerede disponeret, til udbytte, til investeringer, til hensættelser. Ejeren kigger på kassebeholdningen i stedet for på egenkapitalopgørelsen og låner mere, end selskabet har rum til. Det gør lånet ulovligt, også selv om pengene fysisk står på kontoen.
+Fejl nummer tre er overskridelse af de frie reserver. Selskabet har måske haft et godt år, men de frie reserver er allerede disponeret: til udbytte, til investeringer, til hensættelser. Ejeren kigger på kassebeholdningen i stedet for på egenkapitalopgørelsen og låner mere, end selskabet har rum til. Det gør lånet ulovligt, også selv om pengene fysisk står på kontoen.
 
 Fejl nummer fire er at glemme nærtstående-definitionen. Lånet til din ægtefælle eller dit barn er omfattet af de samme regler. At kanalisere lånet gennem en nærtstående ændrer intet. Det udvider bare kredsen af folk, der hæfter for konsekvenserne.
 

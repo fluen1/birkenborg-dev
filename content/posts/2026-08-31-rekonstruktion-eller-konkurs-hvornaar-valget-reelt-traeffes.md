@@ -20,11 +20,11 @@ En virksomhed der er insolvent, altså ikke kan betale sine forpligtelser efterh
 
 Konkurs er afvikling. En kurator overtager, sælger hvad der kan sælges, og fordeler provenuet til kreditorerne efter en fastlagt rækkefølge. Du mister kontrollen. Virksomheden ophører. Har du stillet personlige kautioner, står du tilbage med dem.
 
-Rekonstruktion er et forsøg på overlevelse under rettens beskyttelse. Der udpeges en rekonstruktør og en tillidsmand, og virksomheden får et pusterum hvor kreditorer ikke kan gøre udlæg eller indgive konkursbegæring. Til gengæld skal der inden for relativt stramme frister fremlægges et rekonstruktionsforslag som kreditorerne stemmer om, enten en tvangsakkord (nedskrivning af gæld), en virksomhedsoverdragelse, eller en kombination.
+Rekonstruktion er et forsøg på overlevelse under rettens beskyttelse. Der udpeges en rekonstruktør og en tillidsmand, og virksomheden får et pusterum hvor kreditorer ikke kan gøre udlæg eller indgive konkursbegæring. Til gengæld skal der inden for relativt stramme frister fremlægges et rekonstruktionsforslag som kreditorerne stemmer om: enten en tvangsakkord (nedskrivning af gæld), en virksomhedsoverdragelse, eller en kombination.
 
 Så langt er det lærebogsstof. Det interessante er alt det, lærebogen ikke fortæller dig om det rum hvor beslutningen faktisk foregår.
 
-## Rekonstruktion kræver brændstof: og det har du sjældent
+## Rekonstruktion kræver brændstof, og det har du sjældent
 
 Det første du skal forstå er, at rekonstruktion ikke er gratis. Rekonstruktøren skal have honorar, tillidsmanden ligeså, og mens behandlingen kører, skal virksomheden fortsætte sin drift. Lønninger, husleje, varekøb. Alt det løber videre, og de forpligtelser du påtager dig under rekonstruktionen er massekrav, hvilket vil sige at de har fortrinsret. Kan virksomheden ikke honorere dem, ryger rekonstruktionen, og så ender du i konkurs alligevel, bare med en ekstra regning oveni.
 

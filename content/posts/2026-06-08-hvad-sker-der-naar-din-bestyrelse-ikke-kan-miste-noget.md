@@ -25,7 +25,7 @@ Det er ikke en kritik af Martinsen. Det er en præcis beskrivelse af hvad konstr
 
 Men det er ikke en bestyrelse. Det er struktureret selverkendelse med ekstra trin.
 
-Bestyrelsens klassiske funktion er ikke at bekræfte at direktøren tænker klart. Det er at repræsentere interesser der ikke er identiske med direktørens, aktionærer, kreditorer, medarbejdere, markedet. En agent der er instrueret af direktøren og kun eksisterer i den kontekst direktøren har sat op, har ingen selvstændig interesserepræsentation. Den er per konstruktion loyal mod den ramme den er givet.
+Bestyrelsens klassiske funktion er ikke at bekræfte at direktøren tænker klart. Det er at repræsentere interesser der ikke er identiske med direktørens: aktionærer, kreditorer, medarbejdere, markedet. En agent der er instrueret af direktøren og kun eksisterer i den kontekst direktøren har sat op, har ingen selvstændig interesserepræsentation. Den er per konstruktion loyal mod den ramme den er givet.
 
 Den kan producere ubehagelige svar. Den kan ikke producere uventede dagsordener.
 
@@ -46,7 +46,7 @@ Bo Martinsen, CEO i Norriq, har bygget fem AI-agenter med adgang til samtlige vi
 
 Men agenterne er instrueret af Martinsen. De arbejder inden for den ramme han har sat op. De kan stresse-teste hans beslutninger langs de dimensioner han selv har defineret som relevante. De kan ikke stille spørgsmål der ikke var på dagsordenen.
 
-Som bestyrelse er det struktureret selverkendelse med ekstra trin.
+Det er ikke en bestyrelse. Det er struktureret selverkendelse med ekstra trin.
 
 Steroider forstørrer det der allerede er der. Hvis det der er der er direktørens egne antagelser — er det dem der vokser.
 

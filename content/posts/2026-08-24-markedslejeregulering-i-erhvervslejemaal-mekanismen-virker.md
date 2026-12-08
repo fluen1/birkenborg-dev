@@ -16,7 +16,7 @@ Markedslejeregulering er den erhvervslejeretlige mekanisme, der skal sikre, at l
 
 ## Hvad markedsleje egentlig betyder
 
-Erhvervslejeloven giver både lejer og udlejer ret til at kræve lejen reguleret til markedsleje. Markedslejen er den leje, som en kyndig lejer og en kyndig udlejer ville aftale for det pågældende lejemål under hensyntagen til vilkårene i det konkrete lejeforhold, beliggenhed, størrelse, stand, anvendelsesmuligheder og kontraktens øvrige vilkår.
+Erhvervslejeloven giver både lejer og udlejer ret til at kræve lejen reguleret til markedsleje. Markedslejen er den leje, som en kyndig lejer og en kyndig udlejer ville aftale for det pågældende lejemål under hensyntagen til vilkårene i det konkrete lejeforhold: beliggenhed, størrelse, stand, anvendelsesmuligheder og kontraktens øvrige vilkår.
 
 Det er altså ikke bare et spørgsmål om at slå kvadratmeterpriser op i et indeks. Markedslejen er en konkret vurdering af, hvad netop dit lejemål er værd med netop dine vilkår. En detailforretning på strøget med uopsigelighed i ti år har en anden markedsleje end det samme lokale med tre måneders opsigelse. Afståelsesret, vedligeholdelsesforpligtelser og indretningsklausuler spiller ind. Hele pakken tæller.
 

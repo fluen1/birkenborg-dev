@@ -22,7 +22,7 @@ Det er den korte version. Her er den lange.
 
 ---
 
-Jeg har skrevet om agenten i min Nybolig-artikel. Den der lavede juridisk gennemgang af ejendomshandler. Den virkede nogenlunde. Så jeg tænkte: hvad sker der, hvis jeg smider en rigtig virksomhedsoverdragelsesaftale ind? Ikke en simpel ejendomshandel, men 68 sider med definitioner, garantier, konkurrenceklausuler og et provjusteringsbilag der alene fylder 11 sider.
+Jeg har skrevet om agenten i min Nybolig-artikel: den der lavede juridisk gennemgang af ejendomshandler. Den virkede nogenlunde. Så jeg tænkte: hvad sker der, hvis jeg smider en rigtig virksomhedsoverdragelsesaftale ind? Ikke en simpel ejendomshandel, men 68 sider med definitioner, garantier, konkurrenceklausuler og et provjusteringsbilag der alene fylder 11 sider.
 
 Svaret: agenten fandt 14 problemer. Ingen af dem var paragraf 30.
 

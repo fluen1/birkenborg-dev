@@ -15,7 +15,7 @@ Din bedste sælger siger op. Hun har relationer til halvdelen af jeres kundeport
 
 I videnvirksomheder — konsulenthuse, tech-virksomheder, rådgivningsfirmaer, rekrutteringsbureauer — er medarbejdernes relationer til kunderne ofte virksomhedens vigtigste aktiv. Og det aktiv går ud af døren hver eftermiddag. Kunde- og konkurrenceklausuler er det juridiske forsøg på at forhindre at det forsvinder permanent. Men de er også et af de områder i ansættelsesretten hvor afstanden mellem hvad arbejdsgivere tror de har aftalt og hvad der faktisk gælder, er størst.
 
-## To forskellige klausuler: og de forveksles konstant
+## To forskellige klausuler, og de forveksles konstant
 
 Lad os få begreberne på plads, for de blandes sammen hele tiden.
 

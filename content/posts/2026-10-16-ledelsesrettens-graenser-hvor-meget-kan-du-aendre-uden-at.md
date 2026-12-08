@@ -54,7 +54,7 @@ Selv med korrekt varsling skal ændringen være sagligt begrundet. Overenskomste
 
 Væsentlighedsgrænsen er ikke en skarp linje. Den er en konkret, samlet vurdering, og flere faktorer trækker i hver sin retning:
 
-Anættelseskontraktens ordlyd vejer tungt. Jo bredere stillingen er defineret, jo mere kan du ændre inden for ledelsesretten. Skriv derfor kontrakter, der afspejler virkeligheden og det reelle behov for fleksibilitet.
+Ansættelseskontraktens ordlyd vejer tungt. Jo bredere stillingen er defineret, jo mere kan du ændre inden for ledelsesretten. Skriv derfor kontrakter, der afspejler virkeligheden og det reelle behov for fleksibilitet.
 
 Praksis over tid kan også flytte grænsen. En medarbejder der i fem år reelt har fungeret som teamleder, kan have opnået en berettiget forventning om at beholde den rolle, uanset at kontrakten bare siger "konsulent". Omvendt kan en gradvis udvikling af opgaver over tid gøre en ændring mindre indgribende, fordi medarbejderen allerede er halvvejs.
 

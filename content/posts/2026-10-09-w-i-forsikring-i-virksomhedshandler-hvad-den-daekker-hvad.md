@@ -14,7 +14,7 @@ Garantikatalogen i en SPA er et forhandlingsteater. Sælger vil begrænse, købe
 
 ## Hvorfor emnet rammer ledelsens bord
 
-I enhver virksomhedshandel af en vis størrelse står parterne med et fundamentalt modsatrettet behov. Sælger vil have clean exit, pengene i hånden, ingen hængepartier, ingen escrow der binder kapital i årevis. Køber vil have sikkerhed for, at det selskab der købes, rent faktisk ser ud som beskrevet i garantikataloget. Traditionelt løses det med en kombination af garantier, escrow-konti og caps på sælgers hæftelse. Problemet er, at escrow koster likviditet, caps begrænser købers reelle beskyttelse, og hele konstruktionen kan vælte en ellers fornuftig deal, hvis parterne ikke kan mødes.
+I enhver virksomhedshandel af en vis størrelse står parterne med et fundamentalt modsatrettet behov. Sælger vil have clean exit: pengene i hånden, ingen hængepartier, ingen escrow der binder kapital i årevis. Køber vil have sikkerhed for, at det selskab der købes, rent faktisk ser ud som beskrevet i garantikataloget. Traditionelt løses det med en kombination af garantier, escrow-konti og caps på sælgers hæftelse. Problemet er, at escrow koster likviditet, caps begrænser købers reelle beskyttelse, og hele konstruktionen kan vælte en ellers fornuftig deal, hvis parterne ikke kan mødes.
 
 W&I-forsikringen flytter den risiko over på et forsikringsselskab. Det lyder enkelt. Det er det også, i princippet. I praksis kræver det, at man forstår, hvad policen rummer.
 
@@ -26,13 +26,13 @@ Det er værd at tænke over, hvad det egentlig betyder for deal-dynamikken. Sæl
 
 Policens dækningsbeløb svarer typisk til den garanticap, parterne ellers ville have forhandlet, ofte et sted mellem ti og tredive procent af enterprise value, afhængigt af transaktionen. Forsikringssummen kan dog tegnes højere. Præmien ligger som tommelfingerregel på et sted mellem én og tre procent af forsikringssummen som engangspræmie, men det varierer med jurisdiktion, branche, deal-størrelse og det konkrete risikobillede.
 
-## Hvad den ikke dækker: og det er her det bliver vigtigt
+## Hvad den ikke dækker, og det er her det bliver vigtigt
 
 Ingen forsikring dækker alt, og W&I-policer har en række velkendte undtagelser, der fortjener opmærksomhed.
 
 For det første: kendt viden. Forhold som køber kender til, eller som due diligence-processen har afdækket, falder uden for dækningen. Forsikringsselskabet forsikrer mod ukendte brud, ikke mod risici du bevidst har accepteret. Det gør kvaliteten af din DD direkte afgørende for policens omfang. Paradoksalt nok belønner forsikringsselskabet en grundig DD, fordi den reducerer sandsynligheden for krav, men den afskærer samtidig dækning for det, som DD'en faktisk fandt. Sagt anderledes: du kan ikke forsikre dig ud af problemer, du allerede ved du har.
 
-For det andet opererer de fleste policer med en selvrisiko, en de minimis-tærskel og en basket, der fungerer som første tab. Småkrav ryger ikke videre til forsikringsselskabet.
+For det andet opererer de fleste policer med en selvrisiko (en de minimis-tærskel og en basket), der fungerer som første tab. Småkrav ryger ikke videre til forsikringsselskabet.
 
 For det tredje er der standardundtagelser, som ofte kræver forhandling: fremadrettede garantier (forward-looking warranties), krav relateret til transfer pricing-justeringer, miljøforhold der allerede var regulatorisk identificerede, bøder og strafferetlige sanktioner, og i mange tilfælde pensionsforpligtelser. Nogle af disse kan købes til mod merpræmie, men ikke alle.
 
@@ -48,7 +48,7 @@ Den giver mest værdi i PE-exits og situationer med multiple sælgere. Kapitalfo
 
 Den giver også mening i kompetitive auktionsprocesser. Et bud med W&I-forsikring, og dermed en lav eller ingen escrow, er simpelthen mere attraktivt for sælger. Det kan være den marginale forskel, der vinder processen.
 
-Omvendt er der handler, hvor præmien ikke retfærdiggør sig selv. Mindre transaktioner, hvor forsikringsselskabets minimumsomkostninger til underwriting æder en uforholdsmæssig del af deal-værdien. Handler inden for koncern, hvor garantispørgsmålet kan løses med en intern allokering. Og situationer hvor sælger er en stærk, kreditværdig modpart, der villigt påtager sig en fornuftig garanticap med passende varighed, der er forsikringen en omkostning uden reelt behov.
+Omvendt er der handler, hvor præmien ikke retfærdiggør sig selv. Mindre transaktioner, hvor forsikringsselskabets minimumsomkostninger til underwriting æder en uforholdsmæssig del af deal-værdien. Handler inden for koncern, hvor garantispørgsmålet kan løses med en intern allokering. Og situationer hvor sælger er en stærk, kreditværdig modpart, der villigt påtager sig en fornuftig garanticap med passende varighed. Dér er forsikringen en omkostning uden reelt behov.
 
 Som tommelfingerregel begynder W&I-forsikring at give kommerciel mening ved enterprise values fra omkring halvtreds millioner kroner og op, men det er en grov streg, markedet bevæger sig, og minimumspræmier varierer.
 

@@ -28,7 +28,7 @@ Lad mig slå fast med det samme: håbløshedstidspunktet er en juridisk konstruk
 
 Det gør det både svært og farligt. Svært, fordi du i realtid skal vurdere noget, som bagklogskabens lys altid gør klarere. Farligt, fordi vurderingen typisk foretages af nogen, der kender slutningen på historien.
 
-Hovedelementerne i vurderingen er nogenlunde faste. Retten ser på, om der var en realistisk plan for at vende situationen, en konkret rekonstruktion, en kapitaltilførsel under forhandling, en investor der var i spil. Håb er ikke en plan. "Vi regner med at det vender til foråret" er ikke en plan. En underskrevet hensigtserklæring fra en investor og et gennemarbejdet budget, dét begynder at ligne en plan.
+Hovedelementerne i vurderingen er nogenlunde faste. Retten ser på, om der var en realistisk plan for at vende situationen: en konkret rekonstruktion, en kapitaltilførsel under forhandling, en investor der var i spil. Håb er ikke en plan. "Vi regner med at det vender til foråret" er ikke en plan. En underskrevet hensigtserklæring fra en investor og et gennemarbejdet budget, dét begynder at ligne en plan.
 
 Retten ser også på, hvad du vidste eller burde have vidst. Havde du adgang til løbende regnskabstal? Fulgte du likviditeten? Eller lukkede du øjnene og håbede? Den sidste variant er ikke kun dårlig ledelse. Den er juridisk giftig.
 

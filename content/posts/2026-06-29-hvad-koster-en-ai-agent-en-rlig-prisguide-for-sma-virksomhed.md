@@ -18,7 +18,7 @@ De fleste der googler det her spørgsmål forestiller sig en pris som et stykke 
 
 En AI-agent har tre omkostningslag, og de opfører sig meget forskelligt.
 
-Det første er modellen. Den sprogmodel der driver agentens tænkning. Det kan være en af de store kommercielle API'er fra OpenAI, Anthropic eller Google, eller det kan være en open source-model du selv hoster. Det andet er infrastrukturen: servere, databaser, den kode der binder det hele sammen. Det tredje er udviklingstiden: nogen skal bygge agenten, teste den, tilpasse den til din opgave.
+Det første er modellen: den sprogmodel der driver agentens tænkning. Det kan være en af de store kommercielle API'er fra OpenAI, Anthropic eller Google, eller det kan være en open source-model du selv hoster. Det andet er infrastrukturen: servere, databaser, den kode der binder det hele sammen. Det tredje er udviklingstiden: nogen skal bygge agenten, teste den, tilpasse den til din opgave.
 
 De fleste prissamtaler handler kun om det første lag. Det er en fejl. Men lad os starte der alligevel.
 

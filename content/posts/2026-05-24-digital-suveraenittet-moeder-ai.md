@@ -30,7 +30,7 @@ Der er en tredje vej artiklen ikke udfolder: europæiske AI-modeller under europ
 
 Problemet er at offentlige udbud er dårlige til 'delvist'. De er skrevet til at vælge én løsning, ét krav, ét ansvar. Spændet mellem kontrol og kapabilitet er den slags nuance der bliver klippet ud i forhandlingsrunden.
 
-Kjærsgaard skriver at de nye regionale klynger 'kunne blive det vi mangler'. Klyngerne løser governance-laget, hvem der beslutter, hvem der ejer, hvem der betaler. De løser ikke det tekniske valg om hvilke modeller der må bruges, under hvilke betingelser og med hvilken databehandlingsaftale.
+Kjærsgaard skriver at de nye regionale klynger 'kunne blive det vi mangler'. Klyngerne løser governance-laget: hvem der beslutter, hvem der ejer, hvem der betaler. De løser ikke det tekniske valg om hvilke modeller der må bruges, under hvilke betingelser og med hvilken databehandlingsaftale.
 
 De udbud der kommer til at blive skrevet, vil indeholde krav til it-drift, sikkerhed og leverandøruafhængighed. Spørgsmålet er om de også indeholder krav til AI-modeller, og om de er konkrete nok til at gøre en forskel.
 

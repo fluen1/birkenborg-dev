@@ -24,7 +24,7 @@ Forskellen fra bare at bruge ChatGPT er orkestreringen. En agent kan trække kon
 
 Det afgørende er at forstå hvad det ikke er: det er ikke en jurist. Det er et ekstremt hurtigt og utrætteligt værktøj der kan behandle tekst, finde mønstre og producere udkast. Kvaliteten af outputtet afhænger fuldstændig af hvor godt du har designet opgaven, valgt din model og struktureret de data agenten arbejder med.
 
-## Hvor det virker: og hvor det falder fra hinanden
+## Hvor det virker, og hvor det falder fra hinanden
 
 Der er opgaver hvor agenter allerede i dag sparer mig reel tid. Kontraktgennemgang mod standardvilkår er den oplagte. Jeg har sat en agent op der læser et modpartsudkast, sammenholder det med vores egne positioner på en række nøglepunkter — ansvarsbegrænsning, opsigelsesvilkår, IP-overdragelse, lovvalg — og producerer et overblik over afvigelser med et forslag til respons. Den rammer rigtigt i størstedelen af tilfældene. Den sparer mig ikke for at læse kontrakten, men den sparer mig for den mekaniske del af sammenligningen, og den glemmer aldrig et punkt på listen.
 

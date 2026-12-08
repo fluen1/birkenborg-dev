@@ -20,7 +20,7 @@ Idéen er enkel: I stedet for at du som person ejer dit driftsselskab direkte, s
 
 De tre klassiske argumenter er skattefrit udbytte mellem selskaberne, beskyttelse af opsparet overskud, og fleksibilitet ved salg. Lad os tage dem hver for sig, for de holder ikke alle sammen lige godt i alle situationer.
 
-## Det skattefrie udbytte: og hvad det betyder
+## Det skattefrie udbytte, og hvad det betyder
 
 Når dit driftsselskab sender udbytte op til holdingselskabet, er det som udgangspunkt skattefrit, forudsat at holdingselskabet ejer mindst ti procent af driftsselskabet. Det gør det typisk, for du ejer jo hele butikken. Det betyder, at overskud kan flyttes væk fra den operative risiko uden at udløse beskatning på vejen.
 

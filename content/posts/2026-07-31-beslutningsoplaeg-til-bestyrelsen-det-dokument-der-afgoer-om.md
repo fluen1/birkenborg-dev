@@ -28,7 +28,7 @@ Den erkendelse har én konsekvens: dit oplæg skal være kort. Ikke kortere end 
 
 ## Strukturen der virker: indstilling først, analyse bagefter
 
-Den mest udbredte fejl i juridiske beslutningsoplæg er at opbygge dem som en juridisk analyse, problem, retsgrundlag, vurdering, konklusion. Det er den rækkefølge du tænker i. Det er ikke den rækkefølge bestyrelsen læser i.
+Den mest udbredte fejl i juridiske beslutningsoplæg er at opbygge dem som en juridisk analyse: problem, retsgrundlag, vurdering, konklusion. Det er den rækkefølge du tænker i. Det er ikke den rækkefølge bestyrelsen læser i.
 
 Bestyrelsen vil vide tre ting, i denne rækkefølge: Hvad skal vi beslutte? Hvorfor? Og hvad er risikoen ved at gøre det, og ved at lade være?
 
@@ -76,11 +76,11 @@ Den øvelse tvinger dig til at præcisere hvad beslutningen er. Skal bestyrelsen
 
 Når du har den formulering, har du samtidig kompasset for resten af oplægget. Alt i dokumentet skal pege mod at bestyrelsen kan tiltræde netop den formulering med tillid til at de forstår hvad de beslutter og på hvilket grundlag.
 
-## Hvad du skal levere: og hvad du skal lade ligge
+## Hvad du skal levere, og hvad du skal lade ligge
 
 Dit oplæg skal indeholde: en klar indstilling i protokolklar form, den kontekst bestyrelsen behøver for at forstå hvorfor sagen er på dagsordenen, en ærlig risikovurdering med graduering, og de væsentlige alternativer med deres konsekvenser. Det skal være skrevet i et sprog bestyrelsen kan læse uden juridisk ordbog, og det skal kunne stå alene uden at nogen forklarer det mundtligt.
 
-Dit oplæg skal ikke indeholde: den fulde juridiske analyse, historisk gennemgang af forhandlingsforløbet, detaljeret gengivelse af retsgrundlaget, eller fire siders disclaimer om alt det du ikke har undersøgt. Alt det hører hjemme andetsteds, i dine egne arbejdspapirer, i et bilag for de interesserede, eller i den mundtlige drøftelse hvis bestyrelsen beder om det.
+Dit oplæg skal ikke indeholde: den fulde juridiske analyse, historisk gennemgang af forhandlingsforløbet, detaljeret gengivelse af retsgrundlaget, eller fire siders disclaimer om alt det du ikke har undersøgt. Alt det hører hjemme andetsteds: i dine egne arbejdspapirer, i et bilag for de interesserede, eller i den mundtlige drøftelse hvis bestyrelsen beder om det.
 
 Det kræver mod at skære ned. Du har lavet et stort stykke arbejde, og det føles forkert at reducere det til to siders prosa. Men dit arbejde forsvinder ikke fordi det ikke fylder i oplægget. Dit arbejde er fundamentet for den vurdering du præsenterer. Bestyrelsen køber konklusionen og tilliden til at den hviler på solid analyse. De køber ikke selve analysen.
 

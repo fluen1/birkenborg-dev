@@ -22,7 +22,7 @@ En ny bygning er i momslovens forstand en bygning, der sælges inden første ind
 
 En byggegrund er et ubebygget areal, der er udlagt til bebyggelse. Det lyder tilforladeligt. Men hvad med en grund med en faldefærdig lade, der rives ned efter handlen? Eller en ejendom, der sælges med en eksisterende bygning, men hvor købers åbenlyse hensigt er at rive ned og bygge nyt? Her har praksis udviklet sig i retning af, at man ser på den samlede transaktion: hvis bygningen reelt er uden selvstændig værdi, og parterne har aftalt eller forudsat nedrivning, kan hele salget blive behandlet som salg af en byggegrund, og dermed blive momspligtigt. Det er en af de mest omdiskuterede grænser i dansk momspraksis, og den flytter sig stadig.
 
-## Hvem er momspligtig: og hvad med den private sælger?
+## Hvem er momspligtig, og hvad med den private sælger?
 
 Momspligt forudsætter, at sælger handler i egenskab af afgiftspligtig person. En privatperson, der sælger sin egen bolig, falder uden for, også selvom det teknisk set er en ny bygning. Men grænsen mellem privat og erhvervsmæssig virksomhed er ikke altid krystalklar. Bygger du ét hus til dig selv og sælger det igen hurtigt, er det formentlig privat. Bygger du tre parcelhuse på en udstykket grund med henblik på videresalg, driver du efter al sandsynlighed økonomisk virksomhed, uanset om du har et CVR-nummer eller ej.
 
@@ -44,7 +44,7 @@ For det første: parterne overser, at et salg er momspligtigt. Det sker typisk v
 
 For det andet: parterne er uenige om, hvorvidt en ejendom med eksisterende bygninger reelt er en byggegrund. Det er den gråzone, jeg nævnte ovenfor. Her er det afgørende, hvad der fremgår af aftalegrundlaget, og hvordan transaktionen gennemføres. En uheldig formulering i købsaftalen kan tippe vurderingen.
 
-For det tredje: sælger glemmer at regulere momsbehandlingen i købsaftalen. Selv når begge parter er enige om, at salget er momspligtigt, skal prisen aftales enten inklusive eller eksklusive moms, og det skal være klart, hvem der bærer risikoen, hvis skattemyndighederne anlægger en anden vurdering. En købsaftale, der er tavs om moms, er en tikkende bombe, måske sker der aldrig noget, men hvis der gør, har ingen af parterne en klar position.
+For det tredje: sælger glemmer at regulere momsbehandlingen i købsaftalen. Selv når begge parter er enige om, at salget er momspligtigt, skal prisen aftales enten inklusive eller eksklusive moms, og det skal være klart, hvem der bærer risikoen, hvis skattemyndighederne anlægger en anden vurdering. En købsaftale, der er tavs om moms, er en tikkende bombe: måske sker der aldrig noget, men hvis der gør, har ingen af parterne en klar position.
 
 ## Hvorfor rådgivning her betaler sig selv
 

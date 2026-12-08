@@ -12,11 +12,11 @@ linkedin_url: null
 
 De fleste direktionsinstrukser i danske selskaber er enten et glemt A4-ark fra stiftelsen eller slet ikke skrevet. Det er ærgerligt, for instruksen er det eneste dokument der med nogen præcision tegner grænsen mellem bestyrelsens ansvar og direktørens råderum. Når grænsen er uklar, ender begge parter med at gætte, og gæt holder sjældent i en retssag om ledelsesansvar.
 
-## Selskabslovens ramme: og det den ikke siger
+## Selskabslovens ramme og det, den ikke siger
 
 Selskabsloven kræver at bestyrelsen fører tilsyn med direktionen og fastsætter retningslinjer for direktionens ledelse. Loven bruger ordet "retningslinjer", og i praksis er det det vi kalder en direktionsinstruks eller forretningsorden for direktionen. Bestemmelsen er i selskabslovens kapitel om ledelsens pligter, og den er ikke frivillig: har du en bestyrelse og en direktion, skal instruksen eksistere.
 
-Men loven siger næsten intet om hvad instruksen skal indeholde. Den stiller et formkrav, den skal være skriftlig, og et indholdsmæssigt minimumskrav om at den skal beskrive arbejdsdelingen mellem bestyrelse og direktion. Resten er op til jer selv. Det lyder befriende, men det er præcis her problemet opstår. For når loven ikke dikterer indholdet, falder de fleste tilbage på en standardskabelon fra advokaten, vedtaget ved stiftelsen og aldrig åbnet siden. Og den skabelon beskytter ingen.
+Men loven siger næsten intet om hvad instruksen skal indeholde. Den stiller et formkrav (den skal være skriftlig) og et indholdsmæssigt minimumskrav om at den skal beskrive arbejdsdelingen mellem bestyrelse og direktion. Resten er op til jer selv. Det lyder befriende, men det er præcis her problemet opstår. For når loven ikke dikterer indholdet, falder de fleste tilbage på en standardskabelon fra advokaten, vedtaget ved stiftelsen og aldrig åbnet siden. Og den skabelon beskytter ingen.
 
 ## Hvad instruksen skal gøre for jer
 

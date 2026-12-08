@@ -16,7 +16,7 @@ Og så bruger du de næste fem til ti år på at leve med det du ikke læste.
 
 Jeg har ryddet op efter nok erhvervslejekontakter til at vide at mønstret er det samme hver gang: problemerne er aldrig i de bestemmelser folk fokuserer på. Huslejen, indflytningsdatoen, opsigelsesfristen. Det får alle med. Det er alt det andet der bider. Vedligeholdelsesforpligtelsen der viser sig at omfatte taget. Afståelsesretten der ikke er der. Reguleringsklausulen der over en tiårig periode stille og roligt fordobler din husleje. Den slags.
 
-## Erhvervslejeloven er fravigelig: og det er dit problem
+## Erhvervslejeloven er fravigelig, og det er dit problem
 
 Her er den grundlæggende forskel mellem boligleje og erhvervsleje, som du skal forstå før noget andet: erhvervslejeloven er i vidt omfang fravigelig. Det betyder at parterne kan aftale sig væk fra lovens regler på de fleste områder. Loven fungerer som udfyldende regulering. Den gælder kun der, hvor kontrakten ikke bestemmer noget andet.
 
@@ -68,7 +68,7 @@ Mit råd er enkelt: læs vedligeholdelses- og istandsættelsesbestemmelserne gru
 
 ## Driftsomkostninger: det lejemål du ikke vidste du betalte for
 
-Huslejen er sjældent din eneste udgift. De fleste erhvervslejekontrakter pålægger lejeren at betale en andel af ejendommens driftsomkostninger, varme, vand, renovation, ejendomsskat, forsikring, vicevært, administration, fællesarealers vedligeholdelse. Ofte via et a conto-bidrag der reguleres årligt.
+Huslejen er sjældent din eneste udgift. De fleste erhvervslejekontrakter pålægger lejeren at betale en andel af ejendommens driftsomkostninger: varme, vand, renovation, ejendomsskat, forsikring, vicevært, administration, fællesarealers vedligeholdelse. Ofte via et a conto-bidrag der reguleres årligt.
 
 Problemet er at definitionen af driftsomkostninger varierer voldsomt fra kontrakt til kontrakt. Nogle kontrakter opregner præcist hvilke poster der indgår. Andre bruger brede formuleringer som "samtlige udgifter forbundet med ejendommens drift". Den brede formulering giver udlejer mulighed for at henføre omkostninger til driftsregnskabet som du aldrig forventede at betale, for eksempel større vedligeholdelsesarbejder, udskiftning af tekniske installationer, eller administrationshonorarer til udlejers eget administrationsselskab.
 

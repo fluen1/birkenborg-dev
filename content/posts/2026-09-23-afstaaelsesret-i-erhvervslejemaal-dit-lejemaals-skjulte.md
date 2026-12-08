@@ -23,7 +23,7 @@ Uden afståelsesret kan udlejer sige nej til den nye lejer. Eller stille vilkår
 
 Det er derfor, afståelsesretten skal forhandles ved kontraktens indgåelse. Ikke når ejendomsmægleren ringer.
 
-## Hvad loven giver dig: og hvad den ikke giver
+## Hvad loven giver dig, og hvad den ikke giver
 
 [Erhvervslejelovens § 55](https://www.retsinformation.dk/eli/lta/2022/1446) giver som udgangspunkt lejeren ret til at lade en anden lejer inden for samme branche fortsætte lejeforholdet på uændrede lejevilkår. Udlejer kan kun modsætte sig, hvis der er vægtige grunde, herunder den nye lejers økonomi eller branchekendskab.
 
