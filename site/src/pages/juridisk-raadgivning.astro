@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
+import OrgSchema from '../components/OrgSchema.astro';
+import { orgRef } from '../lib/schema';
 import ClauseDemo from '../components/ClauseDemo.astro';
 import PriceGroups from '../components/PriceGroups.astro';
 import { PACKAGES } from '../lib/packages';
@@ -29,14 +31,14 @@ const faq = [
 ];
 const strukturdata = {
   '@context': 'https://schema.org',
-  '@type': 'ProfessionalService',
+  '@type': 'Service',
+  '@id': `${PAGE_URL}#service`,
   name: 'Juridisk rådgivning til virksomheder',
   description: 'Juridisk rådgivning til virksomheder til fast pris ekskl. moms, leveret af Philip Birkenborg, som er jurist, cand.merc.jur., og ikke advokat.',
   serviceType: 'Juridisk rådgivning til virksomheder',
   url: PAGE_URL,
-  provider: { '@type': 'Person', name: 'Philip Birkenborg', url: `${SITE_URL}/` },
+  provider: orgRef,
   areaServed: 'DK',
-  priceRange: '495-7495 DKK',
   offers: PACKAGES.filter(p => p.g !== 'fast' && p.slug !== 'ai-regler').map(p => ({
     '@type': 'Offer',
     name: p.n,
@@ -56,6 +58,7 @@ const CTA = '/kontakt/?omraade=jura';
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
     <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={PAGE_URL} type="website" />
+    <OrgSchema />
     <script type="application/ld+json" set:html={JSON.stringify(strukturdata)} />
     <script type="application/ld+json" set:html={JSON.stringify(faqStruktur)} />
   </Fragment>

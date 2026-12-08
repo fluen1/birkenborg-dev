@@ -3,6 +3,8 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import StructuredData from '../../components/StructuredData.astro';
+import OrgSchema from '../../components/OrgSchema.astro';
+import { orgRef, personRef } from '../../lib/schema';
 import PostRow from '../../components/PostRow.astro';
 import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf, servicePageOf } from '../../lib/posts';
 import { packageBySlug } from '../../lib/packages';
@@ -80,10 +82,13 @@ const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.l
         headline: post.data.title,
         datePublished: post.data.publish_at.toISOString(),
         dateModified: (post.data.updated ?? post.data.publish_at).toISOString(),
+        '@id': `${url}#artikel`,
+        mainEntityOfPage: url,
+        // Philip er kun forfatter på artikler, han selv har skrevet. AI-mærkede artikler angiver HQ ærligt som ophav.
         author: ai
-          ? { '@type': 'Organization', name: 'HQ (AI-system hos Birkenborg Rådgivning)' }
-          : { '@type': 'Person', name: 'Philip Birkenborg', url: 'https://birkenborg.dev/' },
-        publisher: { '@type': 'Person', name: 'Philip Birkenborg' },
+          ? { '@type': 'Organization', name: 'HQ (AI-system hos birkenborg.dev)' }
+          : { '@type': 'Person', ...personRef, name: 'Philip Birkenborg' },
+        publisher: orgRef,
         description: metaDescription,
         url,
         image: post.data.image_url ?? 'https://birkenborg.dev/og/default.png',
@@ -94,6 +99,7 @@ const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.l
         ...(ai ? { disambiguatingDescription: AI_LABEL } : {}),
       }}
     />
+    <OrgSchema />
     <StructuredData
       type="BreadcrumbList"
       data={{

@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
 import StructuredData from '../components/StructuredData.astro';
+import OrgSchema from '../components/OrgSchema.astro';
+import { WEBSITE_ID, orgRef } from '../lib/schema';
 import Dossier from '../components/Dossier.astro';
 import Gallery from '../components/Gallery.astro';
 import Portrait from '../components/Portrait.astro';
@@ -21,15 +23,15 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
     <MetaTags title={PAGE_TITLE} description={PAGE_DESC} url={`${SITE_URL}/`} type="website" />
+    <OrgSchema />
     <StructuredData
-      type="Person"
+      type="WebSite"
       data={{
-        name: 'Philip Birkenborg',
+        '@id': WEBSITE_ID,
+        name: 'birkenborg.dev',
         url: `${SITE_URL}/`,
-        jobTitle: 'Jurist, cand.merc.jur.',
-        description: 'Jurist, cand.merc.jur., der rådgiver virksomheder om jura til fast pris og bygger AI-systemer til juridisk arbejde.',
-        knowsAbout: ['Kontraktret', 'Ansættelsesret', 'Selskabsret', 'GDPR og compliance', 'AI-aftaler', 'AI og legal tech'],
-        sameAs: ['https://www.linkedin.com/in/philip-birkenborg-509794172/', 'https://github.com/fluen1'],
+        inLanguage: 'da-DK',
+        publisher: orgRef,
       }}
     />
   </Fragment>

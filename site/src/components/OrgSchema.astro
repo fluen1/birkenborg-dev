@@ -1,0 +1,6 @@
+---
+// Organisationen og Philip som JSON-LD med stabile @id. Samme noder på alle sider, der bruger dem.
+import { orgNode, personNode, ld } from '../lib/schema';
+---
+<script type="application/ld+json" set:html={ld(orgNode)} />
+<script type="application/ld+json" set:html={ld(personNode)} />
