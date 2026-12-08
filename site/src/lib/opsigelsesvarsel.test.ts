@@ -35,12 +35,20 @@ describe('opsigelsesvarsel, arbejdsgiver', () => {
     expect(c.ok && c.godtgoerelse2a).toBe(0);
   });
   it('§ 2 b gælder efter 1 års ansættelse på opsigelsestidspunktet', () => {
-    expect((ag('2025-12-09', '2026-12-08') as any).saglighed2b).toBe(true);
-    expect((ag('2025-12-10', '2026-12-08') as any).saglighed2b).toBe(false);
+    expect((ag('2025-12-08', '2026-12-08') as any).saglighed2b).toBe(true);
+    expect((ag('2025-12-09', '2026-12-08') as any).saglighed2b).toBe(false);
   });
   it('prøvetid: 14 dage, ikke til månedsudgang', () => {
+    const r = ag('2026-01-01', '2026-03-10', 3);
+    expect(r.ok && [r.varselTekst, r.fratraedelse, r.proevetid]).toEqual(['14 dage', '2026-03-24', true]);
+  });
+  it('prøvetid: kan de 14 dage ikke rummes i prøvetiden, gælder det almindelige varsel', () => {
     const r = ag('2026-01-01', '2026-03-20', 3);
-    expect(r.ok && [r.varselTekst, r.fratraedelse, r.proevetid]).toEqual(['14 dage', '2026-04-03', true]);
+    expect(r.ok && [r.varselTekst, r.fratraedelse, r.proevetid]).toEqual(['1 måned', '2026-04-30', false]);
+  });
+  it('ansat den 31.: 6-måneders-grænsen følger den klippede dato', () => {
+    const r = ag('2026-03-31', '2026-08-31');
+    expect(r.ok && [r.varselTekst, r.fratraedelse]).toEqual(['1 måned', '2026-09-30']);
   });
   it('efter prøvetidens sidste dag gælder det almindelige varsel', () => {
     const r = ag('2026-01-01', '2026-04-01', 3);
@@ -53,6 +61,10 @@ describe('opsigelsesvarsel, arbejdsgiver', () => {
 });
 
 describe('opsigelsesvarsel, medarbejder og fejl', () => {
+  it('medarbejderen i prøvetiden: intet lovbestemt varsel', () => {
+    const r = beregn({ part: 'medarbejder', ansat: '2026-01-01', opsagt: '2026-02-10', proevetidMdr: 3 });
+    expect(r.ok && [r.varselTekst, r.fratraedelse]).toEqual(['Intet lovbestemt varsel', '2026-02-10']);
+  });
   it('medarbejderen: 1 måned til udgangen af en måned', () => {
     const r = beregn({ part: 'medarbejder', ansat: '2015-01-01', opsagt: '2026-12-08', proevetidMdr: 0 });
     expect(r.ok && [r.varselTekst, r.fratraedelse, r.godtgoerelse2a]).toEqual(['1 måned', '2027-01-31', 0]);

@@ -43,8 +43,14 @@ export const addMonths = (d: Date, k: number) => {
 // Sidste dag i måneden k måneder efter d's måned.
 export const endOfMonthAfter = (d: Date, k: number) => new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + k + 1, 0));
 
-// Har ansættelsen på dato f varet mindst k hele måneder? (ansat 1/1, f = 30/6 → 6 hele måneder)
-const fuldeMdr = (start: Date, f: Date, k: number) => f.getTime() >= addDays(addMonths(start, k), -1).getTime();
+// Sidste dag i en periode på k måneder fra start (ansat 1/1 → 6 mdr. slutter 30/6). Er datoen klippet,
+// fordi måneden er kortere (ansat 31/3 + 6 mdr. = 30/9), slutter perioden på den klippede dag selv.
+export const periodeSlut = (start: Date, k: number) => {
+  const t = addMonths(start, k);
+  return t.getUTCDate() < start.getUTCDate() ? t : addDays(t, -1);
+};
+// Har ansættelsen på dato f varet mindst k hele måneder?
+const fuldeMdr = (start: Date, f: Date, k: number) => f.getTime() >= periodeSlut(start, k).getTime();
 
 export function anciennitet(start: Date, f: Date) {
   let mdr = 0;
@@ -61,14 +67,25 @@ export function beregn(inp: Input): Resultat | Fejl {
   if (opsagt < start) return { ok: false, fejl: 'Opsigelsen kan ikke ligge før ansættelsens start.' };
   const p = Math.max(0, Math.min(3, Math.floor(inp.proevetidMdr || 0)));
 
-  // Prøvetid: opsigelsen skal komme frem senest på prøvetidens sidste dag (§ 2, stk. 5).
-  const proeveSlut = p > 0 ? addDays(addMonths(start, p), -1) : null;
-  if (proeveSlut && opsagt <= proeveSlut) {
+  // Prøvetid (§ 2, stk. 5 og 6): arbejdsgiveren kan opsige med 14 dage, når fratrædelsen ligger inden for prøvetiden.
+  // Funktionæren kan i prøvetiden gå uden lovbestemt varsel, medmindre andet er aftalt.
+  const proeveSlut = p > 0 ? periodeSlut(start, p) : null;
+  if (proeveSlut && inp.part === 'arbejdsgiver' && addDays(opsagt, 14) <= proeveSlut) {
     const f = addDays(opsagt, 14);
     return {
       ok: true, varselTekst: '14 dage', fratraedelse: iso(f), ianciennitetVedFratraedelse: anciennitet(start, f),
       regel: 'Funktionærlovens § 2, stk. 5 (prøvetid)',
-      forklaring: `Opsigelsen kommer frem i den aftalte prøvetid (til og med ${iso(proeveSlut)}). Varslet er 14 dage, og fratrædelsen behøver ikke ligge ved en månedsudgang.`,
+      forklaring: `Fratrædelsen ligger inden for den aftalte prøvetid (til og med ${iso(proeveSlut)}). Varslet er 14 dage, og fratrædelsen behøver ikke ligge ved en månedsudgang. Kan de 14 dage ikke rummes i prøvetiden, gælder det almindelige varsel.`,
+      proevetid: true, godtgoerelse2a: 0, saglighed2b: false,
+      graensetilfaelde: (proeveSlut.getTime() - opsagt.getTime()) / 864e5 < 21,
+      senesteDagForSammeFratraedelse: null,
+    };
+  }
+  if (proeveSlut && inp.part === 'medarbejder' && opsagt <= proeveSlut) {
+    return {
+      ok: true, varselTekst: 'Intet lovbestemt varsel', fratraedelse: iso(opsagt), ianciennitetVedFratraedelse: anciennitet(start, opsagt),
+      regel: 'Funktionærlovens § 2, stk. 6 (prøvetid)',
+      forklaring: `I den aftalte prøvetid (til og med ${iso(proeveSlut)}) har funktionæren intet lovbestemt varsel. Står der i kontrakten, at varslet i prøvetiden er fx 14 dage begge veje, gælder det.`,
       proevetid: true, godtgoerelse2a: 0, saglighed2b: false,
       graensetilfaelde: (proeveSlut.getTime() - opsagt.getTime()) / 864e5 < 7,
       senesteDagForSammeFratraedelse: null,
@@ -81,8 +98,8 @@ export function beregn(inp: Input): Resultat | Fejl {
     const f = endOfMonthAfter(opsagt, 1);
     return {
       ok: true, varselTekst: '1 måned', fratraedelse: iso(f), ianciennitetVedFratraedelse: anciennitet(start, f),
-      regel: 'Funktionærlovens § 2, stk. 4',
-      forklaring: 'Funktionæren kan opsige med 1 måneds varsel til fratræden ved udgangen af en måned, uanset ansættelsestiden. Kontrakten kan give et længere varsel.',
+      regel: 'Funktionærlovens § 2, stk. 6',
+      forklaring: 'Funktionæren kan opsige med 1 måneds varsel til fratræden ved udgangen af en måned, uanset ansættelsestiden. Et længere varsel skal aftales skriftligt og kræver, at arbejdsgiverens varsel forlænges tilsvarende.',
       proevetid: false, godtgoerelse2a: 0, saglighed2b: false, graensetilfaelde: false, senesteDagForSammeFratraedelse: senesteSamme,
     };
   }
@@ -90,7 +107,7 @@ export function beregn(inp: Input): Resultat | Fejl {
   // Arbejdsgiver: 1 måned i de første 6 måneder, ellers 3 måneder + 1 for hver 3 år, højst 6 (§ 2, stk. 2 og 3).
   // Ansættelsestiden regnes frem til fratrædelsen, så varslet findes ved at prøve opad, til det er stabilt.
   // «De første 6 måneder»: fratræden senest dagen før 6-måneders-dagen (ansat 1/1 → senest 30/6).
-  const seksMdr = addDays(addMonths(start, 6), -1);
+  const seksMdr = periodeSlut(start, 6);
   let n: number, f: Date;
   const f1 = endOfMonthAfter(opsagt, 1);
   if (f1 <= seksMdr) { n = 1; f = f1; }
@@ -122,7 +139,7 @@ export function beregn(inp: Input): Resultat | Fejl {
       : `Ansættelsestiden ved fratrædelsen er ${anc.aar} år og ${anc.mdr} måneder. Varslet er 3 måneder, forhøjet med 1 måned for hvert tredje ansættelsesår, dog højst 6 måneder. Fratrædelsen sker ved udgangen af en måned.`,
     proevetid: false,
     godtgoerelse2a: mdrIAlt >= 204 ? 3 : mdrIAlt >= 144 ? 1 : 0,
-    saglighed2b: fuldeMdr(start, opsagt, 12),
+    saglighed2b: opsagt >= addMonths(start, 12),
     graensetilfaelde: graense,
     senesteDagForSammeFratraedelse: senesteSamme,
   };
