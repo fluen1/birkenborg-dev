@@ -228,7 +228,7 @@
       else fetch('/api/funnel', { method: 'POST', body: b, keepalive: true }).catch(() => {});
     } catch {}
   };
-  const ga = (name, params) => { if (typeof window.gtag === 'function') window.gtag(name, params); };
+  const ga = (name, params) => { if (typeof window.gtag === 'function') window.gtag('event', name, params); };
   const paramsOf = href => { try { return new URL(href, location.origin).searchParams; } catch { return new URLSearchParams(); } };
 
   /* ---------- henvendelser: klik til kontaktsiden, mail og telefon ---------- */
