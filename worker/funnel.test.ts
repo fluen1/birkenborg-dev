@@ -8,11 +8,13 @@ describe('recordFunnel', () => {
   it('tæller hændelse, ydelse og kilde', async () => {
     const kv = createMockKV();
     expect(await recordFunnel(kv, { ev: 'lead_ok', pakke: 'advarsel-opsigelse', src: '/skrifter/bortvisning/' }, NOW)).toBe(true);
-    expect(kv._store.get('fn:2026-12-08:ev:lead_ok')).toBe('1');
-    expect(kv._store.get('fn:2026-12-08:ev:lead_ok:p:advarsel-opsigelse')).toBe('1');
-    expect(kv._store.get('fn:2026-12-08:ev:lead_ok:s:/skrifter/bortvisning/')).toBe('1');
+    const day = () => JSON.parse(kv._store.get('fnl:2026-12-08') as string) as Record<string, number>;
+    expect(day()['ev:lead_ok']).toBe(1);
+    expect(day()['ev:lead_ok:p:advarsel-opsigelse']).toBe(1);
+    expect(day()['ev:lead_ok:s:/skrifter/bortvisning/']).toBe(1);
     await recordFunnel(kv, { ev: 'lead_ok' }, NOW);
-    expect(kv._store.get('fn:2026-12-08:ev:lead_ok')).toBe('2');
+    expect(day()['ev:lead_ok']).toBe(2);
+    expect([...kv._store.keys()]).toEqual(['fnl:2026-12-08']);
   });
 
   it('afviser ukendte hændelser og ugyldige værdier', async () => {
@@ -20,13 +22,19 @@ describe('recordFunnel', () => {
     expect(await recordFunnel(kv, { ev: 'hack' }, NOW)).toBe(false);
     expect(await recordFunnel(kv, null, NOW)).toBe(false);
     await recordFunnel(kv, { ev: 'cta', pakke: 'Not A Slug!', src: '<script>' }, NOW);
-    expect([...kv._store.keys()].sort()).toEqual(['fn:2026-12-08:ev:cta', 'fn:2026-12-08:total']);
+    expect(Object.keys(JSON.parse(kv._store.get('fnl:2026-12-08') as string)).sort()).toEqual(['ev:cta', 'total']);
   });
 
   it('gemmer feltnavn ved form_error', async () => {
     const kv = createMockKV();
     await recordFunnel(kv, { ev: 'form_error', field: 'email' }, NOW);
-    expect(kv._store.get('fn:2026-12-08:ev:form_error:f:email')).toBe('1');
+    expect(JSON.parse(kv._store.get('fnl:2026-12-08') as string)['ev:form_error:f:email']).toBe(1);
+  });
+
+  it('stopper ved dagsloftet', async () => {
+    const kv = createMockKV();
+    await kv.put('fnl:2026-12-08', JSON.stringify({ total: 500 }));
+    expect(await recordFunnel(kv, { ev: 'cta' }, NOW)).toBe(false);
   });
 });
 
@@ -36,7 +44,7 @@ describe('handleFunnel', () => {
     const env = { CHAT_STATE: kv, BOT_INTERNAL_TOKEN: 't' };
     const ok = await handleFunnel(new Request('https://birkenborg.dev/api/funnel', { method: 'POST', body: JSON.stringify({ ev: 'cta' }) }), env);
     expect(ok.status).toBe(204);
-    expect([...kv._store.keys()].some(k => k.endsWith(':ev:cta'))).toBe(true);
+    expect(kv._store.has('fnl:2026-12-08') || [...kv._store.keys()].some(k => k.startsWith('fnl:'))).toBe(true);
     const bad = await handleFunnel(new Request('https://birkenborg.dev/api/funnel', { method: 'POST', body: 'x' }), env);
     expect(bad.status).toBe(400);
   });

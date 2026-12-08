@@ -283,14 +283,19 @@
     const LABEL = { name: 'Skriv dit navn.', company: 'Skriv virksomhedens navn.', email: 'Skriv en gyldig mailadresse, fx navn@firma.dk.', cvr: 'CVR-nummer er 8 cifre, eller lad feltet stå tomt.', message: 'Beskriv kort, hvad opgaven drejer sig om, eller vælg en ydelse ovenfor.' };
     const clearErr = el => {
       el.removeAttribute('aria-invalid');
+      if (el.dataset.desc !== undefined) {
+        el.dataset.desc ? el.setAttribute('aria-describedby', el.dataset.desc) : el.removeAttribute('aria-describedby');
+        delete el.dataset.desc;
+      }
       const m = el.parentElement && el.parentElement.querySelector('.ferrmsg'); if (m) m.remove();
     };
     const showErr = el => {
       clearErr(el);
       el.setAttribute('aria-invalid', 'true');
+      el.dataset.desc = el.getAttribute('aria-describedby') || '';
       const m = document.createElement('span'); m.className = 'ferrmsg'; m.id = el.id + '-e'; m.textContent = LABEL[el.name] || 'Tjek feltet.';
       el.parentElement.appendChild(m);
-      el.setAttribute('aria-describedby', ((el.getAttribute('aria-describedby') || '').replace(/\s*\S+-e\b/, '') + ' ' + m.id).trim());
+      el.setAttribute('aria-describedby', ((el.dataset.desc || '') + ' ' + m.id).trim());
     };
     $$('input, textarea, select', f).forEach(el => el.addEventListener('input', () => { if (el.hasAttribute('aria-invalid')) clearErr(el); if (el === cvrEl) cvrEl.setCustomValidity(''); }));
 

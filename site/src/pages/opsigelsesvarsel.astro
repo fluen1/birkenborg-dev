@@ -153,10 +153,8 @@ const faq = [
       if (r.saglighed2b) add('Funktionæren har været ansat i mindst 1 år, så opsigelsen skal være rimeligt begrundet. Ellers kan der skulle betales godtgørelse efter § 2 b.');
       notes.hidden = notes.childElementCount === 0;
       q('[data-cta]').hidden = part !== 'arbejdsgiver';
-      // Beregningen følger med til formularen (emne), så Philip ser datoerne og varslet uden at spørge igen.
-      const ansatTxt = dato(String(fd.get('ansat')));
-      const opsagtTxt = dato(String(fd.get('opsagt')));
-      const emne = `Opsigelse af funktionær: ansat ${ansatTxt}, opsigelsen kommer frem ${opsagtTxt}, varsel ${r.varselTekst}, fratrædelse ${dato(r.fratraedelse)}${r.graensetilfaelde ? ', grænsetilfælde' : ''}${r.saglighed2b ? ', § 2 b' : ''}`;
+      // Resultatet følger med til formularen (emne). Ingen datoer: emnet står i URL'en og må ikke indeholde personoplysninger.
+      const emne = `Opsigelsesvarsel: ${r.varselTekst}, ${part}${r.graensetilfaelde ? ', grænsetilfælde' : ''}${r.saglighed2b ? ', § 2 b' : ''}`;
       const withEmne = (slug: string) => `/kontakt/?pakke=${slug}&emne=${encodeURIComponent(emne)}&artikel=${encodeURIComponent('/opsigelsesvarsel/')}`;
       const main = q<HTMLAnchorElement>('[data-cta-main]');
       const chk = q<HTMLAnchorElement>('[data-cta-check]');
