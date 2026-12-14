@@ -27,6 +27,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).toString();
     <title>{title}</title>
     <script is:inline>document.documentElement.classList.add('js')</script>
     <slot name="head" />
+    <script defer is:inline src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "946193f84d52462cb8782562cf404520"}'></script>
   </head>
   <body>
     <a class="skip" href="#main">Spring til indhold</a>

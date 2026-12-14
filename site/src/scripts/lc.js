@@ -195,10 +195,14 @@
 
   /* ---------- samtykke til analytics (GA4 først efter accept) ---------- */
   const GA = 'G-ED5CV08513';
+  // Google Consent Mode v2: alt afvist som standard; gtag.js hentes først efter «ja», og valget opdateres derefter.
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  const consentSignals = v => ({ ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
+  window.gtag('consent', 'default', { ...consentSignals('denied'), wait_for_update: 500 });
   function loadGA() {
+    window.gtag('consent', 'update', consentSignals('granted'));
     if (window.__ga) return; window.__ga = 1;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date()); window.gtag('config', GA);
     const s = document.createElement('script'); s.async = true;
     s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA; document.head.appendChild(s);
@@ -215,7 +219,7 @@
   }
   if (cb) cb.addEventListener('click', e => {
     const b = e.target.closest('[data-consent]'); if (!b) return;
-    setC(b.dataset.consent); cb.hidden = true; if (b.dataset.consent === 'yes') loadGA();
+    setC(b.dataset.consent); cb.hidden = true; if (b.dataset.consent === 'yes') loadGA(); else window.gtag('consent', 'update', consentSignals('denied'));
   });
   $$('[data-consent-open]').forEach(b => b.addEventListener('click', () => { if (cb) cb.hidden = false; }));
 
@@ -228,7 +232,7 @@
       else fetch('/api/funnel', { method: 'POST', body: b, keepalive: true }).catch(() => {});
     } catch {}
   };
-  const ga = (name, params) => { if (typeof window.gtag === 'function') window.gtag('event', name, params); };
+  const ga = (name, params) => { if (window.__ga) window.gtag('event', name, params); };
   const paramsOf = href => { try { return new URL(href, location.origin).searchParams; } catch { return new URLSearchParams(); } };
 
   /* ---------- henvendelser: klik til kontaktsiden, mail og telefon ---------- */
