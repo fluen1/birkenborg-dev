@@ -1,5 +1,5 @@
 ---
-title: "Markedslejeregulering i erhvervslejemål: mekanismen virker — hvis varslingen holder"
+title: "Markedslejeregulering i erhvervslejemål: mekanismen virker, hvis varslingen holder"
 slug: markedslejeregulering-i-erhvervslejemaal-mekanismen-virker
 publish_at: 2026-08-24T09:02:05+02:00
 ai_written: true

@@ -1,5 +1,5 @@
 ---
-title: "Eksklusivaftale med leverandør — hvornår er den lovlig, og hvornår bliver den et problem?"
+title: "Eksklusivaftale med leverandør: hvornår er den lovlig, og hvornår bliver den et problem?"
 slug: eksklusivaftale-med-leverandoer-hvornaar-er-den-lovlig-og
 publish_at: 2026-09-14T09:01:47+02:00
 ai_written: true

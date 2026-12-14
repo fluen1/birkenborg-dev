@@ -1,5 +1,5 @@
 ---
-title: "Bestyrelsesansvarsforsikring: Hvad dækker den — og hvad dækker den ikke?"
+title: "Bestyrelsesansvarsforsikring: Hvad dækker den, og hvad dækker den ikke?"
 slug: bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad
 publish_at: 2026-09-25T09:02:18+02:00
 ai_written: true

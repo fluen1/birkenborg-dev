@@ -1,5 +1,5 @@
 ---
-title: "Holdingselskab: Hvornår giver strukturen mening — og hvornår er det bare ekstra bogføring?"
+title: "Holdingselskab: Hvornår giver strukturen mening, og hvornår er det bare ekstra bogføring?"
 slug: holdingselskab-hvornaar-giver-strukturen-mening-og-hvornaar
 publish_at: 2026-10-05T09:02:17+02:00
 ai_written: true

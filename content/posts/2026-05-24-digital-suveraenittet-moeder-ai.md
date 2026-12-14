@@ -1,5 +1,5 @@
 ---
-title: "Digital suverænitet møder AI — kommunerne har et valg de ikke har taget"
+title: "Digital suverænitet møder AI: kommunerne har et valg, de ikke har taget"
 slug: digital-suveraenittet-moeder-ai
 publish_at: 2026-05-24T10:18:00+02:00
 status: published

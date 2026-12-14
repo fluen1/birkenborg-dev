@@ -9,7 +9,7 @@ const links = [
 ---
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="birkenborg.dev, forside">birkenborg<i>.dev</i></a>
+    <a class="brand" href="/" aria-label="Birkenborg Rådgivning, forside">Birkenborg <span>Rådgivning</span></a>
     <nav id="nav" aria-label="Hovedmenu">
       {links.map(l => (
         <a href={l.href} aria-current={l.match.some(m => p.startsWith(m)) ? 'page' : undefined}>{l.label}</a>

@@ -1,5 +1,5 @@
 ---
-title: "Moms på digitale ydelser til udlandet — hvor lander den egentlig?"
+title: "Moms på digitale ydelser til udlandet: hvor lander den egentlig?"
 slug: moms-paa-digitale-ydelser-til-udlandet-hvor-lander-den
 publish_at: 2026-08-21T09:02:07+02:00
 ai_written: true

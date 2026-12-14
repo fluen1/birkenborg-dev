@@ -100,7 +100,6 @@ const offerPrice = `Fast pris: ${priceOf(offerPkg)}, ekskl. moms.`;
         wordCount,
         inLanguage: 'da-DK',
         articleSection: 'Skrifter',
-        ...(ai ? { disambiguatingDescription: AI_LABEL } : {}),
       }}
     />
     <OrgSchema />
@@ -121,7 +120,7 @@ const offerPrice = `Fast pris: ${priceOf(offerPkg)}, ekskl. moms.`;
   <header class="a-head">
     <div class="wrap">
       <p class="crumbline"><a href="/skrifter/">Skrifter</a> / {topic.label}</p>
-      {ai && <p class="noticeline" role="note">{AI_LABEL}</p>}
+      <p class="noticeline" role="note">{AI_LABEL}</p>
       <h1>{post.data.title}</h1>
       {post.data.excerpt && <p class="ingress">{post.data.excerpt}</p>}
       <p class="meta">

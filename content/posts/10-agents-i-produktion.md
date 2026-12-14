@@ -1,5 +1,5 @@
 ---
-title: "10 agents i produktion — sådan er de organiseret"
+title: "10 agents i produktion: sådan er de organiseret"
 slug: "10-agents-i-produktion"
 publish_at: 2026-04-28T09:00:00+02:00
 status: published

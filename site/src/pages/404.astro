@@ -1,21 +1,25 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Siden findes ikke · birkenborg.dev">
+<Base title="Siden findes ikke · Birkenborg Rådgivning">
   <Fragment slot="head"><meta name="robots" content="noindex" /></Fragment>
-  <div class="simple">
-    <div class="container">
-      <p class="eyebrow" style="margin-bottom:12px">404</p>
-      <h1>Den side findes ikke.</h1>
-      <div class="body">
-        <p>Linket kan være ændret. Prøv en af disse:</p>
-        <ul>
-          <li><a href="/raadgivning/">Rådgivning</a></li>
-          <li><a href="/skrifter/">Skrifter</a></li>
-          <li><a href="/projekter/">Projekter</a></li>
-          <li><a href="/kontakt/">Kontakt</a></li>
-        </ul>
+  <section class="phero sage nf" aria-labelledby="h1">
+    <div class="wrap">
+      <div>
+        <p class="nf-n" aria-hidden="true">404</p>
+        <h1 id="h1">Den side findes ikke.</h1>
+        <p class="lede">Linket kan være ændret, eller adressen kan være skrevet forkert. Prislisten er et godt sted at starte.</p>
+        <div class="cta"><a class="btn" href="/raadgivning/">Se prislisten</a><a class="lnk" href="/kontakt/">Beskriv din opgave →</a></div>
       </div>
+      <aside class="herofacts" aria-label="Andre sider">
+        <h2 class="hf-h">Andre sider</h2>
+        <ul>
+          <li><a href="/skrifter/"><b>Skrifter</b></a></li>
+          <li><a href="/projekter/"><b>Projekter</b></a></li>
+          <li><a href="/om/"><b>Om Philip Birkenborg</b></a></li>
+          <li><a href="/kontakt/"><b>Kontakt</b></a></li>
+        </ul>
+      </aside>
     </div>
-  </div>
+  </section>
 </Base>

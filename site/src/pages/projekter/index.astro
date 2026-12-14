@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import MetaTags from '../../components/MetaTags.astro';
 import FilmHero from '../../components/FilmHero.astro';
 import Gallery from '../../components/Gallery.astro';
+import Dossier from '../../components/Dossier.astro';
 import ContactBand from '../../components/ContactBand.astro';
 import { FILM } from '../../lib/film';
 
@@ -30,7 +31,26 @@ const CTA = '/kontakt/?omraade=ai&emne=L%C3%B8sning';
     </div>
   </section>
 
-  <Gallery id="film" items={[FILM.chat, FILM.skrifter]} heading="Flere optagelser." intro="Kun det valgte klip spiller, og intet hentes, før du scroller hertil." />
+  <section class="sec" id="bygger" aria-labelledby="h-bygger">
+    <div class="wrap">
+      <div class="sh"><h2 id="h-bygger">Det, jeg også bygger.</h2><p>Ved siden af rådgivningen bygger jeg AI-systemer til juridisk arbejde. Retsklar kan du prøve selv.</p></div>
+      <Dossier />
+    </div>
+  </section>
+
+  <Gallery id="film" items={[FILM.forside, FILM.chat, FILM.skrifter]} heading="Flere optagelser." intro="Kun det valgte klip spiller, og intet hentes, før du scroller hertil." />
+
+  <section class="sec short hqtease" aria-labelledby="h-hq">
+    <div class="wrap">
+      <div class="hqrow">
+        <div>
+          <h2 id="h-hq">HQ, min AI-organisation.</h2>
+          <p>HQ arbejder i sager med leverancer. Et budget sætter tempoet, og jeg godkender det, der skal ud. Modellen træffer beslutningerne, og koden giver den hukommelse og adgang til værktøjer.</p>
+          <p><a class="u-link" href="/projekter/hq/">Se hvordan HQ er bygget</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section class="sec" id="alle" aria-labelledby="h-alle">
     <div class="wrap">

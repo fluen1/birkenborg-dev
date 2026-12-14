@@ -91,9 +91,16 @@ export const RAMMER = [
   'Ingen forhandling med modparten.',
   'Nye ønsker er tillæg.',
 ];
-export const AI_LINJE = 'AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.';
+export const AI_LINJE = 'Jeg gennemgår og står inde for hvert ord.';
+// Den anbefalede ydelse i hver gruppe med flere ydelser (vises som rækken med «Anbefalet» på prissiden).
+export const ANBEFALET: Record<string, string> = {
+  ejere: 'startpakke-aps',
+  ansaette: 'ansaettelseskontrakt',
+  stoppe: 'advarsel-opsigelse',
+  'skrive-under': 'kontrakt-tjek',
+  'salg-data-ai': 'databehandleraftale',
+};
 export const MOMS = 'Alle priser er ekskl. moms.';
-export const TILBUD = 'De første 5 kunder får 20 % rabat mod en udtalelse, vi må bruge på siden.';
 export const TIMEPRIS = 'Større opgaver løses på tilbud ud fra 1.250 kr./t ekskl. moms.';
 
 // De syv ydelsessider. Én kilde til footer, forside og tests. Etiketten er sidens korte navn i menuer.

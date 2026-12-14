@@ -13,6 +13,6 @@ const topic = TOPICS.find(t => t.key === topicOf(post))?.label;
   <span class="what">
     <h4>{post.data.title}</h4>
     {excerpt && post.data.excerpt && <span class="exc">{post.data.excerpt}</span>}
-    {post.data.ai_written && <span class="ai">{AI_LABEL}</span>}
+    <span class="ai">{AI_LABEL}</span>
   </span>
 </a>

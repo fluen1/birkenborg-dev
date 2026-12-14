@@ -1,5 +1,5 @@
 ---
-title: "Medarbejdere bruger AI-værktøjer — din politik afgør om det bliver en risiko eller en fordel"
+title: "Medarbejdere bruger AI-værktøjer: din politik afgør, om det bliver en risiko eller en fordel"
 slug: medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det
 publish_at: 2026-09-18T09:01:55+02:00
 ai_written: true

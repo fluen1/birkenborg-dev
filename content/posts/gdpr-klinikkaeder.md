@@ -1,5 +1,5 @@
 ---
-title: "GDPR i klinikkæder — tre ting jeg lærte på den hårde måde"
+title: "GDPR i klinikkæder: tre ting jeg lærte på den hårde måde"
 slug: "gdpr-klinikkaeder"
 publish_at: 2026-05-04T09:00:00+02:00
 status: published

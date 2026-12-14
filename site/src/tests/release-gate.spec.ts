@@ -50,13 +50,12 @@ test('mærkning og forbehold er intakte', async ({ page }) => {
   await page.goto('/');
   const body = (await page.locator('body').innerText()).toLowerCase();
   expect(body).not.toContain('tand' + 'læg');
-  await expect(page.locator('footer')).toContainText('Rådgivningen drives som bibeskæftigelse.');
+  await expect(page.locator('footer')).not.toContainText('bibeskæftigelse');
 });
 
-test('forsiden: eksempel/fiktiv højst én gang i hero-kortet, navn øverst, ingen kopieret metode', async ({ page }) => {
+test('forsiden: tre mærkede eksempler, navn øverst, ingen kopieret metode', async ({ page }) => {
   await page.goto('/');
-  const card = (await page.locator('figure.dossier').innerText()).toLowerCase();
-  expect((card.match(/eksempel|fiktiv/g) ?? []).length).toBeLessThanOrEqual(2);
+  await expect(page.locator('.exs .ex-tag b')).toHaveText(['Eksempel', 'Eksempel', 'Eksempel']);
   await expect(page.locator('.hero .who')).toContainText('Philip Birkenborg');
   await expect(page.locator('body')).not.toContainText('Sådan foregår et forløb');
   await expect(page.locator('body')).not.toContainText('Fra paragraf til praksis');
@@ -96,8 +95,8 @@ test('prisside: alle ydelser har en Bestil-knap, ingen fra-priser, ingen gamle f
   }
   const text = await page.locator('main').innerText();
   expect(text).toContain('Levering inden for 5 hverdage');
-  expect(text).toContain('AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.');
-  expect(text).toContain('De første 5 kunder får 20 % rabat');
+  expect(text).not.toContain('AI skriver første udkast');
+  expect(text).not.toContain('20 % rabat');
   expect(text).not.toMatch(/(?<!ud )\bfra \d/i);
   await expect(page.locator('.pitem').first()).toContainText('995');
   await expect(page.locator('#pakke-fast-jurist')).toContainText('595');
@@ -136,12 +135,12 @@ test('pakkekort sender videre med ?pakke=', async ({ page }) => {
   expect(ai).toContain('/kontakt/?pakke=ai-regler');
 });
 
-test('/skrifter: filter lige under overskrift, datoer med årstal, ordret AI-mærke', async ({ page }) => {
+test('/skrifter: filter lige under overskrift, datoer med årstal, byline', async ({ page }) => {
   await page.goto('/skrifter/');
   await expect(page.locator('#q')).toBeVisible();
   const first = await page.locator('[data-arc] li:not([hidden]) time').first().innerText();
   expect(first).toMatch(/\d{4}$/);
-  await expect(page.locator('[data-arc] .ai').first()).toHaveText('Skrevet med AI, gennemgået af Philip Birkenborg');
+  await expect(page.locator('[data-arc] .ai').first()).toHaveText('Af Philip Birkenborg, jurist');
   const nybolig = page.locator('[data-arc] li', { hasText: 'Nybolig fjerner Koglen' });
   await expect(nybolig).not.toContainText('AI-aftaler');
 });

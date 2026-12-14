@@ -1,5 +1,5 @@
 ---
-title: "Moms ved salg af fast ejendom — hvornår skal du opkræve, og hvornår slipper du?"
+title: "Moms ved salg af fast ejendom: hvornår skal du opkræve, og hvornår slipper du?"
 slug: moms-ved-salg-af-fast-ejendom-hvornaar-skal-du-opkraeve-og
 publish_at: 2026-09-21T09:03:10+02:00
 ai_written: true

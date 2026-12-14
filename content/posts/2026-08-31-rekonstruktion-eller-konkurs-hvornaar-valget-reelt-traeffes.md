@@ -1,5 +1,5 @@
 ---
-title: "Rekonstruktion eller konkurs — hvornår valget reelt træffes, og hvad det koster dig"
+title: "Rekonstruktion eller konkurs: hvornår valget reelt træffes, og hvad det koster dig"
 slug: rekonstruktion-eller-konkurs-hvornaar-valget-reelt-traeffes
 publish_at: 2026-08-31T09:02:13+02:00
 ai_written: true

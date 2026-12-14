@@ -1,5 +1,5 @@
 ---
-title: "Misligholdelse af kontrakt: Beføjelserne har en rækkefølge — og den afgør din sag"
+title: "Misligholdelse af kontrakt: Beføjelserne har en rækkefølge, og den afgør din sag"
 slug: misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge
 publish_at: 2026-09-16T09:01:44+02:00
 ai_written: true

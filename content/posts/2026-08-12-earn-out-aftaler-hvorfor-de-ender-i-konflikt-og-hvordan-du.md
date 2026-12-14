@@ -1,5 +1,5 @@
 ---
-title: "Earn-out aftaler: Hvorfor de ender i konflikt — og hvordan du undgår det"
+title: "Earn-out aftaler: Hvorfor de ender i konflikt, og hvordan du undgår det"
 slug: earn-out-aftaler-hvorfor-de-ender-i-konflikt-og-hvordan-du
 publish_at: 2026-08-12T09:02:22+02:00
 ai_written: true

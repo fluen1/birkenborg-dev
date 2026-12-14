@@ -698,3 +698,101 @@ footer .wrap{gap:clamp(20px,3vw,32px)}
 .svc-box .pitem.sec2{background:transparent;box-shadow:none;opacity:.96}
 .ov-cta .mc-act{margin-top:6px}
 .ov-cta{margin:14px 0 16px}
+
+
+/* =====================================================================
+   Designgennemgang 14/12: ordmærke, hero med portræt, eksempler, prisrækker, sidefod, 404
+   ===================================================================== */
+.brand{font:560 1.3rem/1 var(--f-serif);letter-spacing:-.02em}
+.brand span{font-weight:380;color:var(--spruce)}
+@media(max-width:480px){.brand{font-size:1.06rem}}
+
+/* forsidens hero: tekst til venstre, portræt og erfaring til højre */
+.herocard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:clamp(14px,2vw,22px);box-shadow:var(--sh-1)}
+.herocard .portrait.lg picture{width:clamp(96px,26vw,120px)}
+.herocard .portrait img{border-radius:10px}
+.hc-name{display:grid;gap:1px;margin-bottom:8px}
+.hc-name b{font:600 1.2rem/1.2 var(--f-serif)}
+.hc-name span{font-size:14px;color:var(--mute)}
+.hc-exp{display:grid;margin:0}
+.hc-exp>div{display:grid;gap:1px;padding:8px 0;border-top:1px solid var(--line)}
+.hc-exp dt{font:500 12px/1.3 var(--f-mono);color:var(--mute);letter-spacing:.02em}
+.hc-exp dd{margin:0;font:400 1.02rem/1.3 var(--f-serif);color:var(--ink)}
+.hc-more{margin-top:8px;font-size:15px}
+@media(max-width:559px){.herocard{grid-template-columns:1fr}.herocard .portrait.lg{display:none}}
+@media(min-width:960px){
+  .hero.pris .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(40px,5vw,72px);align-items:center}
+  .herocard{grid-template-columns:1fr;gap:18px;padding:22px}
+  .herocard .portrait.lg picture{width:100%}
+  .herocard .portrait img{aspect-ratio:5/4;object-position:50% 18%}
+}
+
+/* eksempler på leverancer */
+.exgrid{display:grid;gap:var(--gap)}
+@media(min-width:1040px){.exgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.exs{display:grid;gap:10px;align-content:start;background:var(--sheet);border:1px solid var(--line);border-top:4px solid var(--mark);border-radius:12px;padding:clamp(16px,2vw,24px);box-shadow:var(--sh-1)}
+.exs h3{font:500 1.35rem/1.2 var(--f-serif)}
+.exs p{margin:0;color:var(--ink2);font-size:15.5px}
+.ex-tag{font:500 12.5px/1.4 var(--f-mono);letter-spacing:.03em;color:var(--mute)!important;font-size:12.5px!important}
+.ex-tag b{background:var(--mark);color:var(--ink);padding:1px 7px;border-radius:3px;font-weight:500;margin-right:6px}
+.ex-l,.ex-q span,.ex-fix span{display:block;font:500 11.5px/1.3 var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-bottom:3px}
+.ex-q{border-left:3px solid var(--line);padding-left:12px;font-style:italic}
+.ex-q span{font-style:normal}
+.ex-fix{background:var(--salvie);border-radius:8px;padding:12px 14px}
+.ex-check{list-style:none;padding:0;display:grid;gap:8px}
+.ex-check li{position:relative;padding-left:28px;color:var(--ink2);font-size:15.5px}
+.ex-check li::before{content:"";position:absolute;left:0;top:.2em;width:16px;height:16px;border:1.5px solid var(--ink);border-radius:3px;background:var(--paper)}
+.exs .go{align-self:end;margin-top:4px;font-size:15px}
+.ex-note{margin-top:16px}
+
+/* /om/ */
+.method{display:grid;gap:12px;max-width:68ch;font-size:1.05rem;color:var(--ink2)}
+.method p{margin:0}
+
+/* prisliste som rækker */
+.moms-line{margin:14px 0 0;font-size:15.5px;color:var(--ink2)}
+.rammer{margin-bottom:0}
+.prows{display:grid}
+.prow{grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:6px 22px;padding:16px 8px;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none}
+.prow:hover{box-shadow:none;border-color:var(--line);background:rgb(253 252 248/.7)}
+.prow .pw-main{display:grid;gap:3px;justify-items:start}
+.prow h4{font:500 1.28rem/1.2 var(--f-serif)}
+.prow .pd{font-size:15.5px;max-width:62ch}
+.prow .pn{font-size:13.5px;max-width:62ch}
+.prow .go{min-height:32px;font-size:14.5px}
+.prow .pr{white-space:nowrap;text-align:right;color:var(--mute)}
+.prow .pr b{font-size:1.65rem}
+.prow .btn{justify-self:end;margin-top:0;min-width:128px;text-align:center}
+.prow.rec{background:var(--salvie);border:1px solid var(--salvie2);border-left:4px solid var(--spruce);border-radius:10px;margin:6px 0}
+.prow.rec:hover{background:var(--salvie)}
+.rec-tag{display:inline-block;margin-left:10px;padding:2px 9px;border-radius:999px;background:var(--mark);color:var(--ink);font:600 11.5px/1.4 var(--f-sans);letter-spacing:.02em;vertical-align:middle}
+.pgroup.entry .prow{background:transparent;border-color:var(--line);max-width:none}
+@media(max-width:700px){
+  .prow{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"m p" "b b";gap:8px 14px;padding:14px 4px}
+  .prow.rec{padding:14px 12px}
+  .prow .pw-main{grid-area:m}
+  .prow .pr{grid-area:p;align-self:start}
+  .prow .pr b{font-size:1.45rem}
+  .prow .btn{grid-area:b;justify-self:stretch}
+}
+
+/* sidefod: færre links */
+footer .fbase p{max-width:none}
+@media(min-width:800px){footer .cols{grid-template-columns:1.3fr 1fr 1fr}}
+@media(max-width:799px){footer .cols{grid-template-columns:1fr 1fr}footer .cols .fc:first-child{grid-column:1/-1}}
+
+/* cookiebjælken: smal på mobil, så den ikke dækker priskort */
+@media(max-width:560px){
+  .consent{padding:6px 12px;gap:2px;font-size:12px;line-height:1.3}
+  .consent .btn{min-height:40px;padding-inline:12px;font-size:13px}
+  .consent div{gap:6px}
+}
+
+/* 404 */
+.nf{padding-block:clamp(36px,7vw,88px)}
+.nf-n{font:560 clamp(4.5rem,16vw,8rem)/1 var(--f-serif);letter-spacing:-.04em;color:var(--spruce);margin-bottom:6px}
+
+.brand{gap:.28em}
+.rammer{margin-bottom:clamp(8px,1.4vw,16px)}
+.rammer+.pgroup{margin-top:clamp(20px,3vw,32px)}
+.prow .pr span{margin-left:4px;font-size:14px}

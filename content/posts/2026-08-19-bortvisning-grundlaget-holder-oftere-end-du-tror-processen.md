@@ -1,5 +1,5 @@
 ---
-title: "Bortvisning: Grundlaget holder oftere end du tror — processen gør det ikke"
+title: "Bortvisning: Grundlaget holder oftere, end du tror. Processen gør det ikke"
 slug: bortvisning-grundlaget-holder-oftere-end-du-tror-processen
 publish_at: 2026-08-19T09:02:09+02:00
 updated: 2026-12-07

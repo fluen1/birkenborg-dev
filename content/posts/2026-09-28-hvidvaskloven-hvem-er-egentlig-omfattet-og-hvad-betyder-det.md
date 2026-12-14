@@ -1,5 +1,5 @@
 ---
-title: "Hvidvaskloven: Hvem er egentlig omfattet — og hvad betyder det for dig?"
+title: "Hvidvaskloven: Hvem er egentlig omfattet, og hvad betyder det for dig?"
 slug: hvidvaskloven-hvem-er-egentlig-omfattet-og-hvad-betyder-det
 publish_at: 2026-09-28T09:02:15+02:00
 ai_written: true

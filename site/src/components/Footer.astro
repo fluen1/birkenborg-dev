@@ -1,19 +1,13 @@
 ---
-import { SERVICE_PAGES, packageBySlug } from '../lib/packages';
 const year = new Date().getFullYear();
-const ydelser = SERVICE_PAGES.map(s => ({ label: s.label, href: packageBySlug(s.slug)!.page! }));
 ---
 <footer>
   <div class="wrap">
     <div class="cols">
       <div class="fc">
-        <h4>Udbyder</h4>
-        <p class="legal">
-          Birkenborg Rådgivning drives af CopenAI v/<span class="nb">Philip Birkenborg Andersen</span>, jurist, cand.merc.jur.
-        </p>
+        <h4>Kontakt</h4>
         <ul class="flist">
           <li>Lyngby Hovedgade 84D, st. tv, 2800 Kongens Lyngby</li>
-          <li>CVR <span class="tech">42767107</span></li>
           <li><a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a></li>
           <li><a href="tel:+4560481579">60 48 15 79</a></li>
         </ul>
@@ -22,20 +16,11 @@ const ydelser = SERVICE_PAGES.map(s => ({ label: s.label, href: packageBySlug(s.
         <h4>Sider</h4>
         <ul class="flist">
           <li><a href="/raadgivning/">Rådgivning og priser</a></li>
-          <li><a href="/projekter/">Projekter</a></li>
           <li><a href="/skrifter/">Skrifter</a></li>
-          <li><a href="/om/">Om</a></li>
-          <li><a href="/chat/">Spørg AI om fagarkivet</a></li>
+          <li><a href="/projekter/">Projekter</a></li>
           <li><a href="/ai-tjek/">Gratis AI-tjek</a></li>
-          <li><a href="/opsigelsesvarsel/">Beregn opsigelsesvarsel</a></li>
+          <li><a href="/om/">Om</a></li>
           <li><a href="/kontakt/">Kontakt</a></li>
-        </ul>
-      </div>
-      <div class="fc">
-        <h4>Ydelser</h4>
-        <ul class="flist">
-          {ydelser.map(y => <li><a href={y.href}>{y.label}</a></li>)}
-          <li><a href="/raadgivning/">Alle ydelser og priser</a></li>
         </ul>
       </div>
       <div class="fc">
@@ -45,14 +30,11 @@ const ydelser = SERVICE_PAGES.map(s => ({ label: s.label, href: packageBySlug(s.
           <li><a href="/forretningsbetingelser/">Forretningsbetingelser</a></li>
           <li><a href="/juridisk-raadgivning/#ikke-advokat">Jurist, ikke advokat</a></li>
           <li><button class="lnkbtn" type="button" data-consent-open>Statistik-indstillinger</button></li>
-          <li><a href="/rss.xml">RSS</a></li>
-          <li><a href="https://linkedin.com/in/philip-birkenborg-509794172/" rel="noopener">LinkedIn</a></li>
         </ul>
       </div>
     </div>
     <div class="fbase">
-      <p>Rådgivningen drives som bibeskæftigelse.</p>
-      <p>© {year} CopenAI (CVR <span class="tech">42767107</span>) · Kun for virksomheder. Alle priser er ekskl. moms.</p>
+      <p>Birkenborg Rådgivning · CopenAI v/<span class="nb">Philip Birkenborg Andersen</span>, jurist, cand.merc.jur. · CVR <span class="tech">42767107</span> · © {year}</p>
     </div>
   </div>
 </footer>

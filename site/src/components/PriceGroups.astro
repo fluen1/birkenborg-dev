@@ -1,9 +1,9 @@
 ---
-// Ydelsesmenuen, grupperet efter situation. Alle priser er faste og ekskl. moms.
+// Ydelsesmenuen som rækker, grupperet efter situation. Alle priser er faste og ekskl. moms (nævnes én gang øverst på siden).
 // Hver ydelse har en CTA «Bestil …» til /kontakt/?pakke=<slug>.
-import { GROUPS, inGroup, priceOf, RAMMER, AI_LINJE, MOMS, TILBUD, TIMEPRIS } from '../lib/packages';
-interface Props { groups?: string[]; rammer?: boolean; tilbud?: boolean }
-const { groups = GROUPS.map(g => g.id), rammer = true, tilbud = true } = Astro.props;
+import { GROUPS, inGroup, priceOf, RAMMER, ANBEFALET, MOMS, TIMEPRIS } from '../lib/packages';
+interface Props { groups?: string[]; rammer?: boolean; tilbud?: boolean; moms?: boolean }
+const { groups = GROUPS.map(g => g.id), rammer = true, tilbud = true, moms = true } = Astro.props;
 const shown = GROUPS.filter(g => groups.includes(g.id));
 ---
 {rammer && (
@@ -12,25 +12,28 @@ const shown = GROUPS.filter(g => groups.includes(g.id));
     <ul>
       {RAMMER.map(r => <li>{r}</li>)}
     </ul>
-    <p class="ai-linje">{AI_LINJE}</p>
   </aside>
 )}
+{moms && <p class="moms-line"><b>Alle priser er ekskl. moms.</b> Kun for virksomheder.</p>}
 {shown.map(g => (
   <section class={`pgroup${g.id === 'indgang' ? ' entry' : ''}`} id={`gruppe-${g.id}`} aria-labelledby={`gh-${g.id}`}>
     <header>
       <h3 id={`gh-${g.id}`}>{g.n}</h3>
       <p>{g.intro}</p>
     </header>
-    <div class="pitems">
+    <div class="prows">
       {inGroup(g.id).map(p => (
-        <article class="pitem" id={`pakke-${p.slug}`}>
-          <h4>{p.n}</h4>
-          <p class="pr"><b>{p.p}</b> {p.unit ?? 'kr.'} <span>ekskl. moms</span></p>
-          <p class="pd">{p.d}</p>
-          {p.list && <ul class="pl">{p.list.map(x => <li>{x}</li>)}</ul>}
-          {p.note && <p class="pn">{p.note}</p>}
-          {p.page && <a class="go" href={p.page} aria-label={`Læs mere om ${p.n.toLowerCase()}`}>Læs mere →</a>}
-          <a class="btn" href={`/kontakt/?pakke=${p.slug}`}>Bestil {p.b}</a>
+        <article class={`pitem prow${ANBEFALET[g.id] === p.slug ? ' rec' : ''}`} id={`pakke-${p.slug}`}>
+          <div class="pw-main">
+            <h4>{p.n}{ANBEFALET[g.id] === p.slug && <span class="rec-tag">Anbefalet</span>}</h4>
+            <p class="pd">{p.d}</p>
+            {(p.list || p.note) && (
+              <p class="pn">{p.list ? p.list.join(' · ') : ''}{p.list && p.note ? ' ' : ''}{p.note ?? ''}</p>
+            )}
+            {p.page && <a class="go" href={p.page} aria-label={`Læs mere om ${p.n.toLowerCase()}`}>Læs mere →</a>}
+          </div>
+          <p class="pr"><b>{p.p}</b>{' '}<span>{p.unit ?? 'kr.'}</span></p>
+          <a class="btn" href={`/kontakt/?pakke=${p.slug}`}>Bestil<span class="sr"> {p.b}</span></a>
         </article>
       ))}
     </div>
@@ -38,7 +41,6 @@ const shown = GROUPS.filter(g => groups.includes(g.id));
 ))}
 {tilbud && (
   <div class="pfoot2">
-    <p class="tilbud-rabat"><b>Tilbud:</b>{' '}{TILBUD}</p>
     <p class="price-note">Kun for virksomheder · {MOMS}{' '}{TIMEPRIS}{' '}<a href="/forretningsbetingelser/">Forretningsbetingelser</a></p>
   </div>
 )}

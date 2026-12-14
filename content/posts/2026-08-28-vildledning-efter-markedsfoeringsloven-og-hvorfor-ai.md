@@ -1,5 +1,5 @@
 ---
-title: "Vildledning efter markedsføringsloven — og hvorfor AI-genereret marketingtekst skruer risikoen op"
+title: "Vildledning efter markedsføringsloven: hvorfor AI-genereret marketingtekst skruer risikoen op"
 slug: vildledning-efter-markedsfoeringsloven-og-hvorfor-ai
 publish_at: 2026-08-28T09:01:34+02:00
 ai_written: true

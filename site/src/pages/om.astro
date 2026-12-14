@@ -2,22 +2,26 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import MetaTags from '../components/MetaTags.astro';
 import Portrait from '../components/Portrait.astro';
 import ContactBand from '../components/ContactBand.astro';
-import { isPublished } from '../lib/posts';
+import { packageBySlug, priceOf, SERVICE_PAGES } from '../lib/packages';
 
 interface Role { role: string; company: string; period: string; location?: string; current?: boolean; bullets?: string[] }
 const raw = await fs.readFile(path.resolve('../content/cv.md'), 'utf-8');
-const cv = matter(raw).data as { experience: Role[]; education: { degree: string; school: string; years: string }[]; languages: { name: string; level: string }[]; tools: string[] };
+const cv = matter(raw).data as { experience: Role[]; education: { degree: string; school: string; years: string }[]; languages: { name: string; level: string }[] };
 
-const posts = await getCollection('posts', ({ data }) => isPublished({ data }));
+// Siden er skrevet til en køber: studiejobbet og AI-byggeriet udelades her (projekterne ligger under /projekter/).
+const experience = cv.experience
+  .filter(r => r.role !== 'Studentermedhjælper')
+  .map(r => ({ ...r, bullets: r.bullets?.filter(b => !b.startsWith('Bygger AI-systemer')) }));
 const company = (c: string) => (c === 'Dansk virksomhed' ? 'en dansk virksomhed' : c);
+const period = (s: string) => s.replace(' — ', ' til ');
+const opgaver = SERVICE_PAGES.map(s => ({ label: s.label, p: packageBySlug(s.slug)! }));
 
-const PAGE_TITLE = 'Om Philip Birkenborg · birkenborg.dev';
-const PAGE_DESC = 'Jurist, cand.merc.jur., der rådgiver virksomheder om jura og bygger AI-systemer til juridisk arbejde. Erfaring og uddannelse.';
+const PAGE_TITLE = 'Om Philip Birkenborg, jurist · Birkenborg Rådgivning';
+const PAGE_DESC = 'Jurist, cand.merc.jur., med erfaring fra myndighed, bank og virksomhed. Hvad jeg har løst, hvordan jeg arbejder, og hvem du får at gøre med.';
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -28,34 +32,56 @@ const PAGE_DESC = 'Jurist, cand.merc.jur., der rådgiver virksomheder om jura og
     <div class="wrap">
       <div>
         <p class="crumb">Om</p>
-        <h1 id="h1">Jurist, <em>og selv med i maskinrummet.</em></h1>
-        <p class="lede">Jeg er Legal Counsel i en dansk virksomhed. Ved siden af bygger jeg AI-systemer til juridisk arbejde. Rådgivningen drives som bibeskæftigelse.</p>
+        <h1 id="h1">Jurist med erfaring fra myndighed, bank og virksomhed.</h1>
+        <p class="lede">Du får svar fra mig personligt. Jeg er cand.merc.jur. og har arbejdet med kontrakter, selskabsret, regulering og GDPR, både hos en myndighed, i en bank og i en virksomhed.</p>
         <div class="cta"><a class="btn" href="/kontakt/">Beskriv din opgave</a><a class="lnk" href="#erfaring">Se erfaring →</a></div>
       </div>
       <Portrait size="lg" />
     </div>
   </section>
 
+  <section class="sec" id="opgaver" aria-labelledby="h-opg">
+    <div class="wrap">
+      <div class="sh"><h2 id="h-opg">Det, jeg løser for virksomheder.</h2><p>Opgaver, der ligner dem, jeg har arbejdet med i en virksomhed og hos en myndighed.</p></div>
+      <ul class="oplist">
+        {opgaver.map(o => (
+          <li><a class="u-link" href={o.p.page}>{o.label}</a> <span class="note">{priceOf(o.p)} ekskl. moms</span></li>
+        ))}
+      </ul>
+      <p class="note" style="margin-top:14px">Står din opgave ikke her, så se <a class="u-link" href="/raadgivning/">hele prislisten</a> eller skriv, hvad den går ud på.</p>
+    </div>
+  </section>
+
+  <section class="sec alt" id="arbejdsform" aria-labelledby="h-form">
+    <div class="wrap">
+      <div class="sh"><h2 id="h-form">Sådan arbejder jeg.</h2></div>
+      <div class="method">
+        <p>Jeg bruger AI til at skrive første udkast og til at søge. Det gør det muligt at levere til fast pris. Alt, der sendes til dig, gennemgår jeg selv, og jeg står inde for hvert ord, før det forlader mig.</p>
+        <p>Jeg er jurist og ikke advokat. Det betyder blandt andet, at der ikke er tavshedsprivilegium, og at ansvaret er afgrænset i <a class="u-link" href="/forretningsbetingelser/">forretningsbetingelserne</a>. Læs mere i boksen <a class="u-link" href="/juridisk-raadgivning/#ikke-advokat">Jurist, ikke advokat</a>.</p>
+        <p>Rådgivningen drives som bibeskæftigelse ved siden af mit arbejde som Legal Counsel i en dansk virksomhed. Du får svar på din henvendelse inden for 2 hverdage.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" id="erfaring" aria-labelledby="h-erf">
     <div class="wrap">
-      <div class="sh"><h2 id="h-erf">Fra myndighed og bank til AI.</h2></div>
+      <div class="sh"><h2 id="h-erf">Erfaring.</h2></div>
       <div class="om">
         <ol class="tl">
-          {cv.experience.map(r => (
+          {experience.map(r => (
             <li class={r.current ? 'now' : undefined}>
               <h3>{r.role}, {company(r.company)}</h3>
-              <p class="per">{r.period}{r.location ? ` · ${r.location}` : ''}</p>
-              {r.bullets && <ul>{r.bullets.map(b => <li>{b}</li>)}</ul>}
+              <p class="per">{period(r.period)}{r.location ? ` · ${r.location}` : ''}</p>
+              {r.bullets && r.bullets.length > 0 && <ul>{r.bullets.map(b => <li>{b}</li>)}</ul>}
             </li>
           ))}
         </ol>
         <div class="edu">
           <dl class="fakta">
-            {cv.education.map(e => <div><dt>{e.years}</dt><dd>{e.degree}, {e.school}</dd></div>)}
+            {cv.education.map(e => <div><dt>{period(e.years)}</dt><dd>{e.degree}, {e.school}</dd></div>)}
             {cv.languages.map(l => <div><dt>Sprog</dt><dd>{l.name}: {l.level}</dd></div>)}
-            <div><dt>Værktøj</dt><dd>{cv.tools.join(', ')}</dd></div>
           </dl>
-          <p class="note"><a class="u-link" href="/skrifter/">Fagarkivet</a> har {posts.length} skrifter om jura og AI. <a class="u-link" href="/projekter/">Projekterne</a> viser, hvad jeg har bygget.</p>
+          <p class="note"><a class="u-link" href="/skrifter/">Skrifter</a> om jura og AI, og <a class="u-link" href="/projekter/">projekter</a>, jeg har bygget ved siden af.</p>
         </div>
       </div>
     </div>

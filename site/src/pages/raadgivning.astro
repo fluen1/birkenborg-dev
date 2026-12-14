@@ -4,10 +4,7 @@ import MetaTags from '../components/MetaTags.astro';
 import PriceGroups from '../components/PriceGroups.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
 import ContactBand from '../components/ContactBand.astro';
-import { GROUPS, packageBySlug } from '../lib/packages';
-
-// Tre ydelser øverst, før grupperne: Spørg en erhvervsjurist, Ansættelseskontrakt og Advarsel eller opsigelse.
-const startHer = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'advarsel-opsigelse'].map(s => packageBySlug(s)!);
+import { GROUPS } from '../lib/packages';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_URL = `${SITE_URL}/raadgivning/`;
@@ -15,7 +12,7 @@ const PAGE_TITLE = 'Priser på juridisk rådgivning til virksomheder';
 const PAGE_DESC = 'Prisliste med faste priser: ansættelse, ejeraftale, databehandleraftale, NDA og kontrakt-tjek. Alle priser ekskl. moms. Kun for virksomheder.';
 const faq = [
   { q: 'Er priserne faste?', a: 'Ja. Hver ydelse har en fast pris ekskl. moms. Større opgaver, der ikke står på prislisten, løses på tilbud ud fra 1.250 kr./t ekskl. moms.' },
-  { q: 'Hvad gælder for hver ydelse?', a: 'Levering inden for 5 hverdage efter betaling og modtaget materiale, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, og nye ønsker er tillæg. AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.' },
+  { q: 'Hvad gælder for hver ydelse?', a: 'Levering inden for 5 hverdage efter betaling og modtaget materiale, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, og nye ønsker er tillæg.' },
   { q: 'Hvad er Fast jurist?', a: 'Fast jurist koster 595 kr./md. ekskl. moms: kun skriftligt, op til 30 minutter om måneden, svar inden for 3 hverdage. Ubrugte minutter overføres ikke, der er ingen binding, og jeg har højst 8 kunder ad gangen.' },
   { q: 'Er du advokat?', a: 'Nej. Jeg er jurist, cand.merc.jur., og ikke advokat. Boksen længere nede forklarer, hvad det betyder.' },
 ];
@@ -36,7 +33,7 @@ const strukturdata = {
       <div>
         <p class="crumb">Priser</p>
         <h1 id="h1">Fast pris pr. ydelse, <em>grupperet efter din situation.</em></h1>
-        <p class="lede">Find den situation, der ligner din. Er du i tvivl, så start med at spørge en erhvervsjurist.</p>
+        <p class="lede">Find den situation, der ligner din. Er du i tvivl, så start med gruppen «Er du i tvivl?», eller tag den <a class="u-link" href="/kontakt/?pakke=afklaring">gratis afklaring på 15 minutter</a>.</p>
         <div class="cta"><a class="btn" href="/kontakt/">Beskriv din opgave</a><a class="lnk" href="#gruppe-fast">Fast jurist →</a></div>
         <p class="aud"><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</p>
       </div>
@@ -51,19 +48,7 @@ const strukturdata = {
 
   <section class="sec" id="prisliste" aria-label="Prisliste">
     <div class="wrap">
-      <div class="sh"><h2 id="h-mest">Start her.</h2><p>Tre ydelser at starte med. Resten står i grupperne nedenfor.</p></div>
-      <div class="pricards top3">
-        {startHer.map(p => (
-          <a class="pcard" href={`/kontakt/?pakke=${p.slug}`}>
-            <h3>{p.n}</h3>
-            <p class="pr"><b>{p.p}</b> {p.unit ?? 'kr.'} <span>ekskl. moms</span></p>
-            <p class="pd">{p.d}</p>
-            <span class="go">Bestil {p.b} →</span>
-          </a>
-        ))}
-      </div>
-      <p class="note rammer-line"><a class="u-link" href="/kontakt/?pakke=afklaring">Usikker? Gratis afklaring på 15 minutter</a>. Opgave, pris og leveringstid. Ikke juridisk rådgivning.</p>
-      <PriceGroups />
+      <PriceGroups moms={false} />
     </div>
   </section>
 

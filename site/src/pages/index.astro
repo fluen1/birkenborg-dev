@@ -4,21 +4,24 @@ import MetaTags from '../components/MetaTags.astro';
 import StructuredData from '../components/StructuredData.astro';
 import OrgSchema from '../components/OrgSchema.astro';
 import { WEBSITE_ID, orgRef } from '../lib/schema';
-import Dossier from '../components/Dossier.astro';
-import Gallery from '../components/Gallery.astro';
 import Portrait from '../components/Portrait.astro';
 import LeadForm from '../components/LeadForm.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
-import { FILM } from '../lib/film';
-import { packageBySlug, priceOf, RAMMER, AI_LINJE, SERVICE_PAGES } from '../lib/packages';
+import { packageBySlug, priceOf, RAMMER, SERVICE_PAGES } from '../lib/packages';
 
 const SITE_URL = 'https://birkenborg.dev';
 const PAGE_TITLE = 'Erhvervsjurist til fast pris for små virksomheder';
 const PAGE_DESC = 'Fast pris på kontrakter, ansættelse, ejeraftale og GDPR til små virksomheder. Spørg en erhvervsjurist for 995 kr. ekskl. moms, svar inden 2 hverdage.';
 
-const film = [FILM.helbred, FILM.forside];
 const opgaver = SERVICE_PAGES.map(s => ({ label: s.label, p: packageBySlug(s.slug)! }));
 const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 'startpakke-aps'].map(s => packageBySlug(s)!);
+
+const faq = [
+  { q: 'Hvem kan bestille?', a: 'Virksomheder. Rådgivningen er ikke til privatpersoner, og alle priser er ekskl. moms.' },
+  { q: 'Hvor hurtigt får jeg svar?', a: 'Du får svar på henvendelsen inden for 2 hverdage. Leveringstiden for den enkelte ydelse står på prislisten og regnes fra betaling og modtaget materiale.' },
+  { q: 'Er du advokat?', a: 'Nej. Jeg er jurist, cand.merc.jur., og ikke advokat. Det har nogle konsekvenser, som jeg forklarer i boksen «Jurist, ikke advokat» på kontaktsiden.' },
+  { q: 'Hvad hvis min opgave ikke står på prislisten?', a: 'Skriv, hvad opgaven er. Større opgaver løses på tilbud ud fra 1.250 kr./t ekskl. moms, og du får prisen, før jeg går i gang.' },
+];
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -28,7 +31,7 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
       type="WebSite"
       data={{
         '@id': WEBSITE_ID,
-        name: 'birkenborg.dev',
+        name: 'Birkenborg Rådgivning',
         url: `${SITE_URL}/`,
         inLanguage: 'da-DK',
         publisher: orgRef,
@@ -48,6 +51,18 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
         </div>
         <p class="aud"><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</p>
       </div>
+      <aside class="herocard" aria-label="Erfaring">
+        <Portrait size="lg" />
+        <div class="hc-body">
+          <p class="hc-name"><b>Philip Birkenborg</b><span>Jurist, cand.merc.jur.</span></p>
+          <dl class="hc-exp">
+            <div><dt>2024 til nu</dt><dd>Legal Counsel i en dansk virksomhed</dd></div>
+            <div><dt>2023 til 2024</dt><dd>Fagansvarlig for investering i en bank</dd></div>
+            <div><dt>2022 til 2023</dt><dd>Fuldmægtig i Erhvervsstyrelsen</dd></div>
+          </dl>
+          <p class="hc-more"><a class="u-link" href="/om/">Læs mere om mig</a></p>
+        </div>
+      </aside>
     </div>
   </section>
 
@@ -68,7 +83,44 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
         <a class="btn ghost" href="/raadgivning/">Se hele prislisten</a>
         <a class="lnk" href="/kontakt/?pakke=afklaring">Usikker? Gratis afklaring på 15 minutter</a>
       </div>
-      <p class="note rammer-line">{RAMMER.join(' ')} {AI_LINJE}</p>
+      <p class="note rammer-line">{RAMMER.join(' ')}</p>
+    </div>
+  </section>
+
+  <section class="sec alt" id="eksempler" aria-labelledby="h-eks">
+    <div class="wrap">
+      <div class="sh"><h2 id="h-eks">Sådan ser en leverance ud.</h2><p>Tre eksempler på det, du får. De er opdigtede og viser form og niveau, ikke rigtige sager eller kunder.</p></div>
+      <div class="exgrid">
+        <article class="exs">
+          <p class="ex-tag"><b>Eksempel</b> Uddrag af et kontrakt-tjek</p>
+          <h3>En klausul, der er for bred</h3>
+          <p class="ex-q"><span>Udkastets pkt. 9.2</span>«Kunden hæfter for alle tab, som leverandøren lider som følge af forsinket betaling, uanset årsag.»</p>
+          <p><span class="ex-l">Vurdering</span>«Uanset årsag» gør hæftelsen ubegrænset og kan også dække indirekte tab. Det bør afgrænses.</p>
+          <p class="ex-fix"><span>Forslag til rettelse</span>«Kundens samlede erstatningsansvar er begrænset til det vederlag, kunden har betalt i de 12 måneder før kravet opstod. Begrænsningen gælder ikke ved forsæt eller grov uagtsomhed.»</p>
+          <a class="go u-link" href="/kontakt/?pakke=kontrakt-tjek">Bestil Kontrakt-tjek →</a>
+        </article>
+        <article class="exs">
+          <p class="ex-tag"><b>Eksempel</b> Tjekliste</p>
+          <h3>Før en advarsel eller opsigelse</h3>
+          <ul class="ex-check">
+            <li>Hvad er der sket, og hvornår? Dato og konkrete forhold.</li>
+            <li>Er medarbejderen tidligere advaret skriftligt?</li>
+            <li>Er medarbejderen hørt om forholdet?</li>
+            <li>Kan forholdet dokumenteres, fx med mails, notater eller vidner?</li>
+            <li>Gælder der en overenskomst eller en særlig beskyttelse, fx barsel?</li>
+          </ul>
+          <a class="go u-link" href="/opsigelse-af-medarbejder/">Læs om advarsel eller opsigelse →</a>
+        </article>
+        <article class="exs">
+          <p class="ex-tag"><b>Eksempel</b> Skriftligt svar</p>
+          <h3>«Skal vi have en skriftlig aftale med en freelancer?»</h3>
+          <p><span class="ex-l">Kort svar</span>Der er ikke noget formkrav, men ja. Uden aftale står I uden svar på tre ting: hvad der skal leveres, hvad det koster, og hvem der ejer resultatet.</p>
+          <p><span class="ex-l">Hvorfor</span>Den, der har skabt et værk, beholder som udgangspunkt ophavsretten, medmindre den overdrages skriftligt.</p>
+          <p><span class="ex-l">Næste skridt</span>En kort aftale med de tre punkter, før arbejdet starter.</p>
+          <a class="go u-link" href="/kontakt/?pakke=spoerg-erhvervsjurist">Bestil Spørg en erhvervsjurist →</a>
+        </article>
+      </div>
+      <p class="note ex-note">Eksemplerne er generel information, ikke rådgivning i en konkret sag.</p>
     </div>
   </section>
 
@@ -83,19 +135,11 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
     </div>
   </section>
 
-  <section class="sec alt" id="om" aria-labelledby="h-om">
+  <section class="sec alt" id="faq" aria-labelledby="h-faq">
     <div class="wrap">
-      <div class="aboutrow">
-        <Portrait size="md" />
-        <div>
-          <h2 id="h-om">Hvem du får at gøre med.</h2>
-          <dl class="fakta">
-            <div><dt>Uddannelse</dt><dd>Jurist, cand.merc.jur.</dd></div>
-            <div><dt>Erfaring</dt><dd>Jurist i en dansk virksomhed. Tidligere bank, myndighed og compliance.</dd></div>
-            <div><dt>Arbejdsform</dt><dd>AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.</dd></div>
-          </dl>
-          <p><a class="u-link" href="/om/">Læs mere om mig</a></p>
-        </div>
+      <div class="sh"><h2 id="h-faq">Før du bestiller.</h2></div>
+      <div class="faq">
+        {faq.map(f => <details><summary>{f.q}</summary><div>{f.a}</div></details>)}
       </div>
     </div>
   </section>
@@ -110,27 +154,6 @@ const kort = ['spoerg-erhvervsjurist', 'ansaettelseskontrakt', 'kontrakt-tjek', 
           <div class="notadv-wrap"><NotAdvokat variant="line" /></div>
         </div>
         <LeadForm />
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="bygger" aria-labelledby="h-bygger">
-    <div class="wrap">
-      <div class="sh"><h2 id="h-bygger">Det, jeg også bygger.</h2><p>Ved siden af rådgivningen bygger jeg AI-systemer til juridisk arbejde. Retsklar kan du prøve selv.</p></div>
-      <Dossier />
-    </div>
-  </section>
-
-  <Gallery id="film" items={film} heading="Retsklar i praksis." intro="Retsklar er offentlig, og optagelserne viser det rigtige produkt. Alle projekter ligger under <a href='/projekter/'>Projekter</a>." />
-
-  <section class="sec short hqtease" aria-labelledby="h-hq">
-    <div class="wrap">
-      <div class="hqrow">
-        <div>
-          <h2 id="h-hq">HQ, min AI-organisation.</h2>
-          <p>HQ arbejder i sager med leverancer. Et budget sætter tempoet, og jeg godkender det, der skal ud. Modellen træffer beslutningerne, og koden giver den hukommelse og adgang til værktøjer.</p>
-          <p><a class="u-link" href="/projekter/hq/">Se hvordan HQ er bygget</a></p>
-        </div>
       </div>
     </div>
   </section>

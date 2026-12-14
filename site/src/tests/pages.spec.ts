@@ -1,9 +1,10 @@
 import { test, expect } from '@playwright/test';
 
-test('forsiden har hero, sagsmappe og kvalitetssikring', async ({ page }) => {
+test('forsiden har hero, eksempler på leverancer og kvalitetssikring', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('h1')).toContainText('Erhvervsjurist til fast pris');
-  await expect(page.locator('figure.dossier')).toBeVisible();
+  await expect(page.locator('figure.dossier')).toHaveCount(0);
+  await expect(page.locator('.exs')).toHaveCount(3);
   await expect(page.locator('body')).not.toContainText('Sådan tester jeg');
 });
 
@@ -21,15 +22,11 @@ test('navigation til /skrifter virker', async ({ page }) => {
   await expect(page.locator('h1').first()).toContainText('Fagarkivet');
 });
 
-test('HQ-artikel har AI-mærkning øverst og rådgivningsboks', async ({ page }) => {
+test('artikler har byline og rådgivningsboks', async ({ page }) => {
   await page.goto('/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/');
-  await expect(page.locator('.noticeline')).toContainText('Skrevet med AI, gennemgået af Philip Birkenborg');
-  await expect(page.locator('.rbox')).toContainText('gennemgået af Philip Birkenborg');
-});
-
-test('Philips egen artikel har ingen AI-mærkning', async ({ page }) => {
-  await page.goto('/skrifter/jurist-bygger-dokumentation/');
-  await expect(page.locator('.noticeline')).toHaveCount(0);
+  await expect(page.locator('.noticeline')).toHaveText('Af Philip Birkenborg, jurist');
+  await expect(page.locator('.rbox')).toContainText('Philips rådgivning');
+  await expect(page.locator('body')).not.toContainText('Skrevet med AI');
 });
 
 test('emnefilter på /skrifter filtrerer listen', async ({ page }) => {

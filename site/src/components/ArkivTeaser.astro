@@ -19,12 +19,12 @@ const next = posts.slice(1, 5);
         <span class="when"><time datetime={feat.data.publish_at.toISOString().slice(0, 10)}>{dkDateYear(feat.data.publish_at)}</time><span class="tp">{topic}</span></span>
         <h3>{feat.data.title}</h3>
         <p class="exc">{excerpt}</p>
-        {feat.data.ai_written && <span class="ai">{AI_LABEL}</span>}
+        <span class="ai">{AI_LABEL}</span>
         <span class="go">Læs artiklen →</span>
       </a>
       <ul class="alist ark-next">
         {next.map(p => (
-          <li><a href={postUrl(p)}><span class="when"><time datetime={p.data.publish_at.toISOString().slice(0, 10)}>{dkDateYear(p.data.publish_at)}</time></span><span class="what"><h4>{p.data.title}</h4>{p.data.ai_written && <span class="ai">{AI_LABEL}</span>}</span></a></li>
+          <li><a href={postUrl(p)}><span class="when"><time datetime={p.data.publish_at.toISOString().slice(0, 10)}>{dkDateYear(p.data.publish_at)}</time></span><span class="what"><h4>{p.data.title}</h4><span class="ai">{AI_LABEL}</span></span></a></li>
         ))}
       </ul>
     </div>
