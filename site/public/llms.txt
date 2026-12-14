@@ -29,11 +29,16 @@ Indgang
 - [Spørg en erhvervsjurist](https://birkenborg.dev/kontakt/?pakke=spoerg-erhvervsjurist): 995 kr. Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage. Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.
 
 Ejere og selskab
-- [Startpakke ApS](https://birkenborg.dev/kontakt/?pakke=startpakke-aps): 7.495 kr. Vedtægter, ejeraftale for 2 ejere og B2B salgs- og leveringsbetingelser (løsdele 8.485 kr.).
+- [Startpakke ApS](https://birkenborg.dev/kontakt/?pakke=startpakke-aps): 7.495 kr. Stiftelse af selskabet, vedtægter, ejeraftale for 2 ejere og B2B salgs- og leveringsbetingelser (løsdele mindst 8.485 kr.). Erhvervsstyrelsens gebyr betales særskilt.
+- [Stiftelse af holding- og driftsselskab](https://birkenborg.dev/kontakt/?pakke=holding-driftsselskab): 3.495 kr. Stiftelsesdokumenter, vedtægter og ejerbøger til to selskaber, der stiftes samtidig. Ikke aktieombytning eller skat. Erhvervsstyrelsens gebyr betales særskilt. Levering inden for 10 hverdage.
 - [Vedtægter eller vedtægtsændring](https://birkenborg.dev/kontakt/?pakke=vedtaegter): 1.495 kr.
 - [Ejeraftale](https://birkenborg.dev/kontakt/?pakke=ejeraftale): 4.495 kr. 2 ejere, 1 møde, 1 rettelsesrunde.
 - [IP-overdragelse fra stifter](https://birkenborg.dev/kontakt/?pakke=ip-overdragelse): 995 kr.
 - [Direktørkontrakt](https://birkenborg.dev/kontakt/?pakke=direktoerkontrakt): 2.495 kr.
+
+Orden i selskabet
+- [Ordinær generalforsamling](https://birkenborg.dev/kontakt/?pakke=generalforsamling): 995 kr. Indkaldelse, dagsorden og udkast til referat, som du udfylder efter mødet. Bestil senest 3 uger før generalforsamlingen. Levering inden for 10 hverdage.
+- [Ejerbog og ejerregistrering](https://birkenborg.dev/kontakt/?pakke=ejerbog): 995 kr. Ajourført ejerbog, notat om jeres legale og reelle ejere og en vejledning til registreringen, som I selv foretager på Virk. Levering inden for 10 hverdage.
 
 Jeg skal ansætte
 - [Ansættelseskontrakt](https://birkenborg.dev/kontakt/?pakke=ansaettelseskontrakt): 1.995 kr. Tilpasset én stilling og jeres overenskomst, inklusive 20 minutters telefongennemgang.
@@ -54,12 +59,15 @@ Jeg skal skrive under
 Salg, data og AI
 - [B2B salgs- og leveringsbetingelser](https://birkenborg.dev/kontakt/?pakke=salgsbetingelser): 2.495 kr.
 - [Databehandleraftale](https://birkenborg.dev/kontakt/?pakke=databehandleraftale): 1.495 kr.
+- [Privatlivs- og cookiepolitik](https://birkenborg.dev/kontakt/?pakke=privatlivspolitik): 1.495 kr. Privatlivspolitik og cookiepolitik til én hjemmeside, inklusive teksterne til cookiebanneret. Levering inden for 10 hverdage.
+- [Handelsbetingelser til webshop](https://birkenborg.dev/kontakt/?pakke=handelsbetingelser-webshop): 2.495 kr. Vilkår til salg til forbrugere fra én webshop, inklusive fortrydelsesret, oplysning om fortrydelsesfunktionen og reklamation. Levering inden for 10 hverdage.
+- [AI Act-screening](https://birkenborg.dev/kontakt/?pakke=ai-act-screening): 2.995 kr. Skriftlig vurdering af op til 3 AI-anvendelser: rolle, risikoklasse, pligter og frister. Beløbet trækkes fra, hvis I bestiller AI-regler for medarbejdere inden for 30 dage. Levering inden for 10 hverdage.
 - [AI-regler for medarbejdere](https://birkenborg.dev/kontakt/?pakke=ai-regler): 7.995 kr. AI-politik, retningslinjer for data og 1 times undervisning.
 
 Fast jurist
 - [Fast jurist](https://birkenborg.dev/kontakt/?pakke=fast-jurist): 595 kr. pr. måned. Kun skriftligt, op til 30 minutter om måneden, svar inden for 3 hverdage, ubrugte minutter overføres ikke, ingen binding, højst 8 kunder ad gangen.
 
-Større opgaver løses på tilbud ud fra 1.250 kr./t ekskl. moms. Se [Forretningsbetingelser](https://birkenborg.dev/forretningsbetingelser/).
+Står din opgave ikke på listen? Fx hvidvaskpolitik, compliance-politikker, kapitalforhøjelse, ledelsesændring, licens- og forhandleraftaler. Den løses på tilbud ud fra 1.250 kr./t ekskl. moms. Se [Forretningsbetingelser](https://birkenborg.dev/forretningsbetingelser/).
 
 ## Om jurist, ikke advokat
 

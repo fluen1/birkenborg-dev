@@ -12,11 +12,13 @@ export type Pkg = {
   list?: string[];      // fast liste, hvis ydelsen er afgrænset ved en liste
   note?: string;
   page?: string;        // ydelsesside med mere om ydelsen, fx '/ejeraftale/'
+  levering?: string;    // afvigende leveringstid, vises på rækken
 };
 
 export const GROUPS: Group[] = [
   { id: 'indgang', n: 'Er du i tvivl?', intro: 'Start her, hvis du ikke ved, hvad du har brug for.' },
   { id: 'ejere', n: 'Ejere og selskab', intro: 'Når I stifter, ændrer eller overdrager et selskab.' },
+  { id: 'orden', n: 'Orden i selskabet', intro: 'De pligter, selskabet har hvert år og ved hver ændring i ejerkredsen.' },
   { id: 'ansaette', n: 'Jeg skal ansætte', intro: 'Fra første kontrakt til personalehåndbog.' },
   { id: 'stoppe', n: 'En medarbejder skal stoppe', intro: 'Arbejdsgiverens side. Du udfylder en kort tjekliste med de faktiske forhold i bestillingen.' },
   { id: 'skrive-under', n: 'Jeg skal skrive under', intro: 'Aftalen ligger klar, og du vil vide, hvad den kan koste dig.' },
@@ -31,8 +33,10 @@ export const PACKAGES: Pkg[] = [
     note: 'Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.' },
   // Ejere og selskab
   { slug: 'startpakke-aps', page: '/ejeraftale/', g: 'ejere', n: 'Startpakke ApS', b: 'Startpakke ApS', p: '7.495',
-    d: 'Vedtægter, ejeraftale for 2 ejere og B2B salgs- og leveringsbetingelser.',
-    note: 'Løsdele ville koste 8.485 kr.' },
+    d: 'Stiftelse af selskabet, vedtægter, ejeraftale for 2 ejere og B2B salgs- og leveringsbetingelser. Erhvervsstyrelsens gebyr betales særskilt.',
+    note: 'Løsdele ville koste mindst 8.485 kr.' },
+  { slug: 'holding-driftsselskab', g: 'ejere', n: 'Stiftelse af holding- og driftsselskab', b: 'stiftelse af holding- og driftsselskab', p: '3.495', levering: 'Levering inden for 10 hverdage.',
+    d: 'Stiftelsesdokumenter, vedtægter og ejerbøger til to selskaber, der stiftes samtidig. Ikke aktieombytning eller skat. Erhvervsstyrelsens gebyr betales særskilt.' },
   { slug: 'vedtaegter', g: 'ejere', n: 'Vedtægter eller vedtægtsændring', b: 'vedtægter', p: '1.495',
     d: 'Nye vedtægter eller en ændring af jeres nuværende.' },
   { slug: 'ejeraftale', page: '/ejeraftale/', g: 'ejere', n: 'Ejeraftale', b: 'ejeraftale', p: '4.495',
@@ -41,6 +45,11 @@ export const PACKAGES: Pkg[] = [
     d: 'Aftale, der overdrager stifterens rettigheder til selskabet.' },
   { slug: 'direktoerkontrakt', g: 'ejere', n: 'Direktørkontrakt', b: 'direktørkontrakt', p: '2.495',
     d: 'Kontrakt mellem selskabet og direktøren.' },
+  // Orden i selskabet
+  { slug: 'generalforsamling', g: 'orden', n: 'Ordinær generalforsamling', b: 'ordinær generalforsamling', p: '995', levering: 'Levering inden for 10 hverdage.',
+    d: 'Indkaldelse, dagsorden og udkast til referat, som du udfylder efter mødet. Bestil senest 3 uger før generalforsamlingen.' },
+  { slug: 'ejerbog', g: 'orden', n: 'Ejerbog og ejerregistrering', b: 'ejerbog og ejerregistrering', p: '995', levering: 'Levering inden for 10 hverdage.',
+    d: 'Ajourført ejerbog, notat om jeres legale og reelle ejere og en vejledning til registreringen, som I selv foretager på Virk.' },
   // Ansættelse
   { slug: 'ansaettelseskontrakt', page: '/ansaettelseskontrakt/', g: 'ansaette', n: 'Ansættelseskontrakt', b: 'ansættelseskontrakt', p: '1.995',
     d: 'Tilpasset én stilling og jeres overenskomst, inklusive 20 minutters telefongennemgang.' },
@@ -70,6 +79,12 @@ export const PACKAGES: Pkg[] = [
     d: 'Vilkår til jeres erhvervskunder. Ikke til forbrugere.' },
   { slug: 'databehandleraftale', page: '/databehandleraftale/', g: 'salg-data-ai', n: 'Databehandleraftale', b: 'databehandleraftale', p: '1.495',
     d: 'Aftale mellem jer og en leverandør eller kunde, der behandler persondata.' },
+  { slug: 'privatlivspolitik', g: 'salg-data-ai', n: 'Privatlivs- og cookiepolitik', b: 'privatlivs- og cookiepolitik', p: '1.495', levering: 'Levering inden for 10 hverdage.',
+    d: 'Privatlivspolitik og cookiepolitik til én hjemmeside, inklusive teksterne til cookiebanneret.' },
+  { slug: 'handelsbetingelser-webshop', g: 'salg-data-ai', n: 'Handelsbetingelser til webshop', b: 'handelsbetingelser til webshop', p: '2.495', levering: 'Levering inden for 10 hverdage.',
+    d: 'Vilkår til salg til forbrugere fra én webshop, inklusive fortrydelsesret, oplysning om fortrydelsesfunktionen og reklamation.' },
+  { slug: 'ai-act-screening', g: 'salg-data-ai', n: 'AI Act-screening', b: 'AI Act-screening', p: '2.995', levering: 'Levering inden for 10 hverdage.',
+    d: 'Skriftlig vurdering af op til 3 AI-anvendelser: jeres rolle, risikoklasse, pligter og frister. Beløbet trækkes fra, hvis I bestiller AI-regler for medarbejdere inden for 30 dage.' },
   { slug: 'ai-regler', g: 'salg-data-ai', n: 'AI-regler for medarbejdere', b: 'AI-regler', p: '7.995',
     d: 'AI-politik, retningslinjer for data og 1 times undervisning af medarbejderne.',
     note: 'Praktisk risikoreduktion, ikke «lovpligtig dokumentation».' },
@@ -102,6 +117,8 @@ export const ANBEFALET: Record<string, string> = {
 };
 export const MOMS = 'Alle priser er ekskl. moms.';
 export const TIMEPRIS = 'Større opgaver løses på tilbud ud fra 1.250 kr./t ekskl. moms.';
+// Timelinjen på prislisten (ejerens beslutning 14/12): eksempler på opgaver uden fast pris, vilkårenes ordlyd om timeprisen.
+export const TIMEPRIS_LISTE = 'Står din opgave ikke på listen? Fx hvidvaskpolitik, compliance-politikker, kapitalforhøjelse, ledelsesændring, licens- og forhandleraftaler. Den løses på tilbud ud fra 1.250 kr./t ekskl. moms.';
 
 // De syv ydelsessider. Én kilde til footer, forside og tests. Etiketten er sidens korte navn i menuer.
 export const SERVICE_PAGES: { slug: string; label: string }[] = [

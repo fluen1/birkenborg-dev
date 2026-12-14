@@ -1,7 +1,7 @@
 ---
 // Ydelsesmenuen som rækker, grupperet efter situation. Alle priser er faste og ekskl. moms (nævnes én gang øverst på siden).
 // Hver ydelse har en CTA «Bestil …» til /kontakt/?pakke=<slug>.
-import { GROUPS, inGroup, priceOf, RAMMER, ANBEFALET, MOMS, TIMEPRIS } from '../lib/packages';
+import { GROUPS, inGroup, priceOf, RAMMER, ANBEFALET, MOMS, TIMEPRIS_LISTE } from '../lib/packages';
 interface Props { groups?: string[]; rammer?: boolean; tilbud?: boolean; moms?: boolean }
 const { groups = GROUPS.map(g => g.id), rammer = true, tilbud = true, moms = true } = Astro.props;
 const shown = GROUPS.filter(g => groups.includes(g.id));
@@ -27,8 +27,8 @@ const shown = GROUPS.filter(g => groups.includes(g.id));
           <div class="pw-main">
             <h4>{p.n}{ANBEFALET[g.id] === p.slug && <span class="rec-tag">Anbefalet</span>}</h4>
             <p class="pd">{p.d}</p>
-            {(p.list || p.note) && (
-              <p class="pn">{p.list ? p.list.join(' · ') : ''}{p.list && p.note ? ' ' : ''}{p.note ?? ''}</p>
+            {(p.list || p.note || p.levering) && (
+              <p class="pn">{p.list ? p.list.join(' · ') : ''}{p.list && p.note ? ' ' : ''}{p.note ?? ''}{p.levering && (p.list || p.note) ? ' ' : ''}{p.levering ?? ''}</p>
             )}
             {p.page && <a class="go" href={p.page} aria-label={`Læs mere om ${p.n.toLowerCase()}`}>Læs mere →</a>}
           </div>
@@ -41,6 +41,6 @@ const shown = GROUPS.filter(g => groups.includes(g.id));
 ))}
 {tilbud && (
   <div class="pfoot2">
-    <p class="price-note">Kun for virksomheder · {MOMS}{' '}{TIMEPRIS}{' '}<a href="/forretningsbetingelser/">Forretningsbetingelser</a></p>
+    <p class="price-note">Kun for virksomheder · {MOMS}{' '}{TIMEPRIS_LISTE}{' '}<a href="/forretningsbetingelser/">Forretningsbetingelser</a></p>
   </div>
 )}
