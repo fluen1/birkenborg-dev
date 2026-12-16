@@ -17,6 +17,17 @@ export function postLastmods(postsDir, siteUrl = 'https://birkenborg.dev') {
   return map;
 }
 
+// Lægger sidernes lastmod (fra site/src/data/page-lastmod.json, genereret af scripts/gen-page-lastmod.mjs ud fra git)
+// oven på skrifternes. Skrifter-oversigten får datoen på det nyeste skrift.
+export function pageLastmods(posts, jsonPath, siteUrl = 'https://birkenborg.dev') {
+  const map = new Map(posts);
+  const pages = fs.existsSync(jsonPath) ? JSON.parse(fs.readFileSync(jsonPath, 'utf8')) : {};
+  for (const [url, d] of Object.entries(pages)) if (!map.has(url)) map.set(url, d);
+  const dates = [...posts.values()].sort();
+  if (dates.length) map.set(`${siteUrl}/skrifter/`, dates[dates.length - 1]);
+  return map;
+}
+
 // Sider, der ikke skal indekseres, og derfor heller ikke stå i sitemap.
 export const NOINDEX_PATHS = ['/undersoegelse', '/chat/', '/hq/', '/ai-tjek/'];
 export const sitemapFilter = (page) => !NOINDEX_PATHS.some((p) => new URL(page).pathname.startsWith(p));
