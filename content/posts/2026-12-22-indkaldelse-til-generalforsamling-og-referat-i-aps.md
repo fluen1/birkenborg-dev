@@ -29,17 +29,17 @@ Mødet holdes som udgangspunkt på selskabets hjemsted, medmindre vedtægterne p
 
 ## Indkaldelsen: tidligst 4 uger og senest 2 uger før
 
-Indkaldelsen skal foretages tidligst 4 uger og, medmindre vedtægterne foreskriver en længere frist, senest 2 uger før generalforsamlingen (§ 94, stk. 1). Det giver et vindue på to uger, hvor indkaldelsen er rettidig. Tjek vedtægterne, for mange har en længere frist, for eksempel 3 eller 4 uger.
+Indkaldelsen skal foretages tidligst 4 uger og, medmindre vedtægterne foreskriver en længere frist, senest 2 uger før generalforsamlingen (§ 94, stk. 1). Det giver et vindue på to uger, hvor indkaldelsen er rettidig. Tjek vedtægterne, for de kan foreskrive en længere frist, for eksempel 3 uger.
 
 Indkaldelsen skal ske efter vedtægternes bestemmelser (§ 95, stk. 1). Det betyder, at det er vedtægterne, der afgør, om den sendes som brev, som e-mail eller på anden måde. Generalforsamlingen kan beslutte, at indkaldelsen sker via selskabets hjemmeside, men det skal optages i vedtægterne (§ 95, stk. 2).
 
 ## Hvad der skal stå i indkaldelsen
 
-Indkaldelsen skal angive tid og sted for generalforsamlingen og en dagsorden, hvoraf det fremgår, hvilke anliggender der skal behandles (§ 96, stk. 1). Skal der behandles forslag til vedtægtsændringer, skal forslagets væsentligste indhold stå i indkaldelsen. Kræver ændringen enighed hos alle eller 9/10 af stemmerne, skal indkaldelsen indeholde forslagets fulde ordlyd (§ 96, stk. 2, jf. § 107).
+Indkaldelsen skal angive tid og sted for generalforsamlingen og en dagsorden, hvoraf det fremgår, hvilke anliggender der skal behandles (§ 96, stk. 1). Skal der behandles forslag til vedtægtsændringer, skal forslagets væsentligste indhold stå i indkaldelsen. Øger ændringen kapitalejernes forpligtelser, eller kræver den 9/10 af både de afgivne stemmer og den repræsenterede kapital, skal indkaldelsen indeholde forslagets fulde ordlyd (§ 96, stk. 2, jf. § 107).
 
 Dagsordenen er mere end en høflighed. Sager, der ikke står på dagsordenen, kan kun afgøres, hvis samtlige kapitalejere samtykker. Den ordinære generalforsamling kan dog altid afgøre de sager, der står i § 88, stk. 1, og sager, som vedtægterne henlægger til den (§ 91). Vil du for eksempel have ændret vedtægterne på samme møde, skal punktet på dagsordenen, ellers kræver det samtykke fra alle ejere.
 
-Enhver kapitalejer kan kræve, at et bestemt emne optages på dagsordenen til den ordinære generalforsamling (§ 90, stk. 1). Reglerne om, at kravet skal fremsættes senest 6 uger før mødet, gælder aktieselskaber (§ 90, stk. 2), ikke ApS.
+Enhver kapitalejer kan kræve, at et bestemt emne optages på dagsordenen til den ordinære generalforsamling (§ 90, stk. 1). I et ApS har loven ingen frist for kravet. 6-ugers-reglen i § 90, stk. 2 gælder kun aktieselskaber.
 
 ## Hvornår fristerne kan fraviges
 
@@ -47,7 +47,7 @@ Hvis samtlige kapitalejere er enige, kan beslutninger på generalforsamlingen tr
 
 Selskabet kan også i vedtægterne generelt fravige lovens regler om form og frist. Beslutningen skal være enstemmig og optages i vedtægterne, og generalforsamlingen skal afholdes fysisk, hvis kapitalejere med mere end 10 procent af kapitalen kræver det (§ 76, stk. 3).
 
-Enigheden skal være dokumenteret. Skriv i referatet, at alle kapitalejere var til stede eller repræsenteret, og at de var enige om at se bort fra fristerne.
+Sørg for at dokumentere enigheden. Skriv i referatet, at alle kapitalejere var til stede eller repræsenteret, og at de var enige om at se bort fra fristerne.
 
 ## Dirigent og referat
 
@@ -61,10 +61,10 @@ Et referat bør som minimum vise:
 - hvem der var til stede eller repræsenteret, og hvor mange stemmer de havde
 - hvem der var dirigent
 - at indkaldelsen er sket rettidigt, eller at alle kapitalejere har givet afkald på fristerne
-- hver dagsordenens punkt og den beslutning, der blev truffet, herunder resultatet af afstemningen
+- hvert punkt på dagsordenen og den beslutning, der blev truffet, herunder resultatet af afstemningen
 - dirigentens underskrift
 
-Medmindre loven eller vedtægterne bestemmer andet, afgøres alle anliggender ved simpelt stemmeflertal. Står stemmerne lige, er forslaget ikke vedtaget (§ 105, stk. 1).
+Medmindre loven eller vedtægterne bestemmer andet, afgøres alle anliggender ved simpelt stemmeflertal. Står stemmerne lige, er forslaget ikke vedtaget (§ 105).
 
 ## Hvad en fejl kan koste
 
