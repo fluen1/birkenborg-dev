@@ -11,7 +11,7 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-Misligholdelsesbeføjelser er de retsmidler, du kan bruge, når din modpart ikke opfylder aftalen: krav om opfyldelse, forholdsmæssigt afslag, erstatning og ophævelse. Ved køb af varer står de i købeloven, fx § 21, stk. 1, hvor køberen ved forsinkelse kan forlange levering eller hæve købet, og § 43, stk. 1, hvor køberen ved mangler ved varer bestemt efter art kan hæve, kræve omlevering eller kræve forholdsmæssigt afslag ([lovbekendtgørelse nr. 140 af 17. februar 2014](https://www.retsinformation.dk/eli/lta/2014/140)). Købelovens regler gælder kun, hvis ikke andet er aftalt (§ 1, stk. 1), så det er først og fremmest kontrakten, der afgør, hvilke beføjelser du har, og hvordan du bruger dem.
+Misligholdelsesbeføjelser er de retsmidler, du kan bruge, når din modpart ikke opfylder aftalen: krav om opfyldelse, forholdsmæssigt afslag, erstatning og ophævelse. Ved køb af varer står de i købeloven, fx § 21, stk. 1, hvor køberen ved forsinkelse kan forlange levering eller hæve købet, og § 43, stk. 1, hvor køberen ved mangler ved varer bestemt efter art kan hæve, kræve omlevering eller kræve forholdsmæssigt afslag ([lovbekendtgørelse nr. 1853 af 24. september 2021](https://www.retsinformation.dk/eli/lta/2021/1853)). Købelovens regler gælder kun, hvis ikke andet er aftalt (§ 1, stk. 1), så det er først og fremmest kontrakten, der afgør, hvilke beføjelser du har, og hvordan du bruger dem.
 
 Din samarbejdspartner leverer ikke. Måske er kvaliteten under aftalt niveau, måske er leveringen forsinket for tredje gang, måske er den helt udeblevet. Du vil handle. Godt. Men det næste skridt du tager, bestemmer om du står stærkt, eller har skudt dig selv i foden juridisk.
 

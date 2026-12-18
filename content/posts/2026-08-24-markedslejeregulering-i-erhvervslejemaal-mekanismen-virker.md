@@ -48,7 +48,7 @@ Hvis du sidder som udlejer og overvejer at kræve markedslejeregulering, handler
 
 For det første: hvad er den sandsynlige markedsleje? Det kræver som regel en mæglervurdering, ikke en intern mavefornemmelse. Boligretten vil i en tvist se på sammenligningslejemål, og du skal kunne dokumentere, at det niveau du kræver, faktisk afspejler markedet. En overdreven varsling inviterer til forhandling fra en svag position.
 
-For det andet: kan du varsle korrekt? Det er billigt at få en advokat til at [kvalitetssikre varslet](/raadgivning/). Det er dyrt at varsle forkert og opdage det et halvt år senere.
+For det andet: kan du varsle korrekt? Det er billigt at få en erhvervsjurist til at [kvalitetssikre varslet](/raadgivning/). Det er dyrt at varsle forkert og opdage det et halvt år senere.
 
 For det tredje: er du klar til at køre sagen til boligretten? Markedslejeregulering ender i forhandling langt oftere end i retssag, men din forhandlingsposition afhænger af, om modparten tror, du er villig til at gennemføre kravet. Et varsel uden vilje til at følge op er en tom gestus.
 

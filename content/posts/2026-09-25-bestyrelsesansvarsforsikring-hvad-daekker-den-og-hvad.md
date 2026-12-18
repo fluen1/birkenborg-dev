@@ -11,7 +11,7 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-En bestyrelsesansvarsforsikring dækker det personlige erstatningsansvar, du kan ifalde som medlem af en bestyrelse eller direktion, hvis nogen kræver dig for et tab, de mener, din ledelse har påført dem. Den kaldes også bestyrelsesforsikring, D&O-forsikring, ledelsesansvarsforsikring eller direktions- og bestyrelsesansvarsforsikring. I hovedtræk betaler den erstatningen og udgifterne til advokat og sagsomkostninger, mens bøder, strafbare handlinger og skader voldt med vilje typisk er undtaget.
+En bestyrelsesansvarsforsikring dækker det personlige erstatningsansvar, du kan ifalde som medlem af en bestyrelse eller direktion, hvis nogen kræver dig for et tab, de mener, din ledelse har påført dem. Den kaldes også bestyrelsesforsikring, D&O-forsikring, ledelsesansvarsforsikring eller direktions- og bestyrelsesansvarsforsikring. I hovedtræk betaler den erstatningen og udgifter til juridisk bistand og sagsomkostninger, mens bøder, strafbare handlinger og skader voldt med vilje typisk er undtaget.
 
 Du er blevet tilbudt en bestyrelsespost. Måske i et vækstselskab, måske i en koncerngren, måske i en forening med en omsætning der retfærdiggør professionel governance. Du har sagt ja, eller overvejer det, og nogen har beroliget dig med, at "selskabet har en D&O-forsikring". Fint. Men har du set policen? Ved du, hvad den dækker? Og vigtigere: ved du, hvad den undtager?
 
@@ -23,7 +23,7 @@ D&O står for Directors & Officers, og forsikringen dækker det personlige ersta
 
 Det lyder trygt. Og det er det ofte, men kun hvis du forstår de tre lag, de fleste D&O-policer er bygget op omkring.
 
-Det første lag, Side A, dækker dig direkte, når selskabet ikke kan eller vil holde dig skadesløs. Det er din livline i en konkurs, hvor selskabet per definition ikke har midler til at betale dine advokatomkostninger eller et eventuelt erstatningskrav. Det andet lag, Side B, refunderer selskabet de udgifter, det har afholdt for at holde dig skadesløs. Og det tredje lag, Side C, dækker selskabet selv mod visse krav, typisk værdipapirretlige. Side C findes ikke i alle policer, og den er mest relevant for børsnoterede selskaber.
+Det første lag, Side A, dækker dig direkte, når selskabet ikke kan eller vil holde dig skadesløs. Det er din livline i en konkurs, hvor selskabet per definition ikke har midler til at betale dine omkostninger til juridisk bistand eller et eventuelt erstatningskrav. Det andet lag, Side B, refunderer selskabet de udgifter, det har afholdt for at holde dig skadesløs. Og det tredje lag, Side C, dækker selskabet selv mod visse krav, typisk værdipapirretlige. Side C findes ikke i alle policer, og den er mest relevant for børsnoterede selskaber.
 
 Hvis du sidder i en unoteret virksomhed, er det Side A, du skal fokusere på. Det er den, der beskytter dig personligt, når det virkelig brænder på.
 
@@ -43,7 +43,7 @@ Tidligere kendte forhold — altså krav eller omstændigheder du kendte til, da
 
 ## Forsikringssummen er en delt ressource
 
-Et punkt, der fortjener sin egen overskrift: forsikringssummen er næsten altid en samlet pulje for alle forsikrede under policen. Det betyder, at hvis direktionen brænder igennem summen med et stort krav og dyre advokater, kan der være meget lidt tilbage til bestyrelsen, eller omvendt. Og hvis policen også har Side C-dækning, konkurrerer selskabet selv med dig om de samme midler.
+Et punkt, der fortjener sin egen overskrift: forsikringssummen er næsten altid en samlet pulje for alle forsikrede under policen. Det betyder, at hvis direktionen brænder igennem summen med et stort krav og dyr juridisk bistand, kan der være meget lidt tilbage til bestyrelsen, eller omvendt. Og hvis policen også har Side C-dækning, konkurrerer selskabet selv med dig om de samme midler.
 
 Det er ikke teoretisk. I større sager kan forsvarsomkostningerne alene æde en betydelig del af forsikringssummen, før der overhovedet er faldet dom eller forlig. Spørg til forsikringssummens størrelse, og spørg om der er en separat sublimit eller en selvstændig Side A-dækning, der ikke kan tømmes af andre krav. Det er en af de vigtigste beskyttelsesmekanismer, du kan bede om.
 
@@ -63,11 +63,11 @@ Det sidste spørgsmål lyder banalt. Men en forsikring, der er opsagt på grund 
 
 ## Hvad koster en bestyrelsesansvarsforsikring?
 
-Der er ingen fast pris, og de offentlige produktark fra fx If og Tryg angiver ingen. Prisen sættes ud fra de oplysninger, forsikringsselskabet beder om, når forsikringen tegnes, og de oplysninger viser, hvad prisen afhænger af.
+Der er ingen fast pris. Produktarkene fra fx If og Tryg oplyser ingen pris. Ved tegning beder selskaberne om fx de oplysninger, der står nedenfor.
 
 For en virksomhed beder If om virksomhedens aktiviteter og omsætningen fordelt på aktiviteter og geografi. I forsikringsperioden skal If have besked om ændringer, der kan påvirke risikoen, fx væsentlige ændringer i ejerstrukturen, ekstraordinære ændringer i direktion eller bestyrelse, konkurs, likvidation eller børsintroduktion ([Ifs produktark for direktions- og bestyrelsesansvar](https://www.if.dk/globalassets/dk/files/erhverv/ipid/2026/direktions--og-bestyrelsesansvar-ipid.pdf)). For en forening er det antallet af medlemmer, og for en boligforening antallet af bruttoetagekvadratmeter, der skal oplyses ([Ifs produktark for bestyrelsesansvar](https://www.if.dk/globalassets/dk/files/erhverv/ipid/2026/bestyrelsesansvar-ipid.pdf)).
 
-Dertil kommer forsikringssummen, som I selv vælger. Tryg skriver, at du vælger den dækningssum, der matcher virksomhedens behov ([Trygs faktaark om bestyrelses- og direktionsansvar](https://frivillignet.hjerteforeningen.dk/wp-content/uploads/2024/10/fakta-bestyrelses-og-direktionsansvar.pdf)). Vil du have en pris, skal du altså bede om et tilbud med de oplysninger klar, og helst fra mere end ét selskab, så du kan sammenligne både pris, sum og undtagelser.
+Dertil kommer forsikringssummen, som I selv vælger. Ifølge et faktaark fra Tryg fra 2021 vælger du den dækningssum, der matcher virksomhedens behov ([Trygs faktaark om bestyrelses- og direktionsansvar (2021)](https://frivillignet.hjerteforeningen.dk/wp-content/uploads/2024/10/fakta-bestyrelses-og-direktionsansvar.pdf)). Vil du have en pris, skal du altså bede om et tilbud med de oplysninger klar, og helst fra mere end ét selskab, så du kan sammenligne både pris, sum og undtagelser.
 
 ## Bestyrelsesansvarsforsikring i foreninger og grundejerforeninger
 
@@ -75,21 +75,21 @@ Sidder du ulønnet i bestyrelsen for en forening, en grundejerforening eller en 
 
 I et aktie- eller anpartsselskab står ansvaret i selskabslovens § 361, stk. 1: medlemmer af ledelsen, der under udførelsen af deres hverv forsætligt eller uagtsomt har tilføjet selskabet skade, skal erstatte den, og det samme gælder skade tilføjet kapitalejere eller tredjemand. Erstatningen kan nedsættes, når det findes rimeligt under hensyn til skyldgraden, skadens størrelse og omstændighederne i øvrigt (§ 363, stk. 1). Du kan læse mere om, hvordan det ansvar skærpes, når et selskab er i krise, i artiklen om [ledelsesansvar ved konkurs](/skrifter/ledelsesansvar-ved-konkurs-hvornaar-videre-drift-bliver-din/).
 
-Foreninger er ikke omfattet af selskabsloven, som kun gælder for aktie- og anpartsselskaber (selskabslovens § 1, stk. 1, [lovbekendtgørelse nr. 331 af 20. marts 2025](https://www.retsinformation.dk/eli/lta/2025/331) med senere ændringer). En forening eller grundejerforening, der ikke driver erhverv, er heller ikke omfattet af erhvervsvirksomhedsloven, som kun gælder for virksomheder, der fremmer deltagernes økonomiske interesser gennem erhvervsdrift (erhvervsvirksomhedslovens § 1, stk. 1, [lovbekendtgørelse nr. 330 af 20. marts 2025](https://www.retsinformation.dk/eli/lta/2025/330)). For bestyrelsen i sådan en forening gælder i stedet dansk rets almindelige, ulovbestemte culparegel: du kan blive erstatningsansvarlig, hvis du forsætligt eller uagtsomt har påført foreningen, medlemmerne eller andre et tab.
+Foreninger er ikke omfattet af selskabsloven, som kun gælder for aktie- og anpartsselskaber (selskabslovens § 1, stk. 1, [lovbekendtgørelse nr. 331 af 20. marts 2025](https://www.retsinformation.dk/eli/lta/2025/331) med senere ændringer). En forening eller grundejerforening, der ikke driver erhverv, er heller ikke omfattet af erhvervsvirksomhedsloven, som kun gælder for virksomheder, der fremmer deltagernes økonomiske interesser gennem erhvervsdrift (erhvervsvirksomhedslovens § 1, stk. 1, [LBK nr. 639 af 2. juli 2026](https://www.retsinformation.dk/eli/lta/2026/639)). For bestyrelsen i sådan en forening gælder i stedet dansk rets almindelige, ulovbestemte culparegel: du kan blive erstatningsansvarlig, hvis du forsætligt eller uagtsomt har påført foreningen, medlemmerne eller andre et tab.
 
-At arbejdet er frivilligt, fjerner ikke ansvaret, og dine private forsikringer dækker det ikke. Tryg skriver i sit faktaark, at et frivilligt eller ulønnet bestyrelsesmedlems personlige ansvar ikke er dækket gennem de private forsikringer, og anbefaler, at ulønnede bestyrelser sikrer ansvaret på samme måde som professionelle. Der findes også særlige produkter til foreninger. Ifs bestyrelsesansvarsforsikring er fx beregnet til ikke-erhvervsdrivende foreninger og boligforeninger, dækker både bestyrelsen og forretningsføreren og gælder i Danmark.
+At arbejdet er frivilligt, fjerner ikke ansvaret, og dine private forsikringer dækker det ikke. Ifølge et faktaark fra Tryg fra 2021 er et frivilligt eller ulønnet bestyrelsesmedlems personlige ansvar ikke dækket gennem de private forsikringer, og Tryg anbefaler, at ulønnede bestyrelser sikrer ansvaret på samme måde som professionelle. Der findes også særlige produkter til foreninger. Ifs bestyrelsesansvarsforsikring er fx beregnet til ikke-erhvervsdrivende foreninger og boligforeninger, dækker både bestyrelsen og forretningsføreren og gælder i Danmark.
 
 For ejerforeninger er der en konkret regel. Står jeres ejerforening på normalvedtægten, skal der tegnes bestyrelsesansvarsforsikring, medmindre et flertal på generalforsamlingen bestemmer andet (§ 16, stk. 4, i [bekendtgørelse nr. 1738 af 29. november 2020 om normalvedtægt for ejerforeninger](https://www.retsinformation.dk/eli/lta/2020/1738)). Grundejerforeninger er ikke omfattet af den normalvedtægt. Her er det foreningens egen vedtægt og generalforsamlingen, der afgør, om forsikringen skal tegnes.
 
 ## Sådan tegnes en bestyrelsesansvarsforsikring
 
-Det er selskabet eller foreningen, der tegner forsikringen og står som forsikringstager i policen. Bestyrelses- og direktionsmedlemmerne er de sikrede. Ifs produktark beskriver det sådan, at forsikringen dækker de sikredes ansvar for fejl og forsømmelser i den virksomhed, der er nævnt som forsikringstager. Hos Tryg er alle medlemmer af bestyrelse, direktion og repræsentantskab dækket, og det samme er medarbejdere, der kan pådrage sig et personligt ledelsesansvar, og både tidligere, nuværende og kommende medlemmer er omfattet.
+Typisk er det selskabet eller foreningen, der tegner forsikringen og står som forsikringstager i policen. Bestyrelses- og direktionsmedlemmerne er de sikrede. Ifs produktark beskriver det sådan, at forsikringen dækker de sikredes ansvar for fejl og forsømmelser i den virksomhed, der er nævnt som forsikringstager. Ifølge et faktaark fra Tryg fra 2021 er alle medlemmer af bestyrelse, direktion og repræsentantskab dækket, og det samme er medarbejdere, der kan pådrage sig et personligt ledelsesansvar, og både tidligere, nuværende og kommende medlemmer er omfattet.
 
 Ved tegningen skal forsikringstageren give forsikringsselskabet korrekte oplysninger og i forsikringsperioden give besked om ændringer. For en virksomhed er det som nævnt aktiviteter og omsætning, for en forening antallet af medlemmer. Hos If gælder forsikringen et år ad gangen fra ikrafttrædelsen, medmindre andet står i aftalen, og præmien betales forud. Betales den ikke, ophører forsikringen, hvis den ikke er betalt 21 dage efter betalingspåmindelsen. Det er derfor, spørgsmålet om betalt præmie hører med på listen ovenfor.
 
 Når I indhenter tilbud, er tre ting værd at sammenligne ud over prisen. Den første er forsikringssummen. Den anden er den geografiske dækning: Ifs produkt til virksomheder dækker fx hele verden undtagen USA og Canada. Den tredje er undtagelserne. Ifs produktark nævner blandt andet forsæt og grov uagtsomhed, indbyrdes ansvar mellem de sikrede og krav fra aktionærer eller andelshavere med en ejerandel over 20 %. Den sidste undtagelse er vigtig i et ejerledet selskab, hvor hovedaktionæren også sidder i bestyrelsen.
 
-Vil du have policen gennemgået, før du siger ja til en bestyrelsespost, eller før selskabet fornyer den, kan det være en del af min [juridiske rådgivning til virksomheder](/juridisk-raadgivning/). Jeg er jurist, ikke advokat.
+Vil du have policen gennemgået, før du siger ja til en bestyrelsespost, eller før selskabet fornyer den, kan det være en del af min [juridiske rådgivning til virksomheder](/juridisk-raadgivning/). Jeg er erhvervsjurist, ikke advokat.
 
 ## Det, forsikringen ikke kan erstatte
 
@@ -103,7 +103,7 @@ Den samtale, hvor nogen siger "bare rolig, vi har en D&O", er den samtale, hvor 
 
 ### Hvad dækker en bestyrelsesansvarsforsikring?
 
-Den dækker dit personlige erstatningsansvar for formuetab, som du kan pådrage dig ved fejl eller forsømmelser i dit arbejde som bestyrelses- eller direktionsmedlem, og typisk også udgifter til advokat og sagsomkostninger. Bøder og strafbare handlinger er typisk undtaget.
+Den dækker dit personlige erstatningsansvar for formuetab, som du kan pådrage dig ved fejl eller forsømmelser i dit arbejde som bestyrelses- eller direktionsmedlem, og typisk også udgifter til juridisk bistand og sagsomkostninger. Bøder og strafbare handlinger er typisk undtaget.
 
 ### Er bestyrelsesforsikring og D&O-forsikring det samme?
 
@@ -111,7 +111,7 @@ Ja, i daglig tale. Bestyrelsesforsikring, D&O-forsikring, ledelsesansvarsforsikr
 
 ### Hvad koster en bestyrelsesansvarsforsikring?
 
-Der er ingen fast pris. Prisen afhænger af de oplysninger, forsikringsselskabet beder om, fx virksomhedens aktiviteter og omsætning eller foreningens antal medlemmer, og af den forsikringssum, I vælger. Bed om tilbud fra flere selskaber.
+Der er ingen fast pris. Produktarkene oplyser ingen pris. Ved tegning beder selskaberne om fx virksomhedens aktiviteter og omsætning eller foreningens antal medlemmer, og I vælger selv forsikringssummen. Bed om tilbud fra flere selskaber.
 
 ### Skal en forening eller grundejerforening have en bestyrelsesansvarsforsikring?
 
@@ -119,7 +119,7 @@ Frivillige bestyrelsesmedlemmer hæfter personligt efter den almindelige culpare
 
 ### Hvem betaler for en bestyrelsesansvarsforsikring?
 
-Selskabet eller foreningen. Det er forsikringstageren, der tegner forsikringen og betaler præmien, mens bestyrelses- og direktionsmedlemmerne er de sikrede.
+Typisk selskabet eller foreningen. Det er forsikringstageren, der tegner forsikringen og betaler præmien, mens bestyrelses- og direktionsmedlemmerne er de sikrede.
 
 <!-- linkedin:start -->
 

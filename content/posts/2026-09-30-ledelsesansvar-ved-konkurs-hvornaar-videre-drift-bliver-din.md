@@ -48,7 +48,7 @@ Det andet er at dokumentere dine overvejelser. Bestyrelsesprotokoller er ikke ba
 
 Det tredje er at kende dine handlemuligheder. [Rekonstruktion efter konkursloven](/skrifter/rekonstruktion-eller-konkurs-hvornaar-valget-reelt-traeffes/) er én vej. Frivillig likvidation, hvis der stadig er midler til at dække kreditorerne, er en anden. Kontrolleret nedlukning, hvor du stopper med at stifte ny gæld og afvikler ordnet, er en tredje. Ingen af dem er behagelige. Men de er alle bedre end at sidde med et personligt erstatningskrav, der følger dig i årevis.
 
-Og det fjerde. Det ubehagelige: [søg rådgivning tidligt](/raadgivning/). Ikke når kassen er tom, men når du kan se, at den er ved at blive det. En advokat kan ikke redde dig fra en håbløs situation, men kan hjælpe dig med at navigere ud af den uden at forværre dit personlige ansvar.
+Og det fjerde. Det ubehagelige: [søg rådgivning tidligt](/raadgivning/). Ikke når kassen er tom, men når du kan se, at den er ved at blive det. En rådgiver kan ikke redde dig fra en håbløs situation, men kan hjælpe dig med at navigere ud af den uden at forværre dit personlige ansvar.
 
 ## Bestyrelsen er ikke tilskuer
 
