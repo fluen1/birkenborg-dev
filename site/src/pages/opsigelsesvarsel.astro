@@ -10,7 +10,9 @@ const faq = [
   { q: 'Hvornår skal opsigelsen senest komme frem?', a: 'Senest den sidste dag i måneden før varslet begynder at løbe. Kommer en opsigelse med 3 måneders varsel frem den 31. januar, fratræder medarbejderen den 30. april. Kommer den frem den 1. februar, rykker fratrædelsen til den 31. maj.' },
   { q: 'Hvad er opsigelsesvarslet i prøvetiden?', a: 'Er der skriftligt aftalt en prøvetid på højst 3 måneder, kan arbejdsgiveren opsige med 14 dages varsel, så længe fratrædelsen ligger inden for prøvetiden. Fratrædelsen behøver ikke ligge ved en månedsudgang (funktionærlovens § 2, stk. 5). Funktionæren selv har intet lovbestemt varsel i prøvetiden, medmindre kontrakten siger andet (§ 2, stk. 6).' },
   { q: 'Hvilket varsel har funktionæren, når hun eller han selv siger op?', a: 'Funktionæren kan opsige med 1 måneds varsel til fratræden ved udgangen af en måned, uanset hvor længe ansættelsen har varet (funktionærlovens § 2, stk. 6). Et længere varsel skal aftales skriftligt og kræver, at arbejdsgiverens varsel forlænges tilsvarende.' },
-  { q: 'Gælder beregningen for timelønnede?', a: 'Kun hvis medarbejderen er funktionær. Funktionærloven gælder blandt andet for handels- og kontorarbejde, teknisk og klinisk arbejde og arbejdsledere, der er under arbejdsgiverens instruktion og i gennemsnit arbejder mere end 8 timer om ugen. For andre medarbejdere følger varslerne af overenskomsten eller ansættelseskontrakten.' },
+  { q: 'Hvad er opsigelsesvarslet for en timelønnet?', a: 'Det afhænger af, om den timelønnede er funktionær. Lønformen afgør det ikke. Er medarbejderen funktionær, gælder de samme varsler som for andre funktionærer, og beregneren kan bruges (funktionærlovens § 2). Funktionærloven gælder blandt andet for handels- og kontorarbejde, teknisk og klinisk arbejde og arbejdsledere, der er under arbejdsgiverens instruktion og i gennemsnit arbejder mere end 8 timer om ugen (§ 1). For andre medarbejdere følger varslerne af overenskomsten eller ansættelseskontrakten.' },
+  { q: 'Hvad er et forkortet opsigelsesvarsel?', a: 'Ud over prøvetiden er det typisk 120-dages-reglen. Står det i en skriftlig kontrakt, kan arbejdsgiveren opsige en funktionær med 1 måneds varsel til udgangen af en måned, når funktionæren inden for 12 på hinanden følgende måneder har fået løn under sygdom i i alt 120 dage. Opsigelsen skal ske i umiddelbar tilknytning til den 120. sygedag og mens funktionæren stadig er syg (funktionærlovens § 5, stk. 2). Beregneren tager ikke højde for reglen.' },
+  { q: 'Gælder der særlige regler ved opsigelse af medarbejdere over 50 år?', a: 'Ikke i funktionærloven. Varslet og fratrædelsesgodtgørelsen afhænger af ansættelsestiden, ikke af alderen (funktionærlovens §§ 2 og 2 a). Den eneste aldersgrænse i lovens opsigelsesregler er, at godtgørelsen for usaglig opsigelse kan udgøre op til 3 måneders løn, når funktionæren er fyldt 30 år (§ 2 b, stk. 1). Alder må til gengæld ikke indgå, når du vælger, hvem der skal opsiges: forskelsbehandlingsloven forbyder forskelsbehandling på grund af alder ved afskedigelse (§ 1, stk. 1, og § 2, stk. 1). Overenskomsten kan have egne regler.' },
   { q: 'Hvad koster det at få hjælp til opsigelsen?', a: `En opsigelsesskrivelse koster ${skrivelse.p} kr. ekskl. moms. Har du kun et enkelt spørgsmål om varslet, koster Spørg en erhvervsjurist ${spoerg.p} kr. ekskl. moms med svar inden for 2 hverdage.` },
 ];
 ---
@@ -39,7 +41,8 @@ const faq = [
     { href: '/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/', title: 'Bortvisning: grundlaget holder oftere end du tror, processen gør det ikke' },
   ]}
   sources={[
-    { href: 'https://www.retsinformation.dk/eli/lta/2017/1002', title: 'Funktionærloven (LBK nr. 1002 af 24. august 2017), §§ 1, 2, 2 a og 2 b' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2017/1002', title: 'Funktionærloven (LBK nr. 1002 af 24. august 2017), §§ 1, 2, 2 a, 2 b og 5' },
+    { href: 'https://www.retsinformation.dk/eli/lta/2024/399', title: 'Forskelsbehandlingsloven (LBK nr. 399 af 5. april 2024), §§ 1 og 2' },
   ]}
 >
   <Fragment slot="calc">
@@ -106,6 +109,7 @@ const faq = [
   <p>Det mest almindelige fejltrin er at regne ansættelsestiden frem til opsigelsesdagen. Funktionærloven ser på ansættelsestiden ved fratrædelsen, så selve opsigelsesperioden tæller med. Derfor springer varslet allerede, når en funktionær opsiges efter 2 år og 9 måneder: Med 3 måneders varsel når ansættelsen op på 3 år, og så er varslet 4 måneder.</p>
   <p>Varslet løber altid til udgangen af en måned, bortset fra i prøvetiden. Opsigelsen skal være kommet frem til modtageren senest den sidste dag i måneden før varslet begynder. En opsigelse, der kommer frem den 1. i måneden, giver derfor en hel måned ekstra løn.</p>
   <p>Kontrakten kan give funktionæren bedre vilkår end loven, fx et længere varsel, men aldrig dårligere. Står der et længere varsel i kontrakten, er det det, der gælder.</p>
+  <p>Et forkortet opsigelsesvarsel på 1 måned kan bruges ved langvarig sygdom, hvis det er aftalt skriftligt i kontrakten (funktionærlovens § 5, stk. 2). Betingelserne står under <a href="/opsigelse-af-medarbejder/#120-dage">120-dages-reglen</a> på siden om opsigelse af medarbejder.</p>
 
   <h2 id="eksempler">Tre eksempler</h2>
   <ul>
