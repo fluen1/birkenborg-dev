@@ -1,9 +1,9 @@
 ---
 title: "Bogføringsloven: kravene til små virksomheder"
 slug: bogfoeringsloven
-publish_at: 2026-12-18T09:01:00+01:00
+publish_at: 2026-12-18T17:01:00+01:00
 ai_written: false
-status: draft
+status: published
 tags: ["selskabsret", "bogføringsloven", "digital bogføring", "ledelsesansvar", "ApS"]
 excerpt: "Bogføringsloven gælder for alle ApS fra stiftelsen. Her er pligterne, fristerne for digital bogføring, ledelsens ansvar og bøderne, hvis det går galt."
 privacy_flag: false
@@ -41,9 +41,9 @@ Kravet er sat i kraft i etaper:
 
 - **Pligt til årsrapport, fx et ApS, med registreret standardsystem:** fra første regnskabsår, der begyndte 1. juli 2024 eller senere (bekendtgørelse nr. 1342 af 24. november 2023, § 1, stk. 1, nr. 1).
 - **Pligt til årsrapport med ikke-registreret system:** fra første regnskabsår, der begyndte 1. januar 2025 eller senere (samme bekendtgørelse, § 1, stk. 1, nr. 2).
-- **Uden pligt til årsrapport, fx en personligt ejet virksomhed, med nettoomsætning over 300.000 kr. i 2 indkomstår i træk:** fra førstkommende regnskabsår efter 1. januar 2026 (bekendtgørelse nr. 297 af 20. marts 2025, § 1, stk. 1, nr. 1, og § 2).
+- **Uden pligt til årsrapport, fx en personligt ejet virksomhed, med nettoomsætning over 300.000 kr. i 2 indkomstår i træk:** fra det første regnskabsår, der begynder 1. januar 2026 eller senere (bekendtgørelse nr. 297 af 20. marts 2025, § 1, stk. 1, nr. 1, og § 2).
 
-Pr. december 2026 skal et ApS altså bogføre digitalt, også et nystiftet. Ved indberetning af årsrapporten skal selskabet ifølge Erhvervsstyrelsens vejledning oplyse, hvilket system det bruger.
+Pr. december 2026 skal et ApS altså bogføre digitalt, også et nystiftet fra første dag. Ved indberetning af årsrapporten skal selskabet ifølge Erhvervsstyrelsens vejledning oplyse, hvilket system det bruger.
 
 ## Ledelsens ansvar og bøder
 

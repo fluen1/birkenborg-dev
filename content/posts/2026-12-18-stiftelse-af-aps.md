@@ -1,9 +1,9 @@
 ---
 title: "Stiftelse af ApS: krav, dokumenter og pris"
 slug: stiftelse-af-aps
-publish_at: 2026-12-18T09:01:00+01:00
+publish_at: 2026-12-18T17:01:00+01:00
 ai_written: false
-status: draft
+status: published
 tags: ["selskabsret", "stiftelse", "ApS", "anpartsselskab", "selskabskapital"]
 excerpt: "Et ApS kræver 20.000 kr. i kapital, et stiftelsesdokument med vedtægter og registrering hos Erhvervsstyrelsen inden 2 uger. Her er krav, papirer og pris."
 privacy_flag: false
@@ -19,7 +19,7 @@ Et ApS kan stiftes af én eller flere stiftere (selskabsloven § 24, stk. 1). En
 Fire ting skal være på plads:
 
 - Stifterne har underskrevet et stiftelsesdokument, der indeholder selskabets vedtægter (§ 25).
-- Selskabskapitalen er indbetalt til selskabet, senest når selskabet registreres (§ 40, stk. 2).
+- Mindst 25 pct. af selskabskapitalen, dog mindst 20.000 kr., er indbetalt til selskabet, senest når selskabet registreres (§ 33, stk. 1, og § 40, stk. 2).
 - Ledelsen er valgt. Er den ikke valgt ved stiftelsen, skal stifterne holde generalforsamling og vælge den senest 2 uger efter underskrivelsen (§ 39).
 - Selskabet er registreret i Erhvervsstyrelsens it-system eller anmeldt til registrering senest 2 uger efter underskrivelsen (§ 40, stk. 1).
 
@@ -31,7 +31,7 @@ Et anpartsselskab skal have en selskabskapital på mindst 20.000 kr. (§ 4, stk.
 
 Der skal altid være indbetalt 25 procent af selskabskapitalen, dog mindst 20.000 kr. (§ 33, stk. 1). Stifter du med 20.000 kr., skal hele beløbet altså være indbetalt. Stifter du med 100.000 kr., skal mindst 25.000 kr. være indbetalt. Resten kan selskabets ledelse kræve indbetalt med mindst 2 ugers frist (§ 33, stk. 2).
 
-Ved registreringen skal der indsendes bevis for, at kapitalen er indbetalt (§ 40, stk. 2). Ved kontant indbetaling sker det med en erklæring fra et pengeinstitut, en advokat eller en godkendt revisor om, at pengene står på selskabets konto eller på advokatens klientkonto (anmeldelsesbekendtgørelsen § 18, stk. 4).
+Ved registreringen skal der indsendes bevis for, at kapitalen er indbetalt (§ 40, stk. 2). Ved kontant indbetaling sker det med en erklæring fra en kapitalgodkender, fx et pengeinstitut eller en godkendt revisor, om at kapitalen er indsat på selskabets bankkonto (anmeldelsesbekendtgørelsen § 18, stk. 4).
 
 Som ejer hæfter du ikke personligt for selskabets forpligtelser, men kun med dit indskud (§ 1, stk. 2).
 
