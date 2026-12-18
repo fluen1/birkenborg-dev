@@ -30,7 +30,7 @@ const shown = GROUPS.filter(g => groups.includes(g.id));
             {(p.list || p.note || p.levering) && (
               <p class="pn">{p.list ? p.list.join(' · ') : ''}{p.list && p.note ? ' ' : ''}{p.note ?? ''}{p.levering && (p.list || p.note) ? ' ' : ''}{p.levering ?? ''}</p>
             )}
-            {p.page && <a class="go" href={p.page} aria-label={`Læs mere om ${p.n.toLowerCase()}`}>Læs mere →</a>}
+            {p.page && <a class="go" href={p.page}>Læs mere<span class="sr"> om {p.n.toLowerCase()}</span> →</a>}
           </div>
           <p class="pr"><b>{p.p}</b>{' '}<span>{p.unit ?? 'kr.'}</span></p>
           <a class="btn" href={`/kontakt/?pakke=${p.slug}`}>Bestil<span class="sr"> {p.b}</span></a>

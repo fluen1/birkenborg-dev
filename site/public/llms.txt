@@ -15,6 +15,7 @@
 
 - [Ansættelseskontrakt](https://birkenborg.dev/ansaettelseskontrakt/): krav efter ansættelsesbevisloven, funktionær eller timelønnet, klausuler og typiske fejl.
 - [Opsigelse af medarbejder](https://birkenborg.dev/opsigelse-af-medarbejder/): funktionærlovens opsigelsesvarsler i en tabel, 120-dages-reglen og godtgørelse efter § 2 b.
+- [Opsigelsesvarsel for funktionærer](https://birkenborg.dev/opsigelsesvarsel/): gratis beregner af opsigelsesvarsel og fratrædelsesdato efter funktionærloven, med prøvetid og godtgørelse.
 - [Fratrædelsesaftale](https://birkenborg.dev/fratraedelsesaftale/): indhold set fra arbejdsgiverens side, og hvad aftalen ikke kan fravige.
 - [Databehandleraftale](https://birkenborg.dev/databehandleraftale/): krav efter GDPR artikel 28 og Datatilsynets standardkontraktbestemmelser.
 - [Konkurrenceklausul](https://birkenborg.dev/konkurrenceklausul/): betingelser, kompensation og opsigelse efter ansættelsesklausulloven.
@@ -23,9 +24,9 @@
 
 ## Priser (DKK, ekskl. moms, kun virksomheder)
 
-Hver ydelse har en fast pris. Standardrammer: levering inden for 5 hverdage efter betaling og modtaget materiale, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, nye ønsker er tillæg. AI skriver første udkast. Jeg gennemgår og står inde for hvert ord. De første 5 kunder får 20 % rabat mod en udtalelse, vi må bruge på siden.
+Hver ydelse har en fast pris. Standardrammer: levering inden for 5 hverdage efter betaling og modtaget materiale, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, nye ønsker er tillæg. AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.
 
-Indgang
+Er du i tvivl?
 - [Spørg en erhvervsjurist](https://birkenborg.dev/kontakt/?pakke=spoerg-erhvervsjurist): 995 kr. Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage. Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.
 
 Ejere og selskab
@@ -77,16 +78,22 @@ Philip Birkenborg er jurist, cand.merc.jur., ikke advokat. Det betyder blandt an
 
 Mange skrifter er udarbejdet af HQ (et AI-system) og er mærket som ikke gennemgået af Philip. De er generelle og ikke juridisk rådgivning.
 
-- [Kundeklausuler og konkurrenceklausuler](https://birkenborg.dev/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/)
-- [Ansvarsbegrænsning i kontrakter](https://birkenborg.dev/skrifter/ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler/)
-- [Misligholdelse af kontrakt](https://birkenborg.dev/skrifter/misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge/)
-- [Force majeure-klausulen](https://birkenborg.dev/skrifter/force-majeure-klausulen-skrevet-til-den-forrige-krise/)
-- [Er en hensigtserklæring bindende?](https://birkenborg.dev/skrifter/er-en-hensigtserklaering-bindende-hvad-du-faktisk-forpligter/)
-- [Ejeraftale i anpartsselskab](https://birkenborg.dev/skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-paa-plads-foer-du/)
-- [Ledelsesrettens grænser](https://birkenborg.dev/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/)
-- [Bortvisning: grundlaget og processen](https://birkenborg.dev/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/)
-- [Medarbejdere bruger AI-værktøjer: din politik afgør risikoen](https://birkenborg.dev/skrifter/medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det/)
-- [Bestyrelsesansvarsforsikring: hvad dækker den?](https://birkenborg.dev/skrifter/bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad/)
+- [Indkaldelse til generalforsamling og referat i et ApS](https://birkenborg.dev/skrifter/indkaldelse-til-generalforsamling-og-referat-i-aps/): fristerne for indkaldelsen, hvad indkaldelsen og referatet skal indeholde, og hvornår et ApS kan se bort fra fristerne.
+- [Ejerbog, legale og reelle ejere](https://birkenborg.dev/skrifter/ejerbog-legale-og-reelle-ejere-hvad-skal-registreres/): forskellen på ejerbogen, de legale ejere og de reelle ejere, hvad der skal registreres og hvornår, og hvad en fejl kan udløse.
+- [Bestyrelsesansvarsforsikring: hvad dækker den?](https://birkenborg.dev/skrifter/bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad/): hvordan dækningen i en D&O-forsikring er bygget op, de typiske undtagelser og spørgsmålene, et bestyrelsesmedlem bør stille.
+- [Er en hensigtserklæring bindende?](https://birkenborg.dev/skrifter/er-en-hensigtserklaering-bindende-hvad-du-faktisk-forpligter/): hvilke dele af en hensigtserklæring (LOI) der binder, og hvad en eksklusivitetsaftale forpligter dig til.
+- [Ledelsesrettens grænser](https://birkenborg.dev/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/): hvor meget en arbejdsgiver kan ændre i opgaver, arbejdssted og vilkår, før ændringen er væsentlig og svarer til en opsigelse.
+- [Holdingselskab: hvornår giver strukturen mening?](https://birkenborg.dev/skrifter/holdingselskab-hvornaar-giver-strukturen-mening-og-hvornaar/): hvornår et holdingselskab beskytter formue og giver skattemæssig fleksibilitet, og hvornår det mest giver ekstra administration.
+- [Afståelsesret i erhvervslejemål](https://birkenborg.dev/skrifter/afstaaelsesret-i-erhvervslejemaal-dit-lejemaals-skjulte/): hvordan afståelsesretten afgør, om et erhvervslejemål kan følge med ved salg af virksomheden, og hvordan den forhandles ind i lejekontrakten.
+- [Misligholdelse af kontrakt](https://birkenborg.dev/skrifter/misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge/): misligholdelsesbeføjelserne fra reklamation til ophævelse, og hvorfor rækkefølgen har betydning.
+- [Konkurrenceret compliance-program](https://birkenborg.dev/skrifter/konkurrenceret-compliance-program-saadan-bygger-du-et-der/): hvad et konkurrenceretligt compliance-program skal indeholde for at virke i praksis.
+- [W&I-forsikring i virksomhedshandler](https://birkenborg.dev/skrifter/wi-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad/): hvordan en W&I-forsikring flytter garantirisikoen fra sælger til forsikringsselskab, hvad den ikke dækker, og hvornår den kan betale sig.
+- [Ansvarsbegrænsning i kontrakter](https://birkenborg.dev/skrifter/ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler/): beløbsgrænser (caps), fraskrivelse af indirekte tab og undtagelserne, der afgør, om ansvarsbegrænsningen holder.
+- [Kundeklausuler og konkurrenceklausuler](https://birkenborg.dev/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/): gyldighedskravene til kunde- og konkurrenceklausuler og den kompensation, arbejdsgiveren skal betale.
+- [Ejeraftale i anpartsselskab](https://birkenborg.dev/skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-paa-plads-foer-du/): det en ejeraftale i et ApS regulerer ud over vedtægterne, fx fastlåste situationer, exit, good og bad leaver og værdiansættelse.
+- [Force majeure-klausulen](https://birkenborg.dev/skrifter/force-majeure-klausulen-skrevet-til-den-forrige-krise/): hvad en force majeure-klausul dækker, og hvor risikoen lander, når en leverance svigter.
+- [Bortvisning: grundlaget og processen](https://birkenborg.dev/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/): hvordan reaktionstid, dokumentation og proces afgør en bortvisningssag.
+- [Medarbejdere bruger AI-værktøjer](https://birkenborg.dev/skrifter/medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det/): hvordan en AI-politik baseret på ledelsesretten håndterer fortrolighed og ophavsret, når medarbejdere bruger AI-værktøjer.
 
 ## Alle skrifter
 
