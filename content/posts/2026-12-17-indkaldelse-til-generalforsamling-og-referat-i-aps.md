@@ -1,7 +1,7 @@
 ---
 title: "Indkaldelse til generalforsamling og referat i et ApS: fristerne, indholdet og protokollen"
 slug: indkaldelse-til-generalforsamling-og-referat-i-aps
-publish_at: 2026-12-22T09:01:00+01:00
+publish_at: 2026-12-17T17:01:00+01:00
 ai_written: false
 status: published
 tags: ["selskabsret", "generalforsamling", "indkaldelse", "referat", "ApS"]
