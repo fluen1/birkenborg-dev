@@ -22,7 +22,7 @@ Lad os få terminologien på plads, for "AI-agent" bruges om alt fra en chatbot 
 
 Forskellen fra bare at bruge ChatGPT er orkestreringen. En agent kan trække kontraktudkast fra et dokumentbibliotek, sammenholde dem med en tjekliste, identificere afvigelser og formulere et overblik, i ét flow. Det er ikke magi. Det er en loop med betinget logik, noget der ligner den måde du selv arbejder på, bare uden kaffepauserne.
 
-Det afgørende er at forstå hvad det ikke er: det er ikke en jurist. Det er et ekstremt hurtigt og utrætteligt værktøj der kan behandle tekst, finde mønstre og producere udkast. Kvaliteten af outputtet afhænger fuldstændig af hvor godt du har designet opgaven, valgt din model og struktureret de data agenten arbejder med.
+Det afgørende er at forstå hvad det ikke er: det er ikke en jurist. Det er et ekstremt hurtigt og utrætteligt værktøj der kan behandle tekst, finde mønstre og producere udkast. Kvaliteten af outputtet afhænger fuldstændig af [hvor godt du har designet opgaven](/skrifter/saadan-faar-du-brugbart-juridisk-arbejde-ud-af-en-sprogmodel/), valgt din model og struktureret de data agenten arbejder med.
 
 ## Hvor det virker, og hvor det falder fra hinanden
 
@@ -50,7 +50,7 @@ Hvis du sidder som juridisk chef og overvejer om AI-agenter er noget for din afd
 
 For det første: gevinsterne er reelle, men de er inkrementelle. Ingen agent fjerner behovet for jurister. Det den gør er at flytte tid fra mekanisk tekstbehandling til vurdering og rådgivning, altså det du alligevel helst vil have dine folk til at bruge tiden på.
 
-For det andet: du skal have nogen der kan bygge og vedligeholde. Enten en teknisk kompetent jurist eller et samarbejde mellem jura og IT der fungerer. Hyldeløsninger til juridisk AI findes i stigende grad, men de er generiske og sjældent tilpasset din organisations specifikke behov og risikoprofil. Det er ikke en kritik af produkterne. Det er bare virkeligheden i at juridisk arbejde er kontekstafhængigt.
+For det andet: du skal have [nogen der kan bygge og vedligeholde](/ai-raadgivning/). Enten en teknisk kompetent jurist eller et samarbejde mellem jura og IT der fungerer. Hyldeløsninger til juridisk AI findes i stigende grad, men de er generiske og sjældent tilpasset din organisations specifikke behov og risikoprofil. Det er ikke en kritik af produkterne. Det er bare virkeligheden i at juridisk arbejde er kontekstafhængigt.
 
 For det tredje: start med opgaver der har høj volumen og lav kompleksitet. Kontraktgennemgang mod kendte standarder. NDA-administration. Simpel compliance-screening. Lad være med at starte med det sværeste, mest følsomme arbejde. Det er ikke dér agenter beviser deres værd. Det er dér de beviser deres begrænsninger.
 

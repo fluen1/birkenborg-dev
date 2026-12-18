@@ -14,9 +14,9 @@ Du har brugt tre uger på analysen. Juridisk er sagen klar, risiciene er kortlag
 
 Mandag klokken kvart over ti ringer formanden. Bestyrelsen har udskudt punktet. De nåede ikke igennem materialet. Kan du lave en kortere version til næste møde?
 
-Du har ikke et juridisk problem. Du har et kommunikationsproblem. Og det er dyrere end det lyder, fordi den beslutning der ikke bliver truffet i tide, har sin egen pris, i tabte muligheder, i risici der vokser, i en ledelse der handler uden bestyrelsens mandat fordi godkendelsen aldrig kom.
+Du har ikke et juridisk problem. Du har et kommunikationsproblem. Og det er dyrere end det lyder, fordi den beslutning der ikke bliver truffet i tide, har sin egen pris, i tabte muligheder, i risici der vokser, i en ledelse der [handler uden bestyrelsens mandat](/skrifter/direktionsinstruks-kravet-ingen-taler-om-og-beskyttelsen/) fordi godkendelsen aldrig kom.
 
-Jeg skriver beslutningsoplæg til bestyrelsen jævnligt, og den vigtigste erkendelse er banal: bestyrelsen læser ikke dit oplæg for at lære noget. De læser det for at beslutte noget. Hele dokumentets eksistensberettigelse er at bringe fire til otte travle mennesker fra uvidenhed til kvalificeret ja, nej eller betinget godkendelse på den kortest mulige strækning. Alt der ikke tjener det formål, er støj.
+Jeg [skriver beslutningsoplæg til bestyrelsen](/juridisk-raadgivning/) jævnligt, og den vigtigste erkendelse er banal: bestyrelsen læser ikke dit oplæg for at lære noget. De læser det for at beslutte noget. Hele dokumentets eksistensberettigelse er at bringe fire til otte travle mennesker fra uvidenhed til kvalificeret ja, nej eller betinget godkendelse på den kortest mulige strækning. Alt der ikke tjener det formål, er støj.
 
 ## Bestyrelsens læsesituation: den virkelighed du skriver ind i
 
@@ -42,7 +42,7 @@ En struktur der fungerer i praksis ser typisk sådan ud: Indstilling øverst i d
 
 Her adskiller juristens oplæg sig fra økonomichefens. Din kernekompetence i bestyrelsesrummet er at identificere, kvalificere og kommunikere risiko. Og det er den disciplin de fleste juridiske oplæg håndterer dårligst.
 
-Problemet er todelt. Enten underspiller juristen risikoen for at undgå at sagen bliver bremset, og så har bestyrelsen truffet beslutning på et ufuldstændigt grundlag, med de ledelsesansvarsmæssige konsekvenser det kan medføre. Eller også overspiller juristen risikoen ved at remse enhver tænkelig risiko op uden at graduere dem, og så drukner bestyrelsen i forbehold og kan ikke skelne det alvorlige fra det teoretiske.
+Problemet er todelt. Enten underspiller juristen risikoen for at undgå at sagen bliver bremset, og så har bestyrelsen truffet beslutning på et ufuldstændigt grundlag, med de [ledelsesansvarsmæssige konsekvenser](/skrifter/bestyrelsesansvar-naar-ai-leverer-beslutningsgrundlaget/) det kan medføre. Eller også overspiller juristen risikoen ved at remse enhver tænkelig risiko op uden at graduere dem, og så drukner bestyrelsen i forbehold og kan ikke skelne det alvorlige fra det teoretiske.
 
 Den risikovurdering bestyrelsen kan bruge, har tre dimensioner: Hvad kan gå galt? Hvor sandsynligt er det? Og hvad er konsekvensen hvis det sker? Du behøver ikke et formelt risk matrix med farvekoder, men du skal adressere alle tre spørgsmål for de væsentlige risici.
 

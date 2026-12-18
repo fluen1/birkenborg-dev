@@ -10,7 +10,7 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-En eksklusivaftale med en leverandør kan være det smarteste træk i din indkøbsstrategi. Bedre priser, sikker forsyning, en partner der prioriterer dig. Men den kan også være en tikkende bombe under din virksomhed, hvis den krydser grænsen til en konkurrencebegrænsende aftale. Forskellen er sjældent dramatisk. Den ligger i detaljer, som de fleste SMV'er aldrig tænker over, før nogen banker på døren.
+En [eksklusivaftale med en leverandør](/samarbejdsaftale/) kan være det smarteste træk i din indkøbsstrategi. Bedre priser, sikker forsyning, en partner der prioriterer dig. Men den kan også være en tikkende bombe under din virksomhed, hvis den krydser grænsen til en konkurrencebegrænsende aftale. Forskellen er sjældent dramatisk. Den ligger i detaljer, som de fleste SMV'er aldrig tænker over, før nogen banker på døren.
 
 ## Hvorfor eksklusivitet overhovedet lander på bordet
 
@@ -58,7 +58,7 @@ For det tredje: byg en exit ind. En opsigelsesklausul, der giver begge parter mu
 
 Hvis en eksklusivaftale viser sig at være i strid med konkurrencereglerne, er konsekvenserne ubehagelige. Aftalen, eller den konkurrencebegrænsende del af den, er ugyldig. Det betyder, at du pludselig står uden den beskyttelse, du troede du havde. Derudover kan Konkurrence- og Forbrugerstyrelsen udstede påbud og i grove tilfælde bøder. Og modparter eller konkurrenter, der er blevet lukket ude, kan rejse erstatningskrav.
 
-Den mest oversete risiko er dog den kommercielle. En eksklusivaftale, der binder dig for hårdt, kan koste dig mere end en bøde, hvis markedet ændrer sig, og du sidder fast med en leverandør, der ikke længere er konkurrencedygtig. Konkurrenceretlig compliance og sund forretning peger oftest i samme retning: hold bindingerne stramme nok til at skabe værdi, løse nok til at du kan reagere.
+Den mest oversete risiko er dog den kommercielle. En eksklusivaftale, der binder dig for hårdt, kan koste dig mere end en bøde, [hvis markedet ændrer sig](/skrifter/force-majeure-klausulen-skrevet-til-den-forrige-krise/), og du sidder fast med en leverandør, der ikke længere er konkurrencedygtig. [Konkurrenceretlig compliance](/skrifter/konkurrenceret-compliance-program-saadan-bygger-du-et-der/) og sund forretning peger oftest i samme retning: hold bindingerne stramme nok til at skabe værdi, løse nok til at du kan reagere.
 
 En eksklusivaftale er et af de mest effektive værktøjer i kommerciel kontraktret. Den bliver først farlig, når du glemmer, at den også påvirker dem, der står udenfor. Sørg for at aftalen kan forklares med noget andet end "vi gad ikke have konkurrence", og du er langt det meste af vejen.
 

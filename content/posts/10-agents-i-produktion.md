@@ -17,7 +17,7 @@ Hvis jeg havde sat dem op samtidig, ville projektet være druknet i sin egen kom
 
 Grundstrukturen er enkel. Jeg har tre typer:
 
-Domæne-agenter der forstår et specifikt retsområde og kan læse dokumenter inden for det. De fem er `ansaettelsesret`, `sundhedsret`, `selskabsret`, `udbud` og `m-and-a_diligence`. De deler ingen kode. De har hvert sit system-prompt, hvert sit eksempel-korpus og hver sin forventning om hvad der er normalt og hvad der er et problem. Det er bevidst. En agent der er god til alle retsområder er typisk ikke særlig god til nogen af dem.
+[Domæne-agenter](/skrifter/ai-agenter-paa-juridisk-arbejde-hvad-der-faktisk-sker-i/) der forstår et specifikt retsområde og kan læse dokumenter inden for det. De fem er `ansaettelsesret`, `sundhedsret`, `selskabsret`, `udbud` og `m-and-a_diligence`. De deler ingen kode. De har hvert sit system-prompt, hvert sit eksempel-korpus og hver sin forventning om hvad der er normalt og hvad der er et problem. Det er bevidst. En agent der er god til alle retsområder er typisk ikke særlig god til nogen af dem.
 
 Tværgående analyse-agenter der ikke kender ét retsområde dybt men kan se på tværs. `contract_review`, `gdpr_audit` og `compliance_scan` hører herhjemme. De processerer et dokument og returnerer struktureret output, altid. Ikke prosa. Ikke "det ser overordnet fornuftigt ud". Et JSON-objekt med fund, risici og references til de specifikke afsnit.
 
@@ -43,7 +43,7 @@ Jeg brugte tre weekender på at bygge en ordentlig integrationstjeneste til doms
 
 ---
 
-Det der overraskede mig mest ved at have ti agenter kørende er ikke kompleksiteten. Det er vedligeholdelsen.
+Det der overraskede mig mest ved at have [ti agenter kørende](/ai-raadgivning/) er ikke kompleksiteten. Det er [vedligeholdelsen](/skrifter/jurist-bygger-dokumentation/).
 
 Loven ændrer sig. Bekendtgørelser ændrer sig. EU-forordninger gennemføres og ændrer dansk ret. Hver gang det sker, er der sandsynligvis en agent der nu returnerer forkerte svar, ikke fordi koden er brudt, men fordi verden har ændret sig og agenten ikke ved det.
 

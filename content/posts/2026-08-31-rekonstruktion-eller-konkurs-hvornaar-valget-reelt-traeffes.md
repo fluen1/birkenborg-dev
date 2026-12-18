@@ -38,7 +38,7 @@ Her er den ubehagelige sandhed: de fleste virksomheder der kunne have nytte af r
 
 Det paradoksale er, at rekonstruktion virker bedst, når den indledes før krisen er total. Mens der stadig er noget at rekonstruere. Mens du stadig har forhandlingsstyrke over for kreditorerne, fordi alternativet til din plan er en konkurs med lavere dividende.
 
-Som leder skal du derfor holde øje med de tidlige signaler: vedvarende overtræk, systematisk forsinkede betalinger, faldende omsætning kombineret med faste omkostninger du ikke kan skære i. Hvis du genkender mønsteret, er det nu du skal søge rådgivning, ikke om tre måneder.
+Som leder skal du derfor holde øje med de tidlige signaler: vedvarende overtræk, systematisk forsinkede betalinger, faldende omsætning kombineret med faste omkostninger du ikke kan skære i. Hvis du genkender mønsteret, er det nu du skal [søge rådgivning](/juridisk-raadgivning/), ikke om tre måneder.
 
 ## Hvad valget reelt handler om
 
@@ -54,7 +54,7 @@ Kan kreditorerne få mere ud af rekonstruktion end af konkurs? Det er i sidste e
 
 En ting der sjældent fylder nok i de tidlige overvejelser, men som hurtigt bliver central: dit personlige ansvar som ledelse.
 
-Driver du videre i en virksomhed du ved eller burde vide er insolvent, uden at søge rekonstruktion eller indgive egen konkursbegæring, risikerer du erstatningsansvar for de tab kreditorerne lider i den periode. Det er det man kalder "håbløs drift", at fortsætte forretningen på kreditorernes regning, vel vidende at der ikke er dækning.
+Driver du videre i en virksomhed du ved eller burde vide er insolvent, uden at søge rekonstruktion eller indgive egen konkursbegæring, risikerer du erstatningsansvar for de tab kreditorerne lider i den periode. Det er det man kalder "[håbløs drift](/skrifter/ledelsesansvar-ved-konkurs-hvornaar-videre-drift-bliver-din/)", at fortsætte forretningen på kreditorernes regning, vel vidende at der ikke er dækning.
 
 Det betyder ikke, at du skal panikke og indgive konkursbegæring i det øjeblik likviditeten strammer til. Du har et vist handlerum til at forsøge at vende situationen. Men det handlerum forudsætter, at du træffer informerede beslutninger, dokumenterer dine overvejelser og handler loyalt over for kreditorerne. Dét er forskellen mellem ledelsesmæssig risikovillighed og ansvarspådragende passivitet.
 

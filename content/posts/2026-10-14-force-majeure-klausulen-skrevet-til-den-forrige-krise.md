@@ -52,15 +52,15 @@ I stedet for at polere din force majeure-klausul til perfektion, bør du træffe
 
 For det første: hvem bærer prisrisikoen? Hvis råvarepriser eller fragtomkostninger eksploderer, falder det så på leverandøren, på dig, eller deles det? Det er ikke et force majeure-spørgsmål. Det er et prisbilags-spørgsmål. Hardship-klausuler eller prisreguleringsmekanismer håndterer det langt bedre end force majeure.
 
-For det andet: hvad sker der, når forsinkelse bliver til permanent forhindring? De fleste klausuler giver den ramte part ret til at suspendere levering i en periode — typisk 30, 60, 90 dage — hvorefter den anden part kan ophæve. Men hvad med de tab, der løber i mellemtiden? Hvem dækker dem? Og har du ret til at dække dig ind andetsteds i suspensionsperioden, eller skal du vente?
+For det andet: hvad sker der, når forsinkelse bliver til permanent forhindring? De fleste klausuler giver den ramte part ret til at suspendere levering i en periode — typisk 30, 60, 90 dage — hvorefter den anden part [kan ophæve](/skrifter/misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge/). Men hvad med de tab, der løber i mellemtiden? Hvem dækker dem? Og har du ret til at dække dig ind andetsteds i suspensionsperioden, eller skal du vente?
 
 For det tredje: notifikationspligten. En leverandør, der vil påberåbe sig force majeure, skal næsten altid varsle dig skriftligt inden for en bestemt frist. Det er ikke en formalitet. Manglende eller forsinket notifikation kan afskære retten til at påberåbe sig klausulen. Hvis du modtager en vag mail om "forsinkelser grundet markedsforhold" tre uger inde i problemet, er det ikke nødvendigvis en gyldig force majeure-meddelelse.
 
 ## Hvor risikoen lander
 
-Force majeure forskydet risikoen. Den eliminerer den ikke. Hvis din leverandør med rette påberåber sig force majeure, er han fritaget for erstatningsansvar. Men du har stadig et hul i din leverancekæde. Din kunde er ligeglad med, at din underleverandør har force majeure, din kontrakt med kunden har sine egne vilkår, og "min leverandør kunne ikke levere" er sjældent en force majeure-begivenhed i din relation til slutkunden.
+Force majeure forskydet risikoen. Den eliminerer den ikke. Hvis din leverandør med rette påberåber sig force majeure, er han fritaget for [erstatningsansvar](/skrifter/ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler/). Men du har stadig et hul i din leverancekæde. Din kunde er ligeglad med, at din underleverandør har force majeure, din kontrakt med kunden har sine egne vilkår, og "min leverandør kunne ikke levere" er sjældent en force majeure-begivenhed i din relation til slutkunden.
 
-Det er en kaskaderisiko, der overrasker mange. Du sidder i midten af en kæde, og force majeure-beskyttelsen springer ikke automatisk fra led til led. Hvert kontraktforhold skal vurderes for sig.
+Det er en kaskaderisiko, der overrasker mange. Du sidder i midten af en kæde, og force majeure-beskyttelsen springer ikke automatisk fra led til led. [Hvert kontraktforhold](/samarbejdsaftale/) skal vurderes for sig.
 
 Min anbefaling er enkel: brug mindre tid på at finpudse listen over katastrofer i klausulen og mere tid på de mekanismer, der styrer hvad der sker, når noget går galt. Hvem betaler hvad, hvornår kan man trække sig, og hvor hurtigt skal information flyde. Det er ikke den dramatiske del af kontrakten, men det er den del, der afgør, om du stadig har en forretning, når krisen rammer.
 

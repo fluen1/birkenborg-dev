@@ -10,15 +10,15 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-Du vil flytte en medarbejder til en anden afdeling. Ændre stillingsbetegnelsen. Skære en opgave væk og tilføje to nye. Måske rykke arbejdsstedet fra Glostrup til Helsingør. Du har ledelsesretten, og den giver dig som udgangspunkt ret til at organisere arbejdet, som forretningen kræver. Men der er en grænse, og den er skarpere, end mange ledere regner med. Overskrider du den, har du juridisk set opsagt medarbejderen og tilbudt en ny stilling. Uden selv at vide det.
+Du vil flytte en medarbejder til en anden afdeling. Ændre stillingsbetegnelsen. Skære en opgave væk og tilføje to nye. Måske rykke arbejdsstedet fra Glostrup til Helsingør. Du har ledelsesretten, og den giver dig som udgangspunkt ret til at organisere arbejdet, som forretningen kræver. Men der er en grænse, og den er skarpere, end mange ledere regner med. Overskrider du den, har du juridisk set [opsagt medarbejderen](/opsigelse-af-medarbejder/) og tilbudt en ny stilling. Uden selv at vide det.
 
-Det er ikke teori. Det er den slags, der ender i forhandlinger om fratrædelsesgodtgørelse, tabte sager ved afskedigelsesnævn og, i værste fald, en usaglig opsigelse med alt hvad det koster.
+Det er ikke teori. Det er den slags, der ender i [forhandlinger om fratrædelsesgodtgørelse](/fratraedelsesaftale/), tabte sager ved afskedigelsesnævn og, i værste fald, en usaglig opsigelse med alt hvad det koster.
 
 ## Hovedreglen er enkel. Anvendelsen er det ikke.
 
 Ledelsesretten er en ulovbestemt grundsætning i dansk ansættelsesret. Den giver dig ret til at lede og fordele arbejdet inden for rammerne af ansættelsesforholdet. Du bestemmer hvem der løser hvilke opgaver, hvornår de møder ind, og hvordan arbejdet tilrettelægges i det daglige. Det er en bred bemyndigelse, men den er ikke ubegrænset.
 
-Grænsen hedder "væsentlighedsgrænsen", og den er afgørende: Enhver ændring af en medarbejders ansættelsesvilkår, der er så indgribende, at den reelt ændrer stillingens karakter, falder uden for ledelsesretten. Ændringen skal i stedet varsles med medarbejderens individuelle opsigelsesvarsel, præcis som om du opsagde den eksisterende stilling og tilbød en ny.
+Grænsen hedder "væsentlighedsgrænsen", og den er afgørende: Enhver ændring af en medarbejders ansættelsesvilkår, der er så indgribende, at den reelt ændrer stillingens karakter, falder uden for ledelsesretten. Ændringen skal i stedet varsles med medarbejderens individuelle [opsigelsesvarsel](/opsigelsesvarsel/), præcis som om du opsagde den eksisterende stilling og tilbød en ny.
 
 Hvis medarbejderen ikke accepterer, er vedkommende opsagt. Af dig. Med alle de forpligtelser det medfører.
 
@@ -34,7 +34,7 @@ Den afgørende test er, om medarbejderen stadig udfører det arbejde, der i det 
 
 Her er praksis ret klar: En flytning inden for samme by eller pendlingsafstand er som udgangspunkt inden for ledelsesretten. En flytning fra København til Aarhus er det typisk ikke. Men grænsen er ikke kilometer. Den er rimelighed. En times ekstra daglig transport kan godt være væsentlig for en deltidsansat med børn, mens den kan være uproblematisk for en fuldtidskonsulent med firmabil.
 
-Har ansættelseskontrakten en mobilitetsklausul — "arbejdsstedet er for tiden X, men kan ændres" — udvider det dit råderum. En sådan klausul er dog ikke carte blanche. Selv med klausulen skal ændringen være saglig og rimelig. Du kan ikke flytte en medarbejder fra Aalborg til Bornholm "fordi kontrakten siger du kan" og forvente at alle klapper.
+Har [ansættelseskontrakten](/ansaettelseskontrakt/) en mobilitetsklausul — "arbejdsstedet er for tiden X, men kan ændres" — udvider det dit råderum. En sådan klausul er dog ikke carte blanche. Selv med klausulen skal ændringen være saglig og rimelig. Du kan ikke flytte en medarbejder fra Aalborg til Bornholm "fordi kontrakten siger du kan" og forvente at alle klapper.
 
 ### Ændring af løn, arbejdstid og andre vilkår
 

@@ -21,7 +21,7 @@ Det lyder simpelt. Det er det ikke.
 
 Refleksion og forståelse er svære at teste med et afleveringsformat. Du kan bede en studerende om at forklare hvad AI'en svarede. Du kan ikke altid vide om de forstår hvorfor det var et rigtigt svar, eller om de har lært at gentage det med andre ord. Det er ikke et pædagogisk hul. Det er et strukturelt et.
 
-Stig Salskov Iversen kalder det "slappe hjerner" og "outsourcing af tænkning." Det er en præcis beskrivelse af symptomet. Men symptomet opstår ikke fordi de studerende er dovne. Det opstår fordi de er rationelle. Hvis du kan aflevere en opgave der ser rigtig ud ved at bruge AI ukritisk, og ingen kan skelne det fra en opgave lavet med forståelse, er det rationelle valg at bruge AI ukritisk. Uddannelsen har skabt incitamentet selv.
+Stig Salskov Iversen kalder det "slappe hjerner" og "outsourcing af tænkning." Det er en præcis beskrivelse af symptomet. Men symptomet opstår ikke fordi de studerende er dovne. Det opstår fordi de er rationelle. Hvis du kan aflevere en opgave der ser rigtig ud ved at bruge AI ukritisk, og ingen kan skelne det fra en opgave lavet med forståelse, er det rationelle valg at [bruge AI ukritisk](/skrifter/medarbejdere-bruger-ai-vaerktoejer-din-politik-afgoer-om-det/). Uddannelsen har skabt incitamentet selv.
 
 Det bringer mig til det spørgsmål ingen af de ti uddannelser eller uddannelsesråd DR har talt med besvarer direkte: hvad er værdien af det arbejde der kommer efter endt uddannelse, når AI kan gøre det?
 

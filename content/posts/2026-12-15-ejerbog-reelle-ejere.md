@@ -32,7 +32,7 @@ Ved stiftelse skal ejerne være registreret senest samtidig med selskabet (§ 58
 
 ## Reelle ejere: de fysiske personer bag selskabet
 
-Reelle ejere er de fysiske personer, der i sidste ende ejer eller kontrollerer selskabet. Definitionen står i hvidvaskloven (§ 2, nr. 9, litra a), og selskabsloven § 58 a pålægger selskabet at indhente oplysningerne og registrere dem. Et selskab kan ikke være reel ejer. Bag en holdingkonstruktion skal du blive ved, til du finder et menneske.
+Reelle ejere er de fysiske personer, der i sidste ende ejer eller kontrollerer selskabet. Definitionen står i [hvidvaskloven](/skrifter/hvidvaskloven-hvem-er-egentlig-omfattet-og-hvad-betyder-det/) (§ 2, nr. 9, litra a), og selskabsloven § 58 a pålægger selskabet at indhente oplysningerne og registrere dem. Et selskab kan ikke være reel ejer. Bag en holdingkonstruktion skal du blive ved, til du finder et menneske.
 
 Erhvervsstyrelsen bruger mere end 25 procent af ejerandelene eller stemmerne som udgangspunkt. Grænsen er kun en indikation. Du kan også være reel ejer med mindre, hvis du reelt har indflydelse på selskabet, for eksempel ved ret til at udpege eller afsætte flertallet af bestyrelsen. En vetoret kan efter en konkret vurdering også give reelt ejerskab, men kun sammen med en eller anden form for ejerskab.
 
@@ -42,7 +42,7 @@ Ved stiftelse skal de reelle ejere være registreret senest samtidig med selskab
 
 ## Typiske fejl
 
-Ændringen står kun ét sted. Oplysninger i ejerbogsværktøjet kan ikke overføres til ejerregistreringen på Virk. Sælger du anparter, skal ændringen derfor registreres to steder.
+Ændringen står kun ét sted. Oplysninger i ejerbogsværktøjet kan ikke overføres til ejerregistreringen på Virk. [Sælger du anparter](/skrifter/ejeraftale-i-anpartsselskab-det-du-skal-have-paa-plads-foer-du/), skal ændringen derfor registreres to steder.
 
 Holdingstrukturen er kun halvt gennemskuet. Registreringen stopper ved holdingselskabet i stedet for ved den person, der ejer det.
 

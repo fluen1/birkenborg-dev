@@ -11,9 +11,9 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-Din bedste sælger siger op. Hun har relationer til halvdelen af jeres kundeportefølje, kender prisstrukturen indefra og ved præcis hvilke kunder der er utilfredse nok til at skifte leverandør. Om tre uger sidder hun hos konkurrenten. Du åbner hendes ansættelseskontrakt og finder en kundeklausul. Spørgsmålet er bare om den er noget værd.
+Din bedste sælger siger op. Hun har relationer til halvdelen af jeres kundeportefølje, kender prisstrukturen indefra og ved præcis hvilke kunder der er utilfredse nok til at skifte leverandør. Om tre uger sidder hun hos konkurrenten. Du åbner hendes [ansættelseskontrakt](/ansaettelseskontrakt/) og finder en kundeklausul. Spørgsmålet er bare om den er noget værd.
 
-I videnvirksomheder — konsulenthuse, tech-virksomheder, rådgivningsfirmaer, rekrutteringsbureauer — er medarbejdernes relationer til kunderne ofte virksomhedens vigtigste aktiv. Og det aktiv går ud af døren hver eftermiddag. Kunde- og konkurrenceklausuler er det juridiske forsøg på at forhindre at det forsvinder permanent. Men de er også et af de områder i ansættelsesretten hvor afstanden mellem hvad arbejdsgivere tror de har aftalt og hvad der faktisk gælder, er størst.
+I videnvirksomheder — konsulenthuse, tech-virksomheder, rådgivningsfirmaer, rekrutteringsbureauer — er medarbejdernes relationer til kunderne ofte virksomhedens vigtigste aktiv. Og det aktiv går ud af døren hver eftermiddag. Kunde- og [konkurrenceklausuler](/konkurrenceklausul/) er det juridiske forsøg på at forhindre at det forsvinder permanent. Men de er også et af de områder i ansættelsesretten hvor afstanden mellem hvad arbejdsgivere tror de har aftalt og hvad der faktisk gælder, er størst.
 
 ## To forskellige klausuler, og de forveksles konstant
 
@@ -67,7 +67,7 @@ Selv en formelt korrekt klausul kan vise sig at være værdiløs i praksis. Det 
 
 Den mest oplagte følger af lovens § 11, stk. 1. Opsiger du medarbejderen, uden at vedkommende har givet rimelig anledning til det, er en konkurrenceklausul ikke gyldig. Det gælder både ved nedskæringer og omstrukturering, fordi opsigelsen ikke skyldes medarbejderens egne forhold. Det samme gælder, hvis medarbejderen selv fratræder, fordi du har misligholdt ansættelsesforholdet, fx ved ikke at betale løn. Reglen omfatter også konkurrencedelen af en kombineret klausul, og medarbejderen har stadig krav på engangsbeløbet.
 
-Bemærk, at § 11, stk. 1, efter sin ordlyd kun rammer konkurrenceklausulen. En ren kundeklausul kan som udgangspunkt fortsat gøres gældende, også når du opsiger af hensyn til virksomhedens forhold. Bortviser du medarbejderen berettiget, kan både kunde- og konkurrenceklausuler opretholdes, og så bortfalder retten til kompensation (§ 11, stk. 4).
+Bemærk, at § 11, stk. 1, efter sin ordlyd kun rammer konkurrenceklausulen. En ren kundeklausul kan som udgangspunkt fortsat gøres gældende, også når du opsiger af hensyn til virksomhedens forhold. [Bortviser du medarbejderen berettiget](/skrifter/bortvisning-grundlaget-holder-oftere-end-du-tror-processen/), kan både kunde- og konkurrenceklausuler opretholdes, og så bortfalder retten til kompensation (§ 11, stk. 4).
 
 Den anden situation er mere subtil: klausulen er formuleret så bredt, at den reelt er uproportional. En konkurrenceklausul der forbyder en marketingkonsulent at arbejde i "enhver virksomhed der leverer markedsføringsydelser" i tolv måneder dækker alt fra globale reklamekoncerner til freelancere der laver Instagram-posts for lokale butikker. Efter § 11, stk. 2, er en konkurrenceklausul ikke bindende, i det omfang den går videre end påkrævet for at beskytte arbejdsgiveren eller på urimelig måde begrænser medarbejderens adgang til erhverv. En domstol kan derfor begrænse eller tilsidesætte den.
 
@@ -85,7 +85,7 @@ Enkelte kontrakter indeholder en konventionalbod, et forud aftalt beløb medarbe
 
 ## Hvad du som HR-leder konkret skal beslutte
 
-Første beslutning: hvem får klausuler? Ikke alle. Klausuler i enhver kontrakt er dyrt, svært at administrere og signalerer mistillid til medarbejdere der aldrig udgør en reel risiko. Begræns klausuler til de stillinger hvor medarbejderen har reel adgang til forretningskritisk viden eller kundeporteføljen. Resten dækker du bedre med en solid fratrædelsesproces og en konkurrencedygtig arbejdsplads.
+Første beslutning: hvem får klausuler? Ikke alle. Klausuler i enhver kontrakt er dyrt, svært at administrere og signalerer mistillid til medarbejdere der aldrig udgør en reel risiko. Begræns klausuler til de stillinger hvor medarbejderen har reel adgang til forretningskritisk viden eller kundeporteføljen. Resten dækker du bedre med en [solid fratrædelsesproces](/fratraedelsesaftale/) og en konkurrencedygtig arbejdsplads.
 
 Anden beslutning: kundeklausul, konkurrenceklausul eller kombineret? Kompensationssatserne er de samme for de to typer, men kundeklausulen er lettere at få gyldig, fordi den ikke kræver en helt særlig betroet stilling, og den rammer det problem, der oftest er reelt: at medarbejderen tager kunder med sig. Konkurrenceklausulen er bredere og sværere at få til at holde, og den er kun relevant hvis medarbejderens viden om jeres forretning i sig selv gør vedkommende til en trussel hos en konkurrent, uafhængigt af de specifikke kunderelationer. Kombinationen koster mest og bør reserveres til de mest kritiske stillinger.
 

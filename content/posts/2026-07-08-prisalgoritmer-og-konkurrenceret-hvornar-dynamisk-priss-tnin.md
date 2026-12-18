@@ -50,7 +50,7 @@ I konkurrenceretlig terminologi ligner det en hub-and-spoke-aftale, en konstrukt
 
 Den juridiske vurdering afhænger af hvad udbyderen konkret gør med data. Deler algoritmen individualiserede prisdata på tværs af konkurrenter? Bruger den aggregerede data? Optimerer den for den enkelte kundes profit isoleret, eller for systemets samlede output? De svar finder du i udbyderens tekniske dokumentation, som du sandsynligvis aldrig har læst.
 
-Og det er et problem i sig selv. For din compliance-risiko afhænger af funktioner i en software du ikke nødvendigvis forstår på det niveau.
+Og det er et problem i sig selv. For din [compliance-risiko](/skrifter/konkurrenceret-compliance-program-saadan-bygger-du-et-der/) afhænger af funktioner i en software du ikke nødvendigvis forstår på det niveau.
 
 ## Hvad myndighederne kan gøre
 
@@ -64,9 +64,9 @@ Men det er en akademisk trøst. I praksis vil en konkurrencemyndighed der finder
 
 ## Hvad du som e-commerce-leder konkret skal beslutte
 
-Den første beslutning er at finde ud af hvad din algoritme gør. Det lyder selvfølgeligt, men de fleste virksomheder jeg taler med kan beskrive resultatet ("vores priser følger markedet") uden at kunne beskrive mekanismen. Trækker algoritmen kun offentligt tilgængelige data, eller har den adgang til konkurrenters backend-information via en delt udbyder? Optimerer den prisen isoleret for dig, eller indgår du i et netværk? Er der datadeling involveret?
+Den første beslutning er at finde ud af hvad din algoritme gør. Det lyder selvfølgeligt, men de fleste virksomheder jeg taler med kan beskrive resultatet ("vores priser følger markedet") uden at kunne beskrive mekanismen. Trækker algoritmen kun offentligt tilgængelige data, eller har den adgang til konkurrenters backend-information via en delt udbyder? Optimerer den prisen isoleret for dig, eller indgår du i et netværk? Er der [datadeling](/skrifter/informationsudveksling-mellem-konkurrenter/) involveret?
 
-Den anden beslutning handler om din udbyder. Hvis du bruger en tredjeparts prisoptimering, har du brug for at forstå, og kontraktuelt regulere, hvad udbyderen gør med dine data. En konkret klausul om at dine prisdata ikke deles med eller bruges til optimering for konkurrerende kunder er ikke paranoia. Det er forsigtig forretningsførelse. Du vil gerne kunne dokumentere at du har taget aktivt stilling til risikoen, hvis en myndighed ringer.
+Den anden beslutning handler om din udbyder. Hvis du bruger en tredjeparts prisoptimering, har du brug for at forstå, og [kontraktuelt regulere](/juridisk-raadgivning/), hvad udbyderen gør med dine data. En konkret klausul om at dine prisdata ikke deles med eller bruges til optimering for konkurrerende kunder er ikke paranoia. Det er forsigtig forretningsførelse. Du vil gerne kunne dokumentere at du har taget aktivt stilling til risikoen, hvis en myndighed ringer.
 
 Den tredje beslutning er om grænser. De fleste repricing-algoritmer kan konfigureres med gulve og lofter, mindste- og maksimumsgrænser for prisjusteringer. Det er ikke bare et kommercielt værktøj. Det er også din forsikring mod at algoritmen driver priserne i en retning der ligner koordinering. En algoritme der automatisk matcher enhver prisforhøjelse hos konkurrenten inden for sekunder, uden begrænsning, producerer en adfærd der fra myndighedens perspektiv er vanskelig at skelne fra en aftale.
 

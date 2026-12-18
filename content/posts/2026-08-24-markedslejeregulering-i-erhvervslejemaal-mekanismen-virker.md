@@ -18,7 +18,7 @@ Markedslejeregulering er den erhvervslejeretlige mekanisme, der skal sikre, at l
 
 Erhvervslejeloven giver både lejer og udlejer ret til at kræve lejen reguleret til markedsleje. Markedslejen er den leje, som en kyndig lejer og en kyndig udlejer ville aftale for det pågældende lejemål under hensyntagen til vilkårene i det konkrete lejeforhold: beliggenhed, størrelse, stand, anvendelsesmuligheder og kontraktens øvrige vilkår.
 
-Det er altså ikke bare et spørgsmål om at slå kvadratmeterpriser op i et indeks. Markedslejen er en konkret vurdering af, hvad netop dit lejemål er værd med netop dine vilkår. En detailforretning på strøget med uopsigelighed i ti år har en anden markedsleje end det samme lokale med tre måneders opsigelse. Afståelsesret, vedligeholdelsesforpligtelser og indretningsklausuler spiller ind. Hele pakken tæller.
+Det er altså ikke bare et spørgsmål om at slå kvadratmeterpriser op i et indeks. Markedslejen er en konkret vurdering af, hvad netop dit lejemål er værd med netop dine vilkår. En detailforretning på strøget med uopsigelighed i ti år har en anden markedsleje end det samme lokale med tre måneders opsigelse. [Afståelsesret](/skrifter/afstaaelsesret-i-erhvervslejemaal-dit-lejemaals-skjulte/), vedligeholdelsesforpligtelser og indretningsklausuler spiller ind. Hele pakken tæller.
 
 Det betyder også, at markedslejeregulering sjældent er en ren regneøvelse. Det er et skøn, og skøn kan anfægtes.
 
@@ -26,7 +26,7 @@ Det betyder også, at markedslejeregulering sjældent er en ren regneøvelse. De
 
 Begge parter kan som udgangspunkt kræve regulering til markedsleje, medmindre retten er fraveget i lejekontrakten. Og her ligger den første fælde: mange erhvervslejekontrakter indeholder klausuler, der begrænser eller helt afskærer adgangen til markedslejeregulering. En typisk formulering er, at lejen "alene reguleres efter nettoprisindekset", hvilket, afhængigt af den konkrete ordlyd, kan betyde, at ingen af parterne kan kræve markedslejeregulering.
 
-Så trin ét er altid at læse kontrakten. Ikke det generelle afsnit om lejens størrelse, men den specifikke reguleringsklausul, og hvad den præcist fraviger. Erhvervslejelovens reguleringsregler er deklaratoriske, parterne kan aftale sig ud af dem. Spørgsmålet er, om de har gjort det.
+Så trin ét er altid at [læse kontrakten](/skrifter/erhvervslejekontrakt-de-faldgruber-du-opdager-for-sent/). Ikke det generelle afsnit om lejens størrelse, men den specifikke reguleringsklausul, og hvad den præcist fraviger. Erhvervslejelovens reguleringsregler er deklaratoriske, parterne kan aftale sig ud af dem. Spørgsmålet er, om de har gjort det.
 
 Hvis retten ikke er fraveget, kan regulering kræves med virkning fra et bestemt tidspunkt, typisk når den nuværende leje væsentligt afviger fra markedslejen. Væsentlighedskravet er et filter: små udsving udløser ikke regulering. I praksis taler man om en afvigelse i størrelsesordenen ti til femten procent, men det er ikke en skarp grænse. Det beror på en samlet vurdering.
 
@@ -48,7 +48,7 @@ Hvis du sidder som udlejer og overvejer at kræve markedslejeregulering, handler
 
 For det første: hvad er den sandsynlige markedsleje? Det kræver som regel en mæglervurdering, ikke en intern mavefornemmelse. Boligretten vil i en tvist se på sammenligningslejemål, og du skal kunne dokumentere, at det niveau du kræver, faktisk afspejler markedet. En overdreven varsling inviterer til forhandling fra en svag position.
 
-For det andet: kan du varsle korrekt? Det er billigt at få en advokat til at kvalitetssikre varslet. Det er dyrt at varsle forkert og opdage det et halvt år senere.
+For det andet: kan du varsle korrekt? Det er billigt at få en advokat til at [kvalitetssikre varslet](/raadgivning/). Det er dyrt at varsle forkert og opdage det et halvt år senere.
 
 For det tredje: er du klar til at køre sagen til boligretten? Markedslejeregulering ender i forhandling langt oftere end i retssag, men din forhandlingsposition afhænger af, om modparten tror, du er villig til at gennemføre kravet. Et varsel uden vilje til at følge op er en tom gestus.
 

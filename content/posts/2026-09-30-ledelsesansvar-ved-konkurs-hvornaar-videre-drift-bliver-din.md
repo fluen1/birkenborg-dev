@@ -46,9 +46,9 @@ Det første og vigtigste er at have overblik. Ikke kvartalsvist, men løbende. H
 
 Det andet er at dokumentere dine overvejelser. Bestyrelsesprotokoller er ikke bare formalitet. De er dit bedste forsvar. Hvis du kan vise, at bestyrelsen på et givent tidspunkt drøftede situationen, indhentede rådgivning, vurderede en konkret redningsplan og besluttede at fortsætte på et oplyst grundlag, så står du markant bedre end den ledelse, der bare lod stå til.
 
-Det tredje er at kende dine handlemuligheder. Rekonstruktion efter konkursloven er én vej. Frivillig likvidation, hvis der stadig er midler til at dække kreditorerne, er en anden. Kontrolleret nedlukning, hvor du stopper med at stifte ny gæld og afvikler ordnet, er en tredje. Ingen af dem er behagelige. Men de er alle bedre end at sidde med et personligt erstatningskrav, der følger dig i årevis.
+Det tredje er at kende dine handlemuligheder. [Rekonstruktion efter konkursloven](/skrifter/rekonstruktion-eller-konkurs-hvornaar-valget-reelt-traeffes/) er én vej. Frivillig likvidation, hvis der stadig er midler til at dække kreditorerne, er en anden. Kontrolleret nedlukning, hvor du stopper med at stifte ny gæld og afvikler ordnet, er en tredje. Ingen af dem er behagelige. Men de er alle bedre end at sidde med et personligt erstatningskrav, der følger dig i årevis.
 
-Og det fjerde. Det ubehagelige: søg rådgivning tidligt. Ikke når kassen er tom, men når du kan se, at den er ved at blive det. En advokat kan ikke redde dig fra en håbløs situation, men kan hjælpe dig med at navigere ud af den uden at forværre dit personlige ansvar.
+Og det fjerde. Det ubehagelige: [søg rådgivning tidligt](/raadgivning/). Ikke når kassen er tom, men når du kan se, at den er ved at blive det. En advokat kan ikke redde dig fra en håbløs situation, men kan hjælpe dig med at navigere ud af den uden at forværre dit personlige ansvar.
 
 ## Bestyrelsen er ikke tilskuer
 

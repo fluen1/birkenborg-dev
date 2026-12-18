@@ -39,7 +39,7 @@ Metoden er konsulentens. Atlas er leveringen.
 
 ---
 
-Atlas erstatter ikke rådgiverens vurdering. AI'en stiller opfølgningsspørgsmål og analyserer svarene. Den erstatter ikke den samtale der typisk følger efter, eller det faglige skøn konsulenten bringer ind i tolkningen. En modenhedsscore er et udgangspunkt for en samtale, ikke et facit.
+Atlas [erstatter ikke rådgiverens vurdering](/skrifter/nybolig-fjerner-koglen-fra-salgsfotos/). AI'en stiller opfølgningsspørgsmål og analyserer svarene. Den erstatter ikke den samtale der typisk følger efter, eller det faglige skøn konsulenten bringer ind i tolkningen. En modenhedsscore er et udgangspunkt for en samtale, ikke et facit.
 
 Og det er ikke et generisk survey-værktøj med AI drysset ovenpå. Det er bygget til én type bruger: konsulenter der har en metode og vil have den leveret professionelt uden at bruge en arbejdsdag på efterbehandling.
 

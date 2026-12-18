@@ -9,7 +9,7 @@ privacy_flag: false
 linkedin_url: "https://www.linkedin.com/feed/update/urn:li:share:7469775279184461824/"
 ---
 
-Bo Martinsen, ejer og CEO i Norriq, har bygget fem AI-agenter med adgang til samtlige data i virksomheden og bedt dem om at være ubehagelige over for ham. Han kalder det bestyrelseserfaring på steroider.
+Bo Martinsen, ejer og CEO i Norriq, har bygget [fem AI-agenter](/skrifter/bestyrelsesansvar-naar-ai-leverer-beslutningsgrundlaget/) med adgang til samtlige data i virksomheden og bedt dem om at være ubehagelige over for ham. Han kalder det bestyrelseserfaring på steroider.
 
 Det er en god pointe. Og den afslører det problem den forsøger at løse.
 

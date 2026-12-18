@@ -18,7 +18,7 @@ Hvis du sidder i en brancheforening, et netværk eller en erfa-gruppe og repræs
 
 Konkurrence- og Forbrugerstyrelsen og Europa-Kommissionen har i årtier betragtet brancheforeninger som en særlig risikofaktor. Logikken er ligetil: en brancheforening samler konkurrenter i ét rum med et legitimt formål, og det skaber grobund for, at udvekslingen glider fra det lovlige over i det ulovlige, gradvist og ofte uden at deltagerne selv registrerer skiftet.
 
-En brancheforeningsbeslutning kan i sig selv udgøre en overtrædelse af konkurrencelovens forbud mod konkurrencebegrænsende aftaler. Det kræver ikke en underskrevet kontrakt. En henstilling, en anbefaling eller blot en koordineret praksis, der udspringer af mødet, kan være nok. Og "samordnet praksis", det laveste trin på overtrædelseskalaen, rammer netop den situation, hvor ingen har aftalt noget eksplicit, men alle alligevel handler ens efter at have delt de rigtige oplysninger i det rigtige rum.
+En brancheforeningsbeslutning kan i sig selv udgøre en overtrædelse af konkurrencelovens [forbud mod konkurrencebegrænsende aftaler](/skrifter/eksklusivaftale-med-leverandoer-hvornaar-er-den-lovlig-og/). Det kræver ikke en underskrevet kontrakt. En henstilling, en anbefaling eller blot en koordineret praksis, der udspringer af mødet, kan være nok. Og "samordnet praksis", det laveste trin på overtrædelseskalaen, rammer netop den situation, hvor ingen har aftalt noget eksplicit, men alle alligevel handler ens efter at have delt de rigtige oplysninger i det rigtige rum.
 
 ## Hvad du gerne må tale om
 
@@ -30,7 +30,7 @@ Tommelfingerreglen er enkel, selv om anvendelsen kan være svær: deling af info
 
 De klassiske faldgruber er velkendte, og alligevel dukker de op igen og igen i afgørelser:
 
-Prisoplysninger. Næsten intet udløser hurtigere en konkurrencesag end deling af aktuelle eller planlagte priser mellem konkurrenter. Det gælder også rabatsatser, marginer og priskomponenter. Selv en tilsyneladende harmløs bemærkning om, at "vi alle er pressede på prisen lige nu" kan i kontekst blive læst som en invitation til koordinering.
+Prisoplysninger. Næsten intet udløser hurtigere en konkurrencesag end deling af [aktuelle eller planlagte priser](/skrifter/prisalgoritmer-og-konkurrenceret-hvornaar-dynamisk-prissaetning/) mellem konkurrenter. Det gælder også rabatsatser, marginer og priskomponenter. Selv en tilsyneladende harmløs bemærkning om, at "vi alle er pressede på prisen lige nu" kan i kontekst blive læst som en invitation til koordinering.
 
 Kapacitet og produktion. Udveksling af oplysninger om, hvor meget man producerer, hvad kapacitetsudnyttelsen er, eller hvad man planlægger at udvide, kan reducere den strategiske usikkerhed mellem konkurrenter. Det er den usikkerhed, konkurrencereglerne beskytter.
 
@@ -48,7 +48,7 @@ En forening, der indsamler prisdata fra fem medlemmer og udsender en tabel, hvor
 
 ## Hvad ledelsen og bestyrelsen skal beslutte
 
-Det her er ikke et compliance-slide, der kan klares med en årlig e-learning. Det kræver konkrete beslutninger:
+Det her er ikke et [compliance-slide](/skrifter/konkurrenceret-compliance-program-saadan-bygger-du-et-der/), der kan klares med en årlig e-learning. Det kræver konkrete beslutninger:
 
 For det første: dagsordener skal laves og distribueres på forhånd, og de skal overholdes. Ikke fordi Konkurrencestyrelsen nødvendigvis læser dem, men fordi de disciplinerer samtalen og giver den deltager, der vil rejse sig og gå, et referencepunkt.
 
@@ -56,7 +56,7 @@ For det andet: møderne skal have klare spilleregler for, hvad der ikke diskuter
 
 For det tredje: deltagerne skal vide, hvad de gør, hvis samtalen kører af sporet. Det mest effektive er at forlade mødet, og gøre det synligt. Det lyder dramatisk, men i en efterfølgende sag er det præcis det bevis, der kan redde din virksomhed fra at hænge på en overtrædelse, andre begik i rummet.
 
-Og for det fjerde: overvej seriøst, om foreningen skal have adgang til konkurrenceretlig rådgivning, der kan gennemgå dagsordener, statistikprodukter og referater. Omkostningen er beskeden sammenlignet med en bøde.
+Og for det fjerde: overvej seriøst, om foreningen skal have adgang til [konkurrenceretlig rådgivning](/juridisk-raadgivning/), der kan gennemgå dagsordener, statistikprodukter og referater. Omkostningen er beskeden sammenlignet med en bøde.
 
 ## Hvor risikoen lander
 

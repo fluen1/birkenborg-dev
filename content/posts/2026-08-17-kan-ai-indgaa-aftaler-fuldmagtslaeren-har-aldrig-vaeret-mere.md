@@ -40,7 +40,7 @@ Der er en parallel til det klassiske eksempel med telegrammer, der blev forvansk
 
 ## Det ledelsen skal beslutte
 
-Der er tre konkrete beslutninger, du ikke kan undgå, hvis du sender AI-agenter ud i verden med mandat til at handle.
+Der er tre konkrete beslutninger, du ikke kan undgå, hvis du [sender AI-agenter ud i verden](/ai-raadgivning/) med mandat til at handle.
 
 Definer grænser i systemet, ikke i en intern politik. En intern instruks om at "AI'en må maks købe for 10.000 kr. pr. ordre" er uden betydning over for tredjemand, der aldrig har set instruksen. Det svarer præcis til den interne begrænsning af en stillingsfuldmagt. Den beskytter dig ikke udadtil. Grænsen skal ligge i selve systemets arkitektur: hårde lofter, godkendelsesflows over bestemte beløb, automatiske pauser. Hvis AI'en teknisk *kan* bestille for en million, og den gør det, er det din million.
 
@@ -50,7 +50,7 @@ Byg et revisionsspor fra dag ét. Når, ikke hvis, der opstår en tvist om, hvad
 
 ## Hvor risikoen lander
 
-Kernen er enkel og ubehagelig: risikoen lander hos den, der sætter agenten i verden. Ikke hos AI-leverandøren (medmindre der er en fejl i selve softwaren der udgør en mangel). Ikke hos modparten, der har handlet i god tro. Hos dig.
+Kernen er enkel og ubehagelig: risikoen lander hos den, der sætter agenten i verden. Ikke hos AI-leverandøren (medmindre der er en fejl i selve softwaren der [udgør en mangel](/skrifter/misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge/)). Ikke hos modparten, der har handlet i god tro. Hos dig.
 
 Risikoen er den samme som du altid har haft ved at lade andre handle på dine vegne. Du har bare aldrig før kunnet delegere til nogen, der arbejder døgnet rundt, aldrig bliver træt, og aldrig stopper op og tænker "det her virker forkert". Skalaen er ny. Juraen er gammel.
 

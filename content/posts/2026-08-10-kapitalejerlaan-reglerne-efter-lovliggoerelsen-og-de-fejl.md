@@ -22,9 +22,9 @@ Hovedbetingelsen er, at lånet kun kan ydes af midler, der kunne have været udl
 
 Derudover skal lånet ydes på markedsvilkår. Det kræver en skriftlig aftale med rente og tilbagebetalingsvilkår, der afspejler hvad en uafhængig tredjepart ville kræve. Et rentefrit, uformelt arrangement uden nedskrevet aftale er ikke markedsvilkår, uanset hvor venligt det ser ud mellem dig og dit selskab.
 
-Beslutningen om at yde lånet skal træffes eller tiltrædes af generalforsamlingen. Det centrale organ er generalforsamlingen, ikke dig alene ved køkkenbordet. I praksis kan bemyndigelsen gives på forhånd, men den skal være der.
+Beslutningen om at yde lånet skal træffes eller [tiltrædes af generalforsamlingen](/skrifter/indkaldelse-til-generalforsamling-og-referat-i-aps/). Det centrale organ er generalforsamlingen, ikke dig alene ved køkkenbordet. I praksis kan bemyndigelsen gives på forhånd, men den skal være der.
 
-Endelig gælder der en sondring mellem selskabsformer: det er aktieselskaber og anpartsselskaber, der er omfattet. Og låntagerkredsen er kapitalejere og ledelsesmedlemmer i selskabet samt deres nærtstående. Moderselskaber kan også optage lån hos datterselskaber, men det hører til en anden analyse.
+Endelig gælder der en sondring mellem selskabsformer: det er aktieselskaber og anpartsselskaber, der er omfattet. Og låntagerkredsen er kapitalejere og ledelsesmedlemmer i selskabet samt deres nærtstående. [Moderselskaber kan også optage lån hos datterselskaber](/skrifter/holdingselskab-hvornaar-giver-strukturen-mening-og-hvornaar/), men det hører til en anden analyse.
 
 ## Skat venter ikke på din selskabsretlige vurdering
 
@@ -36,7 +36,7 @@ Det er her, mange ejerledere får et chok. De har forstået den selskabsretlige 
 
 Fejl nummer ét er den uformelle hævning. Ejeren bruger selskabets dankort til private udgifter, bogfører det som mellemregning og tænker, at det bliver ryddet op ved årets udgang. Det er ikke et lån på markedsvilkår besluttet af generalforsamlingen. Det er en ulovlig disposition, der potentielt udløser både selskabsretlige og skatteretlige konsekvenser.
 
-Fejl nummer to er manglende dokumentation. Selv når intentionen er rigtig, glemmer folk at lave en egentlig låneaftale. Uden skriftlig aftale med rentesats, afdragsprofil og løbetid kan du ikke dokumentere, at vilkårene er markedskonforme. Revisoren kan ikke attestere det, og Erhvervsstyrelsen vil ikke acceptere det.
+Fejl nummer to er manglende dokumentation. Selv når intentionen er rigtig, glemmer folk at lave [en egentlig låneaftale](/juridisk-raadgivning/). Uden skriftlig aftale med rentesats, afdragsprofil og løbetid kan du ikke dokumentere, at vilkårene er markedskonforme. Revisoren kan ikke attestere det, og Erhvervsstyrelsen vil ikke acceptere det.
 
 Fejl nummer tre er overskridelse af de frie reserver. Selskabet har måske haft et godt år, men de frie reserver er allerede disponeret: til udbytte, til investeringer, til hensættelser. Ejeren kigger på kassebeholdningen i stedet for på egenkapitalopgørelsen og låner mere, end selskabet har rum til. Det gør lånet ulovligt, også selv om pengene fysisk står på kontoen.
 

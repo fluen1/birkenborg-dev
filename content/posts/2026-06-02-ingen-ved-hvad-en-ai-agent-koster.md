@@ -11,7 +11,7 @@ linkedin_url: null
 
 Herbert Nathan kalder det 'det store spørgsmål lige nu'. Det er en præcis beskrivelse.
 
-Computerworld-artiklen fra juni 2026 handler om noget tilsyneladende teknisk: hvordan virksomheder kommer til at blive faktureret for AI-agenter. Det er ikke et teknisk spørgsmål. Det er et regnskabsmæssigt og forretningskulturelt spørgsmål som vi har udskudt fordi det er ubehageligt.
+Computerworld-artiklen fra juni 2026 handler om noget tilsyneladende teknisk: hvordan virksomheder kommer til at blive faktureret for [AI-agenter](/ai-raadgivning/). Det er ikke et teknisk spørgsmål. Det er et regnskabsmæssigt og forretningskulturelt spørgsmål som vi har udskudt fordi det er ubehageligt.
 
 Ingen har bestemt sig endnu. Per request? Per query? Per decision? En flad årlig fee som ingen rigtig forstår hvad dækker? Vi låner prisbilledet fra mennesker — timehonorar, konsulentdage, fastprisaftaler — og forsøger at klistre det på noget der opfører sig fundamentalt anderledes.
 
@@ -27,7 +27,7 @@ Hver af de operationer har en pris. Prisen er ikke synlig i det øjeblik man god
 
 Det er fremmed for alle eksisterende prismodeller i juridisk arbejde. En advokat der bruger tre timer på at gennemgå en aftale fakturerer tre timer. Hvis gennemgangen viser sig at tage fem timer fordi aftalen var mere kompliceret end ventet, er der som minimum en samtale om det. En AI-agent der bruger fem gange så mange ressourcer som forventet gør det uden at ringe.
 
-Den konsekvens er ikke hypotetisk. Den er embedded i den måde nuværende prismodeller for AI-API'er fungerer. Du betaler per token, per kald, per completion. Agentstrukturer multiplicerer det antal, på en måde der er svær at forudsige uden at have kørt opgaven mange gange og opbygget et statistisk billede af gennemsnitsomkostningen.
+Den konsekvens er ikke hypotetisk. Den er embedded i den måde [nuværende prismodeller for AI-API'er](/skrifter/hvad-koster-en-ai-agent-en-aerlig-prisguide-for-smaa-virksomhed/) fungerer. Du betaler per token, per kald, per completion. Agentstrukturer multiplicerer det antal, på en måde der er svær at forudsige uden at have kørt opgaven mange gange og opbygget et statistisk billede af gennemsnitsomkostningen.
 
 Det juridiske arbejde er et godt eksempel netop fordi kompleksiteten varierer så meget. En standardkontrakt på ti sider og en due diligence-pakke på 800 sider er ikke bare kvantitativt forskellige. De er kvalitativt forskellige opgaver for en agent. Prismodellen der fungerer for den ene vil sandsynligvis ikke fungere for den anden. Klienten der godkender 'AI-gennemgang af kontrakt' som en ydelse har ingen anelse om hvilken af de to kategorier de betaler for.
 
@@ -35,7 +35,7 @@ Den samtale om prissætning er svær fordi den kræver ærlighed om hvad vi ikke
 
 Resultatet minder om de tidlige cloud-kontrakter: alle ved at der er noget de ikke forstår fuldt ud, ingen siger det højt, og regningen ankommer et år inde i kontrakten.
 
-Nathan har ret i at det er det store spørgsmål. Det er det store spørgsmål præcis fordi det ikke bliver stillet i udbudsmaterialet.
+Nathan har ret i at det er det store spørgsmål. Det er det store spørgsmål præcis fordi det ikke bliver stillet i [udbudsmaterialet](/skrifter/digital-suveraenittet-moeder-ai/).
 
 <!-- linkedin:start -->
 AI-agenter fakturerer ikke for den tid de bruger. De fakturerer for noget vi endnu ikke har besluttet hvad er.

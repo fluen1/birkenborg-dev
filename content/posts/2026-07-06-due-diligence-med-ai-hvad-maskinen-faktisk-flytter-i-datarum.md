@@ -10,13 +10,13 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-Du sidder med et datarum på flere tusind dokumenter. Lejekontrakter, ansættelsesaftaler, leverandøraftaler, IP-licenser, selskabsdokumenter, garantierklæringer, forsikringspolicer og den bunke diverse som sælger har smidt i en mappe kaldet "Øvrige". Din opgave er at finde de ting der kan koste din klient penge, helst inden SPA'en bliver underskrevet.
+Du sidder med et datarum på flere tusind dokumenter. Lejekontrakter, ansættelsesaftaler, leverandøraftaler, IP-licenser, selskabsdokumenter, [garantierklæringer](/skrifter/wi-forsikring-i-virksomhedshandler-hvad-den-daekker-hvad/), forsikringspolicer og den bunke diverse som sælger har smidt i en mappe kaldet "Øvrige". Din opgave er at finde de ting der kan koste din klient penge, helst inden SPA'en bliver underskrevet.
 
 Det er den klassiske due diligence-opgave, og den har altid været et spørgsmål om tid og øjne. Flere øjne, mere tid, bedre dækning. AI ændrer den ligning. Ikke ved at fjerne behovet for øjne, men ved at ændre hvad de bruger tiden på.
 
 ## Hvad AI kan i et datarum
 
-Det AI-værktøjer gør godt, altså rigtig godt, er volumenarbejde med struktur. Ekstraktion af nøglevilkår fra standardkontrakter. Change of control-klausuler på tværs af hundredvis af leverandøraftaler. Opsigelsesfrister, konkurrenceklausuler i ansættelseskontrakter, minimumskøbsforpligtelser, renteklausuler i lånedokumenter. Den slags gentagelsestung gennemgang, hvor en juniorrådgiver traditionelt bruger dagevis på at fylde et regneark, kan en velkonfigureret AI-agent klare på timer.
+Det AI-værktøjer gør godt, altså rigtig godt, er volumenarbejde med struktur. Ekstraktion af nøglevilkår fra standardkontrakter. Change of control-klausuler på tværs af hundredvis af leverandøraftaler. Opsigelsesfrister, konkurrenceklausuler i ansættelseskontrakter, minimumskøbsforpligtelser, renteklausuler i lånedokumenter. Den slags gentagelsestung gennemgang, hvor en juniorrådgiver traditionelt bruger dagevis på at fylde et regneark, kan en velkonfigureret [AI-agent](/skrifter/ma-agent-paragraf-30/) klare på timer.
 
 Og det er ikke en teoretisk mulighed. Der findes allerede dedikerede due diligence-platforme der bruger sprogmodeller til netop det. Nogle er integreret direkte i de store datarumsløsninger. Andre er selvstændige værktøjer du peger mod et dokumentsæt. Fælles for dem er at de kan gennemgå volumen i et tempo ingen menneskelig rådgiver kan matche.
 
@@ -28,7 +28,7 @@ Her bliver det vigtigt at være ærlig om begrænsningerne, for de er ikke trivi
 
 AI-modeller arbejder med tekst. De er gode til at finde mønstre i tekst. De er markant dårligere til at forstå kontekst der ikke fremgår af dokumentet selv. Et eksempel: en leverandøraftale kan se uproblematisk ud isoleret set. Rimelige vilkår, standard opsigelsesklausul, ingen usædvanlige forpligtelser. Men hvis den leverandør leverer en komponent der er kritisk for targetselskabets primære produkt, og der kun findes to alternative leverandører globalt, er aftalen pludselig højrisiko, ikke på grund af sine vilkår, men på grund af sin kommercielle betydning. Den vurdering kræver forretningsforståelse, ikke tekstanalyse.
 
-Samme mønster gælder for relationer mellem dokumenter. En ejeraftale der giver en minoritetsaktionær vetoret over visse beslutninger er interessant. Men den bliver kritisk hvis du sammenholder den med en planlagt omstrukturering efter closing. Den sammenkædning laver AI'en sjældent selv, medmindre du eksplicit instruerer den om det, og selv da er resultatet ustabilt.
+Samme mønster gælder for relationer mellem dokumenter. En [ejeraftale](/ejeraftale/) der giver en minoritetsaktionær vetoret over visse beslutninger er interessant. Men den bliver kritisk hvis du sammenholder den med en planlagt omstrukturering efter closing. Den sammenkædning laver AI'en sjældent selv, medmindre du eksplicit instruerer den om det, og selv da er resultatet ustabilt.
 
 Derefter er der det helt banale problem med kvaliteten af det materiale der ligger i datarummet. Scannede dokumenter med dårlig opløsning. Håndskrevne rettelser i margenen. Bilag der mangler. Dokumenter uploadet i forkerte mapper. En AI-agent tager det den får, og hvis det den får er et halvt ulæseligt PDF-scan af et tillæg til en lejekontrakt, producerer den enten en usikker ekstraktion eller, værre, en selvsikker forkert en. Sprogmodeller er notorisk dårlige til at sige "det her kan jeg ikke læse".
 
@@ -46,7 +46,7 @@ For sælgersiden er billedet lidt anderledes. En sælger der bruger AI til at ge
 
 ## Den praktiske opsætning der virker
 
-Jeg har selv bygget workflows der bruger sprogmodeller til kontraktanalyse, og den opsætning der fungerer bedst er lagdelt.
+Jeg har selv bygget [workflows der bruger sprogmodeller](/ai-raadgivning/) til kontraktanalyse, og den opsætning der fungerer bedst er lagdelt.
 
 Første lag er AI-drevet: maskinell gennemgang af samtlige dokumenter med ekstraktion af foruddefinerede datapunkter. Change of control, opsigelsesfrister, minimumsforpligtelser, garantier, pantsætninger, klausultyper du ved du leder efter. Resultatet er et struktureret overblik — et regneark, en database, en rapport — der giver dig et kort over datarummet.
 

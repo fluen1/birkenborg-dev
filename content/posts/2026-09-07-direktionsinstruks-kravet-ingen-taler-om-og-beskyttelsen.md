@@ -32,11 +32,11 @@ Jeg skriver bevidst "tage stilling til" frem for "indeholde", fordi pointen ikke
 
 Dispositionsgrænser. Den vigtigste enkeltstående bestemmelse i enhver instruks. Hvor store aftaler kan direktøren indgå uden bestyrelsens forhåndsgodkendelse? Det kan være et beløb, en kontraktlængde, en forpligtelsestype eller en kombination. Vær konkret. "Væsentlige dispositioner" er ikke en grænse, det er en invitation til uenighed.
 
-Rapporteringsformat og frekvens. Hvornår og hvordan orienterer direktøren bestyrelsen? Månedlig skriftlig rapport, kvartalsvis gennemgang, eller ad hoc ved bestemte hændelser? De fleste instrukser nævner rapportering i én sætning. Det er for lidt. Bestyrelsen kan ikke føre tilsyn på grundlag af oplysninger den ikke modtager, og direktøren kan ikke bebrejdes for manglende orientering hvis ingen har defineret hvad orientering indebærer.
+Rapporteringsformat og frekvens. Hvornår og hvordan orienterer direktøren bestyrelsen? Månedlig skriftlig rapport, kvartalsvis gennemgang, eller ad hoc ved bestemte hændelser? De fleste instrukser nævner rapportering i én sætning. Det er for lidt. Bestyrelsen kan ikke [føre tilsyn på grundlag af oplysninger](/skrifter/beslutningsoplaeg-til-bestyrelsen-det-dokument-der-afgoer-om/) den ikke modtager, og direktøren kan ikke bebrejdes for manglende orientering hvis ingen har defineret hvad orientering indebærer.
 
 Ekstraordinær underretning. Hvad udløser pligt til at kontakte bestyrelsen eller formanden straks, uden for den normale kadence? Tænk retssager, myndighedshenvendelser, tab af en nøglekunde, likviditetspres, eller hvad der nu er kritisk i netop jeres forretning. Listen behøver ikke være udtømmende, men den skal signalere at der er en pligt til at eskalere det uventede.
 
-Ansættelses- og afskedigelseskompetence. Kan direktøren hyre og fyre frit, eller er der begrænsninger? I mindre selskaber har ansættelse af en dyr specialist eller opsigelse af en nøglemedarbejder potentiale til at forskyde hele forretningsplanen. Det fortjener en afklaring.
+Ansættelses- og afskedigelseskompetence. Kan direktøren hyre og fyre frit, eller er der begrænsninger? I mindre selskaber har ansættelse af en dyr specialist eller [opsigelse af en nøglemedarbejder](/opsigelse-af-medarbejder/) potentiale til at forskyde hele forretningsplanen. Det fortjener en afklaring.
 
 Interessekonflikter og habilitet. Selskabsloven regulerer allerede inhabilitetsregler, men instruksen bør gøre det operationelt: direktøren skal melde enhver potentiel interessekonflikt til bestyrelsen skriftligt og uden opfordring. Det lyder banalt, men det er den slags bestemmelser der redder en direktør i en granskning.
 
@@ -52,7 +52,7 @@ Og lad være med at skjule den bag juridisk prosa. Instruksen skal kunne læses 
 
 ## Konsekvensen af at lade være
 
-Ledelsesansvar efter selskabsloven er en culpa-vurdering: har ledelsesmedlemmet handlet forsvarligt? Den vurdering tager afsæt i de rammer der var aftalt. Hvis instruksen er vag eller forældet, skal retten selv rekonstruere hvad der var aftalt, og den rekonstruktion ender sjældent til nogens fordel.
+[Ledelsesansvar efter selskabsloven](/skrifter/ledelsesansvar-ved-konkurs-hvornaar-videre-drift-bliver-din/) er en culpa-vurdering: har ledelsesmedlemmet handlet forsvarligt? Den vurdering tager afsæt i de rammer der var aftalt. Hvis instruksen er vag eller forældet, skal retten selv rekonstruere hvad der var aftalt, og den rekonstruktion ender sjældent til nogens fordel.
 
 En bestyrelse uden præcis instruks har svært ved at bevise at den har ført tilsyn. En direktør uden præcis instruks har svært ved at bevise at en disposition lå inden for mandatet. Begge parter mister det bedste bevis de kunne have haft: et dokument skrevet før konflikten, der viser at man havde tænkt sig om.
 

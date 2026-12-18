@@ -22,7 +22,7 @@ Det er den korte version. Her er den lange.
 
 ---
 
-Jeg har skrevet om agenten i min Nybolig-artikel: den der lavede juridisk gennemgang af ejendomshandler. Den virkede nogenlunde. Så jeg tænkte: hvad sker der, hvis jeg smider en rigtig virksomhedsoverdragelsesaftale ind? Ikke en simpel ejendomshandel, men 68 sider med definitioner, garantier, konkurrenceklausuler og et provjusteringsbilag der alene fylder 11 sider.
+Jeg har skrevet om agenten i [min Nybolig-artikel](/skrifter/nybolig-fjerner-koglen-fra-salgsfotos/): den der lavede juridisk gennemgang af ejendomshandler. Den virkede nogenlunde. Så jeg tænkte: hvad sker der, hvis jeg smider en rigtig virksomhedsoverdragelsesaftale ind? Ikke en simpel ejendomshandel, men 68 sider med definitioner, garantier, konkurrenceklausuler og et provjusteringsbilag der alene fylder 11 sider.
 
 Svaret: agenten fandt 14 problemer. Ingen af dem var paragraf 30.
 
@@ -54,7 +54,7 @@ Men paragraf 30 var ikke sprogligt forkert. "Danmark og nærliggende markeder" e
 
 LLM'er mangler forretningsmæssig kontekst.
 
-Jeg har givet agenten aftaleteksten. Jeg har ikke givet den due diligence-rapporten, sælgers regnskaber, en liste over sælgers eksisterende kunder i Norden, eller de forhandlingsnotater der forklarede at konkurrenceklausulen var et stridspunkt i tre runder.
+Jeg har givet agenten aftaleteksten. Jeg har ikke givet den [due diligence-rapporten](/skrifter/due-diligence-med-ai-hvad-maskinen-faktisk-flytter-i-datarum/), sælgers regnskaber, en liste over sælgers eksisterende kunder i Norden, eller de forhandlingsnotater der forklarede at konkurrenceklausulen var et stridspunkt i tre runder.
 
 En erfaren M&A-advokat ville have vidst alt det. Ikke fordi de er klogere end et LLM, men fordi de havde kontekst agenten ikke fik. Fejlen lå i det, jeg fodrede den med.
 

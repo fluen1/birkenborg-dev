@@ -50,15 +50,15 @@ Den er derimod upålidelig når det gælder specifik retspraksis, præcise lovhe
 
 ## Hvor risikoen lander
 
-Når du bruger en LLM til juridisk arbejde, ændrer det ikke hvem der er ansvarlig for resultatet. Det gør du stadig. Modellen er et værktøj, og outputtet er dit arbejdsprodukt i det øjeblik du sender det videre.
+Når du bruger [en LLM til juridisk arbejde](/skrifter/ai-agenter-paa-juridisk-arbejde-hvad-der-faktisk-sker-i/), ændrer det ikke [hvem der er ansvarlig for resultatet](/skrifter/kan-ai-indgaa-aftaler-fuldmagtslaeren-har-aldrig-vaeret-mere/). Det gør du stadig. Modellen er et værktøj, og outputtet er dit arbejdsprodukt i det øjeblik du sender det videre.
 
 Det betyder, at disciplinen ikke ligger i prompten alene. Den ligger i den kritiske læsning bagefter. Prompten bestemmer kvaliteten af råmaterialet. Din faglighed bestemmer kvaliteten af det færdige produkt. Forveksler du de to, har du et problem.
 
-Den praktiske konsekvens er enkel: brug modellen til at accelerere det arbejde du allerede kan lave. Brug den ikke som erstatning for viden du ikke har. En erfaren kontraktjurist der prompter en LLM til at lave et første udkast til en SPA får et brugbart udgangspunkt. En projektleder uden juridisk baggrund der gør det samme får noget der ligner en SPA, og det er værre end ingenting, fordi det skaber en falsk tryghed.
+Den praktiske konsekvens er enkel: brug modellen til at accelerere det arbejde du allerede kan lave. Brug den ikke som erstatning for viden du ikke har. En erfaren kontraktjurist der prompter en LLM til at lave [et første udkast til en SPA](/skrifter/ai-kontraktgennemgang-hvad-det-faktisk-kan-og-hvor-du-stadig/) får et brugbart udgangspunkt. En projektleder uden juridisk baggrund der gør det samme får noget der ligner en SPA, og det er værre end ingenting, fordi det skaber en falsk tryghed.
 
 ## Byggestenene i praksis
 
-Hvis du vil i gang seriøst, så start med opgaver du kender godt nok til at vurdere outputtet kritisk. Standardnotater, opsummeringer af komplekse aftaler, udkast til interne politikker. Byg en lille samling af prompts der virker for de opgavetyper du løser ofte, og justér dem løbende. Det er ikke raketvidenskab. Det er håndværk, og som alt håndværk bliver det bedre med gentagelse.
+[Hvis du vil i gang seriøst](/ai-raadgivning/), så start med opgaver du kender godt nok til at vurdere outputtet kritisk. Standardnotater, opsummeringer af komplekse aftaler, udkast til interne politikker. Byg en lille samling af prompts der virker for de opgavetyper du løser ofte, og justér dem løbende. Det er ikke raketvidenskab. Det er håndværk, og som alt håndværk bliver det bedre med gentagelse.
 
 Den egentlige gevinst er ikke at modellen erstatter din juridiske vurdering. Det er, at den fjerner de timer du bruger på at stirre på en blank side og formulere det du allerede ved. Det er frigjort tid til det arbejde der kræver en jurist: vurderingen, prioriteringen, rådgivningen. Resten er tekstproduktion, og tekstproduktion er det en sprogmodel er bygget til.
 

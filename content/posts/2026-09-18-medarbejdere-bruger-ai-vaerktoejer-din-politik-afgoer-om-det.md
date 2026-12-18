@@ -16,7 +16,7 @@ Og noget vil gå galt. Ikke nødvendigvis dramatisk. Mere sandsynligt stille og 
 
 ## Ledelsesretten er dit fundament: brug det
 
-Der er en grund til, at arbejdsgivere har ledelsesret. Den giver dig lov til at fastsætte de regler, medarbejderne skal arbejde under, herunder hvilke værktøjer de må og ikke må bruge, og hvordan de skal bruge dem. Det gælder også AI-værktøjer. Du behøver ikke forhandle dig til retten til at lave en AI-politik. Du har den allerede, som en del af den almindelige instruktionsbeføjelse.
+Der er en grund til, at arbejdsgivere har ledelsesret. Den giver dig lov til at fastsætte de regler, medarbejderne skal arbejde under, herunder hvilke værktøjer de må og ikke må bruge, og hvordan de skal bruge dem. Det gælder også AI-værktøjer. Du behøver ikke forhandle dig til retten til at lave en [AI-politik](/ai-raadgivning/). Du har den allerede, som en del af den almindelige instruktionsbeføjelse.
 
 Det betyder, at du kan bestemme, at ChatGPT ikke må bruges til bestemte opgavetyper. Du kan kræve, at output altid kvalitetstjekkes af et menneske. Du kan forbyde upload af kundedata til eksterne AI-tjenester. Alt sammen inden for ledelsesrettens rammer, forudsat kravene er saglige og kommunikeret ordentligt.
 
@@ -28,7 +28,7 @@ Når jeg taler med ledelser om AI-brug, er den bekymring der oftest dukker op, n
 
 Hver gang en medarbejder kopierer tekst ind i en ekstern AI-tjeneste, forlader data potentielt din kontrol. Det kan være udkast til kontrakter, interne strategidokumenter, kundeoplysninger, prismodeller eller forretningshemmeligheder. De fleste sprogmodeller træner som udgangspunkt på input, medmindre du aktivt har sikret det modsatte via en enterprise-aftale eller en lokal løsning.
 
-Din fortrolighedsklausul i ansættelseskontrakten dækker stadig. Medarbejderen har pligt til at beskytte virksomhedens forretningshemmeligheder, og den pligt forsvinder ikke, bare fordi lækket sker til en algoritme i stedet for en konkurrent. Men en generisk tavshedspligt i en ansættelseskontrakt er ikke det samme som en klar instruks om, hvad der må og ikke må uploades til AI-tjenester. Den ene er en retlig ramme; den anden er operationel vejledning. Du har brug for begge dele.
+Din fortrolighedsklausul i [ansættelseskontrakten](/ansaettelseskontrakt/) dækker stadig. Medarbejderen har pligt til at beskytte virksomhedens forretningshemmeligheder, og den pligt forsvinder ikke, bare fordi lækket sker til en algoritme i stedet for en konkurrent. Men en generisk tavshedspligt i en ansættelseskontrakt er ikke det samme som en klar instruks om, hvad der må og ikke må uploades til AI-tjenester. Den ene er en retlig ramme; den anden er operationel vejledning. Du har brug for begge dele.
 
 En brugbar politik specificerer mindst tre ting: hvilke datatyper der aldrig må bruges som input, hvilke godkendte værktøjer og aftaletyper der er til rådighed, og hvem der har ansvaret for at vurdere grænsetilfælde. Gør det konkret nok til, at en projektleder kan tage en beslutning på et kvarter frem for at sende en mail til juridisk, der aldrig bliver besvaret.
 
@@ -44,7 +44,7 @@ Politikken behøver ikke løse ophavsretten i alle dens filosofiske forgreninger
 
 Det er fristende at forbyde brugen helt. Det er enkelt at kommunikere og fjerner tilsyneladende risikoen. Men det er en illusion. Et totalforbud mod AI-værktøjer i 2025 er omtrent lige så håndhæveligt som et forbud mod at google i 2005. Værktøjerne er gratis, tilgængelige i browseren og i stigende grad indbygget direkte i de programmer, dine medarbejdere allerede bruger. Copilot i Office, AI-funktioner i Adobe, assistenter i udviklingsmiljøer. Du kan ikke forbyde noget, der er vævet ind i standardsoftware.
 
-Desuden sender et forbud et signal om, at virksomheden ikke forstår teknologien. De medarbejdere, der er dygtigst til at bruge AI produktivt, er ofte dem, du mindst har lyst til at frustrere. Og de bruger det alligevel, bare uden at fortælle dig det.
+Desuden sender et forbud et signal om, at virksomheden ikke forstår teknologien. De medarbejdere, der er [dygtigst til at bruge AI produktivt](/skrifter/uddannelse-til-at-bruge-vaerktoejer/), er ofte dem, du mindst har lyst til at frustrere. Og de bruger det alligevel, bare uden at fortælle dig det.
 
 Rammer slår forbud. En politik, der anerkender brugen, kanaliserer den mod godkendte værktøjer, klassificerer hvilke data der er egnede som input, og placerer ansvar for kvalitetskontrol, giver dig tre ting et forbud aldrig leverer: overblik over hvad der faktisk sker, reduktion af de konkrete risici, og en organisation der bliver bedre til at bruge teknologi i stedet for at gemme den.
 

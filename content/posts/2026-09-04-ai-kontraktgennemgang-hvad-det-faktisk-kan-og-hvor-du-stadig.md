@@ -10,11 +10,11 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-Du kender situationen. Der ligger 40 kontrakter i indbakken, halvdelen er fornyelser ingen har kigget på i tre år, resten er nye leverandøraftaler som forretningen gerne vil have underskrevet i går. Du har ingen paralegal, ingen trainee og ingen magisk evne til at læse hurtigere end alle andre. Så du skimmer, prioriterer på mavefornemmelse og håber, at du fanger de klausuler, der kan gøre ondt.
+Du kender situationen. Der ligger 40 kontrakter i indbakken, halvdelen er fornyelser ingen har kigget på i tre år, resten er nye [leverandøraftaler](/samarbejdsaftale/) som forretningen gerne vil have underskrevet i går. Du har ingen paralegal, ingen trainee og ingen magisk evne til at læse hurtigere end alle andre. Så du skimmer, prioriterer på mavefornemmelse og håber, at du fanger de klausuler, der kan gøre ondt.
 
 Det er det scenarie, AI-baseret kontraktgennemgang lover at løse. Og en del af løftet holder. Men en anden del er ren marketing, og forskellen mellem de to er vigtig at forstå, før du binder dig til et værktøj eller, værre, begynder at stole blindt på output.
 
-Jeg bruger selv AI til kontraktgennemgang dagligt. Ikke som gadget, men som et konkret produktionsværktøj i en in-house-funktion, der håndterer alt fra lejemål til SaaS-aftaler. Det her er ikke en produktanmeldelse. Det er et ærligt blik på, hvad teknologien gør for dig lige nu, hvor den fejler, og hvad det betyder for den risiko, du sidder med.
+Jeg bruger selv [AI til kontraktgennemgang](/skrifter/ai-agenter-paa-juridisk-arbejde-hvad-der-faktisk-sker-i/) dagligt. Ikke som gadget, men som et konkret produktionsværktøj i en in-house-funktion, der håndterer alt fra lejemål til SaaS-aftaler. Det her er ikke en produktanmeldelse. Det er et ærligt blik på, hvad teknologien gør for dig lige nu, hvor den fejler, og hvad det betyder for den risiko, du sidder med.
 
 ## Hvad AI er god til
 
@@ -36,7 +36,7 @@ Sprogmodeller hallucinerer. Det er ikke en fejl, der bliver patchet væk i næst
 
 Det sker ikke ofte. Men det sker ofte nok til, at du ikke kan behandle outputtet som en endelig gennemgang. Du kan behandle det som et første udkast, der skal verificeres, hvilket stadig er en kæmpe tidsbesparelse, men en fundamentalt anden ting end "AI har gennemgået kontrakten".
 
-Derudover mangler modellen kontekst. Den ved ikke, at du sidste år forhandlede en særlig cap på ansvar med netop den leverandør, eller at jeres forsikring ikke dækker den type indirekte tab, som kontrakten tillader. Den kender ikke jeres risikoappetit, jeres branchemæssige sædvaner, eller at den tilsyneladende uskyldige benchmarking-klausul i praksis giver modparten adgang til jeres prisstruktur. Den slags kræver en jurist, der kender forretningen. Det er der, du kommer ind.
+Derudover mangler modellen kontekst. Den ved ikke, at du sidste år forhandlede en [særlig cap på ansvar](/skrifter/ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler/) med netop den leverandør, eller at jeres forsikring ikke dækker den type indirekte tab, som kontrakten tillader. Den kender ikke jeres risikoappetit, jeres branchemæssige sædvaner, eller at den tilsyneladende uskyldige benchmarking-klausul i praksis giver modparten adgang til jeres prisstruktur. Den slags kræver en jurist, der kender forretningen. Det er der, du kommer ind.
 
 Og så er der et tredje problem, som er mere lavpraktisk: fortrolighed. Når du fodrer en kontrakt ind i en cloud-baseret sprogmodel, sender du potentielt fortrolige forretningsoplysninger ud af huset. Det kan konflikte med fortrolighedsklausuler i eksisterende aftaler, og det stiller krav til, hvordan du vælger og konfigurerer dit setup. Lokalt hostede modeller eller enterprise-aftaler med databehandlingsvilkår er en mulighed, men det kræver en bevidst beslutning, ikke bare at smide en PDF ind i ChatGPT.
 
@@ -54,7 +54,7 @@ Den tredje er kompetenceopbygning. Dine jurister — eller dig selv, hvis du er 
 
 ## Hvor risikoen lander
 
-Her er den ubehagelige pointe: AI ændrer ikke, hvem der bærer ansvaret. Hvis du overser en konkurrenceklausul, fordi modellen ikke flagede den, er det stadig din gennemgang, der fejlede. Ingen domstol og ingen direktion kommer til at acceptere "men AI'en sagde det var fint" som forsvar.
+Her er den ubehagelige pointe: AI ændrer ikke, hvem der bærer ansvaret. Hvis du [overser en konkurrenceklausul](/konkurrenceklausul/), fordi modellen ikke flagede den, er det stadig din gennemgang, der fejlede. Ingen domstol og ingen direktion kommer til at acceptere "men AI'en sagde det var fint" som forsvar.
 
 Det betyder, at AI-kontraktgennemgang flytter din rolle, men ikke dit ansvar. Du går fra at være den, der læser hver linje, til den der designer processen, definerer kontrolpunkterne og foretager den endelige vurdering. Det er i virkeligheden en mere krævende rolle, men også en, der skalerer bedre.
 

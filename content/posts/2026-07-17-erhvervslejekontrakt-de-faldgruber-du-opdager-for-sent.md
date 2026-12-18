@@ -14,7 +14,7 @@ Du har fundet lokaler. Beliggenheden passer, kvadratmeterne er rigtige, og udlej
 
 Og så bruger du de næste fem til ti år på at leve med det du ikke læste.
 
-Jeg har ryddet op efter nok erhvervslejekontakter til at vide at mønstret er det samme hver gang: problemerne er aldrig i de bestemmelser folk fokuserer på. Huslejen, indflytningsdatoen, opsigelsesfristen. Det får alle med. Det er alt det andet der bider. Vedligeholdelsesforpligtelsen der viser sig at omfatte taget. Afståelsesretten der ikke er der. Reguleringsklausulen der over en tiårig periode stille og roligt fordobler din husleje. Den slags.
+Jeg har [ryddet op efter nok erhvervslejekontakter](/juridisk-raadgivning/) til at vide at mønstret er det samme hver gang: problemerne er aldrig i de bestemmelser folk fokuserer på. Huslejen, indflytningsdatoen, opsigelsesfristen. Det får alle med. Det er alt det andet der bider. Vedligeholdelsesforpligtelsen der viser sig at omfatte taget. Afståelsesretten der ikke er der. Reguleringsklausulen der over en tiårig periode stille og roligt fordobler din husleje. Den slags.
 
 ## Erhvervslejeloven er fravigelig, og det er dit problem
 
@@ -30,7 +30,7 @@ Alle kigger på den årlige husleje. Færre kigger på reguleringsbestemmelsen. 
 
 Den mest udbredte mekanisme er nettoprisindeksregulering, lejen stiger årligt i takt med nettoprisindekset. Det lyder uskadeligt, og i perioder med lav inflation er det også overskueligt. Men i en periode med højere inflation, som vi har oplevet de seneste år, løber stigningen hurtigt op. En lejestigning på fire til fem procent om året, akkumuleret over en tiårig uopsigelighedsperiode, betyder at din leje ved periodens udløb kan være halvtreds procent højere end ved indflytningen. Det er ikke et tal du finder i kontrakten. Det er et tal du først regner ud når det er for sent.
 
-Udover indeksregulering ser du jævnligt bestemmelser om markedslejeregulering. Erhvervslejeloven giver begge parter ret til at kræve lejen reguleret til markedsleje, men kontrakten kan ændre på betingelserne for hvornår og hvordan det sker. Nogle kontrakter begrænser markedslejereguleringen til kun at kunne gå opad. Andre fastsætter minimumsperioder mellem reguleringer der afviger fra lovens udgangspunkt. Enkelte udelukker markedslejeregulering helt i uopsigelighedsperioden, hvilket kan være en fordel for dig, hvis markedslejen stiger, og en ulempe, hvis den falder.
+Udover indeksregulering ser du jævnligt bestemmelser om [markedslejeregulering](/skrifter/markedslejeregulering-i-erhvervslejemaal-mekanismen-virker/). Erhvervslejeloven giver begge parter ret til at kræve lejen reguleret til markedsleje, men kontrakten kan ændre på betingelserne for hvornår og hvordan det sker. Nogle kontrakter begrænser markedslejereguleringen til kun at kunne gå opad. Andre fastsætter minimumsperioder mellem reguleringer der afviger fra lovens udgangspunkt. Enkelte udelukker markedslejeregulering helt i uopsigelighedsperioden, hvilket kan være en fordel for dig, hvis markedslejen stiger, og en ulempe, hvis den falder.
 
 Det du skal gøre: regn den samlede lejeudgift over hele den uopsigelige periode, med regulering. Ikke kun år ét. Det samlede tal er din reelle forpligtelse.
 
@@ -52,7 +52,7 @@ Mange udlejere skriver afståelsesretten ud af kontrakten eller betinger den af 
 
 Fremleje er det andet alternativ, men det er heller ikke en automatisk ret. Kontrakten kan forbyde fremleje, eller betinge den af udlejers samtykke. Og selv hvor fremleje er tilladt, forbliver du som hovedlejer ansvarlig for lejemålet over for udlejer. Din fremlejetager betaler ikke. Du hæfter stadig.
 
-Konkret anbefaling: hvis du binder dig for mere end tre til fem år, skal du insistere på en afståelsesret. Kan du ikke få en ubetinget ret, så forhandl en betinget ret hvor udlejer kun kan nægte godkendelse på sagligt grundlag, altså hvis den nye lejer ikke er kreditværdig eller vil drive en væsentligt anden type virksomhed. En kontrakt med lang uopsigelighed og ingen afståelsesret er en fælde.
+Konkret anbefaling: hvis du binder dig for mere end tre til fem år, skal du insistere på en [afståelsesret](/skrifter/afstaaelsesret-i-erhvervslejemaal-dit-lejemaals-skjulte/). Kan du ikke få en ubetinget ret, så forhandl en betinget ret hvor udlejer kun kan nægte godkendelse på sagligt grundlag, altså hvis den nye lejer ikke er kreditværdig eller vil drive en væsentligt anden type virksomhed. En kontrakt med lang uopsigelighed og ingen afståelsesret er en fælde.
 
 ## Vedligeholdelse og istandsættelse: hvor pengene forsvinder
 

@@ -35,7 +35,7 @@ Hvad jeg lærte: Start med at kortlægge juridiske enheder, ikke organisationsdi
 
 Når jurister ikke kan finde et behandlingsgrundlag, er der en fristende refleks: "Lad os bare bede om samtykke."
 
-Samtykke er synligt, dokumenterbart og føles proaktivt. Det er også det forkerte valg i de fleste sundhedsretlige sammenhænge.
+Samtykke er synligt, dokumenterbart og føles proaktivt. Det er også det forkerte valg i de fleste [sundhedsretlige sammenhænge](/skrifter/gdpr-og-ai-i-klinikker-hvad-du-faktisk-skal-have-styr-pa/).
 
 Problemet er ikke, at samtykke er ugyldigt. Det kan godt være gyldigt. Problemet er, at en behandling baseret på samtykke kræver, at patienten kan tilbagekalde det til enhver tid, uden at det får konsekvenser for vedkommendes behandling. Prøv at opretholde det krav i praksis, når en patients journaldata er spredt over tre systemer og fem år.
 
@@ -59,7 +59,7 @@ I praksis: patientdata er i journalsystemet, i backup-databasen, i den lokale IT
 
 Klinikkæder akkumulerer skygge-kopier med den samme stille selvfølgelighed, som de akkumulerer alt andet, lidt ad gangen, uden at nogen besluttede det.
 
-Problemet er ikke ondsindet. Det er det, der sker, når mange systemer integrerer over mange år, og ingen har ansvaret for at kortlægge, hvad der gemmer hvad. En databehandleraftale med journalleverandøren dækker journalleverandøren. Den dækker ikke det regneark.
+Problemet er ikke ondsindet. Det er det, der sker, når mange systemer integrerer over mange år, og ingen har ansvaret for at kortlægge, hvad der gemmer hvad. En [databehandleraftale](/databehandleraftale/) med journalleverandøren dækker journalleverandøren. Den dækker ikke det regneark.
 
 Hvad der virker, eller i hvert fald virker bedre, er at kortlægge systemer og dataflows, *inden* man lover noget til en patient eller tilsynsmyndighed. Ikke en gang. Løbende. Fordi systemlandskabet ændrer sig, og kortlægningen forældes hurtigere end man tror.
 

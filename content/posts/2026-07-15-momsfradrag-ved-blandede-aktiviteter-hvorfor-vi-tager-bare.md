@@ -40,7 +40,7 @@ For de fællesomkostninger der ikke kan henføres direkte, beregner du en fradra
 
 Det lyder ligetil, men der er faldgruber i selve opgørelsen af omsætningen.
 
-For det første er der omsætningstyper der skal holdes helt ude af brøken. Salg af driftsmidler og fast ejendom indgår typisk ikke i beregningsgrundlaget, fordi det er enkeltstående transaktioner der ikke afspejler virksomhedens løbende aktivitetsmix. Inkluderer du et stort ejendomssalg i ét kvartal, forvrider det fradragsprocenten dramatisk, enten op eller ned, og det resultat har intet med din faktiske fællesomkostningsfordeling at gøre.
+For det første er der omsætningstyper der skal holdes helt ude af brøken. Salg af driftsmidler og [fast ejendom](/skrifter/moms-ved-salg-af-fast-ejendom-hvornaar-skal-du-opkraeve-og/) indgår typisk ikke i beregningsgrundlaget, fordi det er enkeltstående transaktioner der ikke afspejler virksomhedens løbende aktivitetsmix. Inkluderer du et stort ejendomssalg i ét kvartal, forvrider det fradragsprocenten dramatisk, enten op eller ned, og det resultat har intet med din faktiske fællesomkostningsfordeling at gøre.
 
 For det andet er der spørgsmålet om finansielle indtægter. Renteindtægter og andre finansielle poster kan i visse tilfælde holdes ude af beregningsgrundlaget, hvis de er af accessorisk karakter, altså ikke en del af virksomhedens egentlige forretning. For en produktionsvirksomhed der har renteindtægter fra en kassebeholdning, er den skelnen uproblematisk. For en virksomhed i den finansielle sektor er den meget mindre oplagt.
 

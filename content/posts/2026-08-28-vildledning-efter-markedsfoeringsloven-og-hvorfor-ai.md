@@ -42,7 +42,7 @@ I en sammenlignende reklame-kontekst er risikoen endnu mere akut. Hvis din AI-ge
 
 Første beslutning: indfør et review-lag mellem AI-genereret output og publicering. Det behøver ikke være tungt, men nogen med mandat og faglighed skal læse teksten igennem og stille sig selv spørgsmålet: kan vi dokumentere hver eneste faktuelle påstand her? Hvis svaret er nej, skal påstanden ud eller omformuleres.
 
-Anden beslutning: fastlæg hvad AI-værktøjerne må og ikke må. De fleste kan instrueres via systemprompts til at undlade sammenligninger med navngivne konkurrenter, undlade specifikke tal uden kildeangivelse, og undlade absolutte påstande som "bedst", "billigst" eller "mest effektive" uden dokumentation. Det fjerner ikke risikoen, men det reducerer overfladen.
+Anden beslutning: [fastlæg hvad AI-værktøjerne må og ikke må](/ai-raadgivning/). De fleste kan instrueres via systemprompts til at undlade sammenligninger med navngivne konkurrenter, undlade specifikke tal uden kildeangivelse, og undlade absolutte påstande som "bedst", "billigst" eller "mest effektive" uden dokumentation. Det fjerner ikke risikoen, men det reducerer overfladen.
 
 Tredje beslutning: sørg for, at dokumentationskravet kan opfyldes. Markedsføringsloven kræver, at du kan dokumentere rigtigheden af faktiske påstande på det tidspunkt, markedsføringen offentliggøres. Det betyder, at din marketingafdeling skal have adgang til opdateret produktdokumentation, testresultater og prissammenligninger, ikke som en formalitet, men som et aktivt arbejdsredskab.
 

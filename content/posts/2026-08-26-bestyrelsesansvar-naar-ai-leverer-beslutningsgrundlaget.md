@@ -16,7 +16,7 @@ Spørgsmålet er ikke hypotetisk længere. AI-modeller sidder allerede i beslutn
 
 ## Ansvarsgrundlaget er det samme som altid
 
-Bestyrelsens og direktionens erstatningsansvar følger selskabslovens almindelige culpa-vurdering. Kernen er velkendt: ledelsen skal handle forsvarligt, loyalt og inden for selskabets interesse. Ansvaret er individuelt, hvert medlem bedømmes på sin egen adfærd i den konkrete situation.
+Bestyrelsens og direktionens [erstatningsansvar](/skrifter/bestyrelsesansvarsforsikring-hvad-daekker-den-og-hvad/) følger selskabslovens almindelige culpa-vurdering. Kernen er velkendt: ledelsen skal handle forsvarligt, loyalt og inden for selskabets interesse. Ansvaret er individuelt, hvert medlem bedømmes på sin egen adfærd i den konkrete situation.
 
 Intet i det retlige grundlag kræver at beslutninger træffes uden teknologisk hjælp. Tværtimod: en bestyrelse der ignorerer tilgængelige analyseværktøjer vil på et tidspunkt have svært ved at argumentere for, at beslutningsprocessen var forsvarlig. Problemet opstår i den anden grøft, når teknologien erstatter den kritiske vurdering i stedet for at understøtte den.
 
@@ -42,7 +42,7 @@ Det første er gennemsigtighed i kæden. Bestyrelsen bør vide, og det bør frem
 
 Det andet er krav til verifikation. Den forsvarlige proces kræver at AI-genererede konklusioner verificeres mod uafhængige kilder, i hvert fald på de punkter der er materielle for beslutningen. Det lyder banalt, men i praksis sker det overraskende sjældent. Modellen leverer et svar der bekræfter den forventning man allerede havde, og så stopper den kritiske sans.
 
-Det tredje er klare mandater for direktionens brug. Bestyrelsen kan ikke i praksis kontrollere hvordan AI bruges i den daglige drift. Men den kan og bør opstille rammer for hvornår AI-genereret materiale må indgå i beslutningsoplæg til bestyrelsen, og hvilke kvalitetskrav det skal leve op til. Det er et governance-spørgsmål, ikke et teknologispørgsmål.
+Det tredje er klare mandater for direktionens brug. Bestyrelsen kan ikke i praksis kontrollere hvordan AI bruges i den daglige drift. Men den kan og bør opstille rammer for hvornår AI-genereret materiale må indgå i [beslutningsoplæg til bestyrelsen](/skrifter/beslutningsoplaeg-til-bestyrelsen-det-dokument-der-afgoer-om/), og hvilke kvalitetskrav det skal leve op til. Det er et [governance-spørgsmål](/skrifter/hvad-sker-der-naar-din-bestyrelse-ikke-kan-miste-noget/), ikke et teknologispørgsmål.
 
 ## Hvor risikoen lander
 
@@ -58,7 +58,7 @@ For det enkelte bestyrelsesmedlem er den relevante refleksion enkel: hvis denne 
 
 Forsvarlig brug af AI i bestyrelsesarbejdet er ikke mere kompliceret end forsvarlig brug af enhver anden informationskilde. Men det kræver at man anerkender hvad teknologien er: et ekstremt hurtigt, ekstremt selvsikkert og fuldstændig ukritisk værktøj.
 
-Konkret anbefaler jeg tre ting. Indfør en politik for AI i beslutningsgrundlag, ikke et 40-siders framework, men en klar forventning om at AI-bidrag markeres og verificeres. Stil krav om at materielle faktuelle påstande i bestyrelsesmateriale kan spores til en primærkilde. Og sørg for at bestyrelsesprotokoller afspejler de overvejelser der blev gjort, herunder eventuel stillingtagen til AI-genereret materiale.
+Konkret anbefaler jeg tre ting. Indfør en [politik for AI](/ai-raadgivning/) i beslutningsgrundlag, ikke et 40-siders framework, men en klar forventning om at AI-bidrag markeres og verificeres. Stil krav om at materielle faktuelle påstande i bestyrelsesmateriale kan spores til en primærkilde. Og sørg for at bestyrelsesprotokoller afspejler de overvejelser der blev gjort, herunder eventuel stillingtagen til AI-genereret materiale.
 
 Der er ingen lovgivning der specifikt regulerer bestyrelsens brug af AI endnu. Men det er der heller ikke behov for. De eksisterende regler om forsvarlig ledelse rummer allerede kravet: kend dit beslutningsgrundlag, forstå dets begrænsninger, og dokumentér at du forholdt dig kritisk. Det gælder hvad enten grundlaget kommer fra en revisor, en konsulent eller en transformer-model med 175 milliarder parametre.
 

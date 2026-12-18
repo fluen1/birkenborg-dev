@@ -24,7 +24,7 @@ Det afgørende spørgsmål er ikke, om din branche "føles" finansiel. Det afgø
 
 KYC, know your customer, er det begreb, der normalt forbindes med bankrådgiverens spørgsmål om, hvor pengene kommer fra. Men forpligtelsen til kundekendskab gælder alle forpligtede enheder, og den er mere vidtgående end et enkelt spørgsmål ved onboarding.
 
-I praksis indebærer kundekendskabskravet tre ting. For det første: du skal identificere kunden og verificere identiteten. For en fysisk person betyder det typisk officiel legitimation. For en virksomhed betyder det at få klarhed over ejerskabsstruktur og reelle ejere, ikke bare den person, der sidder på den anden side af bordet, men den eller de fysiske personer, der i sidste ende ejer eller kontrollerer virksomheden.
+I praksis indebærer kundekendskabskravet tre ting. For det første: du skal identificere kunden og verificere identiteten. For en fysisk person betyder det typisk officiel legitimation. For en virksomhed betyder det at få klarhed over ejerskabsstruktur og [reelle ejere](/skrifter/ejerbog-legale-og-reelle-ejere-hvad-skal-registreres/), ikke bare den person, der sidder på den anden side af bordet, men den eller de fysiske personer, der i sidste ende ejer eller kontrollerer virksomheden.
 
 For det andet: du skal forstå forretningsforbindelsens formål og tilsigtede beskaffenhed. Oversat til dagligsprog: hvad er det, kunden vil, og giver det mening i sammenhængen? En ejendomsmægler, der hjælper med salg af en bolig til en køber, som betaler kontant og ikke kan redegøre for midlernes oprindelse, har et problem. En revisor, der opdager uforklarlige pengestrømme i et selskab, har et problem. Og "jeg spurgte ikke" er ikke en forsvarslinje.
 
@@ -40,7 +40,7 @@ Risikovurderingen skal tage højde for dine kundetyper, de produkter og ydelser 
 
 I praksis ser jeg ofte, at virksomheder uden for den finansielle sektor enten slet ikke har en risikovurdering eller har et halvhjertet dokument, der blev skrevet for tre år siden og aldrig er blevet opdateret. Det er en risiko i sig selv. Tilsynsmyndighederne — og det kan være alt fra Finanstilsynet til Erhvervsstyrelsen til Advokatsamfundet, afhængigt af branchen — forventer, at risikovurderingen er levende og afspejler virksomhedens faktiske forretning.
 
-Oveni kommer kravet om en whistleblowerordning for virksomheder over en vis størrelse, udpegning af en hvidvaskansvarlig person i ledelsen og uddannelse af medarbejdere. Ingen af delene behøver være enormt ressourcekrævende for en mindre virksomhed, men de skal eksistere og kunne dokumenteres.
+Oveni kommer kravet om en [whistleblowerordning](/skrifter/whistleblowerordning-hvorfor-en-doed-postkasse-er-vaerre-end/) for virksomheder over en vis størrelse, udpegning af en hvidvaskansvarlig person i ledelsen og uddannelse af medarbejdere. Ingen af delene behøver være enormt ressourcekrævende for en mindre virksomhed, men de skal eksistere og kunne dokumenteres.
 
 ## Underretningspligten: den der virkelig bider
 

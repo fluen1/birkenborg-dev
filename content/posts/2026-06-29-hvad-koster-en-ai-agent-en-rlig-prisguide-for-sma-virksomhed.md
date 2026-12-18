@@ -28,7 +28,7 @@ Hvis du bruger en kommerciel API, betaler du per token, groft sagt per ord agent
 
 En agent der kører nogle hundrede interaktioner om måneden kan sagtens lande under et par hundrede kroner i rene API-omkostninger. Det overrasker folk. De har hørt at AI er dyrt, og det kan det være, men det er dyrt på bestemte måder, ikke generelt.
 
-Der hvor regningen stiger er når agenten er kompleks. En agent der planlægger, kalder værktøjer, fejler, re-planlægger og kalder igen bruger mange gange flere tokens end en der bare svarer på et spørgsmål. Og den adfærd er svær at forudsige på forhånd. Du ved ikke om din agent bruger ti tokens eller ti tusind på en given opgave før du har kørt den mange gange.
+Der hvor regningen stiger er når agenten er kompleks. En agent der planlægger, kalder værktøjer, fejler, re-planlægger og kalder igen bruger mange gange flere tokens end en der bare svarer på et spørgsmål. Og den adfærd er [svær at forudsige på forhånd](/skrifter/ingen-ved-hvad-en-ai-agent-koster/). Du ved ikke om din agent bruger ti tokens eller ti tusind på en given opgave før du har kørt den mange gange.
 
 Det er det egentlige prisproblem ved API-modellen: ikke at det er dyrt, men at det er uforudsigeligt.
 
@@ -38,7 +38,7 @@ Her bliver det interessant for en SMV-ejer der gerne vil have kontrol over budge
 
 Der findes open source-modeller — Llama, Mistral, Qwen og mange andre — som du kan køre selv. Gratis. Ingen API-kald, ingen tokenregning, ingen overraskelser. Du betaler kun for den server modellen kører på.
 
-Den server kan være en cloud-instans til nogle hundrede kroner om måneden. For de mindste modeller kan den endda være en computer du allerede ejer. Det lyder for godt til at være sandt, og der er en hage: du skal selv sætte det op, vedligeholde det, og du får ikke den allerbedste model. Du får en der er god nok.
+Den server kan være en cloud-instans til nogle hundrede kroner om måneden. For de mindste modeller kan den endda være en computer du allerede ejer. Det lyder for godt til at være sandt, og der er en hage: du skal selv sætte det op, [vedligeholde det](/skrifter/10-agents-i-produktion/), og du får ikke den allerbedste model. Du får en der er god nok.
 
 Og "god nok" er et nøgleord her. De fleste SMV-opgaver — kategorisering af mails, udkast til standardsvar, udtræk af data fra dokumenter, simpel kundeservice — kræver ikke den mest avancerede model på markedet. En mindre model klarer det fint. Ofte bedre, fordi den er hurtigere og billigere at køre, og fordi du kan finjustere den til præcis din opgave.
 
@@ -62,7 +62,7 @@ Samme agent på en selvhostet open source-model: serveromkostningen i samme bold
 
 En kompleks agent der integrerer med dit CRM, trækker data fra regnskabssystemet og selv tager beslutninger: her taler vi en helt anden størrelse, både i udvikling og drift. Det er et projekt, ikke et værktøj.
 
-Mit råd til en SMV-ejer der overvejer det for første gang: start med den simpleste version. Brug en kommerciel API til at teste om opgaven overhovedet kan løses af en agent. Sæt et budget-loft på API-kontoen. De fleste udbydere tilbyder det. Når du har bevist at det virker og kender dit forbrug, kan du beslutte om det giver mening at flytte til selvhosting.
+Mit råd til en [SMV-ejer der overvejer det for første gang](/ai-raadgivning/): start med den simpleste version. Brug en kommerciel API til at teste om opgaven overhovedet kan løses af en agent. Sæt et budget-loft på API-kontoen. De fleste udbydere tilbyder det. Når du har bevist at det virker og kender dit forbrug, kan du beslutte om det giver mening at flytte til selvhosting.
 
 Den beslutning afhænger af volumen. Under et par tusind interaktioner om måneden er det sjældent besværet værd at selvhoste. Over det tal begynder regnestykket at tippe.
 

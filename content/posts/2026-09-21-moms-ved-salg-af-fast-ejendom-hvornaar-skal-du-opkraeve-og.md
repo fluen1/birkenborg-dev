@@ -30,7 +30,7 @@ For selskaber og professionelle udviklere er spørgsmålet sjældent, om de er a
 
 ## Fradragsretten: den anden side af mønten
 
-Der hvor momspligten bider, giver den også noget igen. Sælger du en byggegrund eller en ny bygning med moms, har du som udgangspunkt fradragsret for moms på de omkostninger, der knytter sig til leverancen. Rådgiverhonorarer, byggeomkostninger, mæglerhonorar, hele paletten. Det kan være betydelige beløb, og for mange projektselskaber er fradragsretten en væsentlig del af projektøkonomien.
+Der hvor momspligten bider, giver den også noget igen. Sælger du en byggegrund eller en ny bygning med moms, har du som udgangspunkt [fradragsret for moms](/skrifter/momsfradrag-ved-blandede-aktiviteter-hvorfor-vi-tager-bare/) på de omkostninger, der knytter sig til leverancen. Rådgiverhonorarer, byggeomkostninger, mæglerhonorar, hele paletten. Det kan være betydelige beløb, og for mange projektselskaber er fradragsretten en væsentlig del af projektøkonomien.
 
 Omvendt: sælger du momsfrit, har du ingen fradragsret. Momsen på dine omkostninger bliver en endelig udgift, som du må indregne i din kalkule. Det gør grænsen mellem momspligtigt og momsfrit salg til mere end et compliance-spørgsmål. Det er et kommercielt parameter, der kan flytte projektets bundlinje.
 
@@ -50,7 +50,7 @@ For det tredje: sælger glemmer at regulere momsbehandlingen i købsaftalen. Sel
 
 Jeg har sjældent set et retsområde, hvor afstanden mellem "det koster ikke noget at spørge" og "det koster 25 procent af salgsprisen at lade være" er så kort. En momsrådgiver eller en advokat med transaktionserfaring bruger nogle få timer på at kvalificere salget, sikre at købsaftalen håndterer momsen korrekt, og identificere om der er en reguleringsforpligtelse, der skal overdrages. Honoraret er en brøkdel af den moms, der er på spil.
 
-Det er ikke et spørgsmål om, hvorvidt du har råd til rådgivning. Det er et spørgsmål om, hvorvidt du har råd til at lade være. Ved et grundsalg til selv beskedne millionbeløb taler vi om sekscifrede momsbeløb. Får du svaret forkert, opdager du det typisk først, når SKAT banker på, og på det tidspunkt er købsaftalen underskrevet, pengene fordelt, og handlerummet væk.
+Det er ikke et spørgsmål om, hvorvidt du har [råd til rådgivning](/raadgivning/). Det er et spørgsmål om, hvorvidt du har råd til at lade være. Ved et grundsalg til selv beskedne millionbeløb taler vi om sekscifrede momsbeløb. Får du svaret forkert, opdager du det typisk først, når SKAT banker på, og på det tidspunkt er købsaftalen underskrevet, pengene fordelt, og handlerummet væk.
 
 Så ja: ejendomssalg er som udgangspunkt momsfrit. Men hvis du udvikler, udstykker, bygger nyt eller river ned, står du med overvejende sandsynlighed i en af undtagelserne. Og undtagelserne kræver, at du ved præcis, hvad du sælger, til hvem, og hvordan aftalen er skruet sammen.
 

@@ -11,7 +11,7 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-Du er ved at starte virksomhed med en eller flere partnere, eller du er allerede i gang og har aldrig fået lavet en ejeraftale. Begge situationer er normale. Den første er den billige at løse. Den anden bliver dyrere for hver måned der går.
+Du er ved at starte virksomhed med en eller flere partnere, eller du er allerede i gang og har aldrig fået lavet en [ejeraftale](/ejeraftale/). Begge situationer er normale. Den første er den billige at løse. Den anden bliver dyrere for hver måned der går.
 
 En ejeraftale er det dokument der regulerer forholdet mellem ejerne, ikke forholdet mellem ejerne og selskabet, som vedtægterne tager sig af, men det indbyrdes forhold. Hvem bestemmer hvad. Hvad sker der når I er uenige. Hvad sker der når en af jer vil ud. Hvad sker der når en af jer skal ud.
 
@@ -19,9 +19,9 @@ Selskabsloven giver jer et sæt standardregler. De er fine til at drive et selsk
 
 ## Hvorfor vedtægterne ikke er nok
 
-Det er nærliggende at tro, at vedtægterne dækker det hele. Det gør de ikke. Vedtægterne er selskabets forfatning. De regulerer kapitalforhold, stemmerettigheder, generalforsamling og den slags. De er offentligt tilgængelige og binder selskabet.
+Det er nærliggende at tro, at vedtægterne dækker det hele. Det gør de ikke. Vedtægterne er selskabets forfatning. De regulerer kapitalforhold, stemmerettigheder, [generalforsamling](/skrifter/indkaldelse-til-generalforsamling-og-referat-i-aps/) og den slags. De er offentligt tilgængelige og binder selskabet.
 
-En ejeraftale er en kontrakt mellem ejerne personligt. Den er fortrolig, den kan rumme langt mere detaljerede regler, og den kan regulere ting som vedtægterne slet ikke kan håndtere. Konkurrenceklausuler mellem ejerne, for eksempel. Eller hvad der sker med anparterne hvis en ejer bliver syg i længere tid. Eller hvad "markedsværdi" egentlig betyder, når den skal udregnes under pres.
+En ejeraftale er en kontrakt mellem ejerne personligt. Den er fortrolig, den kan rumme langt mere detaljerede regler, og den kan regulere ting som vedtægterne slet ikke kan håndtere. [Konkurrenceklausuler](/konkurrenceklausul/) mellem ejerne, for eksempel. Eller hvad der sker med anparterne hvis en ejer bliver syg i længere tid. Eller hvad "markedsværdi" egentlig betyder, når den skal udregnes under pres.
 
 De to dokumenter supplerer hinanden. Vedtægterne er det officielle skelet. Ejeraftalen er den reelle aftale om hvordan I driver forretningen sammen.
 
@@ -57,7 +57,7 @@ De fem punkter ovenfor er kernen. Men der er ting, der let bliver glemt, og som 
 
 Arbejdsforpligtelse er den mest oversete. Mange ejeraftaler siger ingenting om hvad ejerne skal bidrage med. Det er uproblematisk så længe alle trækker i samme retning. Men når en medejer begynder at bruge sin tid på et sideprojekt, eller trapper ned uden at have aftalt det, har du ingen aftale at holde vedkommende op på. En klar bestemmelse om arbejdsindsats — omfang, roller, eventuelt kompensation hvis en ejer arbejder markant mere end de andre — forebygger konflikter der ellers ulmer i årevis.
 
-Konkurrence- og kundeklausuler mellem ejerne er en anden. Selskabsloven indeholder ikke en automatisk konkurrenceklausul for anpartshavere, i modsætning til hvad mange tror. En ejer der ikke er ansat i selskabet, kan i princippet starte en konkurrerende virksomhed dagen efter, medmindre ejeraftalen forbyder det. Ansættelsesklausullovens krav om kompensation og om en særligt betroet stilling gælder kun for lønmodtagere, og en ejer er ikke nødvendigvis lønmodtager, selv om vedkommende arbejder i virksomheden. Men lovens regel om, at en konkurrenceklausul ikke er bindende, i det omfang den går videre end nødvendigt eller urimeligt begrænser adgangen til erhverv, gælder også for andre end lønmodtagere ([ansættelsesklausullovens § 11, stk. 2 og 3](https://www.retsinformation.dk/eli/lta/2015/1565)). En konkurrenceklausul mellem ejere skal derfor stadig stå i rimeligt forhold til det, den beskytter.
+Konkurrence- og kundeklausuler mellem ejerne er en anden. Selskabsloven indeholder ikke en automatisk konkurrenceklausul for anpartshavere, i modsætning til hvad mange tror. En ejer der ikke er ansat i selskabet, kan i princippet starte en konkurrerende virksomhed dagen efter, medmindre ejeraftalen forbyder det. [Ansættelsesklausullovens krav om kompensation](/skrifter/kundeklausuler-og-konkurrenceklausuler-hvad-der-skal-til-for/) og om en særligt betroet stilling gælder kun for lønmodtagere, og en ejer er ikke nødvendigvis lønmodtager, selv om vedkommende arbejder i virksomheden. Men lovens regel om, at en konkurrenceklausul ikke er bindende, i det omfang den går videre end nødvendigt eller urimeligt begrænser adgangen til erhverv, gælder også for andre end lønmodtagere ([ansættelsesklausullovens § 11, stk. 2 og 3](https://www.retsinformation.dk/eli/lta/2015/1565)). En konkurrenceklausul mellem ejere skal derfor stadig stå i rimeligt forhold til det, den beskytter.
 
 Finansieringsforpligtelser glemmes også. Hvad sker der når selskabet har brug for kapital? Skal alle ejere skyde ind pro rata? Hvad hvis en ejer ikke kan eller vil? Bliver vedkommende udvandet, eller har de andre blot ydet et lån? Det skal stå i aftalen. Ellers står I med en akut kapitalsituation og en forhandling om vilkår samtidig, og den kombination ender sjældent godt.
 

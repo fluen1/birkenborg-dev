@@ -62,7 +62,7 @@ For det tredje dækker OSS kun ydelser, ikke varer. Sælger du en kombination af
 
 Det her er ikke et område, hvor risikoen er teoretisk. EU-landene udveksler oplysninger, og automatiserede kontrolmekanismer bliver bedre. Konsekvensen af manglende eller forkert momsafregning er efteropkrævning, renter og potentielt bøder, i det land, der mener at have beskatningsretten. At skulle håndtere en momssag med en udenlandsk skattemyndighed er præcis så besværligt, som det lyder.
 
-Den gode nyhed er, at reglerne for digitale ydelser hænger nogenlunde sammen, og at OSS-ordningen fungerer som en reel forenkling. Det kræver en indsats at sætte det op rigtigt, men det er en overskuelig indsats, der typisk kan klares sammen med en rådgiver i løbet af en kort proces. Alternativet er at vokse sig ind i et problem, der bliver dyrere at løse for hver måned der går.
+Den gode nyhed er, at reglerne for digitale ydelser hænger nogenlunde sammen, og at OSS-ordningen fungerer som en reel forenkling. Det kræver en indsats at sætte det op rigtigt, men det er en overskuelig indsats, der typisk kan klares sammen med en [rådgiver](/juridisk-raadgivning/) i løbet af en kort proces. Alternativet er at vokse sig ind i et problem, der bliver dyrere at løse for hver måned der går.
 
 <!-- linkedin:start -->
 

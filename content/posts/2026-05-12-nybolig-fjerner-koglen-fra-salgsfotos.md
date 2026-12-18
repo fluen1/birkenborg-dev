@@ -19,7 +19,7 @@ Her er en mand der har set et problem og fundet det mindste mulige fix.
 
 ---
 
-Jeg tænker ofte på hvad der gør AI-anvendelser gode frem for blot lovende. En del af svaret er afgrænsning. Ikke i den abstrakte "sørg for at afgrænse din opgave"-forstand som fylder slides til konferencer. I den konkrete forstand: kan du formulere hvad der skal ske, og kan du bagefter se om det skete?
+Jeg tænker ofte på hvad der gør [AI-anvendelser gode](/skrifter/atlas-er-live/) frem for blot lovende. En del af svaret er afgrænsning. Ikke i den abstrakte "sørg for at afgrænse din opgave"-forstand som fylder slides til konferencer. I den konkrete forstand: kan du formulere hvad der skal ske, og kan du bagefter se om det skete?
 
 Dybvads brug af AI-retouchering opfylder begge kriterier. Opgaven er: fjern dette objekt fra dette billede. Output er: et billede. Du kan se på billedet om lampen er væk. Det er hele evalueringen.
 
@@ -41,7 +41,7 @@ Jeg ved ikke hvad Poul Henningsen ville have tænkt om at hans lampe er ved at b
 
 Men det er den slags anvendelse jeg finder overbevisende: ikke AI der erstatter vurderingen, men AI der eksekverer et valg der allerede er truffet. Dybvad ved godt at Koglen er der. Han ved godt den skal væk fra billedet. Han behøver ikke en AI til at fortælle ham det. Han behøver et værktøj der kan gøre det hurtigt for 400 boliger om året.
 
-Det er arbejdsredskab, ikke orakel. Det er den distinktion jeg vender tilbage til hver gang nogen spørger mig om hvad AI er god til.
+Det er arbejdsredskab, ikke orakel. Det er den distinktion jeg vender tilbage til hver gang nogen spørger mig om [hvad AI er god til](/ai-raadgivning/).
 
 <!-- linkedin:start -->
 🏠 Boligsiden er et katalog. Det er bare hidtil kun køberne der vidste det.
@@ -50,7 +50,7 @@ Det er arbejdsredskab, ikke orakel. Det er den distinktion jeg vender tilbage ti
 
 Så Nybolig retoucherer lampen ud af stuen inden annoncen går live. Du kan se på billedet om den er væk. Det er hele kriteriet.
 
-Det er ikke "AI revolutionerer ejendomsmæglerbranchen". Det er en mægler i Aarhus der har lagt mærke til hvem der ellers læste hans markedsføring.
+Det er ikke "AI revolutionerer ejendomsmæglerbranchen". Det er en mægler i Aarhus der har lagt mærke til hvem der ellers [læste hans markedsføring](/skrifter/vildledning-efter-markedsfoeringsloven-og-hvorfor-ai/).
 
 Det er min favorit-slags AI-historie. Småt, præcist, kedeligt nok til at virke.
 

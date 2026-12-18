@@ -30,13 +30,13 @@ Policens dækningsbeløb svarer typisk til den garanticap, parterne ellers ville
 
 Ingen forsikring dækker alt, og W&I-policer har en række velkendte undtagelser, der fortjener opmærksomhed.
 
-For det første: kendt viden. Forhold som køber kender til, eller som due diligence-processen har afdækket, falder uden for dækningen. Forsikringsselskabet forsikrer mod ukendte brud, ikke mod risici du bevidst har accepteret. Det gør kvaliteten af din DD direkte afgørende for policens omfang. Paradoksalt nok belønner forsikringsselskabet en grundig DD, fordi den reducerer sandsynligheden for krav, men den afskærer samtidig dækning for det, som DD'en faktisk fandt. Sagt anderledes: du kan ikke forsikre dig ud af problemer, du allerede ved du har.
+For det første: kendt viden. Forhold som køber kender til, eller som [due diligence-processen](/skrifter/due-diligence-med-ai-hvad-maskinen-faktisk-flytter-i-datarum/) har afdækket, falder uden for dækningen. Forsikringsselskabet forsikrer mod ukendte brud, ikke mod risici du bevidst har accepteret. Det gør kvaliteten af din DD direkte afgørende for policens omfang. Paradoksalt nok belønner forsikringsselskabet en grundig DD, fordi den reducerer sandsynligheden for krav, men den afskærer samtidig dækning for det, som DD'en faktisk fandt. Sagt anderledes: du kan ikke forsikre dig ud af problemer, du allerede ved du har.
 
 For det andet opererer de fleste policer med en selvrisiko (en de minimis-tærskel og en basket), der fungerer som første tab. Småkrav ryger ikke videre til forsikringsselskabet.
 
 For det tredje er der standardundtagelser, som ofte kræver forhandling: fremadrettede garantier (forward-looking warranties), krav relateret til transfer pricing-justeringer, miljøforhold der allerede var regulatorisk identificerede, bøder og strafferetlige sanktioner, og i mange tilfælde pensionsforpligtelser. Nogle af disse kan købes til mod merpræmie, men ikke alle.
 
-Og for det fjerde, og det overses jævnligt: purchase price adjustments. Tvister om arbejdskapital eller nettogæld er typisk ikke omfattet, fordi de ikke er garantibrud men uenighed om mekanik.
+Og for det fjerde, og det overses jævnligt: [purchase price adjustments](/skrifter/earn-out-aftaler-hvorfor-de-ender-i-konflikt-og-hvordan-du/). Tvister om arbejdskapital eller nettogæld er typisk ikke omfattet, fordi de ikke er garantibrud men uenighed om mekanik.
 
 En W&I-police er altså ikke en generel skadesløsholdelse. Den er en spejling af garantikataloget, med de begrænsninger forsikringsselskabet vurderer som rimelige.
 
@@ -66,7 +66,7 @@ W&I-forsikring er et transaktionsværktøj, ikke en magisk løsning. Den flytter
 
 Men den erstatter ikke due diligence, tværtimod forudsætter den den. Den dækker ikke det du allerede ved. Og den dækker ikke tvister om prismekanik eller fremadrettede forhold.
 
-Brug den der, hvor den løser et reelt problem mellem parterne. Lad være med at tegne den, fordi din M&A-rådgiver synes det lyder sofistikeret. Det er en forsikring, ikke et statussymbol.
+Brug den der, hvor den løser et reelt problem mellem parterne. Lad være med at tegne den, fordi din [M&A-rådgiver](/juridisk-raadgivning/) synes det lyder sofistikeret. Det er en forsikring, ikke et statussymbol.
 
 <!-- linkedin:start -->
 

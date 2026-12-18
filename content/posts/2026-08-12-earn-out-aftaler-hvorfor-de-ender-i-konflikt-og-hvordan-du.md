@@ -52,9 +52,9 @@ Sælger bærer den mest asymmetriske risiko i en earn-out. Du har afleveret din 
 
 Køber bærer en anden risiko: at earn-outen skaber et perverst incitament, hvor sælger optimerer kortsigtede tal på bekostning af den virksomhed, køber netop har investeret i.
 
-Begge risici kan styres. Men kun hvis de styres i aftalen, ikke i parternes gode intentioner under forhandlingen. Gode intentioner fordamper forbløffende hurtigt når der er ti millioner kroner på spil og parterne ikke længere ser verden på samme måde.
+Begge risici kan styres. Men kun hvis de styres i aftalen, ikke i [parternes gode intentioner](/skrifter/er-en-hensigtserklaering-bindende-hvad-du-faktisk-forpligter/) under forhandlingen. Gode intentioner fordamper forbløffende hurtigt når der er ti millioner kroner på spil og parterne ikke længere ser verden på samme måde.
 
-Min anbefaling er enkel: behandl earn-out-klausulen som om den allerede er i tvist, mens du skriver den. Forestil dig at du sidder med aftalen tre år ude i fremtiden, irriteret og skuffet, og læser ordene for at finde ud af hvem der har ret. Hvis teksten ikke giver dig et klart svar, er den ikke færdig.
+Min anbefaling er enkel: [behandl earn-out-klausulen](/juridisk-raadgivning/) som om den allerede er i tvist, mens du skriver den. Forestil dig at du sidder med aftalen tre år ude i fremtiden, irriteret og skuffet, og læser ordene for at finde ud af hvem der har ret. Hvis teksten ikke giver dig et klart svar, er den ikke færdig.
 
 <!-- linkedin:start -->
 

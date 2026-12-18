@@ -78,7 +78,7 @@ Kurator sender et krav om tilbagebetaling. Du er uenig. Hvad nu?
 
 Du har ikke pligt til bare at betale. Omstødelseskrav er krav som enhver anden fordring, kurator skal kunne dokumentere at betingelserne er opfyldt, og du har ret til at bestride kravet. Men du skal tage det alvorligt og reagere hurtigt, fordi passivitet sjældent forbedrer din position.
 
-Få juridisk rådgivning tidligt. Omstødelsesreglerne er tekniske, fristerne er korte, og konsekvenserne er binære: enten skylder du beløbet tilbage, eller også gør du ikke. Der er ikke meget mellemmål. En vurdering af om kravet holder kræver analyse af den konkrete disposition, tidspunktet, betalingsmidlet, og din viden om skyldnerens situation. Det er sjældent noget du kan vurdere selv.
+Få [juridisk rådgivning](/juridisk-raadgivning/) tidligt. Omstødelsesreglerne er tekniske, fristerne er korte, og konsekvenserne er binære: enten skylder du beløbet tilbage, eller også gør du ikke. Der er ikke meget mellemmål. En vurdering af om kravet holder kræver analyse af den konkrete disposition, tidspunktet, betalingsmidlet, og din viden om skyldnerens situation. Det er sjældent noget du kan vurdere selv.
 
 Vær også opmærksom på at kurator ofte sender omstødelseskrav ud bredt, til alle kreditorer der har modtaget betalinger i omstødelsesperioden, som en slags standardøvelse. Ikke alle krav holder. Men de krav der holder, er kurator sjældent villig til at forhandle væk, fordi omstødte beløb er rene penge ind i boet til fordeling blandt kreditorerne.
 

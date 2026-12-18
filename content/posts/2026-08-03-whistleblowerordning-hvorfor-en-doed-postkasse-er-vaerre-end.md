@@ -22,7 +22,7 @@ En whistleblowerordning der ikke fungerer, er ikke bare spild af penge. Den er a
 
 Whistleblowerloven trådte i kraft i december 2021 og implementerer et EU-direktiv. Den pålægger arbejdsgivere med femoghalvtreds eller flere ansatte at etablere en intern whistleblowerordning. Grænsen opgøres som et gennemsnit, og den omfatter alle ansatte, også deltid og midlertidigt ansatte.
 
-Driver du en virksomhed under den grænse, er du som udgangspunkt ikke forpligtet. Men også mindre virksomheder i bestemte sektorer — finansiel regulering, hvidvasklovgivning — kan være omfattet af krav om indberetningskanaler i kraft af sektorspecifikke regler. Grænsen på femoghalvtreds er altså en hovedregel, ikke et universelt fritagelseskort.
+Driver du en virksomhed under den grænse, er du som udgangspunkt ikke forpligtet. Men også mindre virksomheder i bestemte sektorer — finansiel regulering, [hvidvasklovgivning](/skrifter/hvidvaskloven-hvem-er-egentlig-omfattet-og-hvad-betyder-det/) — kan være omfattet af krav om indberetningskanaler i kraft af sektorspecifikke regler. Grænsen på femoghalvtreds er altså en hovedregel, ikke et universelt fritagelseskort.
 
 Loven stiller krav til ordningen på flere niveauer. For det første skal der være en kanal, et konkret system hvor indberetninger kan modtages. For det andet skal der være en procedure for håndtering af indberetningerne: modtagelse, vurdering, undersøgelse, tilbagemelding. For det tredje skal der være en eller flere upartiske personer der er ansvarlige for at behandle indberetningerne. Og for det fjerde skal whistlebloweren beskyttes mod repressalier. Den beskyttelse er ikke blot en hensigtserklæring. Den er lovfæstet med omvendt bevisbyrde. Bliver en medarbejder opsagt eller degraderet efter en indberetning, er det arbejdsgiveren der skal bevise at det ikke var repressalier.
 
@@ -48,7 +48,7 @@ En tilgængelig kanal. Det lyder banalt, men tilgængelighed handler om mere end
 
 Eksterne portaler løser en del af tilgængelighedsproblemet. De er typisk web-baserede, krypterede og tilgængelige fra private enheder. Prismæssigt taler vi om beløb i størrelsesordenen nogle hundrede til nogle tusinde kroner om måneden, afhængigt af leverandør og virksomhedens størrelse. Det er ikke en stor investering sammenlignet med den risiko ordningen skal afdække.
 
-En udpeget og upartisk modtager. Loven kræver at en eller flere upartiske personer er ansvarlige for at modtage og følge op på indberetninger. Det kan være en intern funktion — typisk en compliance-ansvarlig, en jurist eller en HR-chef — eller det kan outsources til en ekstern part.
+En udpeget og upartisk modtager. Loven kræver at en eller flere upartiske personer er ansvarlige for at modtage og følge op på indberetninger. Det kan være en intern funktion — typisk en compliance-ansvarlig, [en jurist](/juridisk-raadgivning/) eller en HR-chef — eller det kan outsources til en ekstern part.
 
 Den interne løsning er billigere, men den har en strukturel svaghed: upartiskhed er svær at opretholde når modtageren er en del af den organisation indberetningen handler om. Hvis din HR-chef modtager en indberetning om direktørens adfærd, har du et habilitetsproblem der ikke løses af god vilje alene. En ekstern whistleblowerenhed fjerner den udfordring, men koster mere og skaber afstand til den organisation der skal handle på resultaterne.
 

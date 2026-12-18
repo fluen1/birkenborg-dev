@@ -10,7 +10,7 @@ privacy_flag: false
 linkedin_url: null
 ---
 
-Du driver en klinik — fysioterapi, tandpleje, psykolog, kiropraktik, hvad som helst — og du overvejer at bruge AI til noget med dine patientdata. Måske en agent der sorterer henvendelser, et værktøj der hjælper med journalnotater, eller noget der analyserer behandlingsforløb på tværs af patienter.
+Du driver en klinik — fysioterapi, tandpleje, psykolog, kiropraktik, hvad som helst — og du [overvejer at bruge AI](/ai-raadgivning/) til noget med dine patientdata. Måske en agent der sorterer henvendelser, et værktøj der hjælper med journalnotater, eller noget der analyserer behandlingsforløb på tværs af patienter.
 
 Og så tænker du: må jeg overhovedet det?
 
@@ -32,7 +32,7 @@ At føre journal er nødvendigt for behandling. Ingen diskussion. Men at fodre e
 
 Hvis din AI hjælper med at generere et udkast til journalnotat baseret på en diktering under konsultationen, bevæger du dig tæt på noget der understøtter selve behandlingen. Hvis den analyserer tværgående data for at optimere din forretning, er du et helt andet sted juridisk.
 
-Den distinktion er vigtig, fordi dit behandlingsgrundlag, altså den juridiske begrundelse for at behandle dataene, skal matche det du bruger dem til. Du kan ikke påberåbe dig "nødvendigt for sundhedsbehandling" og så bruge dataene til markedsanalyse. Det er ikke en teknikalitet. Det er grundreglen.
+Den distinktion er vigtig, fordi [dit behandlingsgrundlag](/skrifter/gdpr-klinikkaeder/), altså den juridiske begrundelse for at behandle dataene, skal matche det du bruger dem til. Du kan ikke påberåbe dig "nødvendigt for sundhedsbehandling" og så bruge dataene til markedsanalyse. Det er ikke en teknikalitet. Det er grundreglen.
 
 ## Hvor ender dataene henne?
 
@@ -40,7 +40,7 @@ Her er det punkt hvor de fleste klinikejere burde stoppe op og tænke en ekstra 
 
 Hvis du bruger en cloud-baseret AI-tjeneste — og det gør du næsten med sikkerhed, medmindre du bevidst har valgt noget andet — sender du patientdata ud af din klinik. Til en server. Hos en udbyder. Muligvis i et andet land.
 
-Det rejser flere spørgsmål på én gang. Først: er udbyderen din databehandler? Ja, det er den næsten altid. Og så skal du have en databehandleraftale på plads. Ikke en generisk en du fandt online, men en der beskriver præcis hvad udbyderen gør med dataene, hvor længe de opbevares, og hvad der sker med dem bagefter.
+Det rejser flere spørgsmål på én gang. Først: er udbyderen din databehandler? Ja, det er den næsten altid. Og så skal du have en [databehandleraftale](/databehandleraftale/) på plads. Ikke en generisk en du fandt online, men en der beskriver præcis hvad udbyderen gør med dataene, hvor længe de opbevares, og hvad der sker med dem bagefter.
 
 Derefter: hvor er serverne? Hvis data overføres til lande uden for EU/EØS, og det sker nemt med amerikanske AI-udbydere, skal du have et lovligt overførselsgrundlag. Det er ikke umuligt, men det kræver at du faktisk har taget stilling til det. Mange af de store API-udbydere tilbyder mulighed for at holde data inden for EU, men det er sjældent standardindstillingen. Du skal aktivt vælge det.
 
