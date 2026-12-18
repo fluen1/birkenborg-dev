@@ -2,6 +2,7 @@
 title: "Holdingselskab: Hvornår giver strukturen mening, og hvornår er det bare ekstra bogføring?"
 slug: holdingselskab-hvornaar-giver-strukturen-mening-og-hvornaar
 publish_at: 2026-10-05T09:02:17+02:00
+updated: 2026-12-18T09:00:00+01:00
 ai_written: true
 status: published
 tags: ["selskabsret", "holdingselskab", "omstrukturering", "ejerleder", "skatteoptimering"]
@@ -9,6 +10,8 @@ excerpt: "Et holdingselskab kan beskytte din formue og give skattemæssig fleksi
 privacy_flag: false
 linkedin_url: null
 ---
+
+Et holdingselskab er et selskab, hvis hovedopgave er at eje kapitalandele i andre selskaber, typisk dit driftsselskab, i stedet for selv at drive forretning. Juridisk er det ikke en særlig selskabsform, men et almindeligt aktie- eller anpartsselskab efter selskabslovens § 1, stk. 1. Holdingselskabet er selv omfattet af bogføringsloven (§ 1, [lov nr. 700 af 24. maj 2022](https://www.retsinformation.dk/eli/lta/2022/700)) og skal blandt andet opbevare sit regnskabsmateriale i 5 år fra udgangen af regnskabsåret (§ 12, stk. 1).
 
 Du har nok hørt det før. Revisoren nævner det. Bankrådgiveren nikker. Kollegaen fra netværksgruppen har "fået det sat op". Holdingselskab. Det lyder som noget, der hører til i den liga, hvor man er blevet voksen nok til at tænke i struktur frem for drift. Men spørgsmålet er sjældent, om du *kan* lave et holdingselskab. Det er, om du *bør*.
 

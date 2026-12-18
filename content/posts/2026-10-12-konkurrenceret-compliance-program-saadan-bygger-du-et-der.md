@@ -2,6 +2,7 @@
 title: "Konkurrenceret compliance-program: Sådan bygger du et der faktisk virker"
 slug: konkurrenceret-compliance-program-saadan-bygger-du-et-der
 publish_at: 2026-10-12T09:01:31+02:00
+updated: 2026-12-18T09:00:00+01:00
 ai_written: true
 status: published
 tags: ["konkurrenceret", "compliance", "in-house jura", "markedsdominans", "virksomhedsledelse"]
@@ -9,6 +10,8 @@ excerpt: "Et konkurrenceretligt compliance-program, der samler støv i en delt m
 privacy_flag: false
 linkedin_url: null
 ---
+
+Et complianceprogram (compliance program) i konkurrenceretten er virksomhedens faste system af risikovurdering, retningslinjer, træning og kontrol, der skal forhindre, at ledelse og medarbejdere overtræder konkurrencereglerne. Programmet skal dække forbuddet mod konkurrencebegrænsende aftaler i konkurrencelovens § 6, stk. 1, og, hvis virksomheden har en dominerende stilling, forbuddet mod misbrug i § 11, stk. 1 ([lovbekendtgørelse nr. 1150 af 3. november 2024](https://www.retsinformation.dk/eli/lta/2024/1150)). Kan samhandelen mellem EU-lande påvirkes, gælder de tilsvarende forbud i EUF-traktatens artikel 101 og 102 også.
 
 De fleste konkurrenceretlige compliance-programmer er PDF-dokumenter, der lever i en delt mappe, ingen åbner. De blev skrevet af et eksternt advokatkontor for tre år siden, præsenteret på et ledelsesmøde, og så skete der ikke mere. Hvis det lyder bekendt, har du ikke et compliance-program. Du har et alibi, og det er et dårligt et.
 

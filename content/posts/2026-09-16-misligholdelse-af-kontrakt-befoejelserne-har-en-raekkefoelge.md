@@ -2,6 +2,7 @@
 title: "Misligholdelse af kontrakt: Beføjelserne har en rækkefølge, og den afgør din sag"
 slug: misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge
 publish_at: 2026-09-16T09:01:44+02:00
+updated: 2026-12-18T09:00:00+01:00
 ai_written: true
 status: published
 tags: ["kontrakter", "misligholdelse", "ophævelse", "reklamation", "kontraktret"]
@@ -9,6 +10,8 @@ excerpt: "Misligholdelsesbeføjelser er ikke en buffet. De er en trappe fra rekl
 privacy_flag: false
 linkedin_url: null
 ---
+
+Misligholdelsesbeføjelser er de retsmidler, du kan bruge, når din modpart ikke opfylder aftalen: krav om opfyldelse, forholdsmæssigt afslag, erstatning og ophævelse. Ved køb af varer står de i købeloven, fx § 21, stk. 1, hvor køberen ved forsinkelse kan forlange levering eller hæve købet, og § 43, stk. 1, hvor køberen ved mangler ved varer bestemt efter art kan hæve, kræve omlevering eller kræve forholdsmæssigt afslag ([lovbekendtgørelse nr. 140 af 17. februar 2014](https://www.retsinformation.dk/eli/lta/2014/140)). Købelovens regler gælder kun, hvis ikke andet er aftalt (§ 1, stk. 1), så det er først og fremmest kontrakten, der afgør, hvilke beføjelser du har, og hvordan du bruger dem.
 
 Din samarbejdspartner leverer ikke. Måske er kvaliteten under aftalt niveau, måske er leveringen forsinket for tredje gang, måske er den helt udeblevet. Du vil handle. Godt. Men det næste skridt du tager, bestemmer om du står stærkt, eller har skudt dig selv i foden juridisk.
 

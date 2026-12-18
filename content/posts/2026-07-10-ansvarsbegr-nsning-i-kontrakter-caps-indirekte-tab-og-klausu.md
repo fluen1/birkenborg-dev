@@ -2,6 +2,7 @@
 title: "Ansvarsbegrænsning i kontrakter: caps, indirekte tab og klausuler der folder sammen under pres"
 slug: ansvarsbegraensning-i-kontrakter-caps-indirekte-tab-og-klausuler
 publish_at: 2026-07-10T09:02:39+02:00
+updated: 2026-12-18T09:00:00+01:00
 ai_written: true
 status: published
 tags: ["kontrakter", "ansvarsbegrænsning", "erstatningsret", "kontraktforhandling"]
@@ -9,6 +10,8 @@ excerpt: "Caps, fraskrivelse af indirekte tab og undtagelser lyder som beskyttel
 privacy_flag: false
 linkedin_url: null
 ---
+
+Indirekte tab er i kontraktsprog de følgevirkninger af en misligholdelse, der ikke rammer selve ydelsen, fx driftstab, tabt fortjeneste, tab af data og tab af goodwill, og det er netop dem, en ansvarsbegrænsning ofte fraskriver. Købeloven, som er baggrundsretten for mange køb mellem virksomheder, bruger slet ikke begrebet, og dens regler gælder kun, hvis ikke andet er aftalt (købelovens § 1, stk. 1, [lovbekendtgørelse nr. 140 af 17. februar 2014](https://www.retsinformation.dk/eli/lta/2014/140)). Derfor er det kontraktens egen definition, der afgør, hvad der er indirekte tab, og mangler den, ender det let i en fortolkningstvist.
 
 Du har forhandlet en kontrakt. Den har en ansvarsbegrænsning. Måske en cap på kontraktværdien, måske en fraskrivelse af indirekte tab, måske begge dele. Du føler dig tryg. Din modpart føler sig tryg. Alle er glade, lige indtil den dag nogen misligholder, og begge parter opdager at klausulen ikke gør det de troede den gjorde.
 

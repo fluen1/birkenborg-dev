@@ -2,6 +2,7 @@
 title: "Er en hensigtserklæring bindende? Hvad du faktisk forpligter dig til i en LOI"
 slug: er-en-hensigtserklaering-bindende-hvad-du-faktisk-forpligter
 publish_at: 2026-09-11T09:31:35+02:00
+updated: 2026-12-18T09:00:00+01:00
 ai_written: true
 status: published
 tags: ["ma-transaktioner", "hensigtserklæring", "letter of intent", "eksklusivitet", "kontraktret"]
@@ -10,9 +11,15 @@ privacy_flag: false
 linkedin_url: null
 ---
 
+En hensigtserklæring (LOI) binder dig typisk ikke til at gennemføre selve handlen, men de klausuler, der udtrykkeligt er gjort bindende, binder fra underskriften. Det er normalt fortrolighed, eksklusivitet, fordeling af omkostninger samt lovvalg og tvistløsning. Tilbud og svar på tilbud er bindende for afgiveren efter aftalelovens § 1, så en klausul, I begge har skrevet under på som bindende, er en aftale som alle andre.
+
 Du sidder med et Letter of Intent foran dig. Måske har du selv bedt om det, måske er det købers advokat der har sendt det over med en venlig mail om at "det jo bare er et udgangspunkt for videre drøftelser". Og nu vil du gerne vide: binder det her mig?
 
 Det korte svar er: delvist. Og det er netop det "delvist" der gør hensigtserklæringer farlige, for de fleste læser dem enten som fuldstændigt uforpligtende, eller som en egentlig aftale. Ingen af delene er rigtigt.
+
+## Hvad er en hensigtserklæring (LOI)?
+
+En hensigtserklæring er et skriftligt dokument, hvor to parter, der forhandler om en handel, fx køb af en virksomhed, noterer de vilkår, de foreløbig er enige om, og spillereglerne for resten af forhandlingen. På engelsk hedder den letter of intent, forkortet LOI. Om den binder, afgøres af ordlyden, og derfor handler resten af artiklen om, hvilke dele der typisk binder, og hvilke der ikke gør.
 
 ## Hvad en LOI er, og hvad den ikke er
 
@@ -79,6 +86,24 @@ Hensigtserklæringer er nyttige dokumenter. De skaber struktur, de sikrer at par
 Den hyppigste fejl jeg ser er ejerledere der behandler LOI'en som en formalitet, noget man hurtigt skriver under for at komme videre til "den rigtige aftale". Men de bindende dele af en LOI er den rigtige aftale. Og eksklusiviteten kan koste dig mere end en dårlig pris, fordi den fjerner det eneste reelle pres du har på en køber: alternativet.
 
 Så ja, en hensigtserklæring er bindende. Bare ikke på den måde de fleste tror.
+
+## Ofte stillede spørgsmål
+
+### Er en LOI juridisk bindende?
+
+Delvist. Selve handlen er som udgangspunkt ikke bindende, men klausuler om fx fortrolighed, eksklusivitet, omkostninger og lovvalg binder, når de er gjort bindende i dokumentet. Tilbud og svar på tilbud er bindende for afgiveren efter aftalelovens § 1 ([lovbekendtgørelse nr. 193 af 2. marts 2016](https://www.retsinformation.dk/eli/lta/2016/193)).
+
+### Kan man trække sig fra en hensigtserklæring?
+
+Fra selve handlen, ja, som udgangspunkt. Men de bindende klausuler gælder stadig, og trækker du dig illoyalt efter lange forhandlinger, kan du risikere at skulle dække modpartens forgæves afholdte omkostninger, som beskrevet ovenfor.
+
+### Hvad er forskellen på en hensigtserklæring og den endelige aftale?
+
+Hensigtserklæringen samler de foreløbige vilkår og reglerne for forhandlingen. Den endelige aftale, ved virksomhedskøb typisk en købsaftale (SPA), er den, der forpligter parterne til at gennemføre handlen.
+
+### Hvad sker der, hvis eksklusiviteten i en LOI brydes?
+
+Så er det misligholdelse af en bindende aftale, og modparten kan bruge de almindelige [misligholdelsesbeføjelser](/skrifter/misligholdelse-af-kontrakt-befoejelserne-har-en-raekkefoelge/), typisk krav om erstatning. Vil du have en LOI gennemgået, før du skriver under, kan det være en del af min [juridiske rådgivning til virksomheder](/juridisk-raadgivning/).
 
 <!-- linkedin:start -->
 

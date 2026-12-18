@@ -2,7 +2,7 @@
 title: "Afståelsesret i erhvervslejemål: dit lejemåls skjulte aktiv"
 slug: afstaaelsesret-i-erhvervslejemaal-dit-lejemaals-skjulte
 publish_at: 2026-09-23T09:02:59+02:00
-updated: 2026-12-07
+updated: 2026-12-18T09:00:00+01:00
 ai_written: true
 status: published
 tags: ["lejeret", "erhvervslejemål", "afståelsesret", "virksomhedsoverdragelse", "kontraktforhandling"]
@@ -10,6 +10,8 @@ excerpt: "Afståelsesretten afgør, om dit erhvervslejemål kan sælges med virk
 privacy_flag: false
 linkedin_url: null
 ---
+
+Afståelsesret er din ret som erhvervslejer til at lade en anden lejer inden for samme branche overtage lejemålet på uændrede vilkår, typisk når du sælger din virksomhed. Retten til afståelse af lejemålet følger af erhvervslejelovens § 55, stk. 1, og udlejer kan kun modsætte sig, hvis der er vægtige grunde, herunder den nye lejers økonomi eller branchekendskab. Bestemmelsen kan fraviges i lejekontrakten (§ 4, og § 55 er ikke med blandt de rettigheder, lejeren ikke kan give afkald på, i § 59), så afståelsesretten i dit erhvervslejemål afhænger af, hvad der står i kontrakten.
 
 Mange lejere opdager først afståelsesrettens værdi den dag, de vil sælge. Og på det tidspunkt er det for sent at forhandle den ind.
 
