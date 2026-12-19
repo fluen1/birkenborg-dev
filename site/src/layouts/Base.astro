@@ -12,6 +12,8 @@ interface Props {
 
 const { title, noheader = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
+// 404-siden må ikke pege på /404/ som kanonisk adresse.
+const erFejlside = /^\/404(\.html|\/)?$/.test(Astro.url.pathname);
 ---
 <!doctype html>
 <html lang="da">
@@ -20,7 +22,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).toString();
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#F6F4ED" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="canonical" href={canonical} />
+    {!erFejlside && <link rel="canonical" href={canonical} />}
     <link rel="alternate" type="application/rss+xml" title="birkenborg.dev: Skrifter" href="/rss.xml" />
     <link rel="preload" href="/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin />

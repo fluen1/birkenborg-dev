@@ -83,6 +83,16 @@ export default {
       return handleChat(req, env satisfies ChatEnv, ctx);
     }
 
+    // NIS2-indholdet blev fjernet med vilje (PR #42, 1/12-2026), men tjeklisten
+    // ligger stadig i Googles indeks. 410 siger «væk for altid», så den falder ud
+    // hurtigere end ved en 404.
+    if (url.pathname.startsWith("/downloads/NIS2-")) {
+      return new Response("Tjeklisten er fjernet.", {
+        status: 410,
+        headers: { "content-type": "text/plain; charset=utf-8", "x-robots-tag": "noindex" },
+      });
+    }
+
     if (url.pathname.startsWith("/skrifter/") && url.searchParams.has("preview")) {
       const { handlePreview } = await import("./preview");
       return handlePreview(url, env);
