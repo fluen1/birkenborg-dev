@@ -101,7 +101,7 @@ export const priceOf = (p: Pkg) => `${p.p} ${p.unit ?? 'kr.'}`;
 
 // Standardrammer for hver ydelse (undtagen Fast jurist og Spørg en erhvervsjurist, som har egne rammer).
 export const RAMMER = [
-  'Levering inden for 5 hverdage efter betaling og modtaget materiale.',
+  'Levering inden for 5 hverdage efter betaling og modtaget materiale, medmindre der står en anden frist ved ydelsen.',
   '1 rettelsesrunde inden for 14 dage.',
   'Ingen forhandling med modparten.',
   'Nye ønsker er tillæg.',

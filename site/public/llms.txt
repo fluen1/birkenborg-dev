@@ -24,7 +24,7 @@
 
 ## Priser (DKK, ekskl. moms, kun virksomheder)
 
-Hver ydelse har en fast pris. Standardrammer: levering inden for 5 hverdage efter betaling og modtaget materiale, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, nye ønsker er tillæg. AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.
+Hver ydelse har en fast pris. Standardrammer: levering inden for 5 hverdage efter betaling og modtaget materiale, medmindre der står en anden frist ved ydelsen, 1 rettelsesrunde inden for 14 dage, ingen forhandling med modparten, nye ønsker er tillæg. AI skriver første udkast. Jeg gennemgår og står inde for hvert ord.
 
 Er du i tvivl?
 - [Spørg en erhvervsjurist](https://birkenborg.dev/kontakt/?pakke=spoerg-erhvervsjurist): 995 kr. Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage. Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.

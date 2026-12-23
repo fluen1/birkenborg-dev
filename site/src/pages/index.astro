@@ -74,7 +74,7 @@ const faq = [
           <a class="pcard" href={`/kontakt/?pakke=${p.slug}`}>
             <h3>{p.n}</h3>
             <p class="pr"><b>{p.p}</b> {p.unit ?? 'kr.'} <span>ekskl. moms</span></p>
-            <p class="pd">{p.d}</p>
+            <p class="pd">{p.d}{p.slug === 'spoerg-erhvervsjurist' && p.note ? ` ${p.note}` : ''}</p>
             <span class="go">Bestil {p.b} →</span>
           </a>
         ))}
@@ -115,7 +115,7 @@ const faq = [
           <p class="ex-tag"><b>Eksempel</b> Skriftligt svar</p>
           <h3>«Skal vi have en skriftlig aftale med en freelancer?»</h3>
           <p><span class="ex-l">Kort svar</span>Der er ikke noget formkrav, men ja. Uden aftale står I uden svar på tre ting: hvad der skal leveres, hvad det koster, og hvem der ejer resultatet.</p>
-          <p><span class="ex-l">Hvorfor</span>Den, der har skabt et værk, beholder som udgangspunkt ophavsretten, medmindre den overdrages skriftligt.</p>
+          <p><span class="ex-l">Hvorfor</span>Den, der har skabt et værk, beholder som udgangspunkt ophavsretten, medmindre andet er aftalt. Aftal derfor skriftligt, hvilke rettigheder I får.</p>
           <p><span class="ex-l">Næste skridt</span>En kort aftale med de tre punkter, før arbejdet starter.</p>
           <a class="go u-link" href="/kontakt/?pakke=spoerg-erhvervsjurist">Bestil Spørg en erhvervsjurist →</a>
         </article>
