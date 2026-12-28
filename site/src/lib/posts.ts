@@ -94,6 +94,12 @@ export function servicePkgOf(p: PostLike): string | undefined {
   return servicePkgsOf(p)[0];
 }
 
+// Den ydelse, artiklens egen tekst tilbyder (/kontakt/?pakke=<slug>). Den går forud for emnet, så boksen sælger det samme som teksten.
+export function articlePkgOf(body: string | undefined): string | undefined {
+  const slugs = [...(body ?? '').matchAll(/\/kontakt\/\?pakke=([a-z-]+)/g)].map(m => m[1]).filter(s => s !== 'afklaring' && packageBySlug(s));
+  return slugs.at(-1);
+}
+
 // Siden, en ydelse linkes til. Kontrakt-tjek har ingen egen side og peger på prislisten.
 export function servicePageOf(slug: string): string | undefined {
   return packageBySlug(slug)?.page ?? (slug === 'kontrakt-tjek' ? '/raadgivning/' : undefined);

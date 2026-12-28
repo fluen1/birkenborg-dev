@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { AI_BOX, AI_BOX_PARTS, dkDateYear, postsForService, servicePageOf, servicePkgOf, servicePkgsOf, slugify, topicOf } from './posts';
+import { AI_BOX, AI_BOX_PARTS, articlePkgOf, dkDateYear, postsForService, servicePageOf, servicePkgOf, servicePkgsOf, slugify, topicOf } from './posts';
 import { SERVICE_PAGES, packageBySlug } from './packages';
 
 const post = (title: string, tags: string[] = []) => ({ id: 'x.md', data: { title, tags, publish_at: new Date('2026-05-12'), status: 'published' } }) as any;
@@ -56,6 +56,17 @@ describe('servicePkgOf', () => {
     expect(out.length).toBe(2);
     expect(postsForService([a, b, c], 'konkurrenceklausul')[0]).toBe(b);
     expect(postsForService([a, b, c], 'databehandleraftale')).toEqual([]);
+  });
+});
+
+describe('articlePkgOf', () => {
+  it('bruger det tilbud, artiklen selv linker til', () => {
+    expect(articlePkgOf('x [bestil](/kontakt/?pakke=startpakke-aps) y')).toBe('startpakke-aps');
+    expect(articlePkgOf('[a](https://birkenborg.dev/kontakt/?pakke=ejerbog). Slut.')).toBe('ejerbog');
+  });
+  it('springer afklaring, ukendte og manglende over', () => {
+    expect(articlePkgOf('/kontakt/?pakke=afklaring /kontakt/?pakke=findes-ikke')).toBeUndefined();
+    expect(articlePkgOf(undefined)).toBeUndefined();
   });
 });
 

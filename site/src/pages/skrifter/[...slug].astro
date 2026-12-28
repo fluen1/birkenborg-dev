@@ -6,7 +6,7 @@ import StructuredData from '../../components/StructuredData.astro';
 import OrgSchema from '../../components/OrgSchema.astro';
 import { orgRef, personRef } from '../../lib/schema';
 import PostRow from '../../components/PostRow.astro';
-import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf, servicePageOf } from '../../lib/posts';
+import { AI_BOX_PARTS, AI_LABEL, TOPICS, postSlug, postUrl, topicOf, dkDateYear, servicePkgOf, servicePageOf, articlePkgOf } from '../../lib/posts';
 import { packageBySlug, priceOf } from '../../lib/packages';
 import seoOverridesJson from '../../data/seo-overrides.json';
 
@@ -61,11 +61,13 @@ const related = allPosts
   .slice(0, 3)
   .map(r => r.p);
 const topicName = topic.label.toLowerCase();
-// Matcher artiklen en ydelse med egen side, peger CTA'en dertil. Ellers på emnets rådgivningsside.
-const servicePkg = servicePkgOf(post) ? packageBySlug(servicePkgOf(post)!) : undefined;
+// Tilbyder artiklen selv en ydelse, bruges den. Ellers: matcher artiklen en ydelse med egen side, peger CTA'en dertil. Ellers på emnets rådgivningsside.
+const articlePkg = articlePkgOf(post.body);
+const servicePkgSlug = articlePkg ?? servicePkgOf(post);
+const servicePkg = servicePkgSlug ? packageBySlug(servicePkgSlug) : undefined;
 const ctaPackage = servicePkg?.slug ?? (topicKey === 'ansaettelse' ? 'ansaettelsespakke' : topicKey === 'ai' ? 'ai-regler' : 'kontrakt-tjek');
-const serviceHref = (servicePkg && servicePageOf(servicePkg.slug)) ?? (topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/');
-const serviceLabel = servicePkg ? `${servicePkg.slug === 'kontrakt-tjek' ? 'kontrakt-tjek' : servicePkg.n.toLowerCase()} til fast pris` : topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser';
+const serviceHref = (servicePkg && servicePageOf(servicePkg.slug)) ?? (articlePkg && servicePkg ? `/raadgivning/#gruppe-${servicePkg.g}` : undefined) ?? (topicKey === 'ai' ? '/ai-raadgivning/' : '/juridisk-raadgivning/');
+const serviceLabel = articlePkg ? 'ydelsen og prisen' : servicePkg ? `${servicePkg.slug === 'kontrakt-tjek' ? 'kontrakt-tjek' : servicePkg.n.toLowerCase()} til fast pris` : topicKey === 'ai' ? 'AI-rådgivning og faste priser' : 'juridisk rådgivning og faste priser';
 const ctaHref = `/kontakt/?pakke=${ctaPackage}&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
 const afklaringHref = `/kontakt/?pakke=afklaring&emne=${encodeURIComponent(topic.label)}&artikel=${encodeURIComponent(postUrl(post))}`;
 // Tilbuddet i artiklen: den ydelse, artiklen peger på, med pris og leveringsramme fra packages.ts.
