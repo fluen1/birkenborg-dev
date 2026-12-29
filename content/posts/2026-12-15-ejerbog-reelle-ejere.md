@@ -72,7 +72,7 @@ Dertil kommer de praktiske omkostninger. Ejerbogen har betydning for, hvem der r
 
 ## Hvis du vil have det gjort
 
-Jeg gennemgår ejerbog og ejerregistrering som en fast ydelse: *Ejerbog og ejerregistrering*, 995 kr. ekskl. moms, levering inden for 10 hverdage. Du kan se den under [Orden i selskabet på rådgivningssiden](https://birkenborg.dev/raadgivning/#gruppe-orden) og bestille den via [kontaktformularen](https://birkenborg.dev/kontakt/?pakke=ejerbog). Jeg er jurist, ikke advokat.
+Jeg gennemgår ejerbog og ejerregistrering som en fast ydelse: *Ejerbog og ejerregistrering*, 995 kr. ekskl. moms, levering inden for 10 hverdage efter betaling og modtaget materiale. Du kan se den under [Orden i selskabet på rådgivningssiden](https://birkenborg.dev/raadgivning/#gruppe-orden) og bestille den via [kontaktformularen](https://birkenborg.dev/kontakt/?pakke=ejerbog). Jeg er jurist, ikke advokat.
 
 Kilder: selskabsloven (lovbekendtgørelse nr. 331 af 20. marts 2025 med senere ændringer, retsinformation.dk), hvidvaskloven (lovbekendtgørelse nr. 433 af 17. april 2026, retsinformation.dk/eli/lta/2026/433), Erhvervsstyrelsens vejledninger om legale ejere, ejerbog og reelle ejere (erhvervsstyrelsen.dk) og Virks vejledning om det offentlige ejerregister. Reglerne er gengivet pr. 14. december 2026.
 

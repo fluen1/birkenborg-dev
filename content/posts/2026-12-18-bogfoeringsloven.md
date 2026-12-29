@@ -109,7 +109,7 @@ Jeg er jurist, ikke advokat, og rådgiver virksomheder om selskabets pligter, af
 
 Rydder du op i selskabet, så tjek også [ejerbogen og ejerregistreringen](/skrifter/ejerbog-legale-og-reelle-ejere-hvad-skal-registreres/) og [indkaldelse og referat fra generalforsamlingen](/skrifter/indkaldelse-til-generalforsamling-og-referat-i-aps/). Se mine faste priser under [rådgivning](/raadgivning/) og mere om [juridisk rådgivning til virksomheder](/juridisk-raadgivning/).
 
-Har du ét afgrænset spørgsmål, fx om ledelsens ansvar for bogføringen, kan du bruge *Spørg en erhvervsjurist*: skriftligt svar inden for 2 hverdage for 995 kr. ekskl. moms. Bestil via [kontaktformularen](/kontakt/?pakke=spoerg-erhvervsjurist).
+Har du ét afgrænset spørgsmål, fx om ledelsens ansvar for bogføringen, kan du bruge *Spørg en erhvervsjurist*: skriftligt svar inden for 2 hverdage efter betaling og modtaget materiale for 995 kr. ekskl. moms. Bestil via [kontaktformularen](/kontakt/?pakke=spoerg-erhvervsjurist).
 
 Kilder: bogføringsloven (lov nr. 700 af 24. maj 2022), bekendtgørelse nr. 1342 af 24. november 2023 og nr. 297 af 20. marts 2025 om ikrafttræden af digital bogføring, årsregnskabsloven (lovbekendtgørelse nr. 402 af 23. marts 2026), selskabsloven (lovbekendtgørelse nr. 331 af 20. marts 2025 med senere ændringer), momsloven (lovbekendtgørelse nr. 209 af 27. februar 2024 med senere ændringer), momsbekendtgørelsen (bekendtgørelse nr. 1435 af 29. november 2023 med senere ændringer), alle på retsinformation.dk, samt Erhvervsstyrelsens vejledning om bogføringsloven (erhvervsstyrelsen.dk) og Skattestyrelsens momsfrister (skat.dk). Reglerne er gengivet pr. 18. december 2026.
 

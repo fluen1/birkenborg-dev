@@ -254,7 +254,7 @@
   // Tjekliste pr. ydelse: forudfylder beskrivelsen med spørgsmål, så henvendelsen kommer med de faktiske forhold.
   // Teksten kan overskrives. Ingen oplysninger er forudfyldt, kun spørgsmål.
   const CHECK = {
-    'advarsel-opsigelse': ['Ansættelsesdato:', 'Stilling:', 'Er medarbejderen funktionær (ja/nej/ved ikke):', 'Hvad er der sket:', 'Tidligere advarsler (ja/nej, hvornår):', 'Overenskomst (ja/nej):', 'Sygdom, graviditet eller barsel i spil (ja/nej):', 'Ønsket fratrædelsesdato:'],
+    'advarsel-opsigelse': ['Ansættelsesdato:', 'Stilling:', 'Er medarbejderen funktionær (ja/nej/ved ikke):', 'Hvad er der sket (uden navne og følsomme oplysninger):', 'Tidligere advarsler (ja/nej, hvornår, uden følsomme oplysninger):', 'Overenskomst (ja/nej):', 'Ønsket fratrædelsesdato:'],
     'fratraedelsesaftale': ['Ansættelsesdato:', 'Stilling:', 'Opsagt eller ikke endnu:', 'Ønsket fratrædelsesdato:', 'Hvad er I enige om, og hvad er uafklaret:'],
     'ansaettelseskontrakt': ['Stilling:', 'Startdato:', 'Løn og arbejdstid:', 'Overenskomst (ja/nej):', 'Prøvetid, konkurrence- eller kundeklausul ønsket (ja/nej):'],
     'kontrakt-tjek': ['Hvilken type kontrakt:', 'Antal sider:', 'Din rolle (kunde eller leverandør):', 'Frist for underskrift:', 'Hvad bekymrer dig mest:'],

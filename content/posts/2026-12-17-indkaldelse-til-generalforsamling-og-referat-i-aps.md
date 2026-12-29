@@ -84,7 +84,7 @@ Det mærker du som regel først ved et salg, en investorgennemgang eller en ueni
 
 ## Hvis du vil have det gjort
 
-Jeg laver indkaldelse, dagsorden og udkast til referat som en fast ydelse: *Ordinær generalforsamling*, 995 kr. ekskl. moms, levering inden for 10 hverdage. Referatet får du som udkast, som du udfylder efter mødet. Bestil senest 3 uger før generalforsamlingen. Du kan se den under [Orden i selskabet på rådgivningssiden](https://birkenborg.dev/raadgivning/#gruppe-orden) og bestille den via [kontaktformularen](https://birkenborg.dev/kontakt/?pakke=generalforsamling). Jeg er jurist, ikke advokat.
+Jeg laver indkaldelse, dagsorden og udkast til referat som en fast ydelse: *Ordinær generalforsamling*, 995 kr. ekskl. moms, levering inden for 10 hverdage efter betaling og modtaget materiale. Referatet får du som udkast, som du udfylder efter mødet. Bestil senest 3 uger før generalforsamlingen. Du kan se den under [Orden i selskabet på rådgivningssiden](https://birkenborg.dev/raadgivning/#gruppe-orden) og bestille den via [kontaktformularen](https://birkenborg.dev/kontakt/?pakke=generalforsamling). Jeg er jurist, ikke advokat.
 
 Kilde: selskabsloven (lovbekendtgørelse nr. 331 af 20. marts 2025 med senere ændringer, [retsinformation.dk/eli/lta/2025/331](https://www.retsinformation.dk/eli/lta/2025/331)). Reglerne er gengivet pr. 17. december 2026.
 

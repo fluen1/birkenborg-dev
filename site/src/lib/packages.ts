@@ -29,13 +29,13 @@ export const GROUPS: Group[] = [
 export const PACKAGES: Pkg[] = [
   // Indgang
   { slug: 'spoerg-erhvervsjurist', g: 'indgang', n: 'Spørg en erhvervsjurist', b: 'Spørg en erhvervsjurist', p: '995',
-    d: 'Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage, regnet fra den dag betalingen og dit spørgsmål er modtaget.',
+    d: 'Skriftligt svar på ét afgrænset spørgsmål inden for 2 hverdage, regnet fra den dag betaling og materiale, herunder dit spørgsmål, er modtaget.',
     note: 'Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.' },
   // Ejere og selskab
   { slug: 'startpakke-aps', page: '/ejeraftale/', g: 'ejere', n: 'Startpakke ApS', b: 'Startpakke ApS', p: '7.495',
     d: 'Stiftelse af selskabet, vedtægter, ejeraftale for 2 ejere og B2B salgs- og leveringsbetingelser. Erhvervsstyrelsens gebyr betales særskilt.',
     note: 'Løsdele ville koste mindst 8.485 kr.' },
-  { slug: 'holding-driftsselskab', g: 'ejere', n: 'Stiftelse af holding- og driftsselskab', b: 'stiftelse af holding- og driftsselskab', p: '3.495', levering: 'Levering inden for 10 hverdage.',
+  { slug: 'holding-driftsselskab', g: 'ejere', n: 'Stiftelse af holding- og driftsselskab', b: 'stiftelse af holding- og driftsselskab', p: '3.495', levering: 'Levering inden for 10 hverdage efter betaling og modtaget materiale.',
     d: 'Stiftelsesdokumenter, vedtægter og ejerbøger til to selskaber, der stiftes samtidig. Ikke aktieombytning eller skat. Erhvervsstyrelsens gebyr betales særskilt.' },
   { slug: 'vedtaegter', g: 'ejere', n: 'Vedtægter eller vedtægtsændring', b: 'vedtægter', p: '1.495',
     d: 'Nye vedtægter eller en ændring af jeres nuværende.' },
@@ -46,9 +46,9 @@ export const PACKAGES: Pkg[] = [
   { slug: 'direktoerkontrakt', g: 'ejere', n: 'Direktørkontrakt', b: 'direktørkontrakt', p: '2.495',
     d: 'Kontrakt mellem selskabet og direktøren.' },
   // Orden i selskabet
-  { slug: 'generalforsamling', g: 'orden', n: 'Ordinær generalforsamling', b: 'ordinær generalforsamling', p: '995', levering: 'Levering inden for 10 hverdage.',
+  { slug: 'generalforsamling', g: 'orden', n: 'Ordinær generalforsamling', b: 'ordinær generalforsamling', p: '995', levering: 'Levering inden for 10 hverdage efter betaling og modtaget materiale.',
     d: 'Indkaldelse, dagsorden og udkast til referat, som du udfylder efter mødet. Bestil senest 3 uger før generalforsamlingen.' },
-  { slug: 'ejerbog', g: 'orden', n: 'Ejerbog og ejerregistrering', b: 'ejerbog og ejerregistrering', p: '995', levering: 'Levering inden for 10 hverdage.',
+  { slug: 'ejerbog', g: 'orden', n: 'Ejerbog og ejerregistrering', b: 'ejerbog og ejerregistrering', p: '995', levering: 'Levering inden for 10 hverdage efter betaling og modtaget materiale.',
     d: 'Ajourført ejerbog, notat om jeres legale og reelle ejere og en vejledning til registreringen, som I selv foretager på Virk.' },
   // Ansættelse
   { slug: 'ansaettelseskontrakt', page: '/ansaettelseskontrakt/', g: 'ansaette', n: 'Ansættelseskontrakt', b: 'ansættelseskontrakt', p: '1.995',
@@ -79,18 +79,18 @@ export const PACKAGES: Pkg[] = [
     d: 'Vilkår til jeres erhvervskunder. Ikke til forbrugere.' },
   { slug: 'databehandleraftale', page: '/databehandleraftale/', g: 'salg-data-ai', n: 'Databehandleraftale', b: 'databehandleraftale', p: '1.495',
     d: 'Aftale mellem jer og en leverandør eller kunde, der behandler persondata.' },
-  { slug: 'privatlivspolitik', g: 'salg-data-ai', n: 'Privatlivs- og cookiepolitik', b: 'privatlivs- og cookiepolitik', p: '1.495', levering: 'Levering inden for 10 hverdage.',
+  { slug: 'privatlivspolitik', g: 'salg-data-ai', n: 'Privatlivs- og cookiepolitik', b: 'privatlivs- og cookiepolitik', p: '1.495', levering: 'Levering inden for 10 hverdage efter betaling og modtaget materiale.',
     d: 'Privatlivspolitik og cookiepolitik til én hjemmeside, inklusive teksterne til cookiebanneret.' },
-  { slug: 'handelsbetingelser-webshop', g: 'salg-data-ai', n: 'Handelsbetingelser til webshop', b: 'handelsbetingelser til webshop', p: '2.495', levering: 'Levering inden for 10 hverdage.',
+  { slug: 'handelsbetingelser-webshop', g: 'salg-data-ai', n: 'Handelsbetingelser til webshop', b: 'handelsbetingelser til webshop', p: '2.495', levering: 'Levering inden for 10 hverdage efter betaling og modtaget materiale.',
     d: 'Vilkår til salg til forbrugere fra én webshop, inklusive fortrydelsesret, oplysning om fortrydelsesfunktionen og reklamation.' },
-  { slug: 'ai-act-screening', g: 'salg-data-ai', n: 'AI Act-screening', b: 'AI Act-screening', p: '2.995', levering: 'Levering inden for 10 hverdage.',
+  { slug: 'ai-act-screening', g: 'salg-data-ai', n: 'AI Act-screening', b: 'AI Act-screening', p: '2.995', levering: 'Levering inden for 10 hverdage efter betaling og modtaget materiale.',
     d: 'Skriftlig vurdering af op til 3 AI-anvendelser: jeres rolle, risikoklasse, pligter og frister. Beløbet trækkes fra, hvis I bestiller AI-regler for medarbejdere inden for 30 dage.' },
   { slug: 'ai-regler', g: 'salg-data-ai', n: 'AI-regler for medarbejdere', b: 'AI-regler', p: '7.995',
     d: 'AI-politik, retningslinjer for data og 1 times undervisning af medarbejderne.',
     note: 'Praktisk risikoreduktion, ikke «lovpligtig dokumentation».' },
   // Fast jurist
   { slug: 'fast-jurist', g: 'fast', n: 'Fast jurist', b: 'Fast jurist', p: '595', unit: 'kr./md.',
-    d: 'Kun skriftligt, op til 30 minutter om måneden, svar inden for 3 hverdage.',
+    d: 'Kun skriftligt, op til 30 minutter om måneden, svar inden for 3 hverdage efter betaling og modtaget materiale.',
     list: ['Ubrugte minutter overføres ikke', 'Ingen binding', 'Højst 8 kunder ad gangen'] },
 ];
 

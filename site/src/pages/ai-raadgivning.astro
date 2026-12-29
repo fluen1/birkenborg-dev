@@ -73,8 +73,8 @@ const CTA = '/kontakt/?omraade=ai';
   <section class="sec alt" id="pakke" aria-labelledby="h-pk">
     <div class="wrap">
       <div class="sh"><h2 id="h-pk">Pris og omfang.</h2><p>Skal en løsning bygges i stedet, får I et fast tilbud efter afklaringen. <a class="u-link" href="/raadgivning/">Se hele prislisten</a>.</p></div>
-      <PriceGroups groups={['salg-data-ai']} />
-      <p class="tilbud">Er du i tvivl om, hvad I har brug for? <a class="u-link" href="/kontakt/?pakke=spoerg-erhvervsjurist">Spørg en erhvervsjurist</a>, 995 kr. ekskl. moms.</p>
+      <PriceGroups groups={['salg-data-ai']} packages={['ai-act-screening', 'ai-regler']} groupText={{ 'salg-data-ai': { n: 'AI i virksomheden', intro: 'Få vurderet jeres brug af AI, og giv medarbejderne klare regler.' } }} tilbud={false} />
+      <p class="tilbud">Har du ét spørgsmål om AI? <a class="u-link" href="/kontakt/?pakke=spoerg-erhvervsjurist&amp;emne=Spørgsmål%20om%20AI">Spørg en erhvervsjurist om AI</a>, 995 kr. ekskl. moms. Du får svar inden for 2 hverdage efter betaling og modtaget materiale. Beløbet trækkes fra, hvis du bestiller en opgave inden for 30 dage.</p>
     </div>
   </section>
 

@@ -2,9 +2,9 @@
 // Ydelsesmenuen som rækker, grupperet efter situation. Alle priser er faste og ekskl. moms (nævnes én gang øverst på siden).
 // Hver ydelse har en CTA «Bestil …» til /kontakt/?pakke=<slug>.
 import { GROUPS, inGroup, priceOf, RAMMER, ANBEFALET, MOMS, TIMEPRIS_LISTE } from '../lib/packages';
-interface Props { groups?: string[]; rammer?: boolean; tilbud?: boolean; moms?: boolean }
-const { groups = GROUPS.map(g => g.id), rammer = true, tilbud = true, moms = true } = Astro.props;
-const shown = GROUPS.filter(g => groups.includes(g.id));
+interface Props { groups?: string[]; packages?: string[]; groupText?: Record<string, { n: string; intro: string }>; rammer?: boolean; tilbud?: boolean; moms?: boolean }
+const { groups = GROUPS.map(g => g.id), packages, groupText = {}, rammer = true, tilbud = true, moms = true } = Astro.props;
+const shown = GROUPS.filter(g => groups.includes(g.id)).map(g => ({ ...g, ...groupText[g.id] }));
 ---
 {rammer && (
   <aside class="rammer" aria-label="Det gælder for hver ydelse">
@@ -22,7 +22,7 @@ const shown = GROUPS.filter(g => groups.includes(g.id));
       <p>{g.intro}</p>
     </header>
     <div class="prows">
-      {inGroup(g.id).map(p => (
+      {inGroup(g.id).filter(p => !packages || packages.includes(p.slug)).map(p => (
         <article class={`pitem prow${ANBEFALET[g.id] === p.slug ? ' rec' : ''}`} id={`pakke-${p.slug}`}>
           <div class="pw-main">
             <h4>{p.n}{ANBEFALET[g.id] === p.slug && <span class="rec-tag">Anbefalet</span>}</h4>
