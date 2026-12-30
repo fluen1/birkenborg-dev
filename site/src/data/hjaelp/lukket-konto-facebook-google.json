@@ -1,0 +1,54 @@
+{
+  "slug": "lukket-konto-facebook-google",
+  "maalgruppe": "erhverv",
+  "gruppe": "digital",
+  "navn": "Lukket konto på Facebook eller Google",
+  "kort": "Få vurderet afgørelsen og et færdigt udkast til klage over en lukket konto.",
+  "title": "Facebook-konto lukket? Klage til Meta eller Google",
+  "description": "Er jeres konto på en platform lukket eller begrænset? Få begrundelsen vurderet og et klageudkast. Fast pris 1.495 kr. ekskl. moms.",
+  "h1": "Er virksomhedens konto blevet lukket eller spærret?",
+  "lede": "Få gennemgået platformens begrundelse og vilkår. I får en vurdering og et færdigt udkast til klage.",
+  "pris": 1495,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og klageudkast for én afgørelse",
+  "faar": [
+    "Gennemgang af én afgørelse om én konto eller side",
+    "Vurdering af begrundelsen og de vilkår, der henvises til",
+    "Liste over den dokumentation, der bør vedlægges",
+    "Et færdigt klageudkast, som I selv indsender"
+  ],
+  "send": [
+    "Platformens besked og begrundelse med dato",
+    "Skærmbilleder af kontoen og det indhold, sagen handler om",
+    "Jeres tidligere klager og svarene på dem"
+  ],
+  "afsnit": [
+    {
+      "h": "I har krav på en begrundelse",
+      "p": [
+        "EU's forordning om digitale tjenester kræver, at udbyderen begrunder lukning eller suspension af en konto, hvis grunden er, at jeres indhold er ulovligt eller strider mod vilkårene (artikel 17). Udbyderen skal dog kende jeres elektroniske kontaktoplysninger. Begrundelsen skal blandt andet oplyse, hvilket vilkår eller hvilken lovregel afgørelsen bygger på."
+      ]
+    },
+    {
+      "h": "Klage hos platformen",
+      "p": [
+        "Onlineplatforme skal som udgangspunkt have et gratis, elektronisk klagesystem, som kan bruges i mindst seks måneder efter, at I har fået besked (artikel 20). Små platforme kan være undtaget. Om reglerne gælder, afhænger af tjenesten og af grunden til lukningen.",
+        "Får I ikke medhold, kan sagen i mange tilfælde indbringes for et certificeret tvistorgan (artikel 21). Organets afgørelse er ikke bindende. Sagen hos tvistorganet er ikke med i prisen."
+      ]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis I ikke har prøvet platformens egen knap til genoprettelse endnu, og fristen giver tid til det. Er kontoen hacket, så brug først platformens sikkerhedsgendannelse.",
+  "frist": "Når artikel 20 gælder, skal I kunne klage hos platformen i mindst seks måneder efter, at I har fået besked om afgørelsen. Platformens egne frister for genoprettelse bør I følge med det samme.",
+  "faq": [
+    { "q": "Kan I love, at kontoen åbner igen?", "a": "Nej. Det er platformen, der træffer afgørelsen, og lukningen kan være berettiget." },
+    { "q": "Har I en direkte kontakt hos Meta eller Google?", "a": "Nej. Klagen sendes af jer gennem platformens egen kanal." },
+    { "q": "Gælder det også annoncekonti?", "a": "Det er ikke sikkert. Klagereglerne gælder kun onlineplatforme, og kun når grunden er, at jeres indhold er ulovligt eller strider mod vilkårene. Vurderingen viser, hvilke regler der kan bruges i jeres sag." }
+  ],
+  "kilder": [
+    { "title": "Forordning (EU) 2022/2065 om digitale tjenester, artikel 17, 19, 20 og 21", "href": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32022R2065" },
+    { "title": "Lov 1765 af 28. december 2023 om håndhævelse af forordningen om digitale tjenester", "href": "https://www.retsinformation.dk/eli/lta/2023/1765" }
+  ],
+  "soegeord": ["facebook konto lukket", "facebook konto hacket", "google konto suspenderet", "klage til Meta"],
+  "klar": true,
+  "mangler": null
+}

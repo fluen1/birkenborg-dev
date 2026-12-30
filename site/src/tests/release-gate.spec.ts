@@ -11,7 +11,7 @@ const SERVICE_PAGES = [
   { url: '/samarbejdsaftale/', pakke: 'samarbejdsaftale', pris: '2.495' },
   { url: '/ejeraftale/', pakke: 'ejeraftale', pris: '4.495' },
 ];
-const PAGES = ['/', '/raadgivning/', '/juridisk-raadgivning/', '/ai-raadgivning/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/projekter/atlas/', '/projekter/kernebyg/', '/projekter/chainhub/', '/projekter/document-package/', '/skrifter/', '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', '/om/', '/kontakt/', '/chat/', '/hq/', '/ai-tjek/', '/forretningsbetingelser/', '/privatlivspolitik/', ...SERVICE_PAGES.map(s => s.url)];
+const PAGES = ['/', '/raadgivning/', '/juridisk-raadgivning/', '/ai-raadgivning/', '/projekter/', '/projekter/retsklar/', '/projekter/hq/', '/projekter/atlas/', '/projekter/kernebyg/', '/projekter/chainhub/', '/projekter/document-package/', '/skrifter/', '/skrifter/ledelsesrettens-graenser-hvor-meget-kan-du-aendre-uden-at/', '/om/', '/kontakt/', '/chat/', '/hq/', '/ai-tjek/', '/hjaelp/', '/hjaelp/krav-for-brug-af-billede/', '/hjaelp/tilgaengelighedsloven/', '/forretningsbetingelser/', '/privatlivspolitik/', ...SERVICE_PAGES.map(s => s.url)];
 const ENGLISH = /\b(Shipped|Alpha|Internal|Document package|issues|agents)\b/;
 
 for (const width of [390, 1280]) {
@@ -69,7 +69,7 @@ test('pakke-forvalg i kontaktformularen', async ({ page }) => {
   await page.goto('/kontakt/?pakke=fast-jurist');
   await expect(page.locator('#f-p')).toHaveValue('fast-jurist');
   const groups = await page.locator('#f-p optgroup').evaluateAll(els => els.map(e => e.getAttribute('label')));
-  expect(groups).toEqual(['Er du i tvivl?', 'Ejere og selskab', 'Jeg skal ansætte', 'En medarbejder skal stoppe', 'Jeg skal skrive under', 'Salg, data og AI', 'Fast jurist']);
+  expect(groups).toEqual(['Er du i tvivl?', 'Ejere og selskab', 'Orden i selskabet', 'Jeg skal ansætte', 'En medarbejder skal stoppe', 'Jeg skal skrive under', 'Salg, data og AI', 'Fast jurist', 'Hjælp til jeres situation']);
 });
 
 test('CVR-nummer er valgfrit, men skal være 8 cifre, hvis det oplyses', async ({ page }) => {
@@ -88,7 +88,7 @@ test('CVR-nummer er valgfrit, men skal være 8 cifre, hvis det oplyses', async (
 test('prisside: alle ydelser har en Bestil-knap, ingen fra-priser, ingen gamle formuleringer', async ({ page }) => {
   await page.goto('/raadgivning/');
   const btns = await page.locator('.pitem .btn').evaluateAll(els => els.map(e => [e.getAttribute('href'), e.textContent?.trim()]));
-  expect(btns.length).toBe(20);
+  expect(btns.length).toBe(26);
   for (const [href, txt] of btns) {
     expect(href).toMatch(/^\/kontakt\/\?pakke=[a-z0-9-]+$/);
     expect(txt).toMatch(/^Bestil /);

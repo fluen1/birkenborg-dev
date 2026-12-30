@@ -1,0 +1,34 @@
+{
+  "slug": "influencer-og-reklame",
+  "maalgruppe": "erhverv",
+  "gruppe": "forebyg",
+  "navn": "Influencer og reklame",
+  "kort": "Få rettet reklamemarkering og kampagnetekst, før influenceren offentliggør indholdet.",
+  "title": "Influencer og reklame: tjek indholdet før opslag",
+  "description": "Få gennemgået én influencerleverances reklamemarkering, budskab og målgruppe. Skriftlig vurdering og rettelser for 495 kr. ekskl. moms.",
+  "h1": "Er det tydeligt, at jeres influencerindhold er reklame?",
+  "lede": "Jeg gennemgår ét opslag eller én video med tilhørende tekst og links før offentliggørelse. I får en skriftlig vurdering og konkrete rettelser til markering og formuleringer.",
+  "pris": 495,
+  "enhed": "kr.",
+  "prisnavn": "Kontrol og rettelser af én influencerleverance",
+  "faar": ["Vurdering af reklamemarkering i ét opslag eller én video", "Kontrol af tilhørende tekst og links", "Vurdering af særlige hensyn til den oplyste målgruppe", "Færdige formuleringer og anvisninger til de nødvendige rettelser"],
+  "send": ["Manuskript eller færdigt indhold med titel, tekst og links", "Oplysninger om betaling, gaver og samarbejdets vilkår", "Kanal, planlagt offentliggørelse og målgruppens alder"],
+  "afsnit": [
+    {"h": "Reklamen skal kunne genkendes med det samme", "p": ["Den kommercielle hensigt skal fremgå klart, jf. markedsføringslovens § 6, stk. 4. En markering gemt under en video kan være utilstrækkelig. Titel, video, beskrivelse og links kan kræve hver sin tydelige markering."]},
+    {"h": "Børn og unge kræver særlig tydelighed", "p": ["Når indholdet retter sig mod børn og unge, vurderes markeringen ud fra deres forståelse. Omtale af egne produkter kan også være reklame. Jeg vurderer det konkrete indhold og foreslår rettelser, som I gennemfører før offentliggørelse.", "Større kampagner og samarbejdsaftaler kræver særskilt aftale. Ved gentagne korte spørgsmål kan I bruge Fast jurist, som står under Rådgivning."]}
+  ],
+  "betaler_sig_ikke": "Bestil ikke denne kontrol, hvis I har brug for produktion eller redigering af selve videoen. Ydelsen leverer juridiske bemærkninger og tekstforslag.",
+  "frist": null,
+  "faq": [
+    {"q": "Er det nok at skrive, hvem vi samarbejder med?", "a": "Samarbejdspartnerens navn gør ikke nødvendigvis den kommercielle hensigt tydelig. Markeringen skal vurderes i den konkrete visning."},
+    {"q": "Skal affiliate-links markeres?", "a": "Ja, links med kommerciel hensigt skal tydeligt fremstå som reklame, fx med reklamelink eller annoncelink tæt på linket."},
+    {"q": "Er vurderingen en myndighedsgodkendelse?", "a": "Nej. I får min vurdering af det fremsendte indhold. Ændrer I indhold, placering eller målgruppe, kan der være behov for en ny kontrol."}
+  ],
+  "kilder": [
+    {"title": "Forbrugerombudsmanden: Reklamemarkering i videoer og links", "href": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/skjult-reklame/2406343-2406342-2406340-og-2406344-influenters-reklame-i-videoer-og-links-var-i-strid-med-forbuddet-mod-skjult-reklame"},
+    {"title": "Forbrugerombudsmanden: Selvpromovering, reklamespots og affiliate-links", "href": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/skjult-reklame/markering-af-selvpromovering-annonceformater-inde-i-videoer-og-affiliate-links"}
+  ],
+  "soegeord": ["influencer reklame", "reklamemarkering", "skjult reklame", "affiliate links", "reklame børn"],
+  "klar": true,
+  "mangler": null
+}

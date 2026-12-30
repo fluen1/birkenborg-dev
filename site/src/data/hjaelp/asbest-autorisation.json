@@ -1,0 +1,34 @@
+{
+  "slug": "asbest-autorisation",
+  "maalgruppe": "erhverv",
+  "gruppe": "regler",
+  "navn": "Asbestautorisation og entreprenøraftalen",
+  "kort": "Få kontrolleret entreprenørens autorisation og aftalens ansvar før nedrivning.",
+  "title": "Asbestautorisation: tjek aftalen før nedrivning",
+  "description": "Få gennemgået autorisation, ansvar og dokumentation i én entreprenøraftale. Vurdering og rettede vilkår for 2.995 kr. ekskl. moms.",
+  "h1": "Har I styr på autorisation og ansvar, før asbesten fjernes?",
+  "lede": "Et tilbud på nedrivning bør gøre det klart, hvem der udfører arbejdet, og hvilken dokumentation I får. Jeg gennemgår én aftale og skriver de nødvendige juridiske rettelser.",
+  "pris": 2995,
+  "enhed": "kr.",
+  "prisnavn": "Aftalegennemgang og udkast til rettede vilkår",
+  "faar": ["Kontrol af den udførende virksomheds registrerede autorisation", "Skriftlig vurdering af ansvar og dokumentationskrav i én aftale", "Udkast til rettede vilkår og spørgsmål til entreprenøren", "Liste over forhold, der skal afklares af en teknisk fagperson"],
+  "send": ["Tilbud, aftale og beskrivelse af nedrivningsopgaven", "CVR-numre på entreprenør og kendte underentreprenører", "Forundersøgelser, analyser og eksisterende dokumentation"],
+  "afsnit": [
+    {"h": "Autorisationen gælder den udførende virksomhed", "p": ["Fra 1. januar 2025 kræver nedrivning af asbestholdigt materiale som udgangspunkt virksomhedsautorisation. Kortvarigt nedrivningsarbejde af mindre karakter er undtaget. Undtagelsen ophæver ikke de øvrige regler om sikkert arbejde med asbest."]},
+    {"h": "Få opgaven og dokumentationen beskrevet", "p": ["Jeg kontrollerer aftalens beskrivelse af udførende virksomhed, underentreprenører, aflevering og ansvar. Arbejdets tekniske omfang skal være beskrevet, før autorisationsbehovet kan vurderes.", "Ydelsen omfatter dokumenter og juridiske vilkår. Prøver, besigtigelse, arbejdsplan og selve nedrivningen kræver relevante fagfolk. Ved løbende korte aftalespørgsmål kan I se Fast jurist på prislisten under Rådgivning."]}
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis I først skal have undersøgt, om materialet indeholder asbest. Få en fagperson til at undersøge materialet.",
+  "frist": "Autorisationskravet gælder fra 1. januar 2025. Afklar den udførende virksomheds autorisation inden autorisationskrævende arbejde starter.",
+  "faq": [
+    {"q": "Kan et kursusbevis erstatte virksomhedsautorisation?", "a": "Nej. Virksomhedens autorisation og medarbejdernes uddannelse er forskellige krav."},
+    {"q": "Er alle små opgaver undtaget?", "a": "Nej. Undtagelsen gælder kortvarigt nedrivningsarbejde af mindre karakter, eksempelvis enkelte tagplader. Opgavens faktiske omfang er afgørende."},
+    {"q": "Kan I godkende, at arbejdet er sikkert?", "a": "Nej. Jeg gennemgår det juridiske aftalegrundlag. Teknisk sikkerhed, arbejdsmiljø og udførelse skal håndteres af kvalificerede fagfolk."}
+  ],
+  "kilder": [
+    {"title": "Arbejdstilsynet: Autorisation til nedrivning af asbest", "href": "https://at.dk/faa-viden/asbest/autorisation-for-nedrivning-af-asbest/saadan-faar-i-en-autorisation/"},
+    {"title": "Arbejdstilsynet: Uddannelse for asbestarbejde", "href": "https://at.dk/faa-viden/asbest/beskyt-dine-medarbejdere-mod-asbest-som-arbejdsgiver/hvad-er-asbestarbejde/uddannelse-for-asbestarbejde/"}
+  ],
+  "soegeord": ["asbest autorisation", "asbest entreprenøraftale", "asbest underentreprenør", "ansvar asbestnedrivning"],
+  "klar": true,
+  "mangler": null
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "krav-for-brug-af-billede",
+  "maalgruppe": "erhverv",
+  "gruppe": "krav",
+  "navn": "Krav for brug af billeder",
+  "kort": "Få tjekket rettigheder, dokumentation og beløb i et krav for ét billede.",
+  "title": "Krav for brug af billede | Vurdering og svarudkast",
+  "description": "Har I fået et betalingskrav for et billede? Få rettigheder, brug og beløb vurderet samt et svarudkast. Fast pris 995 kr. ekskl. moms.",
+  "h1": "Har I fået en regning for et billede, I har brugt?",
+  "lede": "Få undersøgt, hvem der ejer rettigheden, om jeres brug er dokumenteret, og hvordan beløbet er beregnet. I får en vurdering og et færdigt svarudkast.",
+  "pris": 995,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og svarudkast for ét billede",
+  "faar": [
+    "Gennemgang af ét krav for ét billede",
+    "Tjek af rettighedshaver og afsenderens ret til at kræve betaling",
+    "Vurdering af dokumenteret brug, tilladelse og beløb",
+    "Et færdigt svarudkast, som I selv sender"
+  ],
+  "send": [
+    "Kravet med bilag og betalingsfrist",
+    "Link eller skærmbilleder af jeres brug og datoerne for den",
+    "Billedets oprindelse, kvittering og eventuel tilladelse",
+    "Jeres tidligere svar og afsenderens beløbsberegning"
+  ],
+  "afsnit": [
+    {
+      "h": "Hvad bygger kravet på?",
+      "p": ["Jeg sammenholder rettighedsdokumentationen med den brug, afsenderen har påvist. En tilladelse fra en leverandør skal også dække jeres konkrete brug af billedet."]
+    },
+    {
+      "h": "Er beløbet rimeligt?",
+      "p": ["Jeg undersøger, om vederlaget svarer til en normal licens for samme brug, og om tillæggene har grundlag. Ophavsretslovens § 83 giver ved forsæt eller uagtsomhed mulighed for rimeligt vederlag, erstatning for yderligere skade og eventuel godtgørelse.", "Mange krav er helt eller delvist berettigede. Et højt beløb eller et slettet billede betyder ikke i sig selv, at kravet bortfalder."]
+    },
+    {
+      "h": "Sådan bestiller I",
+      "p": ["Send materialet og oplys svarfristen. Vi aftaler opgaven skriftligt før start. Prisen er fast og ekskl. moms. Jeg er jurist (cand.merc.jur.) og leverer vurderingen og svarudkastet; forhandling og retssag er ikke omfattet."]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis kravet allerede er tilstrækkeligt dokumenteret, og en mulig reduktion er mindre end prisen for gennemgangen.",
+  "frist": null,
+  "faq": [
+    { "q": "Kan I love, at vi slipper for at betale?", "a": "Nej. Konklusionen kan være, at I bør betale hele eller dele af kravet." },
+    { "q": "Er et billede fra Google frit at bruge?", "a": "Nej. At et billede kan findes på nettet, giver ikke i sig selv tilladelse til at bruge det i virksomheden. Fotografier kan være beskyttet efter ophavsretslovens §§ 1 og 70." },
+    { "q": "Kan I gennemgå et brev fra Copyright Agent?", "a": "Ja. I kan sende brevet og bilagene til gennemgang. Vurderingen tager udgangspunkt i dokumentationen i jeres konkrete sag." },
+    { "q": "Stopper bestillingen betalingsfristen?", "a": "Nej. Oplys fristen i brevet med det samme. En henvendelse hertil ændrer ingen frister." }
+  ],
+  "kilder": [
+    { "title": "Ophavsretsloven, lovbekendtgørelse 1093 af 20. august 2023, §§ 1, 2, 70 og 83", "href": "https://www.retsinformation.dk/eli/lta/2023/1093/pdf" },
+    { "title": "Kulturministeriet: Billedkunst og fotografier", "href": "https://kum.dk/kulturomraader/vil-du-vide-mere-om-ophavsret/billedkunst-og-fotografier" }
+  ],
+  "soegeord": ["krav for brug af billede", "Copyright Agent brev", "ophavsret billeder", "regning for billede"],
+  "klar": true,
+  "mangler": null
+}

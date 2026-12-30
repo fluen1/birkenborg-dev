@@ -1,0 +1,45 @@
+{
+  "slug": "tabt-udbud",
+  "maalgruppe": "erhverv",
+  "gruppe": "myndighed",
+  "navn": "Tabt offentligt udbud",
+  "kort": "Få evalueringen af jeres tilbud vurderet, før I bruger penge på en nævnsklage.",
+  "title": "Tabt udbud | Vurdering og udkast til indsigelse",
+  "description": "Har I tabt et offentligt udbud? Få evalueringen gennemgået og et udkast til indsigelse til ordregiveren. Fast pris 4.995 kr. ekskl. moms.",
+  "h1": "Har I tabt et udbud og er i tvivl om evalueringen?",
+  "lede": "Få vurderet, om begrundelsen og evalueringen giver anledning til konkrete indsigelser. I får en skriftlig vurdering og et udkast til ordregiveren.",
+  "pris": 4995,
+  "enhed": "kr.",
+  "prisnavn": "Første vurdering og udkast til indsigelse",
+  "faar": [
+    "Gennemgang af én tildelingsbeslutning for én kontrakt eller delkontrakt",
+    "Sammenhold af jeres tilbud, kriterierne og den modtagne evaluering",
+    "Vurdering af mulige fejl og behovet for flere oplysninger",
+    "Et færdigt udkast til indsigelse til ordregiveren"
+  ],
+  "send": [
+    "Tildelingsbeskeden med dato og oplysninger om standstill",
+    "Udbudsbetingelserne og de relevante krav og evalueringskriterier",
+    "Jeres tilbud og den modtagne evaluering",
+    "Spørgsmål, svar og eventuel modtaget aktindsigt"
+  ],
+  "afsnit": [
+    { "h": "Hvad forklarer forskellen i point?", "p": ["Jeg undersøger, om evalueringen følger de oplyste kriterier, og om begrundelsen hænger sammen med materialet. Et tabt udbud er ikke i sig selv tegn på en fejl. En eventuel anmodning om aktindsigt aftales særskilt."] },
+    { "h": "En nævnsklage er en ny beslutning", "p": ["Prisen dækker den første gennemgang og udkastet til ordregiveren. Klageskrift, nævnsbehandling og erstatningssag er ikke omfattet. En nævnsklage udløser gebyr og kan medføre betaling af modpartens sagsomkostninger."] },
+    { "h": "Sådan bestiller I", "p": ["Send tildelingsbeskeden straks. Vi aftaler skriftligt omfang og leveringstid, før opgaven starter. Prisen er fast og ekskl. moms. Jeg er jurist (cand.merc.jur.) og fører ikke retssager. Er fristen for tæt på, skal I straks søge en udbudsspecialist."] }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis I alene er utilfredse med placeringen og ikke har konkrete forhold at få undersøgt. Sammenhold kontraktens værdi med udgifterne og risikoen ved at klage.",
+  "frist": "Når en standstill-periode gælder, er den ved elektronisk underretning mindst 10 kalenderdage fra dagen efter afsendelsen. Det er ikke en generel klagefrist. Frister efter § 7 i lov om Klagenævnet for Udbud afhænger af sagen; en indsigelse til ordregiveren sikrer ikke i sig selv fristerne.",
+  "faq": [
+    { "q": "Kan I love os kontrakten?", "a": "Nej. I får vurderet grundlaget for at gøre indsigelse. Selv en fejl betyder ikke nødvendigvis, at I får kontrakten." },
+    { "q": "Indgår det vindende tilbud i gennemgangen?", "a": "Kun de dele, I allerede lovligt har fået adgang til. Der er ikke garanti for fuld aktindsigt, og anskaffelse af yderligere materiale er ikke med i prisen." },
+    { "q": "Stopper vores mail til ordregiveren kontraktindgåelsen?", "a": "En almindelig indsigelse har ikke den automatiske virkning, som en rettidig nævnsklage i standstill-perioden kan have. Få behovet for en nævnsklage vurderet straks." }
+  ],
+  "kilder": [
+    { "title": "Klagenævnet for Udbud: Klagevejledning om frister, standstill, gebyrer og sagsomkostninger", "href": "https://naevneneshus.dk/media/yfaf2i2k/vejledning-klager.pdf" },
+    { "title": "Konkurrence- og Forbrugerstyrelsen: Få svar om udbudsloven, evaluering og aktindsigt", "href": "https://kfst.dk/udbud/ofte-stillede-spoergsmaal/faa-svar-om-udbudsloven" }
+  ],
+  "soegeord": ["tabt udbud", "indsigelse tildeling", "fejl i udbudsevaluering", "klage offentligt udbud"],
+  "klar": true,
+  "mangler": null
+}

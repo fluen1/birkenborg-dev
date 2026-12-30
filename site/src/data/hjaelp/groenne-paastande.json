@@ -1,0 +1,34 @@
+{
+  "slug": "groenne-paastande",
+  "maalgruppe": "erhverv",
+  "gruppe": "regler",
+  "navn": "Grønne påstande i markedsføring",
+  "kort": "Få gennemgået jeres miljøudsagn og skrevet konkrete rettelser før offentliggørelse.",
+  "title": "Grønne påstande: gennemgang af jeres markedsføring",
+  "description": "Kan I dokumentere jeres grønne påstande? Få en skriftlig vurdering og rettede tekster til én kampagne for 3.995 kr. ekskl. moms.",
+  "h1": "Må I kalde produktet grønt, klimavenligt eller bæredygtigt?",
+  "lede": "Jeg gennemgår miljøudsagn, mærker og løfter i én kampagne. I får en skriftlig vurdering og konkrete tekstforslag, der passer til jeres dokumentation.",
+  "pris": 3995,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering af miljøudsagn og rettede tekster",
+  "faar": ["Gennemgang af én kampagnes tekster og visuelle miljøbudskaber", "Vurdering af dokumentationen bag udsagnene", "Færdige omskrivninger af de gennemgåede tekster", "Liste over udsagn, der bør udgå eller kræver yderligere dokumentation"],
+  "send": ["Kampagnens tekster, billeder, mærker og planlagte kanaler", "Analyser, beregninger og certifikater bag udsagnene", "Oplysninger om produktet og den del af miljøpåvirkningen, I omtaler"],
+  "afsnit": [
+    {"h": "Et grønt budskab skal kunne dokumenteres", "p": ["Markedsføringslovens §§ 5 og 6 forbyder vildledning af forbrugere, og § 20 gælder over for erhvervskunder. Dokumentationskravet i § 13 gælder også miljøudsagn. Både ord, billeder og mærker kan give et miljøindtryk, som jeres materiale skal kunne bære."]},
+    {"h": "Skærpede regler gælder allerede", "p": ["Fra 27. september 2026 gælder nye forbud i markedsføringslovens bilag 1. De omfatter blandt andet visse generelle miljøudsagn uden anerkendt fremragende miljøpræstation og produktpåstande om klimaneutralitet baseret på kompensation for drivhusgasudledninger.", "Jeg udfører ingen miljøberegninger. Ved tilbagevendende korte spørgsmål kan I se Fast jurist på prislisten under Rådgivning; kampagnegennemgangen bestilles særskilt."]}
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis I først skal have målt produktets miljøpåvirkning. Den tekniske dokumentation skal udarbejdes af relevante fagfolk.",
+  "frist": "De skærpede regler gælder fra 27. september 2026, også for markedsføring af tidligere producerede produkter og emballager.",
+  "faq": [
+    {"q": "Er et leverandørcertifikat nok?", "a": "Det afhænger af, hvad certifikatet dokumenterer, og hvad I hævder. Jeg sammenholder udsagnet med certifikatets indhold og rækkevidde."},
+    {"q": "Kan I godkende, at produktet er bæredygtigt?", "a": "I får en juridisk vurdering af markedsføringen. Jeg certificerer ingen miljøegenskaber og lover ingen myndighedsgodkendelse."},
+    {"q": "Kan vi beholde emballage, som blev trykt før de nye regler?", "a": "Produktionsdatoen giver ikke i sig selv en undtagelse. Den konkrete markedsføring skal vurderes efter de gældende regler."}
+  ],
+  "kilder": [
+    {"title": "Forbrugerombudsmandens reviderede anbefalinger, september 2026", "href": "https://forbrugerombudsmanden.dk/media/suukxilh/20260904-virksomheders-miljoemarkedsfoering-forbrugerombudsmandens-anbefalinger.pdf"},
+    {"title": "Forbrugerombudsmanden: Nye miljømarkedsføringsregler fra 27. september 2026", "href": "https://forbrugerombudsmanden.dk/pressemeddelelser/2026/20260701-nye-regler-om-miljoemarkedsfoering-fra-september-2026-forbrugerombudsmanden-reviderer-anbefalinger-til-virksomheders-markedsfoering"}
+  ],
+  "soegeord": ["grønne påstande", "greenwashing", "miljømarkedsføring", "bæredygtig reklame"],
+  "klar": true,
+  "mangler": null
+}

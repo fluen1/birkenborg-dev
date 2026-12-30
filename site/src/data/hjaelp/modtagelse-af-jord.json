@@ -1,0 +1,60 @@
+{
+  "slug": "modtagelse-af-jord",
+  "maalgruppe": "erhverv",
+  "gruppe": "forebyg",
+  "navn": "Modtagelse af jord på egen grund",
+  "kort": "Få aftalen om jordmodtagelse tjekket, før det første læs kommer.",
+  "title": "Jordflytning: Tjek aftalen, før I modtager jord",
+  "description": "Skal I modtage jord på jeres grund? Få aftale, anmeldelse, analyser og ansvar gennemgået med udkast til vilkår. Fast pris 4.995 kr. ekskl. moms.",
+  "h1": "Har nogen tilbudt at køre jord ud på jeres grund?",
+  "lede": "Når jorden først ligger der, kan det være svært at vise, hvor den kom fra. Få aftalen og papirerne gennemgået, før I siger ja.",
+  "pris": 4995,
+  "enhed": "kr.",
+  "prisnavn": "Gennemgang af én aftale om jordmodtagelse",
+  "faar": [
+    "Gennemgang af aftalen om levering af jord",
+    "Tjek af anmeldelse, oplyst oprindelse og de analyser, I har fået",
+    "Vurdering af, hvem aftalen placerer ansvaret for oprydning hos",
+    "Udkast til vilkår om dokumentation, afvisning af læs og fjernelse af jord"
+  ],
+  "send": [
+    "Tilbud, aftale eller mails om leveringen",
+    "Adressen, hvor jorden graves op, og hvor den skal lægges",
+    "Anmeldelse, analyser og følgesedler, hvis de findes",
+    "Planer for, hvad jorden skal bruges til"
+  ],
+  "afsnit": [
+    {
+      "h": "Ansvaret gælder også den, der bruger jorden",
+      "p": ["Efter jordforureningslovens § 50 skal den, der flytter jord væk fra ejendommen, og den, der anvender jorden, sikre, at den ikke skader natur, miljø eller sundhed."]
+    },
+    {
+      "h": "Hvornår skal flytningen anmeldes?",
+      "p": ["Fra 1. januar 2027 gælder en ny jordflytningsbekendtgørelse. Flytninger, der er anmeldt før den dato, følger de gamle regler."],
+      "punkter": [
+        "Anmeldelse kræves bl.a. for forurenet jord, jord fra kortlagte ejendomme, offentlig vej og områdeklassificerede ejendomme (som udgangspunkt byzone).",
+        "Flytningen anmeldes til kommunen, hvor jorden graves op. Den, der står for flytningen, fx bygherren eller entreprenøren, skal anmelde den eller sikre sig, at det er sket.",
+        "Jorden må som hovedregel først flyttes 4 uger efter, at kommunen har modtaget anmeldelsen. Beder kommunen inden da om flere oplysninger, må jorden først flyttes 2 uger efter, at den har fået dem. Der gælder andre regler for jord til godkendte modtageanlæg og i akutte situationer.",
+        "Modtageren skal gemme følgesedlen i 2 år og vise den til myndighederne."
+      ]
+    },
+    {
+      "h": "Det gennemgår jeg ikke",
+      "p": ["Jeg tager ikke jordprøver og vurderer ikke forureningen teknisk. Det skal en miljørådgiver gøre. Spørg også kommunen, om udlægningen kræver tilladelse efter andre regler."]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis der er tale om få m³ købt jord til haven. Ligger der allerede mistænkelig jord eller byggeaffald, så kontakt kommunen først.",
+  "frist": "Anmeldepligtig jord må som hovedregel først flyttes 4 uger efter, at kommunen har modtaget anmeldelsen.",
+  "faq": [
+    { "q": "Er jorden ren, når den ikke skal anmeldes?", "a": "Nej, det kan I ikke slutte. Anmeldepligten dækker bestemte flytninger, og § 50 gælder også for anden jord. Bed om dokumentation for oprindelsen." },
+    { "q": "Jorden ligger her allerede. Kan I hjælpe?", "a": "Jeg kan gennemgå aftalen og papirerne. Prisen her dækker ikke en tvist eller retssag." },
+    { "q": "Kan leverandøren overtage ansvaret i aftalen?", "a": "En aftale kan fordele udgifter mellem jer. Den fjerner ikke jeres pligter efter loven." }
+  ],
+  "kilder": [
+    { "title": "Jordforureningsloven, lovbekendtgørelse 964 af 19. oktober 2026, §§ 50 og 50 a", "href": "https://www.retsinformation.dk/eli/lta/2026/964" },
+    { "title": "Jordflytningsbekendtgørelsen, bekendtgørelse 1040 af 24. november 2026, §§ 2, 4-7, 13 og 19", "href": "https://www.retsinformation.dk/eli/lta/2026/1040" }
+  ],
+  "soegeord": ["jordflytning", "modtage jord på egen grund", "anmeldelse af jordflytning", "forurenet jord ansvar"],
+  "klar": true,
+  "mangler": null
+}

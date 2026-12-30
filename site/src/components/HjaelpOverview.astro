@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import MetaTags from './MetaTags.astro';
+import { ERHVERV_GRUPPER, PRIVAT_GRUPPER, ERHVERV_SPOR, PRIVATE_SPOR, PRIVAT_AABEN, hjaelpPrice } from '../lib/hjaelp';
+import { SITE_URL, breadcrumbNode } from '../lib/schema';
+import '../styles/hjaelp.css';
+interface Props { privat?: boolean }
+const { privat = false } = Astro.props;
+const spor = privat ? PRIVATE_SPOR : ERHVERV_SPOR;
+const grupper = privat ? PRIVAT_GRUPPER : ERHVERV_GRUPPER;
+const title = privat ? 'Hvad sidder du fast i?' : 'Hvad sidder I fast i?';
+const description = privat ? 'Juridisk hjælp til din situation. Se, hvad du får, og bestil til fast pris inkl. moms.' : 'Juridisk hjælp til krav, regninger og regler. Se, hvad I får, og bestil til fast pris ekskl. moms.';
+const url = `${SITE_URL}/hjaelp/${privat ? 'privat/' : ''}`;
+const crumbs = [{ name: 'Forside', item: `${SITE_URL}/` }, { name: 'Hjælp', item: `${SITE_URL}/hjaelp/` }, ...(privat ? [{ name: 'Privat', item: url }] : [])];
+---
+<Base title={title}>
+  <Fragment slot="head">
+    <MetaTags title={title} description={description} url={url} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbNode(crumbs))} />
+  </Fragment>
+  <div class="hjaelp">
+    <section class="help-intro wrap" aria-labelledby="h1">
+      <nav class="help-crumb" aria-label="Brødkrummer"><a href="/">Forside</a> / <span aria-current="page">{privat ? 'Hjælp til private' : 'Hjælp'}</span></nav>
+      <h1 id="h1">{title}</h1>
+      <p class="lede">{privat ? 'Find din situation. Se, hvad du får, og hvad det koster.' : 'Find jeres situation. Se, hvad I får, og hvad det koster.'}</p>
+      <p class="help-note">{privat ? 'For private · Faste priser inkl. moms' : 'For virksomheder · Faste priser ekskl. moms'}</p>
+      <div class="search help-search" hidden data-help-search>
+        <label for="help-q">{privat ? 'Søg efter din situation' : 'Søg efter jeres situation'}</label>
+        <input id="help-q" type="search" placeholder="Fx krav, bank eller domæne" autocomplete="off" aria-controls="help-groups" />
+      </div>
+      {PRIVAT_AABEN && <p><a class="u-link" href={privat ? '/hjaelp/' : '/hjaelp/privat/'}>{privat ? 'Hjælp til virksomheder' : 'Hjælp til private'}</a></p>}
+    </section>
+    <div class="wrap help-groups" id="help-groups">
+      {Object.entries(grupper).map(([id, name]) => {
+        const items = spor.filter(s => s.gruppe === id);
+        return items.length > 0 && <section data-help-group aria-labelledby={`gruppe-${id}`}>
+          <h2 id={`gruppe-${id}`}>{name}</h2>
+          <ul class="help-list">{items.map(s => <li data-help-item data-search={`${s.navn} ${s.kort} ${s.soegeord.join(' ')}`}>
+            <a href={`/hjaelp/${s.slug}/`}><span><h3>{s.navn}</h3><span class="help-short">{s.kort}</span></span><span class="help-row-price">{hjaelpPrice(s)}<span aria-hidden="true"> →</span></span></a>
+          </li>)}</ul>
+        </section>;
+      })}
+      {spor.length === 0 && <p>Der er endnu ingen færdige spor her. <a class="u-link" href="/kontakt/">Beskriv din opgave</a>.</p>}
+      <p data-help-none hidden role="status">Ingen spor matcher. Prøv et andet ord, eller <a class="u-link" href="/kontakt/">beskriv din opgave</a>.</p>
+      <p data-help-count class="sr" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</Base>
+<script>
+  import { initHjaelpSearch } from '../lib/hjaelp-search';
+  initHjaelpSearch(document);
+</script>

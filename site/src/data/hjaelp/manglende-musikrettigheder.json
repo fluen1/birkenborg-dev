@@ -1,0 +1,54 @@
+{
+  "slug": "manglende-musikrettigheder",
+  "maalgruppe": "erhverv",
+  "gruppe": "digital",
+  "navn": "Manglende musikrettigheder og udbetalinger",
+  "kort": "Få tjekket, om der mangler registreringer eller penge for jeres musik.",
+  "title": "Musikrettigheder: mangler I penge fra Koda?",
+  "description": "Komponist, band eller forlag? Få op til 10 værker, aftaler og registreringer gennemgået. Fast pris 1.495 kr. ekskl. moms.",
+  "h1": "Mangler der penge eller navne på jeres musik?",
+  "lede": "Få sammenholdt jeres værker, aftaler og registreringer. I får en skriftlig oversigt over huller og næste skridt.",
+  "pris": 1495,
+  "enhed": "kr.",
+  "prisnavn": "Gennemgang af op til 10 værker",
+  "faar": [
+    "Gennemgang af op til 10 værker",
+    "Tjek mod Kodas lister over uidentificerede værker og rettighedshavere",
+    "Vurdering af, hvem der efter jeres aftaler har hvilke andele",
+    "Udkast til den henvendelse, I selv sender til Koda eller forlaget"
+  ],
+  "send": [
+    "Liste over værker, ophavsfolk og udgivelser",
+    "Forlagsaftaler, samarbejdsaftaler og overdragelser",
+    "Udskrifter af jeres registreringer og afregninger"
+  ],
+  "afsnit": [
+    {
+      "h": "Penge kan stå og vente",
+      "p": [
+        "Når Koda ikke kan udbetale, fordi oplysninger mangler, holder Koda ifølge egne oplysninger beløbet tilbage i op til 36 måneder fra den første forventede udbetaling. Kommer den rette dokumentation inden da, bliver pengene udbetalt. Derefter bliver beløbet fordelt inden for det område, hvor det blev optjent."
+      ]
+    },
+    {
+      "h": "Aftalerne afgør andelene",
+      "p": [
+        "Ophavsretten kan overdrages helt eller delvist (ophavsretslovens § 53). En overdragelse af én udnyttelsesform giver ikke ret til andre. Derfor skal aftalerne læses, før en andel registreres eller bestrides.",
+        "Jeg inddriver ikke penge og modtager ikke jeres udbetalinger."
+      ]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis I kun mangler at registrere et værk, I er enige om andelene på. Det kan I selv gøre i Mit Koda. Bliver værkerne kun brugt lidt, kan prisen overstige det, der er at hente.",
+  "frist": "Koda holder ifølge egne oplysninger ikke-udbetalte beløb tilbage i op til 36 måneder fra den første forventede udbetaling.",
+  "faq": [
+    { "q": "Kan I love, at der er penge at hente?", "a": "Nej. Gennemgangen kan vise, at intet mangler." },
+    { "q": "Kan arvinger bestille?", "a": "Ja, hvis I kan sende dokumentation for arven og de aftaler, I har. Bestiller I som privatpersoner, så skriv det, før vi aftaler opgaven." },
+    { "q": "Gælder prisen også udenlandske selskaber og streamingdistributører?", "a": "Nej. Prisen omfatter Koda og de aftaler, I sender. Andet aftales særskilt." }
+  ],
+  "kilder": [
+    { "title": "Koda: Claim unpaid royalties", "href": "https://koda.dk/en/revenue-from-your-music/claim-unpaid-royalties" },
+    { "title": "Ophavsretsloven, lovbekendtgørelse 1093 af 20. august 2023, § 53", "href": "https://www.retsinformation.dk/eli/lta/2023/1093" }
+  ],
+  "soegeord": ["musikrettigheder", "koda penge til gode", "uidentificerede værker koda", "forlagsaftale musik"],
+  "klar": true,
+  "mangler": null
+}

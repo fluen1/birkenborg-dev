@@ -1,0 +1,35 @@
+{
+  "slug": "anmeldelse-af-byggeplads",
+  "maalgruppe": "erhverv",
+  "gruppe": "regler",
+  "navn": "Anmeldelse af byggeplads",
+  "kort": "Få afklaret anmeldelsespligten og en klar proces for bygherrens godkendelse.",
+  "title": "Anmeldelse af byggeplads: pligt og underskrift",
+  "description": "Få afklaret, om byggepladsen skal anmeldes, og hvem der gør hvad. Skriftlig vurdering og anmeldelsesudkast for 1.995 kr. ekskl. moms.",
+  "h1": "Hvem sørger for, at jeres byggeplads bliver anmeldt?",
+  "lede": "Jeg gennemgår ét projekt og afklarer anmeldelsespligten til Arbejdstilsynet. I får et anmeldelsesudkast og en kort fordeling af opgaverne mellem bygherre og rådgiver.",
+  "pris": 1995,
+  "enhed": "kr.",
+  "prisnavn": "Anmeldelsesvurdering og dokumentudkast",
+  "faar": ["Skriftlig vurdering af anmeldelsespligten for ét projekt", "Udkast til anmeldelsens oplysninger ud fra jeres materiale", "Kort skriftlig proces for indsendelse, underskrift og kvittering", "Liste over oplysninger, der skal afklares før indsendelse"],
+  "send": ["Projektbeskrivelse, adresse og forventet startdato", "Tidsplan, samlet arbejdsmængde og største antal samtidige ansatte", "Bygherrens oplysninger og aftaler med rådgivere og entreprenører"],
+  "afsnit": [
+    {"h": "To grænser udløser anmeldelse", "p": ["Efter bekendtgørelsen om bygherrens pligter § 21 skal bygherren anmelde før byggestart, hvis arbejdet forventes at vare over 30 arbejdsdage med mindst 20 ansatte samtidigt, eller arbejdsmængden overstiger 500 manddage. En kopi skal hænge synligt på pladsen. Fra 1. januar 2027 gælder en ny bekendtgørelse med de samme grænser i § 21."]},
+    {"h": "Ny underskrift fra 5. januar 2027", "p": ["Indsender en anden anmeldelsen, skal bygherren fra 5. januar 2027 underskrive digitalt. Arbejdstilsynet modtager først anmeldelsen efter underskriften. Anmelderen skal bruge MitID Erhverv, eller MitID hvis bygherren er privatperson.", "Jeg udarbejder dokumenterne; I står for indsendelse og underskrift. Ydelsen omfatter anmeldelsen til Arbejdstilsynet. Eventuelle kommunale tilladelser og øvrige arbejdsmiljøopgaver skal afklares særskilt. Ved gentagne korte spørgsmål kan I se Fast jurist på prislisten under Rådgivning."]}
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis projektets omfang er afklaret, og I alene skal udfylde formularen. Arbejdstilsynet har gratis vejledning om anmeldelsen.",
+  "frist": "Anmeldelsespligtige projekter skal anmeldes før byggestart. Fra 5. januar 2027 modtager Arbejdstilsynet først en anmeldelse indsendt af andre, når bygherren har underskrevet digitalt.",
+  "faq": [
+    {"q": "Skal alle byggepladser anmeldes?", "a": "Nej. Anmeldelsesgrænserne vedrører varighed, antal ansatte og samlet arbejdsmængde. Andre bygherrepligter kan gælde på mindre pladser."},
+    {"q": "Kan rådgiveren overtage bygherrens ansvar?", "a": "Rådgiveren kan udføre praktiske opgaver. Bygherren beholder ansvaret for, at anmeldelsen sker."},
+    {"q": "Indsender I anmeldelsen?", "a": "I får et færdigt udkast ud fra jeres oplysninger. I eller jeres byggerådgiver indsender det og sørger for underskrift og kvittering."}
+  ],
+  "kilder": [
+    {"title": "Arbejdstilsynet: Anmeld bygge- og anlægsarbejde", "href": "https://at.dk/selvbetjening/anmeld-bygge-og-anlaegsarbejde/"},
+    {"title": "Arbejdstilsynet: Digital bygherreunderskrift fra 5. januar 2027", "href": "https://at.dk/nyheder/2026/12/nyt-om-anmeldelse-af-byggepladser/"},
+    {"title": "Bekendtgørelse nr. 1003/2026 om bygherrens pligter, § 21 (gælder fra 1. januar 2027)", "href": "https://www.retsinformation.dk/eli/lta/2026/1003"}
+  ],
+  "soegeord": ["anmeldelse af byggeplads", "bygherre anmeldelse", "Arbejdstilsynet byggeplads", "byggeplads digital underskrift"],
+  "klar": true,
+  "mangler": null
+}

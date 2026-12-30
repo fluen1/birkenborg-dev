@@ -1,0 +1,8 @@
+---
+import HjaelpOverview from '../../../components/HjaelpOverview.astro';
+import { PRIVAT_AABEN } from '../../../lib/hjaelp';
+// En statisk rute ville blive bygget selv med tomt indhold. Rest-parameteren
+// giver i stedet nul ruter, når private er lukket.
+export function getStaticPaths() { return PRIVAT_AABEN ? [{ params: { index: undefined } }] : []; }
+---
+<HjaelpOverview privat />

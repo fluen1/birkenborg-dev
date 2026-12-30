@@ -1,0 +1,53 @@
+{
+  "slug": "erhvervslejemaal",
+  "maalgruppe": "erhverv",
+  "gruppe": "forebyg",
+  "navn": "Erhvervslejemål: brug og ombygning",
+  "kort": "Må I drive det, I vil, bygge om og sælge driften videre? Få kontrakten tjekket.",
+  "title": "Erhvervslejekontrakt: Tjek brug, ombygning og afståelse",
+  "description": "Få jeres erhvervslejekontrakt tjekket for anvendelse, ombygning, fremleje og afståelse med skriftlig vurdering og udkast. 3.995 kr. ekskl. moms.",
+  "h1": "Må I bruge lokalet til det, I vil?",
+  "lede": "Anvendelsen i kontrakten afgør, hvad I må lave i lokalet. Få den vurderet, før I ændrer virksomheden, bygger om eller sælger.",
+  "pris": 3995,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering af ét erhvervslejemål og udkast til henvendelse",
+  "faar": [
+    "Gennemgang af kontraktens bestemmelser om anvendelse, fremleje og afståelse",
+    "Vurdering af jeres planlagte aktivitet eller ombygning",
+    "Overblik over, hvad der kræver udlejerens samtykke eller varsel",
+    "Et udkast til ansøgning eller varsel til udlejeren"
+  ],
+  "send": [
+    "Lejekontrakten med allonger og bilag",
+    "En kort beskrivelse af jeres planer og eventuelle tegninger",
+    "Korrespondancen med udlejeren"
+  ],
+  "afsnit": [
+    {
+      "h": "Anvendelse og fremleje",
+      "p": ["Efter erhvervslejelovens § 34 må lejeren ikke uden udlejerens samtykke bruge lokalet til andet end aftalt eller overlade brugen til andre. Bruger I lokalet til andet end aftalt og fortsætter trods udlejerens indsigelse, kan udlejeren hæve aftalen efter § 69, medmindre forholdet er uvæsentligt (§ 70)."]
+    },
+    {
+      "h": "Ombygning",
+      "p": ["Efter § 38 kan lejeren foretage ombygninger, der er sædvanlige for den aftalte type virksomhed. Udlejeren skal have 8 ugers varsel og kan sige nej, hvis udlejeren godtgør, at ombygningen er til ulempe for ejendommen eller dens lejere. Udlejeren kan kræve depositum, og I skal normalt retablere, når lejemålet ophører. Aftalen kan have andre vilkår."]
+    },
+    {
+      "h": "Salg af virksomheden",
+      "p": ["Lovens § 55 giver ret til at lade en ny lejer i samme branche overtage på uændrede vilkår, medmindre udlejeren har vægtige grunde til at sige nej. Reglen har særlige betingelser for, hvem der kan overtage, og kontrakten kan have begrænset eller fjernet retten. Tjek den, før I aftaler et salg."]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis udlejeren allerede har givet et klart skriftligt samtykke til netop det, I vil.",
+  "frist": "Ombygning efter § 38, stk. 1, kræver 8 ugers varsel til udlejeren.",
+  "faq": [
+    { "q": "Gælder loven, hvis kontrakten siger noget andet?", "a": "Mange af lovens regler kan fraviges ved aftale. Derfor begynder gennemgangen med jeres kontrakt." },
+    { "q": "Forhandler I med udlejeren?", "a": "Nej. I får vurderingen og et udkast, som I selv sender. Forhandling er ikke en del af prisen." },
+    { "q": "Tjekker I, om lokalet må bruges efter bygge- og planreglerne?", "a": "Nej. Gennemgangen handler om lejeforholdet mellem jer og udlejeren." }
+  ],
+  "kilder": [
+    { "title": "Erhvervslejeloven, lovbekendtgørelse 1446 af 9. november 2022, §§ 4, 34, 38, 55, 69 og 70", "href": "https://www.retsinformation.dk/eli/lta/2022/1446" },
+    { "title": "Lovforslag L 33 af 13. oktober 1999 til erhvervslejeloven, bemærkninger til §§ 34, 38 og 55", "href": "https://www.retsinformation.dk/eli/ft/199912L00033" }
+  ],
+  "soegeord": ["erhvervslejekontrakt", "erhvervslejeloven", "afståelse erhvervslejemål", "ombygning erhvervslejemål"],
+  "klar": true,
+  "mangler": null
+}

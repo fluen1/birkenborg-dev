@@ -1,0 +1,34 @@
+{
+  "slug": "overvaagning-af-ansatte",
+  "maalgruppe": "erhverv",
+  "gruppe": "forebyg",
+  "navn": "Kameraovervågning af ansatte",
+  "kort": "Få gennemgået kameraernes formål, adgang og sletning samt informationen til ansatte.",
+  "title": "Overvågning af ansatte: tjek jeres kameraer",
+  "description": "Få vurderet kameraovervågning på én arbejdsplads og et udkast til medarbejderinformation og interne regler for 2.995 kr. ekskl. moms.",
+  "h1": "Må I bruge kameraernes optagelser over for en medarbejder?",
+  "lede": "Jeg gennemgår kameraovervågningen på én arbejdsplads ud fra jeres dokumenter. I får en skriftlig vurdering og udkast til information og interne regler.",
+  "pris": 2995,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og udkast til information og kameraregler",
+  "faar": ["Vurdering af de beskrevne formål og adgang til optagelser", "Kontrol af opbevaring, sletning og eksisterende information", "Udkast til medarbejderinformation og interne regler", "Liste over nødvendige afklaringer med leverandør eller personaleansvarlig"],
+  "send": ["Beskrivelse af kameraernes placering, synsfelt og formål", "Regler om adgang, opbevaring og sletning", "Skilte, medarbejderinformation og relevant overenskomst", "Leverandøraftale og beskrivelse af lagring; send ingen optagelser"],
+  "afsnit": [
+    {"h": "Et sagligt formål giver ikke fri adgang", "p": ["Datatilsynets afgørelse af 30. september 2025 vedrører bestemte formål og behandlingsgrundlag. Gennemsyn for at gøre krav gældende mod ansatte kræver efter afgørelsen begrundet mistanke om grovere overtrædelser, som ikke kan belyses mindre indgribende. Afgørelsen giver ingen generel godkendelse af medarbejderkontrol."]},
+    {"h": "Information og sletning skal passe til brugen", "p": ["Medarbejderne skal informeres på forhånd; skiltning alene opfylder ikke alle oplysningskrav. Ved kriminalitetsforebyggende optagelser gælder som udgangspunkt sletning senest efter 30 dage. Længere opbevaring kan være nødvendig ved en konkret tvist, hvor særskilte betingelser gælder.", "Teknisk installation og sikkerhedstest indgår ikke. Ved korte spørgsmål om den løbende praksis kan I bruge Fast jurist, som står under Rådgivning."]}
+  ],
+  "betaler_sig_ikke": "Bestil ikke denne ydelse til GPS, e-mailkontrol eller anden medarbejderovervågning. Gennemgangen her gælder kameraovervågning på én arbejdsplads.",
+  "frist": "Information skal gives før overvågningen. Kriminalitetsforebyggende optagelser skal som udgangspunkt slettes senest efter 30 dage, jf. tv-overvågningslovens § 4 c, stk. 4; stk. 5 indeholder undtagelser.",
+  "faq": [
+    {"q": "Er et skilt ved indgangen nok?", "a": "Nej. Medarbejderne skal også have de relevante oplysninger om blandt andet formål, adgang og opbevaring."},
+    {"q": "Må vi gemme alt i 30 dage?", "a": "Nej. 30 dage er som udgangspunkt en ydergrænse for kriminalitetsforebyggende optagelser. Optagelser skal slettes tidligere, hvis de ikke længere er nødvendige."},
+    {"q": "Undersøger I en konkret medarbejders adfærd?", "a": "Nej. Denne ydelse gennemgår jeres ordning og dokumenter. Send en beskrivelse af praksis uden navne og optagelser."}
+  ],
+  "kilder": [
+    {"title": "Datatilsynets afgørelse af 30. september 2025, j.nr. 2025-832-0031", "href": "https://www.datatilsynet.dk/afgoerelser/afgoerelser/2025/sep/tv-overvaagning-af-medarbejdere-hos-dsb-service-and-retail-a/s"},
+    {"title": "Datatilsynet: Vejledning om tv-overvågning for private virksomheder", "href": "https://www.datatilsynet.dk/Media/638234600620556007/Vejledning%20om%20tv-overv%C3%A5gning%20-%20private%20virksomheder.pdf"}
+  ],
+  "soegeord": ["overvågning af ansatte", "kameraovervågning arbejdsplads", "tv-overvågning medarbejdere", "GDPR kamera"],
+  "klar": true,
+  "mangler": null
+}

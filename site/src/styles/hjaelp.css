@@ -1,0 +1,43 @@
+/* Afgrænset til de nye hjælpesider. Sitets eksisterende farver og fonte. */
+.hjaelp { padding-bottom:72px }
+.hjaelp [hidden] { display:none!important }
+.help-intro,.help-hero { padding-top:32px;padding-bottom:40px }
+.help-crumb { font-size:13px;color:var(--mute);margin-bottom:20px }
+.help-crumb a { text-underline-offset:4px }
+.hjaelp h1 { font-size:clamp(2.2rem,7vw,4rem);line-height:1.07;letter-spacing:-.03em;max-width:22ch }
+.hjaelp .lede { margin-top:16px;max-width:54ch }
+.help-note { font-size:14px;color:var(--mute);margin-top:8px }
+.help-price { margin-top:22px;font-size:18px }
+.help-price b { font:500 clamp(2.3rem,5vw,3rem)/1.1 var(--f-serif);font-variant-numeric:tabular-nums }
+.help-price span { font-size:14px }
+.help-pitch>.btn { margin-top:20px }
+.help-hero { display:grid;gap:28px;align-items:start }
+.help-delivery { background:var(--salvie);padding:24px;border-radius:12px }
+.hjaelp h2 { font-size:clamp(1.65rem,3vw,2rem);line-height:1.15;margin-bottom:16px }
+.hjaelp ul { padding-left:20px }
+.hjaelp li+li { margin-top:8px }
+.help-body article { max-width:740px }
+.help-body section,.help-body aside { margin-top:40px }
+.help-body section:first-child { margin-top:8px }
+.help-body p+p,.help-body p+ul { margin-top:12px }
+.help-deadline { border:1px solid var(--ink);padding:24px;border-radius:8px }
+.help-terms { background:var(--salvie);padding:24px;border-radius:12px;font-size:14px }
+.help-terms p { margin-top:16px }
+.help-order { padding-top:28px;border-top:1px solid var(--line) }
+.help-order .btn { margin-top:20px }
+.help-sources { overflow-wrap:anywhere }
+.help-search { margin-top:28px;margin-bottom:0 }
+.help-groups { display:grid;gap:40px }
+.help-list { list-style:none;padding:0!important;border-top:1px solid var(--line) }
+.help-list li+li { margin:0 }
+.help-list a { display:flex;flex-direction:column;gap:12px;text-decoration:none;padding:22px 0;border-bottom:1px solid var(--line);min-height:44px }
+.help-list a:hover h3 { text-decoration:underline;text-decoration-color:var(--spruce);text-underline-offset:4px }
+.help-list h3 { font-size:1.4rem;line-height:1.2;margin-bottom:6px }
+.help-short { color:var(--mute);font-size:15px }
+.help-row-price { font-size:14px;font-weight:600;white-space:nowrap }
+@media(min-width:800px){
+  .help-hero { grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr);gap:64px;padding-top:48px;padding-bottom:56px }
+  .help-delivery { margin-top:42px;padding:32px }
+  .help-intro { padding-top:48px;padding-bottom:48px }
+  .help-list a { flex-direction:row;align-items:center;justify-content:space-between;gap:32px }
+}

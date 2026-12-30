@@ -1,0 +1,34 @@
+{
+  "slug": "tilgaengelighedsloven",
+  "maalgruppe": "erhverv",
+  "gruppe": "regler",
+  "navn": "Tilgængelighedsloven og jeres webshop",
+  "kort": "Få afklaret, om jeres webshop er omfattet, og hvilke oplysninger I skal give.",
+  "title": "Tilgængelighedsloven: er jeres webshop omfattet?",
+  "description": "Få vurderet jeres webshop og mikrovirksomhedsundtagelsen. Skriftlig vurdering og oplysningsudkast for 3.995 kr. ekskl. moms.",
+  "h1": "Er jeres webshop omfattet af tilgængelighedsloven?",
+  "lede": "I får en skriftlig vurdering af én webshop og et udkast til de relevante kundeoplysninger. Jeg gennemgår juraen ud fra jeres løsning og dokumentation.",
+  "pris": 3995,
+  "enhed": "kr.",
+  "prisnavn": "Juridisk vurdering og oplysningsudkast",
+  "faar": ["Vurdering af, om webshoppen og virksomheden er omfattet", "Kontrol af grundlaget for en eventuel undtagelse", "Udkast til tilgængelighedsoplysninger, hvis de kræves", "Liste over spørgsmål til jeres udvikler om udestående dokumentation"],
+  "send": ["Adresse på webshoppen og beskrivelse af købsforløbet", "Oplysninger om ansatte, omsætning, balance og ejerforhold", "Tekniske rapporter og oplysninger fra webshopleverandøren", "Nuværende kundeoplysninger og eventuel undtagelsesvurdering"],
+  "afsnit": [
+    {"h": "Krav til e-handel med forbrugere", "p": ["Tilgængelighedsloven omfatter blandt andet e-handelstjenester til forbrugere, jf. § 1, stk. 2, nr. 6. Kravene anvendes fra 28. juni 2025 med overgangsregler i § 59. Omfattede tjenesteydere skal forklare, hvordan tjenesten opfylder kravene, jf. § 35."]},
+    {"h": "Undtagelsen afhænger af virksomhedens størrelse", "p": ["Mikrovirksomheders tjenester er undtaget efter § 6, stk. 3. Definitionen i § 3, nr. 19, kræver under ti personer og en årlig omsætning eller balance på højst 2 mio. euro. Undtagelsen fritager ikke generelt produkter.", "Ydelsen omfatter juridisk dokumentgennemgang. Teknisk test og ændringer på webshoppen kræver jeres udvikler eller en tilgængelighedsspecialist."]}
+  ],
+  "betaler_sig_ikke": "Bestil ikke denne ydelse, hvis I allerede har afklaret juraen og alene skal rette kode eller teste med hjælpemidler.",
+  "frist": "Kravene anvendes fra 28. juni 2025; konkrete overgangsregler følger af tilgængelighedslovens § 59.",
+  "faq": [
+    {"q": "Gælder loven alle hjemmesider?", "a": "Nej. Denne ydelse handler om e-handelstjenester til forbrugere. En hjemmeside er ikke automatisk omfattet, blot fordi den er offentlig."},
+    {"q": "Har leverandøren ansvaret, når vi har købt en færdig webshop?", "a": "Ansvaret som tjenesteyder ligger hos jer. Leverandørens tekniske dokumentation kan indgå i vurderingen."},
+    {"q": "Får vi et certifikat?", "a": "Nej. I får en juridisk vurdering og et oplysningsudkast baseret på dokumenterede forhold. Ydelsen er ingen teknisk certificering."}
+  ],
+  "kilder": [
+    {"title": "Tilgængelighedsloven, §§ 1, 3, 6, 35 og 59", "href": "https://www.retsinformation.dk/eli/lta/2022/801"},
+    {"title": "Erhvervsstyrelsen: Tilgængelighed for e-handelstjenester", "href": "https://erhvervsstyrelsen.dk/vejledning-tilgaengelighed-e-handelstjenester"}
+  ],
+  "soegeord": ["tilgængelighedsloven", "webshop tilgængelighed", "mikrovirksomhed undtagelse", "tilgængelighedsoplysninger"],
+  "klar": true,
+  "mangler": null
+}

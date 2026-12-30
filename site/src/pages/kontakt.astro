@@ -4,9 +4,10 @@ import MetaTags from '../components/MetaTags.astro';
 import LeadForm from '../components/LeadForm.astro';
 import Portrait from '../components/Portrait.astro';
 import NotAdvokat from '../components/NotAdvokat.astro';
+import { PRIVAT_AABEN } from '../lib/hjaelp';
 
 const PAGE_TITLE = 'Kontakt · birkenborg.dev';
-const PAGE_DESC = 'Beskriv din opgave til Birkenborg Rådgivning. Du får svar med, hvad jeg har forstået, og hvad næste skridt er. Kun for virksomheder.';
+const PAGE_DESC = `Beskriv din opgave til Birkenborg Rådgivning. Du får svar med, hvad jeg har forstået, og hvad næste skridt er.${PRIVAT_AABEN ? '' : ' Kun for virksomheder.'}`;
 ---
 <Base title={PAGE_TITLE}>
   <Fragment slot="head">
@@ -19,7 +20,7 @@ const PAGE_DESC = 'Beskriv din opgave til Birkenborg Rådgivning. Du får svar m
         <div class="k-top">
           <p class="eyebrow">Kontakt</p>
           <h1 id="h1">Beskriv din opgave.</h1>
-          <p class="k-lede">Vælg den ydelse, der ligner din opgave, og skriv kort, hvad det drejer sig om. Rådgivningen er kun for virksomheder, og alle priser er ekskl. moms. <a class="u-link" href="/raadgivning/">Se prislisten</a>.</p>
+          <p class="k-lede">Vælg den ydelse, der ligner din opgave, og skriv kort, hvad det drejer sig om. {PRIVAT_AABEN ? 'Prisen ved ydelsen viser, om moms er inkluderet.' : 'Rådgivningen er kun for virksomheder, og alle priser er ekskl. moms.'} <a class="u-link" href="/raadgivning/">Se prislisten</a>.</p>
         </div>
         <LeadForm />
         <div class="k-bottom">

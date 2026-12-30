@@ -1,0 +1,68 @@
+---
+import Base from '../../layouts/Base.astro';
+import MetaTags from '../../components/MetaTags.astro';
+import OrgSchema from '../../components/OrgSchema.astro';
+import { HJAELP, hjaelpPaths, hjaelpPrice, hjaelpHref, type Hjaelpespor } from '../../lib/hjaelp';
+import { RAMMER, AI_LINJE } from '../../lib/packages';
+import { SITE_URL, orgRef, breadcrumbNode } from '../../lib/schema';
+import '../../styles/hjaelp.css';
+export function getStaticPaths() { return hjaelpPaths(HJAELP); }
+interface Props { spor: Hjaelpespor }
+const { spor: s } = Astro.props;
+const privat = s.maalgruppe === 'privat';
+const url = `${SITE_URL}/hjaelp/${s.slug}/`;
+const overview = privat ? '/hjaelp/privat/' : '/hjaelp/';
+const terms = privat ? '/vilkaar-private/' : '/forretningsbetingelser/';
+const price = hjaelpPrice(s);
+const service = {
+  '@context': 'https://schema.org', '@type': 'Service', '@id': `${url}#service`,
+  name: s.navn, serviceType: s.prisnavn, description: s.description, url,
+  areaServed: 'DK', inLanguage: 'da-DK', provider: orgRef,
+  audience: { '@type': privat ? 'PeopleAudience' : 'BusinessAudience', name: privat ? 'Private' : 'Virksomheder' },
+  offers: [{ '@type': 'Offer', name: s.prisnavn, price: s.pris, priceCurrency: 'DKK',
+    priceSpecification: { '@type': 'PriceSpecification', price: s.pris, priceCurrency: 'DKK', valueAddedTaxIncluded: privat },
+    url: `${SITE_URL}${hjaelpHref(s)}`, availability: 'https://schema.org/InStock' }],
+};
+const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: s.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const crumbs = breadcrumbNode([{ name: 'Forside', item: `${SITE_URL}/` }, { name: privat ? 'Hjælp til private' : 'Hjælp', item: `${SITE_URL}${overview}` }, { name: s.navn, item: url }]);
+// Sikrer også indlejret JSON mod eventuelle </script>-sekvenser i indhold.
+const json = (value: unknown) => JSON.stringify(value).replace(/</g, '\\u003c');
+---
+<Base title={s.title}>
+  <Fragment slot="head">
+    <MetaTags title={s.title} description={s.description} url={url} />
+    <OrgSchema />
+    <script type="application/ld+json" set:html={json(service)} />
+    <script type="application/ld+json" set:html={json(faq)} />
+    <script type="application/ld+json" set:html={json(crumbs)} />
+  </Fragment>
+  <div class="hjaelp">
+    <section class="help-hero wrap" aria-labelledby="h1">
+      <div class="help-pitch">
+        <nav class="help-crumb" aria-label="Brødkrummer"><a href={overview}>{privat ? 'Hjælp til private' : 'Hjælp'}</a> / <span aria-current="page">{s.navn}</span></nav>
+        <h1 id="h1">{s.h1}</h1>
+        <p class="lede">{s.lede}</p>
+        <p class="help-price"><b>{s.pris.toLocaleString('da-DK')}</b> {s.enhed} <span>{privat ? 'inkl.' : 'ekskl.'} moms</span></p>
+        <p class="help-note">{s.prisnavn} · Fast pris</p>
+        <a class="btn" href={hjaelpHref(s)} aria-label={`Bestil ${s.prisnavn}, ${price}`}>Bestil {privat ? 'din' : 'jeres'} vurdering</a>
+        <p class="help-note">Ingen betaling nu. Svar inden for 2 hverdage.</p>
+      </div>
+      <aside class="help-delivery" aria-labelledby="faar-h">
+        <h2 id="faar-h">Det får {privat ? 'du' : 'I'}</h2>
+        <ul>{s.faar.map(p => <li>{p}</li>)}</ul>
+      </aside>
+    </section>
+    <div class="wrap help-body">
+      <article>
+        <section><h2>Det skal {privat ? 'du' : 'I'} sende</h2><ul>{s.send.map(p => <li>{p}</li>)}</ul></section>
+        {s.afsnit.map(a => <section><h2>{a.h}</h2>{a.p.map(p => <p>{p}</p>)}{a.punkter && <ul>{a.punkter.map(p => <li>{p}</li>)}</ul>}</section>)}
+        {s.frist && <aside class="help-deadline"><h2>Frist</h2><p>{s.frist}</p></aside>}
+        <section><h2>Hvornår det ikke kan betale sig</h2><p>{s.betaler_sig_ikke}</p></section>
+        <section aria-labelledby="faq-h"><h2 id="faq-h">Spørgsmål og svar</h2><div class="faq">{s.faq.map(f => <details><summary>{f.q}</summary><div>{f.a}</div></details>)}</div></section>
+        <section><h2>Kilder</h2><ul class="help-sources">{s.kilder.map(k => <li><a class="u-link" href={k.href} rel="noopener">{k.title}</a></li>)}</ul><p class="help-note">Generel information, ikke rådgivning i en konkret sag.</p></section>
+        <aside class="help-terms"><h2>Det gælder for ydelsen</h2><ul>{RAMMER.map(r => <li>{r}</li>)}</ul><p>{AI_LINJE} Philip Birkenborg, jurist (cand.merc.jur.), ikke advokat. Jeg fører ikke retssager.</p><p><a class="u-link" href={terms}>{privat ? 'Vilkår for private' : 'Forretningsbetingelser'}</a></p></aside>
+        <section class="help-order"><h2>{privat ? 'Få hjælp til din situation' : 'Få hjælp til jeres situation'}</h2><p>{s.prisnavn}, {price}.</p><a class="btn" href={hjaelpHref(s)}>Bestil {privat ? 'din' : 'jeres'} vurdering</a></section>
+      </article>
+    </div>
+  </div>
+</Base>

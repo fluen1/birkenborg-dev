@@ -1,0 +1,59 @@
+{
+  "slug": "hjemmeside-udlevering",
+  "maalgruppe": "erhverv",
+  "gruppe": "digital",
+  "navn": "Udlevering af hjemmeside, domæne og filer",
+  "kort": "Når bureauet ikke vil udlevere hjemmesiden, domænet eller filerne.",
+  "title": "Udlevering af hjemmeside og domæne fra webbureau",
+  "description": "Vil webbureauet ikke udlevere hjemmeside, domæne eller filer? Få vurdering og kravbrev som udkast. Fast pris 1.495 kr. ekskl. moms.",
+  "h1": "Vil bureauet ikke give jer hjemmesiden eller domænet?",
+  "lede": "Få afklaret, hvad aftalen giver jer ret til. I får en vurdering og et færdigt udkast til et krav om udlevering.",
+  "pris": 1495,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og kravbrev",
+  "faar": [
+    "Gennemgang af aftalen med ét bureau",
+    "Tjek af, hvem der står som registrant på domænet",
+    "Vurdering af jeres ret til filer, tekster, billeder og kode",
+    "Et udkast til krav om udlevering, som I selv sender"
+  ],
+  "send": [
+    "Aftale, tilbud, vilkår og fakturaer",
+    "Domænenavnet og de adgange, I har i dag",
+    "Korrespondancen om udleveringen"
+  ],
+  "afsnit": [
+    {
+      "h": "Domænet",
+      "p": [
+        "For et .dk-domæne er det registranten, der har brugsretten efter aftalen med Punktum dk. Registranten kan overdrage domænet til en anden. Står bureauet som registrant, afhænger jeres krav af aftalen mellem jer."
+      ]
+    },
+    {
+      "h": "Filer og kode",
+      "p": [
+        "At I har betalt for en hjemmeside, betyder ikke uden videre, at I ejer ophavsretten til den. At få et eksemplar giver heller ikke ophavsretten (ophavsretslovens § 53, stk. 2). Aftalen afgør, hvad I må få med og bruge et andet sted."
+      ]
+    },
+    {
+      "h": "Teknisk flytning",
+      "p": [
+        "Jeg er jurist og kan også flytte en hjemmeside teknisk. Flytningen er en særskilt opgave med sin egen faste pris, som vi aftaler skriftligt, før jeg begynder. Den kræver, at I har ret til indholdet og har de nødvendige adgange."
+      ]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis bureauet allerede har lovet udlevering til en bestemt dato, og datoen ikke er passeret.",
+  "frist": null,
+  "faq": [
+    { "q": "Må bureauet holde filerne tilbage, fordi vi skylder penge?", "a": "Det afhænger af aftalen og sagen. Vurderingen tager stilling til jeres konkrete forløb." },
+    { "q": "Kan I hente hjemmesiden uden bureauets adgang?", "a": "Jeg skaffer ikke adgang, I ikke har ret til. Tekster og sider, der er offentligt tilgængelige, kan ikke uden videre kopieres." },
+    { "q": "Kan vi klage over domænet?", "a": "Klagenævnet for Domænenavne behandler klager over .dk-domæner. Vurderingen viser, om det er en mulighed, men en klage er ikke med i prisen." }
+  ],
+  "kilder": [
+    { "title": "Punktum dk: vilkår for brugsretten til et .dk-domænenavn, pkt. 1.4, 7.1 og 11.1", "href": "https://punktum.dk/en/articles/terms-and-conditions-dk-domain-name" },
+    { "title": "Ophavsretsloven, lovbekendtgørelse 1093 af 20. august 2023, § 53", "href": "https://www.retsinformation.dk/eli/lta/2023/1093" }
+  ],
+  "soegeord": ["udlevering af hjemmeside", "webbureau vil ikke udlevere domæne", "flytte hjemmeside fra bureau", "ejer jeg min hjemmeside"],
+  "klar": true,
+  "mangler": null
+}

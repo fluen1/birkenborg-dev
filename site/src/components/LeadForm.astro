@@ -4,9 +4,10 @@
 // CVR-nummer er valgfrit (8 cifre, hvis det oplyses): rådgivningen er kun for virksomheder, og CVR kan slås op ud fra virksomhedens navn.
 // Beskrivelsen er kun pligtfelt, når ingen ydelse er valgt (lc.js).
 import { GROUPS, inGroup, priceOf } from '../lib/packages';
+import { HJAELP, PRIVAT_AABEN, hjaelpPrice } from '../lib/hjaelp';
 ---
 <form class="form" data-lead novalidate>
-  <p class="aud"><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</p>
+  <p class="aud" data-form-audience>{PRIVAT_AABEN ? 'Virksomhedspriser er ekskl. moms. Privatpriser er inkl. moms.' : <><b>Kun for virksomheder</b> · Alle priser er ekskl. moms</>}</p>
   <div class="frow">
     <div class="fld"><label for="f-n">Navn</label><input id="f-n" name="name" required autocomplete="name" /></div>
     <div class="fld"><label for="f-v">Virksomhed</label><input id="f-v" name="company" required autocomplete="organization" /></div>
@@ -24,12 +25,15 @@ import { GROUPS, inGroup, priceOf } from '../lib/packages';
           {inGroup(g.id).map(p => <option value={p.slug}>{p.n}, {priceOf(p)} ekskl. moms</option>)}
         </optgroup>
       ))}
+      {HJAELP.length > 0 && <optgroup label="Hjælp til jeres situation">
+        {HJAELP.map(s => <option value={s.slug} data-person={s.maalgruppe === 'privat' ? 'Privatperson' : undefined}>{s.navn}, {hjaelpPrice(s)}</option>)}
+      </optgroup>}
     </select>
   </div>
   <div class="fld"><label for="f-m">Hvad drejer opgaven sig om?</label><textarea id="f-m" name="message" required aria-describedby="f-m-h"></textarea><span class="art13" id="f-m-h">Valgfri, hvis du har valgt en ydelse til fast pris. Beskriv situationen uden navne og følsomme oplysninger. Jeg skriver bagefter, hvad jeg har brug for, og hvordan du sender det.</span></div>
   <div class="fld hp" aria-hidden="true"><label for="f-w">Lad feltet være tomt</label><input id="f-w" name="website" tabindex="-1" autocomplete="off" /></div>
   <div class="art13box" id="kontakt-art">
-    <p><b>Sådan bruges dine oplysninger.</b> Ansvarlig er CopenAI v/Philip Birkenborg Andersen. Oplysningerne bruges kun til at besvare din henvendelse og forberede en eventuel aftale, på grundlag af art. 6(1)(b) og (f). Der indhentes intet samtykke. Se <a href="/privatlivspolitik/">privatlivspolitikken</a> og <a href="/forretningsbetingelser/">forretningsbetingelserne</a>. Henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt.</p>
+    <p><b>Sådan bruges dine oplysninger.</b> Ansvarlig er CopenAI v/Philip Birkenborg Andersen. Oplysningerne bruges kun til at besvare din henvendelse og forberede en eventuel aftale, på grundlag af art. 6(1)(b) og (f). Der indhentes intet samtykke. Se <a href="/privatlivspolitik/">privatlivspolitikken</a> og <a href="/forretningsbetingelser/">forretningsbetingelserne</a>{PRIVAT_AABEN && <> og <a href="/vilkaar-private/">vilkår for private</a></>}. Henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt.</p>
     <details>
       <summary>Den fulde oplysning efter GDPR art. 13</summary>
       <p>Ansvarlig: CopenAI v/Philip Birkenborg Andersen, CVR 42767107, Lyngby Hovedgade 84D, st. tv, 2800 Kongens Lyngby, <a href="mailto:philip@birkenborg.dev">philip@birkenborg.dev</a>. Formål: at besvare din henvendelse og forberede en eventuel aftale. Grundlag: art. 6(1)(b) (skridt forud for en aftale) og 6(1)(f) (min legitime interesse i at besvare henvendelser). Modtagere: udelukkende de leverandører, der driver sitet, mailen og min assistent HQ (som databehandlere), og kun for at behandle henvendelsen. Opbevaring: henvendelser, der ikke fører til en aftale, slettes senest 12 måneder efter sidste kontakt; aftaler opbevares efter bogføringsloven. Du har ret til indsigt, rettelse, sletning, begrænsning og indsigelse og kan klage til Datatilsynet (datatilsynet.dk).</p>

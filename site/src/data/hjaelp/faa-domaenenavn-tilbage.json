@@ -1,0 +1,47 @@
+{
+  "slug": "faa-domaenenavn-tilbage",
+  "maalgruppe": "erhverv",
+  "gruppe": "digital",
+  "navn": "Få domænenavnet tilbage",
+  "kort": "Få vurderet jeres ret til ét .dk-domæne og et færdigt klageudkast.",
+  "title": "Få domænenavn tilbage | Vurdering af jeres .dk-navn",
+  "description": "Har andre registreret jeres .dk-domæne? Få jeres dokumentation vurderet og et klageudkast. Fast pris 2.995 kr. ekskl. moms plus nævnsgebyr.",
+  "h1": "Har en anden registreret det domæne, I bruger i virksomheden?",
+  "lede": "Få undersøgt, om I har grundlag for at kræve et .dk-domæne overført. I får en skriftlig vurdering og et klageudkast til Klagenævnet for Domænenavne.",
+  "pris": 2995,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og klageudkast for ét .dk-domæne",
+  "faar": [
+    "Gennemgang af registreringen og brugen af ét .dk-domæne",
+    "Vurdering af jeres navn, kendetegn og dokumenterede interesse",
+    "Overblik over de stærke og svage punkter i sagen",
+    "Et klageudkast med bilagsoversigt, som I selv indsender"
+  ],
+  "send": [
+    "Domænenavnet og oplysninger om den nuværende registrant",
+    "Dokumentation for jeres navn, varemærke og brug af navnet",
+    "Gamle fakturaer, aftaler og oplysninger om tidligere registrering",
+    "Korrespondance og skærmbilleder af den nuværende brug"
+  ],
+  "afsnit": [
+    { "h": "Hvem har den bedst begrundede interesse?", "p": ["Domænelovens § 25 kræver god domænenavnsskik. Jeres virksomhedsnavn giver ikke automatisk ret til domænet. Jeg vurderer jeres brug og interesse sammenholdt med den nuværende registrering og brug."] },
+    { "h": "Klage og overdragelse er forskellige trin", "p": ["Klagenævnet kan blandt andet beslutte overførsel efter domænelovens § 28. I betaler selv nævnets erhvervsgebyr på 500 kr. pr. domæne direkte til nævnet. Udkastet omfatter én klage; videre indlæg, forhandling og teknisk flytning aftales særskilt."] },
+    { "h": "Sådan bestiller I", "p": ["Send domænenavnet og bilagene. Vi aftaler opgaven skriftligt før start. Prisen er fast og ekskl. moms. Jeg er jurist (cand.merc.jur.). Hvis et bureau holder jeres hjemmeside og filer tilbage, passer tilbuddet om udlevering af hjemmeside, domæne og filer bedre."] }
+  ],
+  "betaler_sig_ikke": "Prøv først forhandlerens eller Punktum dk's hjælp, hvis I blot mangler login eller en teknisk overdragelse. Bestil ikke, hvis I kun ønsker et attraktivt navn uden dokumenteret tilknytning.",
+  "frist": null,
+  "faq": [
+    { "q": "Gælder tilbuddet også .com?", "a": "Nej. Tilbuddet gælder ét .dk-domæne. Andre endelser kan følge andre regler og klageordninger." },
+    { "q": "Er vores CVR-navn nok til at vinde?", "a": "Nej. Det kræver en konkret vurdering af blandt andet parternes interesser og brug. Jeg lover ingen overførsel." },
+    { "q": "Kan nævnet også tilkende erstatning?", "a": "Nej. Nævnet oplyser selv, at det ikke kan træffe afgørelse om erstatning, vederlag eller godtgørelse. Tilbuddet angår vurdering og klageudkast om domænet." }
+  ],
+  "kilder": [
+    { "title": "Domæneloven, lov 164 af 26. februar 2014, §§ 25 og 28", "href": "https://www.retsinformation.dk/api/pdf/161869" },
+    { "title": "Klagenævnet for Domænenavne: Vedtægt 2025, § 1 om gebyr", "href": "https://www.domaeneklager.dk/sites/default/files/Vedt%C3%A6gt_2025%20DA_endelig.pdf" },
+    { "title": "Klagenævnet for Domænenavne: Hvad nævnet kan afgøre", "href": "https://www.domaeneklager.dk/da" },
+    { "title": "Punktum dk: Hvordan overdrager jeg et domænenavn?", "href": "https://punktum.dk/faq/hvordan-overdrager-jeg-et-domaenenavn" }
+  ],
+  "soegeord": ["få domænenavn tilbage", "andre har registreret mit domæne", "klage over domænenavn", "overførsel dk domæne"],
+  "klar": true,
+  "mangler": null
+}

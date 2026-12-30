@@ -1,0 +1,60 @@
+{
+  "slug": "opsigelse-efter-120-dage",
+  "maalgruppe": "erhverv",
+  "gruppe": "forebyg",
+  "navn": "Opsigelse efter 120 sygedage",
+  "kort": "Få tjekket aftale, optælling og tidspunkt, før I opsiger efter 120-dagesreglen.",
+  "title": "120-dages reglen: Tjek opsigelsen, før den sendes",
+  "description": "Vil I opsige en funktionær efter 120-dages reglen? Få aftale, optælling og timing tjekket samt udkast til opsigelse. 2.495 kr. ekskl. moms.",
+  "h1": "Har en medarbejder været syg så længe, at I overvejer 120-dages reglen?",
+  "lede": "Reglen giver kun et kort varsel, hvis alle betingelser er opfyldt. I får en skriftlig vurdering af sagen og et udkast til opsigelsen.",
+  "pris": 2495,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og udkast til opsigelse for én medarbejder",
+  "faar": [
+    "Tjek af, om kontrakten har en gyldig 120-dages klausul",
+    "Gennemgang af jeres optælling af sygedage med løn",
+    "Vurdering af tidspunkt og risiko for forskelsbehandling på grund af handicap",
+    "Et udkast til opsigelsen, hvis betingelserne ser ud til at være opfyldt"
+  ],
+  "send": [
+    "Ansættelseskontrakt med tillæg",
+    "Fraværsoversigt for de seneste 12 måneder med oplysning om løn og delvise sygedage",
+    "Lægeerklæringer, mulighedserklæringer og referater, som I allerede har",
+    "Hvad I har gjort for at tilpasse arbejdet"
+  ],
+  "afsnit": [
+    {
+      "h": "Betingelserne i funktionærlovens § 5, stk. 2",
+      "p": ["Reglen skal være aftalt skriftligt i den enkelte funktionærs kontrakt. Medarbejderen skal have fået løn under sygdom i i alt 120 dage inden for 12 måneder i træk. Varslet er så 1 måned til udgangen af en måned."],
+      "punkter": [
+        "Opsigelsen skal ske i umiddelbar tilknytning til, at de 120 dage er nået. Vent derfor ikke, og følg optællingen løbende.",
+        "Medarbejderen skal stadig være syg, når I siger op.",
+        "Opsigelsen er fortsat gyldig, selv om medarbejderen derefter kommer tilbage."
+      ]
+    },
+    {
+      "h": "Handicap kan spærre for reglen",
+      "p": ["Har medarbejderen et handicap, som I kender eller burde kende, skal I foretage hensigtsmæssige tilpasninger, så vedkommende kan arbejde, fx andre opgaver eller nedsat tid. Det følger af forskelsbehandlingslovens § 2 a. Pligten gælder ikke, hvis byrden er uforholdsmæssig stor.", "Højesteret har fastslået, at fravær på grund af handicap kan tælle med, når arbejdsgiveren har opfyldt tilpasningspligten. Har arbejdsgiveren svigtet pligten, kan reglen ikke bruges."]
+    },
+    {
+      "h": "Andre opsigelser",
+      "p": ["Siden her handler kun om 120-dages reglen. Skal I opsige af andre grunde, så se siden om opsigelse af medarbejdere her på birkenborg.dev."]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis medarbejderen hverken er funktionær eller ansat på funktionærvilkår, eller hvis 120-dages reglen ikke er aftalt skriftligt. Så kan reglen i § 5, stk. 2, ikke bruges.",
+  "frist": "Opsigelsen skal ske i umiddelbar tilknytning til udløbet af de 120 sygedage og mens medarbejderen stadig er syg.",
+  "faq": [
+    { "q": "Kan vi indføre klausulen, når medarbejderen allerede er syg?", "a": "Reglen kræver en skriftlig aftale i ansættelsesforholdet. Send kontrakt og tillæg med datoer, så vurderer jeg, om aftalen kan bruges." },
+    { "q": "Tæller weekender og delvise sygedage med?", "a": "Det afhænger af den konkrete optælling. Send fraværsoversigten med arbejdstider og løn, så gennemgår jeg den." },
+    { "q": "Udskyder bestillingen fristen?", "a": "Nej. Skriv datoen, hvor I venter at nå dag 120, i jeres henvendelse." }
+  ],
+  "kilder": [
+    { "title": "Funktionærloven, lovbekendtgørelse 1002 af 24. august 2017, § 5", "href": "https://www.retsinformation.dk/eli/lta/2017/1002" },
+    { "title": "Forskelsbehandlingsloven, lovbekendtgørelse 399 af 5. april 2024, § 2 a", "href": "https://www.retsinformation.dk/eli/lta/2024/399" },
+    { "title": "Vejledning 9223 af 5. april 2024 om forskelsbehandlingsloven, afsnit 4.1", "href": "https://www.retsinformation.dk/eli/retsinfo/2024/9223/pdf" }
+  ],
+  "soegeord": ["120 dages reglen", "opsigelse ved sygdom", "120 sygedage", "funktionærloven § 5"],
+  "klar": true,
+  "mangler": null
+}

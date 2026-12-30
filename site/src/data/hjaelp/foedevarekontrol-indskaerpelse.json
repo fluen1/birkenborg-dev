@@ -1,0 +1,46 @@
+{
+  "slug": "foedevarekontrol-indskaerpelse",
+  "maalgruppe": "erhverv",
+  "gruppe": "myndighed",
+  "navn": "Indskærpelse efter fødevarekontrol",
+  "kort": "Få én indskærpelse gennemgået og et klageudkast med jeres dokumentation.",
+  "title": "Fødevarekontrol og indskærpelse | Få et klageudkast",
+  "description": "Uenige i en indskærpelse fra Fødevarestyrelsen? Få kontrolrapporten vurderet og et klageudkast. Fast pris 2.995 kr. ekskl. moms.",
+  "h1": "Har I fået en indskærpelse efter fødevarekontrol?",
+  "lede": "Få undersøgt, om kontrolrapportens oplysninger og reglerne støtter indskærpelsen. I får en skriftlig vurdering og et færdigt klageudkast.",
+  "pris": 2995,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og klageudkast for én indskærpelse",
+  "faar": [
+    "Gennemgang af én indskærpelse og den tilhørende kontrolrapport",
+    "Vurdering af begrundelsen og jeres bilag",
+    "Overblik over dokumentation, der mangler",
+    "Et klageudkast, som I selv indsender via klageportalen"
+  ],
+  "send": [
+    "Kontrolrapport, afgørelse og klagevejledning",
+    "Datoen, hvor I modtog afgørelsen",
+    "Relevant risikoanalyse, egenkontrol og registreringsoplysninger",
+    "Fotos og korrespondance om de forhold, I er uenige i"
+  ],
+  "afsnit": [
+    { "h": "Hvad er I uenige i?", "p": ["Jeg sammenholder indskærpelsen med det, kontrollen har konstateret, og jeres dokumentation. Det kan eksempelvis handle om risikoanalyse eller registrering. Gennemgangen omfatter den juridiske indsigelse; et nyt egenkontrolprogram eller en fødevarefaglig besigtigelse indgår ikke."] },
+    { "h": "Klage og drift skal håndteres samtidig", "p": ["Indskærpelser på fødevareområdet kan påklages til Miljø- og Fødevareklagenævnet. En klage suspenderer ikke automatisk afgørelsen. Bødeforelæg og politianmeldelser følger andre veje og er uden for tilbuddet."] },
+    { "h": "Sådan bestiller I", "p": ["Send afgørelsen straks med modtagelsesdatoen. Vi aftaler opgaven skriftligt før start. Prisen er fast og ekskl. moms. Klager efter fødevareloven er som udgangspunkt fritaget for nævnsgebyr. Jeg er jurist (cand.merc.jur.). I indsender selv klagen, og videre sagsførelse er ikke omfattet."] }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis I er enige i indskærpelsen og alene skal rette driften. Brug en fødevarefaglig rådgiver, hvis problemet er indretning, hygiejne eller udarbejdelse af egenkontrol.",
+  "frist": "Klagen skal være tilgængelig i klageportalen senest fire uger fra den dag, I modtog afgørelsen. Følg klagevejledningen; en henvendelse hertil stopper ikke fristen.",
+  "faq": [
+    { "q": "Kan alle bemærkninger i kontrolrapporten påklages?", "a": "Nej. Rapportens udformning og den tilsynsførendes vejledning er ikke i sig selv afgørelser. Tilbuddet gælder en indskærpelse på fødevareområdet; foderområdet har andre regler." },
+    { "q": "Skal vi fortsætte med at rette forholdet, hvis vi klager?", "a": "Ja, en klage har som udgangspunkt ikke opsættende virkning. En anmodning om at sætte afgørelsen i bero kræver særskilt stillingtagen fra myndigheden." },
+    { "q": "Fjerner klagen en dårlig smiley?", "a": "Det kan jeg ikke love. Vurderingen kan også vise, at indskærpelsen er korrekt." }
+  ],
+  "kilder": [
+    { "title": "Fødevarestyrelsen: Klage over afgørelser, klagefrist og klageportal", "href": "https://www.foedevarestyrelsen.dk/om-os/kontakt-foedevarestyrelsen/klage-og-whistleblower/klage-som-virksomhed/klage-over-foedevarestyrelsens-afgoerelser" },
+    { "title": "Fødevarestyrelsen: Egenkontrol og risikoanalyse i fødevarevirksomheder", "href": "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/start-og-drift-af-foedevarevirksomhed/egenkontrol-og-risikoanalyse" },
+    { "title": "Lov om Miljø- og Fødevareklagenævnet, lov 1715 af 27. december 2016, § 19, nr. 5, og § 62", "href": "https://www.retsinformation.dk/eli/lta/2016/1715/pdf" }
+  ],
+  "soegeord": ["fødevarekontrol indskærpelse", "klage Fødevarestyrelsen", "uenig i kontrolrapport", "indskærpelse risikoanalyse"],
+  "klar": true,
+  "mangler": null
+}

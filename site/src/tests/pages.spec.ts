@@ -58,3 +58,11 @@ test('alle sider returnerer 200', async ({ page }) => {
     expect(resp?.status(), url).toBe(200);
   }
 });
+
+test('hjaelp: ydelsen er valgt i formularen, og private spor er lukket', async ({ page }) => {
+  await page.goto('/hjaelp/krav-for-brug-af-billede/');
+  await page.locator('.help-pitch .btn').click();
+  await expect(page.locator('select[name=pakke]')).toHaveValue('krav-for-brug-af-billede');
+  expect((await page.goto('/hjaelp/flytteregning/'))?.status()).toBe(404);
+  expect((await page.goto('/hjaelp/privat/'))?.status()).toBe(404);
+});

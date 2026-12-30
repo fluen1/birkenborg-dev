@@ -1,0 +1,54 @@
+{
+  "slug": "web-og-seo-aftale",
+  "maalgruppe": "erhverv",
+  "gruppe": "krav",
+  "navn": "Web- og SEO-aftaler",
+  "kort": "Binding, automatisk forlængelse og regninger fra webbureauet efter opsigelse.",
+  "title": "Opsigelse af hjemmeside- eller SEO-aftale | Vurdering",
+  "description": "Har bureauet forlænget aftalen eller sendt regning efter opsigelse? Få vurdering og svarudkast. Fast pris 1.495 kr. ekskl. moms.",
+  "h1": "Har webbureauet forlænget aftalen, selv om I har sagt op?",
+  "lede": "Få aftalen og opsigelsen gennemgået, før I tager stilling til regningen. I får en vurdering og et færdigt svarudkast.",
+  "pris": 1495,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og svarudkast",
+  "faar": [
+    "Gennemgang af én leverandør og højst tre aftaler",
+    "En tidslinje over aftaler, opsigelse og regninger",
+    "Vurdering af binding, forlængelse og beløbet på spil",
+    "Et færdigt svarudkast, som I selv sender"
+  ],
+  "send": [
+    "Aftaler, ordrebekræftelser og vilkår",
+    "Jeres opsigelse og bevis for, hvornår den blev sendt",
+    "Regninger, rykkere og korrespondance med bureauet"
+  ],
+  "afsnit": [
+    {
+      "h": "Erhvervsaftaler binder som udgangspunkt",
+      "p": [
+        "Opsigelsesfristen følger normalt aftalen. En automatisk forlængelse er ikke i sig selv ugyldig. Jeg undersøger, hvad I har accepteret, og om opsigelsen er afgivet rigtigt."
+      ]
+    },
+    {
+      "h": "Urimelige vilkår kan tilsidesættes",
+      "p": [
+        "Aftalelovens § 36 giver mulighed for at ændre eller tilsidesætte en aftale helt eller delvist, hvis det vil være urimeligt eller i strid med redelig handlemåde at gøre den gældende. Mellem virksomheder kræver det stærke grunde, og I bør ikke regne med det."
+      ]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis beløbet er lille i forhold til prisen, eller hvis opsigelsen klart er sendt efter fristen, og I ikke har andre indvendinger.",
+  "frist": null,
+  "faq": [
+    { "q": "Skal vi stoppe med at betale?", "a": "Det kan få konsekvenser. Få aftalen vurderet, før I beslutter det." },
+    { "q": "Hvornår forældes bureauets krav?", "a": "Fristen er som udgangspunkt tre år, jf. forældelseslovens § 3. Passivitet kan få betydning tidligere, så svar på regninger, I ikke er enige i." },
+    { "q": "Kan I love en besparelse?", "a": "Nej. Konklusionen kan være, at I skal betale." },
+    { "q": "Forhandler I med bureauet?", "a": "Nej. I sender selv svaret. Forhandling er ikke med i prisen." }
+  ],
+  "kilder": [
+    { "title": "Aftaleloven, lovbekendtgørelse 193 af 2. marts 2016, §§ 1 og 36", "href": "https://www.retsinformation.dk/eli/lta/2016/193" },
+    { "title": "Forældelsesloven, lovbekendtgørelse 1238 af 9. november 2015, §§ 2 og 3", "href": "https://www.retsinformation.dk/eli/lta/2015/1238" }
+  ],
+  "soegeord": ["opsigelse af hjemmeside aftale", "SEO aftale binding", "webbureau regning efter opsigelse", "automatisk forlængelse erhverv"],
+  "klar": true,
+  "mangler": null
+}

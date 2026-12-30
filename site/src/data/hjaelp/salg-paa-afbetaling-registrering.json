@@ -1,0 +1,36 @@
+{
+  "slug": "salg-paa-afbetaling-registrering",
+  "maalgruppe": "erhverv",
+  "gruppe": "regler",
+  "navn": "Afbetaling og registrering som kreditformidler",
+  "kort": "Få afklaret, om jeres finansieringssamarbejde kræver registrering hos Finanstilsynet.",
+  "title": "Salg på afbetaling: skal I registreres?",
+  "description": "Få kontrolleret registreringspligt, vederlag og undtagelser ved salg på afbetaling. Vurdering og ansøgningsudkast for 4.995 kr. ekskl. moms.",
+  "h1": "Tilbyder I finansiering, når kunderne køber hos jer?",
+  "lede": "Jeg gennemgår ét finansieringssamarbejde og vurderer, om I skal registreres som kreditformidler. I får en skriftlig konklusion og et ansøgningsudkast eller et begrundet notat om undtagelsen.",
+  "pris": 4995,
+  "enhed": "kr.",
+  "prisnavn": "Registreringsvurdering og dokumentudkast",
+  "faar": ["Vurdering af jeres rolle og de økonomiske fordele, I har aftalt", "Kontrol af relevant undtagelse og virksomhedens ejerforhold", "Ansøgningsudkast eller skriftligt begrundet undtagelsesnotat", "Liste over manglende oplysninger og relevante krav til jeres forløb"],
+  "send": ["Finansieringsaftalen med bilag om gebyrer, provision og andre fordele", "Beskrivelse og skærmbilleder af kundens finansieringsforløb", "Antal ansatte, omsætning, balance og oplysninger om partner- og koncernselskaber", "Eventuel tidligere ansøgning og korrespondance med Finanstilsynet"],
+  "afsnit": [
+    {"h": "Reglerne gælder fra 20. november 2026", "p": ["Kreditformidling til forbrugere mod vederlag kan kræve registrering efter § 3 a i lov om forbrugslånsvirksomheder og registrering af kreditformidlere. Vederlag kan være aftalte økonomiske fordele ud over provision. En generel forventning om øget salg er ikke i sig selv nok."]},
+    {"h": "Mindre leverandører kan være undtaget", "p": ["Leverandører med under 250 ansatte og højst 50 mio. euro i omsætning eller højst 43 mio. euro i balance er undtaget fra registrering efter lovens § 1, stk. 5, nr. 2, når kreditformidling kun er en biaktivitet. Partner- og koncernforhold skal medregnes efter de relevante regler."]},
+    {"h": "I får hjælp til jeres virksomheds pligter", "p": ["En ansøgning kræver blandt andet aktivitetsbeskrivelse og vurdering af den ansvarlige ledelsespersons egnethed og hæderlighed. I indsender selv; Finanstilsynet afgør registreringen. Jeg formidler ingen kundelån og rådgiver ikke jeres kunder om valg af lån. Korte opfølgende spørgsmål kan aftales gennem Fast jurist, som står på prislisten under Rådgivning."]}
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis I kun viser en betalingsløsning neutralt blandt flere uden at fremhæve eller rådgive om den. Det er efter Finanstilsynets vejledning ikke kreditformidling. Ren henstand med jeres egen betaling kræver en anden vurdering end formidling af en partners lån.",
+  "frist": "Kravet gælder fra 20. november 2026. Eksisterende formidlere, der søgte senest denne dato, må fortsætte, indtil Finanstilsynet har afgjort sagen, jf. lov nr. 1322/2025 § 6, stk. 6. Er I omfattet, og søgte I ikke i tide, skal I være registreret, før I formidler kredit.",
+  "faq": [
+    {"q": "Er vi undtaget, når vi ikke får provision?", "a": "Det følger ikke alene af manglende provision. Også fx aftalte gebyrfordele eller markedsføringsydelser skal vurderes."},
+    {"q": "Fritager en registreringsundtagelse os for alle kreditregler?", "a": "Nej. Andre regler kan stadig gælde. Vurderingen skelner mellem registrering og de øvrige pligter i jeres konkrete salgsforløb."},
+    {"q": "Garanterer I registrering?", "a": "Nej. I får et juridisk grundlag og dokumentudkast til én ordning. Myndighedens behandling og eventuelle afgifter indgår ikke i prisen."}
+  ],
+  "kilder": [
+    {"title": "Finanstilsynet: Registrering, undtagelser og ansøgningskrav", "href": "https://www.finanstilsynet.dk/ansoeg-og-indberet/ansoegningsskemaer/ansoegning-om-registrering-som-kreditformidler"},
+    {"title": "Finanstilsynet: Spørgsmål og svar om vederlag ved kreditformidling", "href": "https://www.finanstilsynet.dk/finansielle-temaer/forbrugslaansvirksomheder-og-kreditformidlere/spoergsmaal-and-svar-om-fortolkning-af-vederlagsbegrebet"},
+    {"title": "Lov nr. 1322 af 20. november 2025, § 3 og § 6, stk. 1 og 6", "href": "https://www.retsinformation.dk/eli/lta/2025/1322/pdf"}
+  ],
+  "soegeord": ["salg på afbetaling", "registrering kreditformidler", "Finanstilsynet afbetaling", "kreditformidler undtagelse"],
+  "klar": true,
+  "mangler": null
+}

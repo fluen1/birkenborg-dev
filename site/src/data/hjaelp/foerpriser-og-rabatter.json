@@ -1,0 +1,34 @@
+{
+  "slug": "foerpriser-og-rabatter",
+  "maalgruppe": "erhverv",
+  "gruppe": "forebyg",
+  "navn": "Førpriser og rabatter",
+  "kort": "Få kontrolleret førpris, rabat og kampagnetekst, før tilbuddet går ud.",
+  "title": "Førpriser og rabatter: tjek jeres kampagne",
+  "description": "Få gennemgået én varekampagnes førpriser, rabatter og tekster. Skriftlig vurdering og rettede tilbudstekster for 995 kr. ekskl. moms.",
+  "h1": "Holder jeres førpris og rabat, når kampagnen går ud?",
+  "lede": "Jeg sammenholder én vares prishistorik med den planlagte kampagne. I får en skriftlig vurdering og rettede tilbudstekster, som I selv kan lægge ind.",
+  "pris": 995,
+  "enhed": "kr.",
+  "prisnavn": "Kontrol af én varekampagne og rettede tekster",
+  "faar": ["Kontrol af førpris og beregnet rabat for én vare", "Vurdering af kampagnens periode og besparelsesudsagn", "Færdige rettelser til de gennemgåede tilbudstekster", "Kort liste over dokumentation, I skal gemme"],
+  "send": ["Varens daterede prishistorik og tidligere tilbud", "Kampagneudkast med rabatkoder og annoncer", "Planlagt start, slutdato og salgskanaler"],
+  "afsnit": [
+    {"h": "Førprisen er som udgangspunkt den laveste pris", "p": ["Ved annonceret prisnedsættelse på varer med sammenligning med egen tidligere pris skal I som udgangspunkt bruge den laveste pris i mindst de foregående 30 dage, jf. prismærkningsbekendtgørelsens § 9 a. Besparelsen skal være reel og dokumenteret."]},
+    {"h": "Tilbuddets varighed og ordvalg tæller også", "p": ["En korrekt rabatprocent gør ikke hele kampagnen lovlig. Jeg vurderer også, om varighed, gentagne kampagner og formuleringer giver et vildledende indtryk. Særlige varetyper og kampagneformer kan følge andre regler.", "Prisen gælder denne ene kontrol. Ved tilbagevendende korte spørgsmål kan I bruge Fast jurist, som står under Rådgivning. Automatisk prisovervågning indgår ikke."]}
+  ],
+  "betaler_sig_ikke": "Bestil ikke uden en pålidelig prishistorik. I skal først kunne dokumentere, hvilke priser varen faktisk har været udbudt til.",
+  "frist": "Kontrollér som udgangspunkt mindst 30 dages prishistorik før den annoncerede prisnedsættelse, jf. prismærkningsbekendtgørelsens § 9 a.",
+  "faq": [
+    {"q": "Kan vi bare bruge den vejledende udsalgspris?", "a": "En vejledende pris og jeres egen førpris er forskellige sammenligninger. Grundlaget og teksten skal tydeligt passe til den sammenligning, I bruger."},
+    {"q": "Gælder reglerne også rabatkoder?", "a": "En offentligt tilgængelig kode kan være en annonceret prisnedsættelse. Reelt personlige rabatter skal vurderes særskilt."},
+    {"q": "Overvåger I alle vores varer bagefter?", "a": "Nej. I får en dokumentbaseret kontrol af én varekampagne. Ændringer i pris eller kampagne kræver en ny vurdering."}
+  ],
+  "kilder": [
+    {"title": "Forbrugerombudsmanden: Førpris og 30-dagesreglen", "href": "https://forbrugerombudsmanden.dk/pressemeddelelser/2026/20260625-forbrugerombudsmanden-husk-reglerne-om-prismarkedsfoering-naar-i-planlaegger-jeres-black-friday-kampagner"},
+    {"title": "Forbrugerombudsmandens retningslinjer for prismarkedsføring", "href": "https://forbrugerombudsmanden.dk/media/u1bbaaye/forbrugerombudsmandens-retningslinjer-for-prismarkedsfoering.pdf"}
+  ],
+  "soegeord": ["førpriser", "rabat regler", "30 dages reglen", "prismarkedsføring", "tilbudspris"],
+  "klar": true,
+  "mangler": null
+}

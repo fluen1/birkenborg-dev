@@ -1,0 +1,55 @@
+{
+  "slug": "erhvervstelefoni-og-it-aftale",
+  "maalgruppe": "erhverv",
+  "gruppe": "krav",
+  "navn": "Erhvervstelefoni og it-aftaler",
+  "kort": "Binding, regning efter opsigelse og levering, der mangler.",
+  "title": "Telefonaftale erhverv: opsigelse og binding",
+  "description": "Binding, regning efter opsigelse eller manglende levering? Få telefon- eller it-aftalen vurderet. Fast pris 1.495 kr. ekskl. moms.",
+  "h1": "Er I bundet af en telefon- eller it-aftale, I vil ud af?",
+  "lede": "Få aftalen, opsigelsen og regningen gennemgået. I får en vurdering og et færdigt svarudkast.",
+  "pris": 1495,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og svarudkast",
+  "faar": [
+    "Gennemgang af én leverandør og højst tre aftaler",
+    "Vurdering af binding, opsigelse og regning",
+    "Vurdering af jeres indsigelser ved mangler eller forsinket levering",
+    "Et færdigt svarudkast, som I selv sender"
+  ],
+  "send": [
+    "Aftaler, aftaleresumé og vilkår",
+    "Opsigelse, regninger og rykkere",
+    "Antal ansatte og seneste omsætning eller balance",
+    "Fejlmeldinger og svar fra leverandøren"
+  ],
+  "afsnit": [
+    {
+      "h": "Særlig regel om telebinding",
+      "p": [
+        "Små virksomheder under 50 personer med højst 10 mio. euro i årlig omsætning eller balance er beskyttet ved aftaler om teletjenester, fx mobil og internet. Bindingen kan højst være 24 måneder, medmindre virksomheden udtrykkeligt har givet afkald på reglen. Det gælder også enkeltmandsvirksomheder.",
+        "Udbyderen skal også give tydelig besked i god tid, fx på mail, før en tidsbegrænset aftale forlænges automatisk."
+      ]
+    },
+    {
+      "h": "Andre it-aftaler",
+      "p": [
+        "Reglen om telebinding dækker ikke it-ydelser som drift og software, når de købes for sig selv. Her gælder aftalen. Er de solgt i en pakke med internet eller telefoni, kan reglen gælde hele pakken. Urimelige vilkår kan i særlige tilfælde tilsidesættes efter aftalelovens § 36."
+      ]
+    }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis restbeløbet er mindre end eller tæt på prisen for gennemgangen, eller hvis aftalen udløber om kort tid uden videre betaling.",
+  "frist": null,
+  "faq": [
+    { "q": "Skal vi betale, hvis tjenesten ikke virker?", "a": "Det afhænger af fejlen, aftalen og jeres reklamation. Meld fejlen skriftligt med det samme, og få aftalen vurderet, før I holder betaling tilbage." },
+    { "q": "Må en binding være længere end 24 måneder?", "a": "For små virksomheder og teletjenester kun, hvis I udtrykkeligt har givet afkald på beskyttelsen. Andre it-aftaler er normalt ikke omfattet af den grænse, medmindre de indgår i en pakke med internet eller telefoni." },
+    { "q": "Forhandler I med leverandøren?", "a": "Nej. I sender selv svaret. Forhandling er ikke med i prisen." }
+  ],
+  "kilder": [
+    { "title": "Bekendtgørelse 566 af 24. maj 2023 om slutbrugerrettigheder på teleområdet, §§ 2, 7, 8 og 10", "href": "https://www.retsinformation.dk/eli/lta/2023/566" },
+    { "title": "Aftaleloven, lovbekendtgørelse 193 af 2. marts 2016, § 36", "href": "https://www.retsinformation.dk/eli/lta/2016/193" }
+  ],
+  "soegeord": ["telefonaftale erhverv opsigelse", "bindingsperiode erhvervsabonnement", "opsigelse it aftale", "regning efter opsigelse telefoni"],
+  "klar": true,
+  "mangler": null
+}

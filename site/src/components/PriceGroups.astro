@@ -33,7 +33,7 @@ const shown = GROUPS.filter(g => groups.includes(g.id)).map(g => ({ ...g, ...gro
             {p.page && <a class="go" href={p.page}>Læs mere<span class="sr"> om {p.n.toLowerCase()}</span> →</a>}
           </div>
           <p class="pr"><b>{p.p}</b>{' '}<span>{p.unit ?? 'kr.'}</span></p>
-          <a class="btn" href={`/kontakt/?pakke=${p.slug}`}>Bestil<span class="sr"> {p.b}</span></a>
+          <a class="btn" href={`/kontakt/?pakke=${p.slug}`}>Bestil{' '}<span class="sr">{p.b}</span></a>
         </article>
       ))}
     </div>

@@ -1,0 +1,46 @@
+{
+  "slug": "afslag-paa-erhvervskonto",
+  "maalgruppe": "erhverv",
+  "gruppe": "myndighed",
+  "navn": "Afslag på erhvervskonto",
+  "kort": "Få afslaget på en basal erhvervskonto vurderet og et udkast til bankklage.",
+  "title": "Afslag på erhvervskonto | Gennemgang og klageudkast",
+  "description": "Har banken afvist jer? Få afslaget på en basal erhvervskonto gennemgået og et klageudkast til banken. Fast pris 2.495 kr. ekskl. moms.",
+  "h1": "Har banken sagt nej til en erhvervskonto?",
+  "lede": "Få vurderet bankens afslag og jeres dokumentation. I får et færdigt klageudkast til banken om en basal erhvervskonto.",
+  "pris": 2495,
+  "enhed": "kr.",
+  "prisnavn": "Vurdering og klageudkast til banken",
+  "faar": [
+    "Gennemgang af ét afslag fra én bank",
+    "Vurdering af, om reglerne om basal erhvervskonto gælder for jer og banken",
+    "Liste over manglende dokumentation i sagen",
+    "Et færdigt klageudkast, som I selv sender til banken"
+  ],
+  "send": [
+    "Ansøgningen, afslaget og datoerne for bankens svar",
+    "Bankens spørgsmål og de oplysninger, I allerede har sendt",
+    "CVR-oplysninger, ejerforhold og beskrivelse af virksomhedens aktivitet",
+    "Oplysninger om eksisterende konti og forventede ind- og udbetalinger"
+  ],
+  "afsnit": [
+    { "h": "Hvad har banken taget stilling til?", "p": ["Jeg undersøger, om ansøgningen gjaldt en basal erhvervskonto, og om afslaget bygger på de relevante regler. Retten gælder under bestemte betingelser og hos de omfattede banker. Banken kan blandt andet afslå af hensyn til hvidvaskreglerne."] },
+    { "h": "Klagen starter hos banken", "p": ["I skal først klage til bankens klageordning. Derefter kan sagen efter betingelserne indbringes for Det finansielle ankenævn Basal Erhvervskonto. Finanstilsynet afgør ikke jeres konkrete tvist. Nævnsklage og nævnsgebyr er ikke med i prisen."] },
+    { "h": "Sådan bestiller I", "p": ["Send afslaget og bilagene. Vi aftaler opgaven skriftligt før start. Prisen er fast og ekskl. moms. Jeg er jurist (cand.merc.jur.) og leverer vurdering og klageudkast. Kontoåbning, håndtering af penge og forhandling er ikke omfattet."] }
+  ],
+  "betaler_sig_ikke": "Bestil ikke, hvis banken blot venter på oplysninger, som I selv kan sende. Prøv først bankens egen klageordning, hvis I allerede har en klar begrundelse for klagen.",
+  "frist": "En omfattet bank skal hurtigst muligt og senest 10 arbejdsdage efter en fuldstændig ansøgning åbne en basal erhvervskonto eller give afslag, jf. § 13 c, stk. 5. Det er bankens svarfrist.",
+  "faq": [
+    { "q": "Har alle virksomheder krav på en konto i alle banker?", "a": "Nej. Både virksomheden og banken skal være omfattet, og der kan være lovlige grunde til afslag. Reglerne sikrer heller ikke en kassekredit." },
+    { "q": "Hvor klager vi efter banken?", "a": "Til Det finansielle ankenævn Basal Erhvervskonto, hvis betingelserne er opfyldt. Først skal banken have afvist klagen, givet et utilfredsstillende svar eller undladt at svare inden fem uger." },
+    { "q": "Kan I love os en konto?", "a": "Nej. I får en vurdering og et klageudkast. Banken eller ankenævnet træffer afgørelsen." }
+  ],
+  "kilder": [
+    { "title": "Lov om betalingskonti og basale erhvervskonti, lovbekendtgørelse 1462 af 18. november 2025, § 13 c", "href": "https://www.retsinformation.dk/eli/lta/2025/1462/pdf" },
+    { "title": "Finanstilsynet: Spørgsmål og svar om pengeinstitutter og basal erhvervskonto", "href": "https://www.finanstilsynet.dk/finansielle-temaer/forbruger-og-investorinformation/spoergsmaal-and-svar/pengeinstitutter" },
+    { "title": "Det finansielle ankenævn: Sådan klager I om basal erhvervskonto", "href": "https://www.fanke.dk/basal-erhvervskonto/hvordan-klager-jeg/" }
+  ],
+  "soegeord": ["afslag på erhvervskonto", "basal erhvervskonto", "bank afviser virksomhed", "klage over bank"],
+  "klar": true,
+  "mangler": null
+}
