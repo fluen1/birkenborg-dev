@@ -5,9 +5,9 @@
   "navn": "Manglende musikrettigheder og udbetalinger",
   "kort": "Få tjekket, om der mangler registreringer eller penge for jeres musik.",
   "title": "Musikrettigheder: mangler I penge fra Koda?",
-  "description": "Komponist, band eller forlag? Få op til 10 værker, aftaler og registreringer gennemgået. Fast pris 1.495 kr. ekskl. moms.",
+  "description": "Komponist, band eller forlag med CVR-nummer? Få op til 10 værker, aftaler og registreringer gennemgået. Fast pris 1.495 kr. ekskl. moms.",
   "h1": "Mangler der penge eller navne på jeres musik?",
-  "lede": "Få sammenholdt jeres værker, aftaler og registreringer. I får en skriftlig oversigt over huller og næste skridt.",
+  "lede": "Få sammenholdt jeres værker, aftaler og registreringer. I får en skriftlig oversigt over huller og næste skridt. Ydelsen er kun for virksomheder med CVR-nummer, også enkeltmandsvirksomheder.",
   "pris": 1495,
   "enhed": "kr.",
   "prisnavn": "Gennemgang af op til 10 værker",
@@ -41,7 +41,7 @@
   "frist": "Koda holder ifølge egne oplysninger ikke-udbetalte beløb tilbage i op til 36 måneder fra den første forventede udbetaling.",
   "faq": [
     { "q": "Kan I love, at der er penge at hente?", "a": "Nej. Gennemgangen kan vise, at intet mangler." },
-    { "q": "Kan arvinger bestille?", "a": "Ja, hvis I kan sende dokumentation for arven og de aftaler, I har. Bestiller I som privatpersoner, så skriv det, før vi aftaler opgaven." },
+    { "q": "Kan arvinger bestille?", "a": "Kun hvis I driver rettighederne som virksomhed og har et CVR-nummer. Jeg rådgiver ikke privatpersoner. Er I private arvinger, så kontakt Koda direkte." },
     { "q": "Gælder prisen også udenlandske selskaber og streamingdistributører?", "a": "Nej. Prisen omfatter Koda og de aftaler, I sender. Andet aftales særskilt." }
   ],
   "kilder": [

@@ -33,7 +33,8 @@
       "h": "Klage hos platformen",
       "p": [
         "Onlineplatforme skal som udgangspunkt have et gratis, elektronisk klagesystem, som kan bruges i mindst seks måneder efter, at I har fået besked (artikel 20). Små platforme kan være undtaget. Om reglerne gælder, afhænger af tjenesten og af grunden til lukningen.",
-        "Får I ikke medhold, kan sagen i mange tilfælde indbringes for et certificeret tvistorgan (artikel 21). Organets afgørelse er ikke bindende. Sagen hos tvistorganet er ikke med i prisen."
+        "Får I ikke medhold, kan sagen i mange tilfælde indbringes for et certificeret tvistorgan (artikel 21). Organets afgørelse er ikke bindende. Sagen hos tvistorganet er ikke med i prisen.",
+        "Sælger I til forbrugere gennem siden eller kontoen, kan I også have krav på 30 dages varsel med begrundelse, før hele kontoen lukkes. Det gælder ikke ved gentagne brud på vilkårene (forordning 2019/1150, artikel 4)."
       ]
     }
   ],
@@ -42,11 +43,13 @@
   "faq": [
     { "q": "Kan I love, at kontoen åbner igen?", "a": "Nej. Det er platformen, der træffer afgørelsen, og lukningen kan være berettiget." },
     { "q": "Har I en direkte kontakt hos Meta eller Google?", "a": "Nej. Klagen sendes af jer gennem platformens egen kanal." },
-    { "q": "Gælder det også annoncekonti?", "a": "Det er ikke sikkert. Klagereglerne gælder kun onlineplatforme, og kun når grunden er, at jeres indhold er ulovligt eller strider mod vilkårene. Vurderingen viser, hvilke regler der kan bruges i jeres sag." }
+    { "q": "Gælder det også annoncekonti?", "a": "Ofte ja, når grunden er, at jeres annoncer er ulovlige eller strider mod vilkårene. En hollandsk appelret fandt i juli 2026, at Google skal begrunde lukningen af en Google Ads-konto efter artikel 17. Google skulle dog ikke genåbne kontoen. For Metas annoncekonti kender jeg ingen tilsvarende afgørelse. Er kontoen lukket på grund af manglende betaling, gælder reglerne ikke." }
   ],
   "kilder": [
     { "title": "Forordning (EU) 2022/2065 om digitale tjenester, artikel 17, 19, 20 og 21", "href": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32022R2065" },
-    { "title": "Lov 1765 af 28. december 2023 om håndhævelse af forordningen om digitale tjenester", "href": "https://www.retsinformation.dk/eli/lta/2023/1765" }
+    { "title": "Lov 1765 af 28. december 2023 om håndhævelse af forordningen om digitale tjenester", "href": "https://www.retsinformation.dk/eli/lta/2023/1765" },
+    { "title": "Gerechtshof Amsterdam, dom af 21. juli 2026 om en lukket Google Ads-konto, punkt 4.5-4.9 (på hollandsk)", "href": "https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:GHAMS:2026:1981" },
+    { "title": "Forordning (EU) 2019/1150 om onlineformidlingstjenester, artikel 4", "href": "https://eur-lex.europa.eu/legal-content/DA/TXT/?uri=CELEX:32019R1150" }
   ],
   "soegeord": ["facebook konto lukket", "facebook konto hacket", "google konto suspenderet", "klage til Meta"],
   "klar": true,

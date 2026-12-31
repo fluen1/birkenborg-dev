@@ -38,7 +38,7 @@ const erFejlside = /^\/404(\.html|\/)?$/.test(Astro.url.pathname);
     <main id="main"><slot /></main>
     {!noheader && <Footer />}
     <div class="consent" role="dialog" aria-label="Samtykke til statistik" hidden>
-      <p>Google Analytics til anonym besøgsstatistik, kun hvis du siger ja. <a href="/privatlivspolitik/">Privatliv</a></p>
+      <p>Google Analytics til besøgsstatistik, kun hvis du siger ja. <a href="/privatlivspolitik/">Privatliv</a></p>
       <div>
         <button class="btn mk" type="button" data-consent="yes">Ja, tillad statistik</button>
         <button class="btn ghost" type="button" data-consent="no">Nej tak</button>

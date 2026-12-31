@@ -28,7 +28,7 @@
     { "h": "Klagen starter hos banken", "p": ["I skal først klage til bankens klageordning. Derefter kan sagen efter betingelserne indbringes for Det finansielle ankenævn Basal Erhvervskonto. Finanstilsynet afgør ikke jeres konkrete tvist. Nævnsklage og nævnsgebyr er ikke med i prisen."] },
     { "h": "Sådan bestiller I", "p": ["Send afslaget og bilagene. Vi aftaler opgaven skriftligt før start. Prisen er fast og ekskl. moms. Jeg er jurist (cand.merc.jur.) og leverer vurdering og klageudkast. Kontoåbning, håndtering af penge og forhandling er ikke omfattet."] }
   ],
-  "betaler_sig_ikke": "Bestil ikke, hvis banken blot venter på oplysninger, som I selv kan sende. Prøv først bankens egen klageordning, hvis I allerede har en klar begrundelse for klagen.",
+  "betaler_sig_ikke": "Bestil ikke, hvis banken blot venter på oplysninger, som I selv kan sende. Prøv først bankens egen klageordning, hvis I allerede har en klar begrundelse for klagen. Bestil heller ikke, hvis I allerede har en almindelig erhvervskonto i Danmark, som ikke er ved at blive lukket, eller hvis ingen i direktionen bor i Danmark. Så har I normalt ikke ret til en basal erhvervskonto.",
   "frist": "En omfattet bank skal hurtigst muligt og senest 10 arbejdsdage efter en fuldstændig ansøgning åbne en basal erhvervskonto eller give afslag, jf. § 13 c, stk. 5. Det er bankens svarfrist.",
   "faq": [
     { "q": "Har alle virksomheder krav på en konto i alle banker?", "a": "Nej. Både virksomheden og banken skal være omfattet, og der kan være lovlige grunde til afslag. Reglerne sikrer heller ikke en kassekredit." },

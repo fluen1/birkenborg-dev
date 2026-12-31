@@ -34,24 +34,24 @@
       "punkter": [
         "Anmeldelse kræves bl.a. for forurenet jord, jord fra kortlagte ejendomme, offentlig vej og områdeklassificerede ejendomme (som udgangspunkt byzone).",
         "Flytningen anmeldes til kommunen, hvor jorden graves op. Den, der står for flytningen, fx bygherren eller entreprenøren, skal anmelde den eller sikre sig, at det er sket.",
-        "Jorden må som hovedregel først flyttes 4 uger efter, at kommunen har modtaget anmeldelsen. Beder kommunen inden da om flere oplysninger, må jorden først flyttes 2 uger efter, at den har fået dem. Der gælder andre regler for jord til godkendte modtageanlæg og i akutte situationer.",
+        "Jorden må som hovedregel først flyttes 4 uger efter, at kommunen har modtaget anmeldelsen. Siger kommunen nej eller stiller vilkår inden da, må flytningen ikke gå i gang. Bed derfor om at se kommunens svar. Beder kommunen inden da om flere oplysninger, må jorden først flyttes 2 uger efter, at den har fået dem. Der gælder andre regler for jord til godkendte modtageanlæg og i akutte situationer.",
         "Modtageren skal gemme følgesedlen i 2 år og vise den til myndighederne."
       ]
     },
     {
       "h": "Det gennemgår jeg ikke",
-      "p": ["Jeg tager ikke jordprøver og vurderer ikke forureningen teknisk. Det skal en miljørådgiver gøre. Spørg også kommunen, om udlægningen kræver tilladelse efter andre regler."]
+      "p": ["Jeg tager ikke jordprøver og vurderer ikke forureningen teknisk. Det skal en miljørådgiver gøre. Spørg også kommunen, om udlægningen kræver tilladelse efter andre regler. Er grunden en nuværende eller tidligere råstofgrav, er det forbudt at tilføre jord, også ren jord, medmindre regionen har givet dispensation."]
     }
   ],
   "betaler_sig_ikke": "Bestil ikke, hvis der er tale om få m³ købt jord til haven. Ligger der allerede mistænkelig jord eller byggeaffald, så kontakt kommunen først.",
-  "frist": "Anmeldepligtig jord må som hovedregel først flyttes 4 uger efter, at kommunen har modtaget anmeldelsen.",
+  "frist": "Anmeldepligtig jord må som hovedregel først flyttes 4 uger efter, at kommunen har modtaget anmeldelsen. Siger kommunen nej eller stiller vilkår inden da, må flytningen ikke gå i gang. Bed derfor om at se kommunens svar.",
   "faq": [
     { "q": "Er jorden ren, når den ikke skal anmeldes?", "a": "Nej, det kan I ikke slutte. Anmeldepligten dækker bestemte flytninger, og § 50 gælder også for anden jord. Bed om dokumentation for oprindelsen." },
     { "q": "Jorden ligger her allerede. Kan I hjælpe?", "a": "Jeg kan gennemgå aftalen og papirerne. Prisen her dækker ikke en tvist eller retssag." },
     { "q": "Kan leverandøren overtage ansvaret i aftalen?", "a": "En aftale kan fordele udgifter mellem jer. Den fjerner ikke jeres pligter efter loven." }
   ],
   "kilder": [
-    { "title": "Jordforureningsloven, lovbekendtgørelse 964 af 19. oktober 2026, §§ 50 og 50 a", "href": "https://www.retsinformation.dk/eli/lta/2026/964" },
+    { "title": "Jordforureningsloven, lovbekendtgørelse 964 af 19. oktober 2026, §§ 50, 50 a og 52", "href": "https://www.retsinformation.dk/eli/lta/2026/964" },
     { "title": "Jordflytningsbekendtgørelsen, bekendtgørelse 1040 af 24. november 2026, §§ 2, 4-7, 13 og 19", "href": "https://www.retsinformation.dk/eli/lta/2026/1040" }
   ],
   "soegeord": ["jordflytning", "modtage jord på egen grund", "anmeldelse af jordflytning", "forurenet jord ansvar"],

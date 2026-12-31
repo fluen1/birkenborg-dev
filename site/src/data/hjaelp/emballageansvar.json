@@ -15,10 +15,10 @@
   "send": ["Beskrivelse af varen, emballagen og landene i leverandørkæden", "Leverandøraftale, fakturaer og oplysninger om eget mærke", "Eventuel registrering og aftale med en kollektiv ordning"],
   "afsnit": [
     {"h": "Ansvaret følger jeres rolle", "p": ["Virksomheder, der første gang gør emballage tilgængelig på det danske marked, kan have producentansvar. Import, salg under eget navn og udpakning skal vurderes konkret. En aftale med leverandøren afgør ikke alene jeres pligter over for myndighederne."]},
-    {"h": "Reglerne er ændret igen i 2026", "p": ["Emballageforordningen gælder fra 12. august 2026. Vurderingen tager derfor højde for de aktuelle roller og skelner mellem producentansvar for affaldet og krav til selve emballagen. Jeg udfører ingen materialetest.", "Har I løbende korte juridiske spørgsmål, kan I se Fast jurist på prislisten under Rådgivning. Selve gennemgangen her bestilles særskilt."]}
+    {"h": "Reglerne er ændret igen i 2026", "p": ["Emballageforordningen gælder fra 12. august 2026. Fra 1. januar 2027 gælder også en ny dansk emballagebekendtgørelse. Vurderingen tager derfor højde for de aktuelle roller og skelner mellem producentansvar for affaldet og krav til selve emballagen. Jeg udfører ingen materialetest.", "Har I løbende korte juridiske spørgsmål, kan I se Fast jurist på prislisten under Rådgivning. Selve gennemgangen her bestilles særskilt."]}
   ],
   "betaler_sig_ikke": "Bestil ikke, hvis I blot skal bruge hjælp til at indtaste allerede afklarede mængder. Spørg først jeres kollektive ordning eller Dansk Producentansvar.",
-  "frist": null,
+  "frist": "Har I producentansvar, skal I registreres hos Dansk Producentansvar senest 14 dage før, I første gang gør emballage tilgængelig i Danmark. Ved engangsemballage skal I senest samtidig være med i en kollektiv ordning. Hvert år inden 1. juni skal I indberette mængderne for året før.",
   "faq": [
     {"q": "Er små virksomheder automatisk undtaget?", "a": "Nej. Også en mikrovirksomhed, der selv importerer emballage, kan have producentansvar. Køber den emballagen i Danmark, kan ansvaret i stedet ligge hos leverandøren."},
     {"q": "Træffer I afgørelse om vores ansvar?", "a": "I får min juridiske vurdering. Dansk Producentansvar kan træffe myndighedsafgørelse om, hvorvidt I er omfattet."},
@@ -27,7 +27,8 @@
   "kilder": [
     {"title": "Miljøstyrelsen: Hvad betyder emballagereglerne for jeres virksomhed?", "href": "https://mst.dk/erhverv/groen-produktion-og-affald/producentansvar/emballage/producentansvar-for-emballage/hvad-betyder-reglerne-for-din-virksomhed"},
     {"title": "Miljøstyrelsen: Producentansvar som fabrikant, importør, distributør eller udpakker", "href": "https://mst.dk/erhverv/groen-produktion-og-affald/producentansvar/emballage/producentansvar-for-emballage/hvad-betyder-reglerne-for-din-virksomhed/producentansvar-som-fabrikant-importoer-distributoer-eller-udpakker"},
-    {"title": "Miljøstyrelsen: Emballageforordningens roller fra 12. august 2026", "href": "https://mst.dk/erhverv/groen-produktion-og-affald/producentansvar/emballage/miljoekrav-til-emballage/virksomheders-ansvar-og-roller"}
+    {"title": "Miljøstyrelsen: Emballageforordningens roller fra 12. august 2026", "href": "https://mst.dk/erhverv/groen-produktion-og-affald/producentansvar/emballage/miljoekrav-til-emballage/virksomheders-ansvar-og-roller"},
+    {"title": "Emballagebekendtgørelsen, bekendtgørelse 1580 af 2026, §§ 15, 21 og 77", "href": "https://www.retsinformation.dk/eli/lta/2026/1580"}
   ],
   "soegeord": ["emballageansvar", "producentansvar emballage", "webshop emballage", "import emballage"],
   "klar": true,

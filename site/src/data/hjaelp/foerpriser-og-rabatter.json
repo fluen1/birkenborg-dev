@@ -21,12 +21,13 @@
   "frist": "Kontrollér som udgangspunkt mindst 30 dages prishistorik før den annoncerede prisnedsættelse, jf. prismærkningsbekendtgørelsens § 9 a.",
   "faq": [
     {"q": "Kan vi bare bruge den vejledende udsalgspris?", "a": "En vejledende pris og jeres egen førpris er forskellige sammenligninger. Grundlaget og teksten skal tydeligt passe til den sammenligning, I bruger."},
-    {"q": "Gælder reglerne også rabatkoder?", "a": "En offentligt tilgængelig kode kan være en annonceret prisnedsættelse. Reelt personlige rabatter skal vurderes særskilt."},
+    {"q": "Gælder reglerne også rabatkoder?", "a": "Ja, når mange kan bruge koden, fx fra en influencer eller et nyhedsbrev. Prisen med koden tæller så med, når I finder den laveste pris de seneste 30 dage. Personlige rabatter skal vurderes særskilt."},
     {"q": "Overvåger I alle vores varer bagefter?", "a": "Nej. I får en dokumentbaseret kontrol af én varekampagne. Ændringer i pris eller kampagne kræver en ny vurdering."}
   ],
   "kilder": [
     {"title": "Forbrugerombudsmanden: Førpris og 30-dagesreglen", "href": "https://forbrugerombudsmanden.dk/pressemeddelelser/2026/20260625-forbrugerombudsmanden-husk-reglerne-om-prismarkedsfoering-naar-i-planlaegger-jeres-black-friday-kampagner"},
-    {"title": "Forbrugerombudsmandens retningslinjer for prismarkedsføring", "href": "https://forbrugerombudsmanden.dk/media/u1bbaaye/forbrugerombudsmandens-retningslinjer-for-prismarkedsfoering.pdf"}
+    {"title": "Forbrugerombudsmandens retningslinjer for prismarkedsføring", "href": "https://forbrugerombudsmanden.dk/media/u1bbaaye/forbrugerombudsmandens-retningslinjer-for-prismarkedsfoering.pdf"},
+    {"title": "Forbrugerombudsmanden: Spørgsmål og svar om priser og besparelser, svar 27-29 om rabatkoder", "href": "https://forbrugerombudsmanden.dk/alle-emner/forbud-mod-vildledning/priser-og-besparelsesudsagn"}
   ],
   "soegeord": ["førpriser", "rabat regler", "30 dages reglen", "prismarkedsføring", "tilbudspris"],
   "klar": true,

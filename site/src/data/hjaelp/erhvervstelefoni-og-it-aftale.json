@@ -27,7 +27,7 @@
     {
       "h": "Særlig regel om telebinding",
       "p": [
-        "Små virksomheder under 50 personer med højst 10 mio. euro i årlig omsætning eller balance er beskyttet ved aftaler om teletjenester, fx mobil og internet. Bindingen kan højst være 24 måneder, medmindre virksomheden udtrykkeligt har givet afkald på reglen. Det gælder også enkeltmandsvirksomheder.",
+        "Små virksomheder under 50 personer med højst 10 mio. euro i årlig omsætning eller balance er beskyttet ved aftaler om teletjenester, fx mobil og internet. Bindingen kan højst være 24 måneder, medmindre virksomheden udtrykkeligt har givet afkald på reglen. Ifølge Digitaliseringsstyrelsen er det ikke nok, at afkaldet står i de generelle vilkår, eller at I har valgt 36 måneder. Reglen gælder også enkeltmandsvirksomheder.",
         "Udbyderen skal også give tydelig besked i god tid, fx på mail, før en tidsbegrænset aftale forlænges automatisk."
       ]
     },
@@ -47,6 +47,7 @@
   ],
   "kilder": [
     { "title": "Bekendtgørelse 566 af 24. maj 2023 om slutbrugerrettigheder på teleområdet, §§ 2, 7, 8 og 10", "href": "https://www.retsinformation.dk/eli/lta/2023/566" },
+    { "title": "Digitaliseringsstyrelsens vejledning til bekendtgørelsen, november 2025, om § 7, stk. 4", "href": "https://digst.dk/media/r2chpp0w/slutbrugerbekendtgoerelsen-vejledning_nov_2025.pdf" },
     { "title": "Aftaleloven, lovbekendtgørelse 193 af 2. marts 2016, § 36", "href": "https://www.retsinformation.dk/eli/lta/2016/193" }
   ],
   "soegeord": ["telefonaftale erhverv opsigelse", "bindingsperiode erhvervsabonnement", "opsigelse it aftale", "regning efter opsigelse telefoni"],

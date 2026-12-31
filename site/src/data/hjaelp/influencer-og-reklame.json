@@ -15,18 +15,20 @@
   "send": ["Manuskript eller færdigt indhold med titel, tekst og links", "Oplysninger om betaling, gaver og samarbejdets vilkår", "Kanal, planlagt offentliggørelse og målgruppens alder"],
   "afsnit": [
     {"h": "Reklamen skal kunne genkendes med det samme", "p": ["Den kommercielle hensigt skal fremgå klart, jf. markedsføringslovens § 6, stk. 4. En markering gemt under en video kan være utilstrækkelig. Titel, video, beskrivelse og links kan kræve hver sin tydelige markering."]},
-    {"h": "Børn og unge kræver særlig tydelighed", "p": ["Når indholdet retter sig mod børn og unge, vurderes markeringen ud fra deres forståelse. Omtale af egne produkter kan også være reklame. Jeg vurderer det konkrete indhold og foreslår rettelser, som I gennemfører før offentliggørelse.", "Større kampagner og samarbejdsaftaler kræver særskilt aftale. Ved gentagne korte spørgsmål kan I bruge Fast jurist, som står under Rådgivning."]}
+    {"h": "Børn og unge kræver særlig tydelighed", "p": ["Når indholdet retter sig mod børn og unge, vurderes markeringen ud fra deres forståelse. Omtale af egne produkter kan også være reklame. Jeg vurderer det konkrete indhold og foreslår rettelser, som I gennemfører før offentliggørelse.", "Reklame rettet mod under 18 år må ikke omtale alkohol og må ikke ligge på profiler, der tilhører børn under 15 år. På sociale medier må børn under 15 år som udgangspunkt heller ikke medvirke. Det følger af markedsføringslovens § 11.", "Større kampagner og samarbejdsaftaler kræver særskilt aftale. Ved gentagne korte spørgsmål kan I bruge Fast jurist, som står under Rådgivning."]}
   ],
   "betaler_sig_ikke": "Bestil ikke denne kontrol, hvis I har brug for produktion eller redigering af selve videoen. Ydelsen leverer juridiske bemærkninger og tekstforslag.",
   "frist": null,
   "faq": [
-    {"q": "Er det nok at skrive, hvem vi samarbejder med?", "a": "Samarbejdspartnerens navn gør ikke nødvendigvis den kommercielle hensigt tydelig. Markeringen skal vurderes i den konkrete visning."},
+    {"q": "Er det nok at skrive, hvem vi samarbejder med?", "a": "Nej. «I samarbejde med» er ikke tydeligt nok. Skriv fx «Reklame for [virksomhed]» som det første."},
     {"q": "Skal affiliate-links markeres?", "a": "Ja, links med kommerciel hensigt skal tydeligt fremstå som reklame, fx med reklamelink eller annoncelink tæt på linket."},
     {"q": "Er vurderingen en myndighedsgodkendelse?", "a": "Nej. I får min vurdering af det fremsendte indhold. Ændrer I indhold, placering eller målgruppe, kan der være behov for en ny kontrol."}
   ],
   "kilder": [
     {"title": "Forbrugerombudsmanden: Reklamemarkering i videoer og links", "href": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/skjult-reklame/2406343-2406342-2406340-og-2406344-influenters-reklame-i-videoer-og-links-var-i-strid-med-forbuddet-mod-skjult-reklame"},
-    {"title": "Forbrugerombudsmanden: Selvpromovering, reklamespots og affiliate-links", "href": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/skjult-reklame/markering-af-selvpromovering-annonceformater-inde-i-videoer-og-affiliate-links"}
+    {"title": "Forbrugerombudsmanden: Selvpromovering, reklamespots og affiliate-links", "href": "https://forbrugerombudsmanden.dk/find-sager/sager/markedsfoeringsloven/sager-efter-markedsfoeringsloven/skjult-reklame/markering-af-selvpromovering-annonceformater-inde-i-videoer-og-affiliate-links"},
+    {"title": "Forbrugerombudsmanden: Skjult reklame på sociale medier", "href": "https://forbrugerombudsmanden.dk/alle-emner/forbud-mod-skjult-reklame/sociale-medier"},
+    {"title": "Markedsføringsloven, lovbekendtgørelse 1420 af 2024, §§ 6 og 11", "href": "https://www.retsinformation.dk/eli/lta/2024/1420"}
   ],
   "soegeord": ["influencer reklame", "reklamemarkering", "skjult reklame", "affiliate links", "reklame børn"],
   "klar": true,
